@@ -1,0 +1,40 @@
+{
+  "pid": 969413,
+  "relaunched_at": "2026-10-22T22:01:28.061297-04:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/development-response-timing",
+  "retained_paths": 106,
+  "remaining_paths": 38,
+  "restarted_path": "h1102_low_high_plus_fine",
+  "script": "archive/study-reviews/2026-10-22-development-response-relaunch/resume.py",
+  "script_sha256": "088c0f4539cac90de0186bec82e0d41c3563491d2e13d953bea42a409be6d8a4",
+  "log": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/development-response-timing/relaunch-2026-10-22.log",
+  "scope": "Resume missing paths with unchanged pinned solver/protocol. Completed metadata and evidence availability checked; full hash/numerical audit remains due after completion.",
+  "first_path_prefix": {
+    "passed": true,
+    "steps": 8,
+    "errors": {
+      "phase_abs_max": 2.3283064365386963e-10,
+      "effective_phase_abs_max": 1.4238152757500844e-11,
+      "chemical_log_max": 2.8295220210675693e-08,
+      "polarity_abs_max": 3.02196992256476e-10,
+      "relative_volume_max": 1.7763568394002505e-15,
+      "relative_transport_max": 6.594852698574143e-07
+    },
+    "exact_restore": true
+  },
+  "expected_remaining_hours": [
+    8,
+    10
+  ],
+  "first_observed_progress": {
+    "elapsed": 0.3,
+    "horizon": 24.0,
+    "seconds": 75.37529947498115,
+    "audit": {
+      "max_volume_error": 0.010588026129363826,
+      "min_radius": 8.518424127826249,
+      "max_clipping": 0.0,
+      "dilution_amount_error": 2.220446049250313e-16
+    }
+  }
+}

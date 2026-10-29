@@ -1,0 +1,15 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-replay",
+  "geometry_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot",
+  "chemistry_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-regulation",
+  "design": "docs/extracellular_geometry_replay.md",
+  "history": 1101, "duration": 12.0, "interval": 0.15,
+  "eta": 0.1, "theta": 0.5,
+  "alpha": 10.0, "K": 0.9, "tau_g": 0.1, "tau_f": 0.1,
+  "dt": [0.15, 0.075, 0.0375, 0.01875],
+  "rtol": 1e-10, "atol": 1e-12, "workers": 4,
+  "limits": {"solver_log": 1e-5, "event_budget": 1e-10,
+    "event_volume_adjustment": 1e-7, "concentration_log": 1e-5,
+    "continuous_budget": 1e-8, "finest_log": 0.001,
+    "frozen_log": 1e-5, "source_clock_log": 0.01, "snapshot_log": 0.01}
+}

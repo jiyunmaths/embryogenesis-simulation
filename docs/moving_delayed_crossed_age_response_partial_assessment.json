@@ -1,0 +1,256 @@
+{
+  "recorded_at": "2026-10-25T20:32:02.239548-04:00",
+  "partial_completed_data_review_passed": true,
+  "full_study_accepted": false,
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-delayed-crossed-age-response",
+  "protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-25-moving-delayed-crossed-age-recovery/review.json",
+  "review_sha256": "4d76af81bed9ed5c4c0be9f3e1ec4473b4f92e5dbcc7ba0d0beaa033083328b5",
+  "completed_paths_reviewed": 64,
+  "completed_wait_paths": 24,
+  "completed_challenge_paths": 40,
+  "paired_comparisons_reviewed": 32,
+  "response_histories_reviewed": [
+    1101
+  ],
+  "response_histories_pending": [
+    1102,
+    1103
+  ],
+  "outcomes": [
+    {
+      "history": 1101,
+      "stage": "immediate",
+      "environment_age": 18,
+      "state_age": 78,
+      "sign": -1,
+      "distances": {
+        "fine": 0.5548998470780357,
+        "refined": 0.5549007535685219
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "waveform_clock_max": 1.4112936134846876e-05,
+      "local_frozen_solver_waveform_max": 2.9695821083613563e-08,
+      "full_frozen_reference": {
+        "stage": "immediate",
+        "environment_age": 18,
+        "state_age": 78,
+        "sign": -1,
+        "distances": {
+          "dop": 0.5618697181088489,
+          "radau": 0.561869718029077
+        },
+        "threshold": 0.01,
+        "resolved": true
+      },
+      "primary": false
+    },
+    {
+      "history": 1101,
+      "stage": "immediate",
+      "environment_age": 18,
+      "state_age": 78,
+      "sign": 1,
+      "distances": {
+        "fine": 0.5546031645974052,
+        "refined": 0.5546032274547605
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "waveform_clock_max": 1.4875264686187162e-05,
+      "local_frozen_solver_waveform_max": 2.9695821083613563e-08,
+      "full_frozen_reference": {
+        "stage": "immediate",
+        "environment_age": 18,
+        "state_age": 78,
+        "sign": 1,
+        "distances": {
+          "dop": 0.5615544156595501,
+          "radau": 0.5615544156119106
+        },
+        "threshold": 0.01,
+        "resolved": true
+      },
+      "primary": false
+    },
+    {
+      "history": 1101,
+      "stage": "immediate",
+      "environment_age": 78,
+      "state_age": 18,
+      "sign": -1,
+      "distances": {
+        "fine": 0.00013499551022831823,
+        "refined": 0.00013535174641222331
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "waveform_clock_max": 2.101497760954342e-05,
+      "local_frozen_solver_waveform_max": 2.9695821083613563e-08,
+      "full_frozen_reference": {
+        "stage": "immediate",
+        "environment_age": 78,
+        "state_age": 18,
+        "sign": -1,
+        "distances": {
+          "dop": 0.0001364722077585581,
+          "radau": 0.0001364722101459022
+        },
+        "threshold": 0.01,
+        "resolved": false
+      },
+      "primary": false
+    },
+    {
+      "history": 1101,
+      "stage": "immediate",
+      "environment_age": 78,
+      "state_age": 18,
+      "sign": 1,
+      "distances": {
+        "fine": 0.0001362153467939881,
+        "refined": 0.0001361330682864784
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "waveform_clock_max": 2.031906034750952e-05,
+      "local_frozen_solver_waveform_max": 2.9695821083613563e-08,
+      "full_frozen_reference": {
+        "stage": "immediate",
+        "environment_age": 78,
+        "state_age": 18,
+        "sign": 1,
+        "distances": {
+          "dop": 0.00013631656316082132,
+          "radau": 0.00013631658639816049
+        },
+        "threshold": 0.01,
+        "resolved": false
+      },
+      "primary": false
+    },
+    {
+      "history": 1101,
+      "stage": "delayed",
+      "environment_age": 18,
+      "state_age": 78,
+      "sign": -1,
+      "distances": {
+        "fine": 0.4184264998611898,
+        "refined": 0.41842731750482065
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "waveform_clock_max": 1.7148761534399592e-05,
+      "local_frozen_solver_waveform_max": 2.9695821083613563e-08,
+      "full_frozen_reference": {
+        "stage": "delayed",
+        "environment_age": 18,
+        "state_age": 78,
+        "sign": -1,
+        "distances": {
+          "dop": 0.3674597503595383,
+          "radau": 0.3674597504123543
+        },
+        "threshold": 0.01,
+        "resolved": true
+      },
+      "primary": true
+    },
+    {
+      "history": 1101,
+      "stage": "delayed",
+      "environment_age": 18,
+      "state_age": 78,
+      "sign": 1,
+      "distances": {
+        "fine": 0.41839285230999945,
+        "refined": 0.418394165665889
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "waveform_clock_max": 1.8805739838860525e-05,
+      "local_frozen_solver_waveform_max": 2.9695821083613563e-08,
+      "full_frozen_reference": {
+        "stage": "delayed",
+        "environment_age": 18,
+        "state_age": 78,
+        "sign": 1,
+        "distances": {
+          "dop": 0.3674229966906265,
+          "radau": 0.36742299673632245
+        },
+        "threshold": 0.01,
+        "resolved": true
+      },
+      "primary": true
+    },
+    {
+      "history": 1101,
+      "stage": "delayed",
+      "environment_age": 78,
+      "state_age": 18,
+      "sign": -1,
+      "distances": {
+        "fine": 6.028529962613093e-06,
+        "refined": 3.3367384054101453e-06
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "waveform_clock_max": 1.205761229532143e-05,
+      "local_frozen_solver_waveform_max": 2.9695821083613563e-08,
+      "full_frozen_reference": {
+        "stage": "delayed",
+        "environment_age": 78,
+        "state_age": 18,
+        "sign": -1,
+        "distances": {
+          "dop": 1.0355163819830776e-09,
+          "radau": 2.6570864684629483e-12
+        },
+        "threshold": 0.01,
+        "resolved": false
+      },
+      "primary": true
+    },
+    {
+      "history": 1101,
+      "stage": "delayed",
+      "environment_age": 78,
+      "state_age": 18,
+      "sign": 1,
+      "distances": {
+        "fine": 6.760205065694929e-06,
+        "refined": 3.0546878621692986e-06
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "waveform_clock_max": 1.6285402844103125e-05,
+      "local_frozen_solver_waveform_max": 2.9695821083613563e-08,
+      "full_frozen_reference": {
+        "stage": "delayed",
+        "environment_age": 78,
+        "state_age": 18,
+        "sign": 1,
+        "distances": {
+          "dop": 1.0325008089439282e-09,
+          "radau": 3.018056705718139e-12
+        },
+        "threshold": 0.01,
+        "resolved": false
+      },
+      "primary": true
+    }
+  ],
+  "numerical_checks": {
+    "max_bdf_log_error": 1.5531520515351e-10,
+    "max_bdf_normalized_wave_error": 4.091006435003042e-08,
+    "max_full_frozen_reference_log_error": 5.04638664316702e-10,
+    "max_full_frozen_reference_wave_error": 9.122526890422648e-07
+  },
+  "scope": "Partial audit of 64 immutable completed paths, 32 saved-array timestep pairs and history1101 responses, with independent BDF references and amount checks. All completed checkpoint hashes verified; full voxel-member comparison and complete three-history acceptance remain pending. Does not rerun mechanics.",
+  "recovery_manifest": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-delayed-crossed-age-response/reporting-recovery.json",
+  "recovery_manifest_sha256": "49f4d10e9882f77b32ff6c079d99c5047f1f9803e08986a5ccc6380f3cb42d02",
+  "relaunch_record": "docs/moving_delayed_crossed_age_response_relaunch.json"
+}

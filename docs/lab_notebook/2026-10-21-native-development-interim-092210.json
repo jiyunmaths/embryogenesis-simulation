@@ -1,0 +1,140 @@
+{
+  "observed_at": "2026-10-21T09:22:10.892681-04:00",
+  "status": {
+    "state": "running",
+    "completed": 35,
+    "total": 72,
+    "current": "h1102_low_high_plus_refined",
+    "seconds": 37529.051151791995
+  },
+  "progress": {
+    "elapsed": 18.3,
+    "horizon": 24.0,
+    "seconds": 1063.2527922500158,
+    "audit": {
+      "max_volume_error": 0.010515492455740794,
+      "min_radius": 8.518617864943497,
+      "max_clipping": 0.0,
+      "dilution_amount_error": 3.3306690738754696e-16
+    }
+  },
+  "completed_paths": 35,
+  "timestep_pairs": 17,
+  "mean_path_seconds": {
+    "fine": 828.6549460215514,
+    "refined": 1319.9245846777067
+  },
+  "estimated_remaining_seconds": 38931.10334501434,
+  "estimated_completion": "2026-10-21T20:11:01.996026-04:00",
+  "provisional": true,
+  "response_records": {
+    "h1101-high-responses.json": [
+      {
+        "history": 1101,
+        "label": "minus",
+        "window": 6.0,
+        "distances": {
+          "fine": 0.4969727161996836,
+          "refined": 0.49697373409159173
+        },
+        "threshold": 0.01,
+        "resolved": true,
+        "clock_waveform_max": 3.055139547347707e-06
+      },
+      {
+        "history": 1101,
+        "label": "minus",
+        "window": 24.0,
+        "distances": {
+          "fine": 0.24849261846962942,
+          "refined": 0.24849312719693156
+        },
+        "threshold": 0.01,
+        "resolved": true,
+        "clock_waveform_max": 3.055139547347707e-06
+      },
+      {
+        "history": 1101,
+        "label": "plus",
+        "window": 6.0,
+        "distances": {
+          "fine": 0.4971428554965181,
+          "refined": 0.4971438330814175
+        },
+        "threshold": 0.01,
+        "resolved": true,
+        "clock_waveform_max": 3.3148160298868135e-06
+      },
+      {
+        "history": 1101,
+        "label": "plus",
+        "window": 24.0,
+        "distances": {
+          "fine": 0.24857771979581803,
+          "refined": 0.2485782086776393
+        },
+        "threshold": 0.01,
+        "resolved": true,
+        "clock_waveform_max": 3.3148160298868135e-06
+      }
+    ],
+    "h1101-low-responses.json": [
+      {
+        "history": 1101,
+        "label": "minus",
+        "window": 6.0,
+        "distances": {
+          "fine": 0.5295312080357216,
+          "refined": 0.5295318360010087
+        },
+        "threshold": 0.01,
+        "resolved": true,
+        "clock_waveform_max": 2.472735247005531e-06
+      },
+      {
+        "history": 1101,
+        "label": "minus",
+        "window": 24.0,
+        "distances": {
+          "fine": 0.2647855189343696,
+          "refined": 0.2647858327497719
+        },
+        "threshold": 0.01,
+        "resolved": true,
+        "clock_waveform_max": 2.472735247005531e-06
+      },
+      {
+        "history": 1101,
+        "label": "plus",
+        "window": 6.0,
+        "distances": {
+          "fine": 0.5288561795010274,
+          "refined": 0.5288568081842467
+        },
+        "threshold": 0.01,
+        "resolved": true,
+        "clock_waveform_max": 2.25790793639824e-06
+      },
+      {
+        "history": 1101,
+        "label": "plus",
+        "window": 24.0,
+        "distances": {
+          "fine": 0.264447945047979,
+          "refined": 0.26444825993385485
+        },
+        "threshold": 0.01,
+        "resolved": true,
+        "clock_waveform_max": 2.25790793639824e-06
+      }
+    ]
+  },
+  "recent_six_median_path_seconds": {
+    "fine": 860.2140085934952,
+    "refined": 1350.2517941510305
+  },
+  "recent_rate_remaining_seconds": 40075.38345130248,
+  "recent_rate_completion": "2026-10-21T20:30:06.276132-04:00",
+  "process_alive": true,
+  "production_gpu_utilization_percent": 67
+}

@@ -1,0 +1,779 @@
+{
+  "passed": true,
+  "reviewed_utc": "2026-10-28T21:01:23.281255+00:00",
+  "seconds": 62.005425592069514,
+  "independent_histories": 1,
+  "new_histories": 0,
+  "paths": 6,
+  "checkpoints_reconstructed": 12,
+  "physical": {
+    "max_volume_error": 0.01842673151156915,
+    "min_radius": 6.730964240208872,
+    "max_clipping": 0.0,
+    "dilution_amount_error": 4.440892098500626e-16
+  },
+  "max_boundary": 2.0877005013630878e-08,
+  "max_transport_conservation_residual": 6.217248937900877e-15,
+  "max_frozen_BDF_log_disagreement": 1.891258944453078e-07,
+  "field_checks": [
+    {
+      "job": "h1101_no_division_fine",
+      "checkpoint": "split.npz",
+      "errors": {
+        "relative_volume": 9.992007221626409e-16,
+        "center_abs": 6.217248937900877e-15,
+        "relative_transport": 4.704008111507122e-07
+      }
+    },
+    {
+      "job": "h1101_no_division_fine",
+      "checkpoint": "final.npz",
+      "errors": {
+        "relative_volume": 6.661338147750939e-16,
+        "center_abs": 6.661338147750939e-15,
+        "relative_transport": 3.328612737337666e-07
+      }
+    },
+    {
+      "job": "h1101_no_division_refined",
+      "checkpoint": "split.npz",
+      "errors": {
+        "relative_volume": 7.771561172376096e-16,
+        "center_abs": 6.661338147750939e-15,
+        "relative_transport": 4.686501358088166e-07
+      }
+    },
+    {
+      "job": "h1101_no_division_refined",
+      "checkpoint": "final.npz",
+      "errors": {
+        "relative_volume": 6.661338147750939e-16,
+        "center_abs": 6.439293542825908e-15,
+        "relative_transport": 3.4628197057637167e-07
+      }
+    },
+    {
+      "job": "h1101_zero_noise_fine",
+      "checkpoint": "split.npz",
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "center_abs": 1.021405182655144e-14,
+        "relative_transport": 5.242775279671655e-07
+      }
+    },
+    {
+      "job": "h1101_zero_noise_fine",
+      "checkpoint": "final.npz",
+      "errors": {
+        "relative_volume": 1.4432899320127035e-15,
+        "center_abs": 1.0658141036401503e-14,
+        "relative_transport": 6.273169248858849e-07
+      }
+    },
+    {
+      "job": "h1101_zero_noise_refined",
+      "checkpoint": "split.npz",
+      "errors": {
+        "relative_volume": 9.992007221626409e-16,
+        "center_abs": 9.325873406851315e-15,
+        "relative_transport": 4.828797026397514e-07
+      }
+    },
+    {
+      "job": "h1101_zero_noise_refined",
+      "checkpoint": "final.npz",
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "center_abs": 1.0436096431476471e-14,
+        "relative_transport": 6.492150027288925e-07
+      }
+    },
+    {
+      "job": "h1101_standard_noise_fine",
+      "checkpoint": "split.npz",
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "center_abs": 1.021405182655144e-14,
+        "relative_transport": 5.242775279671655e-07
+      }
+    },
+    {
+      "job": "h1101_standard_noise_fine",
+      "checkpoint": "final.npz",
+      "errors": {
+        "relative_volume": 1.4432899320127035e-15,
+        "center_abs": 1.0658141036401503e-14,
+        "relative_transport": 6.273169248858849e-07
+      }
+    },
+    {
+      "job": "h1101_standard_noise_refined",
+      "checkpoint": "split.npz",
+      "errors": {
+        "relative_volume": 9.992007221626409e-16,
+        "center_abs": 9.325873406851315e-15,
+        "relative_transport": 4.828797026397514e-07
+      }
+    },
+    {
+      "job": "h1101_standard_noise_refined",
+      "checkpoint": "final.npz",
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "center_abs": 1.0436096431476471e-14,
+        "relative_transport": 6.492150027288925e-07
+      }
+    }
+  ],
+  "paired_phase_errors": {
+    "no_division-12": 5.639663291923114e-08,
+    "no_division-60": 6.449444411860128e-08,
+    "zero_noise-12": 0.000712626345330869,
+    "zero_noise-60": 0.0005933820829869263,
+    "standard_noise-12": 0.000712626345330869,
+    "standard_noise-60": 0.0005933820829869263
+  },
+  "metrics": {
+    "h1101_no_division_fine": {
+      "late_contrast": 1.628759989231488,
+      "thresholds": {
+        "0.05": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        },
+        "0.1": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        },
+        "0.2": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        }
+      }
+    },
+    "h1101_no_division_refined": {
+      "late_contrast": 1.628760144326466,
+      "thresholds": {
+        "0.05": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        },
+        "0.1": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        },
+        "0.2": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        }
+      }
+    },
+    "h1101_zero_noise_fine": {
+      "late_contrast": 1.3851909513636924,
+      "thresholds": {
+        "0.05": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.1": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.2": {
+          "retained": 15,
+          "switched": 8,
+          "unresolved": 9,
+          "total": 32,
+          "family_counts": {
+            "0": 3,
+            "1": 11,
+            "2": 2
+          },
+          "confusion": {
+            "-1": {
+              "-1": 9,
+              "0": 7,
+              "1": 0
+            },
+            "1": {
+              "-1": 8,
+              "0": 2,
+              "1": 6
+            }
+          }
+        }
+      },
+      "frozen": {
+        "retained": 19,
+        "changed_roles_vs_moving": 5,
+        "late_contrast": 1.3305823666691665,
+        "BDF_log_error": 3.411368929007175e-08
+      }
+    },
+    "h1101_zero_noise_refined": {
+      "late_contrast": 1.385154181216552,
+      "thresholds": {
+        "0.05": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.1": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.2": {
+          "retained": 15,
+          "switched": 8,
+          "unresolved": 9,
+          "total": 32,
+          "family_counts": {
+            "0": 3,
+            "1": 11,
+            "2": 2
+          },
+          "confusion": {
+            "-1": {
+              "-1": 9,
+              "0": 7,
+              "1": 0
+            },
+            "1": {
+              "-1": 8,
+              "0": 2,
+              "1": 6
+            }
+          }
+        }
+      },
+      "frozen": {
+        "retained": 19,
+        "changed_roles_vs_moving": 5,
+        "late_contrast": 1.3305353084301608,
+        "BDF_log_error": 3.3752183908886124e-08
+      }
+    },
+    "h1101_standard_noise_fine": {
+      "late_contrast": 1.3851909513634573,
+      "thresholds": {
+        "0.05": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.1": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.2": {
+          "retained": 15,
+          "switched": 8,
+          "unresolved": 9,
+          "total": 32,
+          "family_counts": {
+            "0": 3,
+            "1": 11,
+            "2": 2
+          },
+          "confusion": {
+            "-1": {
+              "-1": 9,
+              "0": 7,
+              "1": 0
+            },
+            "1": {
+              "-1": 8,
+              "0": 2,
+              "1": 6
+            }
+          }
+        }
+      },
+      "frozen": {
+        "retained": 19,
+        "changed_roles_vs_moving": 5,
+        "late_contrast": 1.3305823666688514,
+        "BDF_log_error": 1.891258944453078e-07
+      }
+    },
+    "h1101_standard_noise_refined": {
+      "late_contrast": 1.3851541812163173,
+      "thresholds": {
+        "0.05": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.1": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.2": {
+          "retained": 15,
+          "switched": 8,
+          "unresolved": 9,
+          "total": 32,
+          "family_counts": {
+            "0": 3,
+            "1": 11,
+            "2": 2
+          },
+          "confusion": {
+            "-1": {
+              "-1": 9,
+              "0": 7,
+              "1": 0
+            },
+            "1": {
+              "-1": 8,
+              "0": 2,
+              "1": 6
+            }
+          }
+        }
+      },
+      "frozen": {
+        "retained": 19,
+        "changed_roles_vs_moving": 5,
+        "late_contrast": 1.330535308429916,
+        "BDF_log_error": 1.7832486037816508e-07
+      }
+    }
+  },
+  "partition_noise_comparison": {
+    "fine": {
+      "maximum_log_difference": 0.013838803192092007,
+      "elapsed_at_maximum": 16.80000000000001,
+      "final_log_difference": 5.1070259132757335e-15
+    },
+    "refined": {
+      "maximum_log_difference": 0.013846714185843342,
+      "elapsed_at_maximum": 16.80000000000001,
+      "final_log_difference": 5.1070259132757335e-15
+    }
+  },
+  "file_sha256": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/protocol.json": "9749f03f73803c6b8ed352b4fb414d33800c56063f130999f5b9dc91f5bdd4ba",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_maintenance.py": "2a87d7ed4587b3acc13009c4190d1f9a22ac023af5a1b89fcd0a2c4255dc3afb",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_time_diagnosis.py": "e34e1beb8cfd888377f28ac96958ca7ce30c7026a0381d466a913ac7516550d9",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/graph_analysis.py": "2dd5b81cb46e3d531a639c195fc994c152b3c1800c885aca6428ae3fee993973",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity_robustness_refinement.py": "fa79709c6b7ef072ea467cf0683b9dfa112132bd78a1625e41987a6a503658b6",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/geometry_precision.py": "e41e13eca2d9d498d2d3adcd47571c33b14a983bcbf3d2b094b9979fd9bbe1f4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fast_mechanics.c": "cde4e3658c50d91e77d8f9cac44699763dfebf942f69267f27e41d191a8f7784",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cleavage_measurement.py": "231b85133bb8ca166eda8e49b4476219f3b8f80acde7b820c52c205d4a6a3b3a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/attribute_development.py": "742ed709ef48edb7d1cdd34ea28e44a92fd3abb808ff4450ea40bba87edfc0a8",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_survival.py": "77f1f20a373a80f93583cd48d88cedcdb400181920d7e44825621b71aed5246e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/qualify_development_gpu.py": "227a8ca4d7b71ab17b98717aad6ae85afd30690d17e88c96c7914aff4ad08650",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_convergence.py": "d119fa7dcd567939d0343cffbee8ed54710a33d4eb0ab319c3ad97db9470e752",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/causal_signaling.py": "c0f952c16c1a92227533de7bcf6c105f814c16d8acf01524c5f497cb1e725a5a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_kernels.cu": "33c1d3f557919c46bac061542d460fc107fd14e26600f0ab9cea4dd64ecc16cf",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_gpu.py": "8c8713987e669a340985a6ecf5c62e8611c76259c9be9d1929aabb13c04dca62",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_finite_neighbors.py": "57c4f7f4b800a797f8a512514ecb5d6b9654aa7e4e37ddc60ee61b3db08eb12f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_precision_kernels.cu": "e936ef8580bc403ff2d7e54dc9fce74fd58362f16b826e0dc4f135380dfe5874",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_exchange_response_moving.py": "b8d1a83fa20cc3af62878bbdb60df1ee1638be7df3ca1c6a018532de80832d2c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cuda_mechanics.cu": "6430d26b3959187581420dce1c44922ebfcabeeced1bbeb257f6cc5058cf952d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_polarity.py": "a381607dcfcda1b22b37d711757e0ab73561deaf837be7c330007fa399c6d468",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/domain.py": "15c0a45266b0df355db956b909a524718ffb61484ad0c620772ba98ce62a9490",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/attribute_persistence.py": "7eb638e84a66d06e910af1dea69b0e9202b1753cc87683bd0554790444350d57",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_development_kernels.cu": "afb406b026f3c106b8cd375fa18e72896284c0f0aebbfedb3455967f4e8f2f8b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/optimized_mature_gpu.py": "de14f73fe3dd65c5703d07523053b3d6d83959747070bf7818543869c3cabe14",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_zygote_mature_qualification.py": "62c03a594208b6cddd4a1275019271a663f0d8f8def96e5068827151d8aadfaa",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/shape.py": "f60888429c9e208a1c3770c900bce29492d4cde53157cdd6a4a07de969b87a28",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/attribute_exchange.py": "0184d0fc60218fe9355fcb806e81ac56e1ed4c1dc0076143b1c8f9814369de50",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/mechanics_float64_reference.py": "544596a5b8db0cd355c36327c11bfd1cb1d2bfebd08c53259cd25e80c869f64a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cuda_spatial_bench.cu": "0e6f0560bbb21b3a5d492c53c72ec1eae73acc635c06238f727603b00027d8ed",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/inheritance_gpu.py": "6d3b3635c1a9a7d08028307dd8ff47520bc0b8d2b57e6141a0a811847620065e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/compensated_chemistry.py": "2cd3bfa3fc1ea9e880280e9690aa3b2abe893eda4787a59fc766965887ed9d11",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/validate_gpu_backend.py": "584608cc2b85f38b4fa041a0d776e9078004e5415fdcd5bf8a70b6440d708d98",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_space_refinement.py": "2e2c29055adae42e938446482aef5c80a8aa2020033bab65c246fb140ef17eb4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/moving_initiation_controls.py": "d60de79470dc29da44095cb57750e3c7707f29f8e9937272d8876d4603e101dc",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/native_mechanics.cpp": "96dbf041fd896095263f3adfa5424d6efea84b56912a4859877c7b454f846807",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response_moving_refinement.py": "861a82bf7aee7e2539862c7b30fc7083bfd37526c59e3bacfc6e278a8f4fc689",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/frozen_assays.py": "7e5475b16f1a8b3d2e2ed6784a7f417db381be12a27bfe5de2b8e2a91a9a339b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_moving_neighbors.py": "58cfe0ba8c993477c2af3199f4b8b496f0da034b254a84e41a048f4c33fc7668",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_initiation_controls.py": "f097f456b0259fde80aec02d9c41bd9af79c84da4462c98a07790d1f2468d685",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/kinetics.py": "fe81dc564b6bf5086507f8e2326a2f43add215f8fa0ee1ed67ec76dfe837f8f2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity_robustness.py": "ba54be6325c4faad6dacae8fb41d57c7e583d709de053c65f5071dad7781fa5a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/native_mechanics.py": "39ad8daf28b79e1ecb3fd7b430d6f249bf14d5a8fb4e69aecb9bfd4f39071b79",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/parameter_robustness.py": "38ebbffe4e9a9f5490a098a4a62507c051f9a05391f7a91cf0fa27fa8d4679ea",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/continuation.py": "c500e4c05d6c3ce9d32a67b446a676149aad297e32a827256fc9d3769c4bb786",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response_exchange.py": "7e62bf8c2471b786e0cb04ee8ac785abd5d9b036a86b3f4de7b017b967903221",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_exchange_response.py": "8d8362846cb564b1a23e9f6f87e54fd1ce703b7f89c71201fd73086ea7954b3d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity.py": "80fcc4a88f4801fd68ac0c3d4f9da9a39c4b09f0e811209dc30ce86fdcabf590",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_zygote_pilot.py": "60780a11a67a5e4f49da3133824ca019d8f4e3a47e211107469fd753e95bb657",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/benchmark_gpu_backend.py": "c628f5b18d21232ff79b004b810010fff33d1549867e4cc8551f5555878227e9",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/network_assays.py": "29ff402cf44364f5c7bd8d2939320ec90c21a46628df19471e82fa6ad2d3c26c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_optimized_mature.cu": "17e2f5dc0503ba6659043f0fec13266fc391251e5c823dc6e8128863ff1dac41",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_withdrawal_map.py": "650b34171029c8ea004a9d72d06c13b3e3c3b7dd822977861c9c9992d702fce7",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/compensated_moving.py": "f2dd90cc3c9a93364011482367c86558c1a930e093839fab2f5dee65e27495d2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/checkpoint_io.py": "3f2ad705cfbffedb81f7018507f86967e7806c9cf39ce9084cca8f9ac41669b3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/transport.py": "ec6fbf0b38327a170f05c93cefa86060295538ecd84cb04eb1ab6d4fa144131e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_inheritance_assays.py": "e853da5f15d48fbe0ac4e55f84c3c7622e12491977a450841b1b53f4c4205ce2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_crossed_context.py": "716b9d0152c3be5e805182433049ee040ea9e1c86e071450ee198fc31fdc086a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fast_mechanics.py": "abb048cd98ec5fe315bb080c56b21a0e137750604ec8e21be2e5e8a37978213d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response_moving.py": "f88f1a820c49afb9334083e193bf2ee3d1a5b05c430567444d0adbeb411b6921",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/model.py": "0c0e5d8b43ec58bb99198b36d4f83a7fe1702640025cb1228ffa06c34c73039f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_survival_validation.py": "d86acec93a06f7ad4cbbc94c4e2d8d295dfe863074a6c55413edf0f0dd6d4019",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/qualify_repeated_development.py": "cfa07b8d2b24d7b1c94f403892310dac0846fafc4b726046f81b8adfe117c87f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_response_runner.py": "1ff752551042cd4d6ed2463929e15f51897577273fe9b09ed3f6785ffd156e38",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_clamped_neighbors.py": "f03a50652c45b5a9f752d80e75b74139a6fd86cb0a7b6ddb2f1172317a7428b5",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_spectrum.py": "6f1a7e271c9618152e980830df9a8775815459eeacd4fbcd2b4a6daec3dc51de",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_backend.py": "c96694455939db05026eae0c731c55f4a27cf4452f260b7fda5b7229e288d8b4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/neighbor_context.py": "a6b7a2f17133a16dca157016415a4fadee81c86746c0e0dfde0019fdbe690d55",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response.py": "7ad6d1f1617100c69793dbc59c2557a9a3e94854109ff83c16368d96c56d71ea",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_control_qualification.py": "a04d4e81f6e329b87971abe974292aad4048d056c1f65dcaff5ebfec9d982450",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_reference.py": "df59cdf08c3c1b37b2ba55f6e59a1197903ff067055155ade5e5f5861491514f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/parameter_robustness_moving.py": "2cd9a4946d7f093675a4b625892c905f5932860111a251f73aa9ad4fb2db700f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_endpoint_bistability.py": "074fda2b22f24e3e3a21012deee519f053f466cec05ddfdd0c09f83889a1d9c3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_zygote_mature_clock_fix.py": "cfa7bba938ee23ccbadd563d8c07f24c11445fd3d83adda1eee6d884d6c068a3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity_conductance_controls.py": "e55de53bc80a99a5f71c936ed19aa2e5186d34071ee2e2b39f824443554f94df",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/frozen_network.py": "0eb9031765c729b370bd99db5209b1e3cc1972ed4cc10d1e12559f8a4c0992aa",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_precision_control.py": "8f40252be6ca3d88f79ada7ebdc138cf115af251aa7896054c6519c49dc03d2f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/signaling.py": "fd7ed395c602eabf84cc145e52b6c364d12db4581d567ca07f69f3af7772fb31",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/moving_assays.py": "fa7c069d3c80d4dccbe1f399194236b4eae53dc07537577b4e4532b8a9183960",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_cell_response.py": "66b2cda3ca0ea89d8860ff6d512e265de216394638196d9bae95fb915802eee4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_long.py": "b6405a02033266bf8c33e308fcc29a2b5b78721eae13b212f1e0d23694b61a41",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/contact_exchange_gpu.py": "4b014e49f1118dbc4ec96bc09a7a6968b28604e772f2399c16b081c33646d60b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/contact_exchange.py": "b1c164f3ea5fd950bf9c5271ae9a9c00fc535002838b512f320cd9e4f3086182",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/projection_audit.py": "4161a52161128e1910d32bb62346375730412ad32ccce5908e518797349e5e3c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/resolution.py": "951b467623d332bd48b7025ea5f4445dbeda9b00437e50c587e7648c0501011a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/inheritance_pilot_config.json": "10168ba8ea6c75f3f77cefc8ba672e1ecc2bc826f6e60f4f95de0a5245633b77",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/inheritance_pilot.md": "cc7e3c185881867b403b26e53783a792e30260460bd5a43dd47922eafb443c14",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/mechanics_shape_screen_config.json": "7efe61249d3a455617785c57b19d38874acee3e75d0a4e7708a8f7f8b8adeaaa",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/protocol.json": "78f7a98bdb2a3d0ecdaa825f94898d9111b664ba197654014d2ecc02ed656bfd",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/h1101_off_fine/gpu-e180.npz": "4af6268dea99a418345b8609f736a20a62550ea71401d6ea7065acfaa596de7e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/status.json": "595d3c16420f3030f4458b021f404ef919d9c18487f98dd518330aa5b19e7e78",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/summary.json": "3ae09a72f5c3e4a95f687074b3dd4c79413feceb09bd35af8e392ee01277a9c0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_fine/history.json": "7642d3caa731d41fea794a3408b1c4b85465bf5423be472eac99f1325a70238b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_fine/events.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_fine/short-result.json": "174dc323e3fa4a235b4e2933876608edadb9a7fe3d6d2ac6e12c95b480a2fa6d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_fine/split.npz": "c39e7ed6a5a657f4f81649a38114ad437432a7fc451f7b95db5fc52963e6fffa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_fine/result.json": "70e1b63b94f178d2859148e1acd9e59532b03660dbd918dce4ddd5419cfdc2dc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_fine/final.npz": "60ae76a685b3c75c2a087946ba1d39cbe05fe27da600b6838457c07222f39fd0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_fine/science.json": "34680ba5b0718fc8237db7b9b04105abc364074f10b48137591140a35d4adb54",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_refined/history.json": "9a85ba8d2403727013fa43878d305d7feadba80144357149caca30788033441c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_refined/events.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_refined/short-result.json": "f89fba9c74df7da9195a69491c05ffdf801c5a22c441211da69cc8ddb79e3389",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_refined/split.npz": "5dbf27dd72b6a6824d0b04c7a5acb06882f811ad1fa7f8e3d4fd03e6a133ecc3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_refined/result.json": "2f9c9c6ab7d0d318c1105a190fa355755350cb907bd4dbbb31d97a7b92498330",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_refined/final.npz": "0c815620c4ab3c51a21b15d7c3d87b59e1cd1a190dad48dddeb76e87bdd5bfd7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_no_division_refined/science.json": "ddabf87789498762ccbdaa4ea17f6475180c2c558299aa8fe715647c8468a7a3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/history.json": "f92fc743184b39b272639772d39c6cc270bd88eed886bb0ebd2f9eed4f91cb56",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/events.json": "38de5ce98a2350707e6bf8b4cee30da1df921f188543dda961314a86b6167c16",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/short-result.json": "89cc45a47a847200d9dcea1cc3687a8c3ec07fb68e163b5a2b682391b8696331",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/split.npz": "bcf34a228a107db3f21a168e9d4758bdadc1a42bf29c40a6804c8c21faaf1c7f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/result.json": "bb0fa5c72aa32b932d522001151b6818f49fa015ae43241525ff9301b9926065",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/final.npz": "c187f915b25a85634b64ec4a4f435d2f4904b4d3e9e92214826236d9b9ae80ab",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/initial-probe.json": "e64f05ec6bf585dfcc2529e67f12f17b44a9731b6d7212630eb9e728a674fb7f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/initial.npz": "4472ff3f559253115d78bf2c5e9cc23220388bc2693224be59b3f3b930c2292f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/active-probe.json": "7b69d9af689315c19069158e9e05d5af03c3d7a43ffd966e21c5312b891557f1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/active.npz": "feb0bac885843f5cc9ac62efdfb83f42f8157a4d4e0b252efa9f1e31d062e04f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/postdivision-probe.json": "c5a63bde03c8c2fb89255b298aedd1c27ea518c9c46231f90bf98ba8226d706c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/science.json": "c8e3e8473f47f653f9e46c2771a230280551d78491b97b7222c2641beec848f1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/frozen-history.json": "818e76118132b25e518cd835d99c38d5908d1d4b9755333363bab4f6fac12561",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/history.json": "337c15cbf1af459b4a24c4fb3024272810f4f99b115becb8cab874282a295cc2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/events.json": "c163e31936793e8be6ffa6a4448d35679e292fcfa2fa17479bf637cf0783db37",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/short-result.json": "bd6954e6f618faf17af9eaebb67e5042e85225f3deec7d3ebe6eb5343f2bd9c5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/split.npz": "4e75b62779b65ffad4c24d2a28313c0d17dde9f82b1e985c2d54ff972986f9e7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/result.json": "4365312e94683ba0abdd49b04bc96888bc08d6d8314734bafa7d72de419c7716",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/final.npz": "a48e1028b9d76a83792f39a46cd127a869098a0d056251bccd92dbee39bdd7b6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/initial-probe.json": "cd2d433aea19bec014ecc7a02b4255d36c7b4ae494d8e8204312d2adb694ed8a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/initial.npz": "3bf40ec9c85a410bc96f0afed92c3b92dd379938add0a38af645123e94576e73",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/active-probe.json": "7f1fbab25a74001b267be51e5b36670fef39cb0ad1848a7d25b5722b8aac4d48",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/active.npz": "2ff6a1b724911866ebe30c5d350244fed5b062e88969d0c501952e8a9e32b8d7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/postdivision-probe.json": "b3d9f83a369a0182f13ee36dda79b872bd9177c9381064a14593defd7366d68a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/science.json": "efa35596a64988efda5121f6e9a31bb292f987379893a666f3863518278c90c7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/frozen-history.json": "75dbacbc1d1c6337028d8ee9c5098c8c4bc94b697e4b6a44552c2be76fd09b59",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_fine/history.json": "ad02ca47471ea12878463841217b72ec9df52ab992b32a3d0654145b0a068147",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_fine/events.json": "7910725db1aeb9dcd679a3c863458e48febec24466739c63ce0a4f45293f0439",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_fine/short-result.json": "220323c86176852c455b2cc7a346df62fd78d0edc8941c563235a8594f61beac",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_fine/split.npz": "e6efbe9c40c97a26ce762c8673c3cf7820ea48370910c1573d2c31d01d12554d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_fine/result.json": "9c9657065d8135a5fff7a0e460dc6809f9a3d57e418ccaec92a3e5ed59981bca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_fine/final.npz": "989143190aadcfe53b0df217873804b034c0ff908691b71d7636a234a1e55693",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_fine/science.json": "27ca052d52b9ebb5e7616d7cecf006b2d97ac0eb0c1c639bab9cbc419cdcd26d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_fine/frozen-history.json": "a03dbb736f80ff959d6f45e663261647646e79fb8f4fa8bb2d5a9a28f0b1f455",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_refined/history.json": "0a91d935173a4a891ec51b081435b0b05adb10a7f7f33e5a347d1ab7fdf70795",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_refined/events.json": "6a7e12c0b0cf6df8d07ae3f09289b65a0e6a67a7302a0675af767dba75f09a0d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_refined/short-result.json": "315edcc73b0bd21a53984dc620e5f368da8ff67022a7a5caf513052d62ab70db",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_refined/split.npz": "168716661787ef004f7ba6c8c07cc4551a7c8a4fa983cb23c7dc32169d30e1d2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_refined/result.json": "e73fc52ee9a81fbefa56cb9dd86ae256010f814d4c81c98b803a7bd96f5fbfcd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_refined/final.npz": "05fced78da7206b45910defd8ffddf2b2495e237d03540299d01d5edb65dc169",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_refined/science.json": "be9c4e68fe3240f979c40beaaafc68beafd3305665d9f4730798ab990ec334a0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_standard_noise_refined/frozen-history.json": "fc475af8bab17e37538156ecc4bf1bf5ab9f1c069814f8c754c986ad7874708d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/pair-no_division-12.json": "e64eb36886410fd4c71a27e42bd564b3e58225ffd3e4dfef1c8dd1ff84638ac6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/pair-no_division-60.json": "5ee99a1facefdef599fa97d0c1359d5f69ea62ff000012be7172ab3e27069b32",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/pair-zero_noise-12.json": "edc299211f8c3d8686c9a2f75578cb4256185a2f19b7efe858ca513e02fcea68",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/pair-zero_noise-60.json": "8468dcb00a8f188c0efdc56963e9643ae8af910dfb4fec405cae6726a532a026",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/pair-standard_noise-12.json": "b6992164ad62565b70be525a2a449670f395eee01706ee33517fa077546fa592",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/pair-standard_noise-60.json": "52894f3373b88c130dc77c9f52e43f1c1c49e2b58cea37c39bd8e166fc082eac"
+  },
+  "limitations": [
+    "One existing history; imposed one-generation schedule; original zero-basal kinetics; feedback off",
+    "CPU/GPU and exact restart records verified, not independently rerun",
+    "Relative chemical roles, no autonomous fate or biological lineage identity",
+    "No new spatial convergence or repeated-development cohort"
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "as_of_utc": "2026-10-26T23:11:32.030060+00:00",
+  "as_of_local": "2026-10-26T19:11:32.030060-04:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery",
+  "protocol_sha256": "e37a3857e117a6cbbd1db0352f5677d984f3019e0213736b1f1408a5e200fd5c",
+  "status": {
+    "state": "running",
+    "job": "h1103_membrane_inherited_refined",
+    "qualification_complete": 8,
+    "reused_qualification": true,
+    "paths_complete": 3,
+    "total_paths": 8,
+    "updated_utc": "2026-10-26T21:00:33.537326+00:00"
+  },
+  "paths_complete": 3,
+  "total_paths": 8,
+  "step_weighted_progress": 0.47239583333333335,
+  "remaining_steps": 810400,
+  "paths": [
+    {
+      "job": "h1103_membrane_uniform_probe_fine",
+      "law": "membrane",
+      "start": "uniform_probe",
+      "clock": "fine",
+      "dt": 0.001875,
+      "total_steps": 128000,
+      "completed": true,
+      "history_snapshot_sha256": "279d03f7a0046d4a453162719c90806e50ac5084cfab8b3e51157e4018122c13",
+      "elapsed": 240.0,
+      "initial_contrast": 0.0006896405948620619,
+      "final_contrast": 5.691473755381906e-09,
+      "max_contrast": 0.0008664960447170208,
+      "min_contrast": 5.618009378685377e-09,
+      "max_contrast_at": 40.5,
+      "initial_growth": 0.03909366920351953,
+      "current_growth": -0.16902250642772065,
+      "first_zero_modes": 40.5,
+      "zero_modes_through_current": true,
+      "conductance_change_percent": -30.775111920747065,
+      "max_boundary": 6.893280612985109e-08,
+      "progress": {
+        "elapsed": 240.0,
+        "horizon": 240.0,
+        "seconds": 4712.165176567971,
+        "updated_utc": "2026-10-26T17:01:16.824533+00:00",
+        "audit": {
+          "max_volume_error": 0.010522207681559204,
+          "min_radius": 8.515180960711474,
+          "max_clipping": 0.0,
+          "dilution_amount_error": 4.440892098500626e-16,
+          "volume_projection_max": 0.0
+        }
+      },
+      "seconds": 4728.290092251962,
+      "audit": {
+        "max_volume_error": 0.010522207681559204,
+        "min_radius": 8.515180960711474,
+        "max_clipping": 0.0,
+        "dilution_amount_error": 4.440892098500626e-16,
+        "volume_projection_max": 0.0
+      },
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 5.691473755381906e-09,
+        "late_min_contrast": 5.618009378685377e-09,
+        "contrast_at_60": 0.0007224392944756079
+      }
+    },
+    {
+      "job": "h1103_membrane_uniform_probe_refined",
+      "law": "membrane",
+      "start": "uniform_probe",
+      "clock": "refined",
+      "dt": 0.0009375,
+      "total_steps": 256000,
+      "completed": true,
+      "history_snapshot_sha256": "8d68055384e9d2a995aea6152c6c00a0a0ddedea0cbd49a52aa215159ab55fdc",
+      "elapsed": 240.0,
+      "initial_contrast": 0.0006896405948620619,
+      "final_contrast": 5.53422826831288e-09,
+      "max_contrast": 0.0008664862949768893,
+      "min_contrast": 5.53422826831288e-09,
+      "max_contrast_at": 40.5,
+      "initial_growth": 0.03909366920351953,
+      "current_growth": -0.16902248006885134,
+      "first_zero_modes": 40.5,
+      "zero_modes_through_current": true,
+      "conductance_change_percent": -30.775109766324825,
+      "max_boundary": 6.893291271126145e-08,
+      "progress": {
+        "elapsed": 240.0,
+        "horizon": 240.0,
+        "seconds": 9473.13214953302,
+        "updated_utc": "2026-10-26T19:39:34.164115+00:00",
+        "audit": {
+          "max_volume_error": 0.010522207493083302,
+          "min_radius": 8.515180961252133,
+          "max_clipping": 0.0,
+          "dilution_amount_error": 4.440892098500626e-16,
+          "volume_projection_max": 0.0
+        }
+      },
+      "seconds": 9489.020890100044,
+      "audit": {
+        "max_volume_error": 0.010522207493083302,
+        "min_radius": 8.515180961252133,
+        "max_clipping": 0.0,
+        "dilution_amount_error": 4.440892098500626e-16,
+        "volume_projection_max": 0.0
+      },
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 5.53422826831288e-09,
+        "late_min_contrast": 5.53422826831288e-09,
+        "contrast_at_60": 0.0007224274896149321
+      }
+    },
+    {
+      "job": "h1103_membrane_inherited_fine",
+      "law": "membrane",
+      "start": "inherited",
+      "clock": "fine",
+      "dt": 0.001875,
+      "total_steps": 128000,
+      "completed": true,
+      "history_snapshot_sha256": "efea8879859b4976df27631d67e0aefe9e0d1c34b92bf5539d6a750dfc0a0060",
+      "elapsed": 240.0,
+      "initial_contrast": 1.6345829825935205,
+      "final_contrast": 1.6638992204643959,
+      "max_contrast": 1.6638992204643959,
+      "min_contrast": 1.513074635377686,
+      "max_contrast_at": 240.0,
+      "initial_growth": 0.03909366920351953,
+      "current_growth": -0.13622262287000053,
+      "first_zero_modes": 49.5,
+      "zero_modes_through_current": true,
+      "conductance_change_percent": -26.42401465389259,
+      "max_boundary": 7.533051871178031e-08,
+      "progress": {
+        "elapsed": 240.0,
+        "horizon": 240.0,
+        "seconds": 4809.670433902065,
+        "updated_utc": "2026-10-26T21:00:14.217847+00:00",
+        "audit": {
+          "max_volume_error": 0.010522207460031519,
+          "min_radius": 8.515180961346944,
+          "max_clipping": 0.0,
+          "dilution_amount_error": 3.3306690738754696e-16,
+          "volume_projection_max": 0.0
+        }
+      },
+      "seconds": 4825.486743338988,
+      "audit": {
+        "max_volume_error": 0.010522207460031519,
+        "min_radius": 8.515180961346944,
+        "max_clipping": 0.0,
+        "dilution_amount_error": 3.3306690738754696e-16,
+        "volume_projection_max": 0.0
+      },
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.6638992204643959,
+        "late_min_contrast": 1.6512856022663878,
+        "contrast_at_60": 1.5543724087098822
+      }
+    },
+    {
+      "job": "h1103_membrane_inherited_refined",
+      "law": "membrane",
+      "start": "inherited",
+      "clock": "refined",
+      "dt": 0.0009375,
+      "total_steps": 256000,
+      "completed": false,
+      "history_snapshot_sha256": "51dfea002d41345ae485cac1ee8a9bed4205a552e379745c637df4bb640aced9",
+      "elapsed": 200.25,
+      "initial_contrast": 1.6345829825935205,
+      "final_contrast": 1.6427418772858045,
+      "max_contrast": 1.6427418772858045,
+      "min_contrast": 1.5130750028604387,
+      "max_contrast_at": 200.25,
+      "initial_growth": 0.03909366920351953,
+      "current_growth": -0.10931356707972828,
+      "first_zero_modes": 49.5,
+      "zero_modes_through_current": true,
+      "conductance_change_percent": -23.308271232245893,
+      "max_boundary": 6.087320514325256e-08,
+      "progress": {
+        "elapsed": 200.25,
+        "horizon": 240.0,
+        "seconds": 7849.900471513043,
+        "updated_utc": "2026-10-26T23:11:27.881703+00:00",
+        "audit": {
+          "max_volume_error": 0.010522207446772569,
+          "min_radius": 8.515180961384976,
+          "max_clipping": 0.0,
+          "dilution_amount_error": 3.3306690738754696e-16,
+          "volume_projection_max": 0.0
+        }
+      }
+    },
+    {
+      "job": "h1103_distance_uniform_probe_fine",
+      "law": "distance",
+      "start": "uniform_probe",
+      "clock": "fine",
+      "dt": 0.001875,
+      "total_steps": 128000,
+      "completed": false,
+      "elapsed": 0.0
+    },
+    {
+      "job": "h1103_distance_uniform_probe_refined",
+      "law": "distance",
+      "start": "uniform_probe",
+      "clock": "refined",
+      "dt": 0.0009375,
+      "total_steps": 256000,
+      "completed": false,
+      "elapsed": 0.0
+    },
+    {
+      "job": "h1103_distance_inherited_fine",
+      "law": "distance",
+      "start": "inherited",
+      "clock": "fine",
+      "dt": 0.001875,
+      "total_steps": 128000,
+      "completed": false,
+      "elapsed": 0.0
+    },
+    {
+      "job": "h1103_distance_inherited_refined",
+      "law": "distance",
+      "start": "inherited",
+      "clock": "refined",
+      "dt": 0.0009375,
+      "total_steps": 256000,
+      "completed": false,
+      "elapsed": 0.0
+    }
+  ],
+  "paired_checks": [
+    {
+      "condition": "membrane_uniform_probe",
+      "through_elapsed": 240.0,
+      "full_pair": true,
+      "errors": {
+        "chemical_log_max": 1.8233991261623642e-08,
+        "polarity_abs_max": 1.4275047266303076e-06,
+        "relative_volume_max": 3.7678327124979205e-09,
+        "relative_transport_max": 4.990640179654606e-07
+      },
+      "passes_to_current": true
+    },
+    {
+      "condition": "membrane_inherited",
+      "through_elapsed": 200.25,
+      "full_pair": false,
+      "errors": {
+        "chemical_log_max": 8.975438277011257e-07,
+        "polarity_abs_max": 9.33989925816503e-08,
+        "relative_volume_max": 3.1136146994015235e-09,
+        "relative_transport_max": 1.1661082098002034e-07
+      },
+      "passes_to_current": true
+    }
+  ],
+  "independent_compact_checks": {
+    "conservation_residual": 7.771561172376096e-16,
+    "spectral_error": 1.7763568394002505e-15,
+    "completed_history_hashes_checked": true,
+    "full_checkpoint_hashes_rechecked": false
+  },
+  "remaining_hours": 8.365288488770702,
+  "remaining_hours_range": [
+    7.5,
+    9.5
+  ],
+  "estimated_finish_local": "2026-10-27T03:33:27.068620-04:00",
+  "estimated_finish_range_local": [
+    "2026-10-27T02:41:32.030060-04:00",
+    "2026-10-27T04:41:32.030060-04:00"
+  ],
+  "eta_parts": [
+    {
+      "job": "h1103_membrane_inherited_refined",
+      "estimated_seconds_remaining": 1583.219943783488
+    },
+    {
+      "job": "h1103_distance_uniform_probe_fine",
+      "estimated_seconds_remaining": 4776.888417795475
+    },
+    {
+      "job": "h1103_distance_uniform_probe_refined",
+      "estimated_seconds_remaining": 9489.020890100044
+    },
+    {
+      "job": "h1103_distance_inherited_fine",
+      "estimated_seconds_remaining": 4776.888417795475
+    },
+    {
+      "job": "h1103_distance_inherited_refined",
+      "estimated_seconds_remaining": 9489.020890100044
+    }
+  ],
+  "eta_basis": "Completed durations grouped by timestep; remaining active path extrapolated from its measured elapsed/seconds; 25 seconds for its final save and report. Variability range is heuristic and excludes final review.",
+  "full_scientific_acceptance": false,
+  "interpretation": "In this selected mature history, membrane transport restores frozen initiation but moving initiation fails at both clocks. Loss of the growing mode by elapsed40.5 is consistent with closing the onset window; inherited contrast survives. Distance controls and final review pending; passive versus polarity effects and dilution are not isolated."
+}

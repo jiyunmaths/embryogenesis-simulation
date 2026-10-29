@@ -1,0 +1,1156 @@
+{
+  "scoped_numerical_acceptance": true,
+  "scope": "Frozen mature feedback-off graphs, selected two-cell removal/addition, rho=0 or 0.01; graph augmentation is not physical transplantation",
+  "independent_histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "new_histories": 0,
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-population-regulation/review.json",
+  "review_sha256": "4b670281d5dae7a4ede6d22328b61569ff49ee7d5622ae0b3feee41540ba8e5c",
+  "protocol_sha256": "f74bbcdb0ca65adf53d9c6c772744dfa1d89edbe0a0d1b83955d5d8513d2e617",
+  "summary_sha256": "7ff7e0535a8b05e2e1fc36191112d78948e4d7e65a6c8fcf9842ec2692524f22",
+  "trajectories": 300,
+  "baseline_trajectories": 12,
+  "source_clock_pairs": 150,
+  "all_numerical_gates_passed": true,
+  "scientifically_unresolved_fine_clock_cases": 1,
+  "removal_compensation_histories": 0,
+  "addition_compensation_histories": [
+    1101
+  ],
+  "general_population_regulation_established": false,
+  "biological_identity_established": false,
+  "solver_log_max": 1.763090808304499e-06,
+  "source_clock_log_max": 0.00907987830622113,
+  "threshold_classification_disagreements": 0,
+  "counts": [
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 2,
+        "unchanged": 2
+      },
+      "recovery_fraction": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "drifted": 1
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 1,
+        "unchanged": 3
+      },
+      "recovery_fraction": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "unresolved": 1
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

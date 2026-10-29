@@ -1,0 +1,46 @@
+{
+  "pid": 833438,
+  "started": "2026-10-21T20:18:47.201408-04:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/development-response-timing",
+  "protocol_sha256": "62733702df6c0933646af1f32fa4d86e982d525b41225f2fc1303d5323a6cd60",
+  "paths": 144,
+  "tests_passed": 25,
+  "times": [
+    18,
+    78
+  ],
+  "histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+  "expected_hours": [
+    36,
+    48
+  ],
+  "first_path_prefix": {
+    "passed": true,
+    "steps": 8,
+    "errors": {
+      "phase_abs_max": 1.4901161193847656e-08,
+      "effective_phase_abs_max": 8.889502745024203e-10,
+      "chemical_log_max": 1.8509827006177864e-10,
+      "polarity_abs_max": 1.7152067830275564e-10,
+      "relative_volume_max": 5.678235659445363e-12,
+      "relative_transport_max": 7.049227971304024e-07
+    },
+    "exact_restore": true
+  },
+  "first_observed_progress": {
+    "elapsed": 0.44999999999999996,
+    "horizon": 24.0,
+    "seconds": 69.37992395303445,
+    "audit": {
+      "max_volume_error": 0.01129758844080686,
+      "min_radius": 8.51121859413628,
+      "max_clipping": 0.0,
+      "dilution_amount_error": 4.440892098500626e-16
+    }
+  }
+}

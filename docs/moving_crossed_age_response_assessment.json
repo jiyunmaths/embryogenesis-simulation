@@ -1,0 +1,145 @@
+{
+  "scoped_moving_crossed_age_response_accepted": true,
+  "reviewed_at": "2026-10-24T21:12:12.833190-04:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-crossed-age-response",
+  "protocol_sha256": "20f627103ee296992806ba05af7fac0f55c0cce67bd54c0585fdfb34950d2a08",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-24-moving-crossed-age-response/review.json",
+  "review_sha256": "d959f2bd37e0e65f5059d8dbea42ede51448f65227af8b40fd2a201795061bfb",
+  "histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "new_paths": 72,
+  "reused_paths": 72,
+  "timestep_pairs": 36,
+  "registered_classifications": 54,
+  "primary_cross_age_comparisons": 12,
+  "tests_passed": 26,
+  "metrics": {
+    "max_new_chemical_log_timestep_error": 1.6523783732066608e-05,
+    "max_waveform_clock_error": 4.038128663808038e-05,
+    "max_new_bdf_log_error": 1.6042966956185813e-10,
+    "max_bdf_normalized_waveform_error": 1.1237721064816242e-07
+  },
+  "effects": {
+    "state_separation_env18_state18": {
+      "refined_rms_range": [
+        0.0011828613891995293,
+        0.012706929070537947
+      ],
+      "resolved_nested_comparisons": 2,
+      "total_nested_comparisons": 6,
+      "histories_resolved_both_signs": [
+        1102
+      ]
+    },
+    "state_separation_env18_state78": {
+      "refined_rms_range": [
+        0.542459528155139,
+        0.5562060695299716
+      ],
+      "resolved_nested_comparisons": 6,
+      "total_nested_comparisons": 6,
+      "histories_resolved_both_signs": [
+        1101,
+        1102,
+        1103
+      ]
+    },
+    "state_separation_env78_state18": {
+      "refined_rms_range": [
+        0.0001352438906719885,
+        0.0016194944057076684
+      ],
+      "resolved_nested_comparisons": 0,
+      "total_nested_comparisons": 6,
+      "histories_resolved_both_signs": []
+    },
+    "state_separation_env78_state78": {
+      "refined_rms_range": [
+        0.45035359726141305,
+        0.4577198777928943
+      ],
+      "resolved_nested_comparisons": 6,
+      "total_nested_comparisons": 6,
+      "histories_resolved_both_signs": [
+        1101,
+        1102,
+        1103
+      ]
+    },
+    "state_age_at_env18": {
+      "refined_rms_range": [
+        0.5446975185236269,
+        0.5557122309760548
+      ],
+      "resolved_nested_comparisons": 6,
+      "total_nested_comparisons": 6,
+      "histories_resolved_both_signs": [
+        1101,
+        1102,
+        1103
+      ]
+    },
+    "state_age_at_env78": {
+      "refined_rms_range": [
+        0.45045758258053153,
+        0.4576988832896127
+      ],
+      "resolved_nested_comparisons": 6,
+      "total_nested_comparisons": 6,
+      "histories_resolved_both_signs": [
+        1101,
+        1102,
+        1103
+      ]
+    },
+    "environment_age_at_state18": {
+      "refined_rms_range": [
+        0.0011866747369896691,
+        0.012766073458792083
+      ],
+      "resolved_nested_comparisons": 2,
+      "total_nested_comparisons": 6,
+      "histories_resolved_both_signs": [
+        1102
+      ]
+    },
+    "environment_age_at_state78": {
+      "refined_rms_range": [
+        0.404214034966586,
+        0.4377251777535818
+      ],
+      "resolved_nested_comparisons": 6,
+      "total_nested_comparisons": 6,
+      "histories_resolved_both_signs": [
+        1101,
+        1102,
+        1103
+      ]
+    },
+    "age_interaction": {
+      "refined_rms_range": [
+        0.40751791402682724,
+        0.43700830265610385
+      ],
+      "resolved_nested_comparisons": 6,
+      "total_nested_comparisons": 6,
+      "histories_resolved_both_signs": [
+        1101,
+        1102,
+        1103
+      ]
+    }
+  },
+  "scope": "Three existing histories, retrospective high-recipient selection, both signs, immediate six-unit challenge. Separate saved-data/checkpoint/amount/BDF/timestep/response audit; full mechanics not rerun. No new cohort, durable memory, identity or polarity-necessity claim.",
+  "next_decision": "Delayed crossed-age transfer-wait-challenge screen before additional moving runs; no automatic expansion.",
+  "supplementary_sha256": {
+    "archive/study-reviews/2026-10-24-moving-crossed-age-response/review.py": "39a2878bd149deeb50311b409ca94dcbe6a5074fc4a97375a31edbb7e44f6618",
+    "archive/study-reviews/2026-10-24-moving-crossed-age-response/plot.py": "4bf0ed2179b0f8df198d20aef701fee605d1813eaed876b7b60f32e16d087c94",
+    "archive/study-reviews/2026-10-24-moving-crossed-age-response/moving-crossed-age-responses.png": "0e7d2609c819d11dd21d18d53a402c34f742a1b9f606a8a09bbf9935ae3a6634",
+    "archive/study-reviews/2026-10-24-moving-crossed-age-response/moving-crossed-age-responses.svg": "7939a98c56835100408d44c987241561427b527af0ea2b477b8271ead7878b50",
+    "docs/moving_crossed_age_response_assessment.md": "216b66db52b99d2be6224bb53ef60b524992810920af8961873fdf6559dbf988"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "accepted_storage_only": true,
+  "reviewed_at": "2026-10-19T09:36:01.093872-04:00",
+  "writer": "single-pass-npz-v1",
+  "api": "embryo.checkpoint_io.SinglePassOptimizedGpu",
+  "preferred_compression": 1,
+  "numerical_backend_unchanged": "optimized-mature-withdrawal-v1",
+  "tests_passed": 22,
+  "report_path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/2026-10-19-checkpoint-io/report.json",
+  "report_sha256": "6b6b1387716ff98f19ebf2ec5c6503a4d35ff9f2da1223275a584894496c3f30",
+  "protocol_sha256": "f9de7728a38b044ac92a90bd60028dca038c6794c52affbba8c43feb492057c9",
+  "cases": [
+    {
+      "case": "h1101_low_high_wait_fine",
+      "legacy_seconds": 72.56322471800377,
+      "single_pass_seconds": 9.172504579037195,
+      "api_seconds": 8.985150162014179,
+      "speedup": 8.075905623121768,
+      "size_ratio": 1.0099356571147171,
+      "restore_seconds": 2.219197583006462
+    },
+    {
+      "case": "h1103_low_high_minus_refined",
+      "legacy_seconds": 71.08662508800626,
+      "single_pass_seconds": 9.210705220000818,
+      "api_seconds": 9.388295651995577,
+      "speedup": 7.571834944598925,
+      "size_ratio": 1.0106830217460845,
+      "restore_seconds": 2.1404925720125902
+    }
+  ],
+  "scope": "Two matched full mature checkpoint payloads, three lossless formats plus subclass API; bitwise field parity and exact eight-step replay. Does not extend numerical scientific scope; no total-run speed benchmark.",
+  "default_historical_runners_changed": false
+}

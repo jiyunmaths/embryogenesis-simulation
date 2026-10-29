@@ -1,0 +1,15 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-amount-qualification",
+  "parent": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/clearance-split",
+  "assessment": "docs/clearance_split_assessment.json",
+  "design": "docs/extracellular_amount.md",
+  "workers": 3,
+  "histories": [1101, 1102, 1103],
+  "arms": ["bulk_025", "bulk_050", "bulk_075"],
+  "pair_classes": ["high", "low", "mixed"],
+  "rtol": 1e-11, "atol": 1e-13,
+  "coupling_steps": [0.1, 0.05, 0.025, 0.0125],
+  "limits": {"frozen_log": 1e-5, "solver_log": 1e-5, "source_clock_log": 0.01,
+    "analytic_relative": 1e-8, "amount_relative": 1e-10, "coordinate_log": 1e-7,
+    "finest_coupling_log": 0.001, "minimum_refinement_ratio": 3.0, "maximum_refinement_ratio": 5.5}
+}

@@ -1,0 +1,94 @@
+{
+  "observed_at": "2026-10-17T15:54:02.342728-04:00",
+  "state": {
+    "state": "running",
+    "completed": 24,
+    "total": 96,
+    "current": "h1101_high_high_wait_fine",
+    "seconds": 27788.237830125003
+  },
+  "completed": 24,
+  "paired_checks": 12,
+  "all_recorded_paths_pass": true,
+  "pair_maxima": {
+    "chemical_log_max": 1.302520174537034e-06,
+    "polarity_abs_max": 1.2908896285853538e-06,
+    "relative_volume_max": 3.5887608440532404e-09,
+    "relative_transport_max": 3.137264912507572e-07,
+    "unmatched_observations_max": 0
+  },
+  "max_volume_error": 0.010514334623954458,
+  "max_clipping": 0.0,
+  "current_progress": {
+    "elapsed": 3.4499999999999997,
+    "horizon": 24.0,
+    "seconds": 203.3556639169983,
+    "audit": {
+      "max_volume_error": 0.010513639982921652,
+      "min_radius": 8.513405485533887,
+      "max_clipping": 0.0,
+      "dilution_amount_error": 3.3306690738754696e-16
+    }
+  },
+  "mean_seconds_by_clock": {
+    "fine": 866.1593797274163,
+    "refined": 1443.5293234372505
+  },
+  "estimated_remaining_hours": 23.062300806414495,
+  "estimated_finish": "2026-10-18T14:57:46.625631-04:00",
+  "partial_comparisons": [
+    {
+      "history": 1101,
+      "context": "low",
+      "sign": -1,
+      "window": 6.0,
+      "distances": {
+        "fine": 0.530785808779858,
+        "refined": 0.5307863423909255
+      },
+      "threshold": 0.01,
+      "waveform_timestep_max": 1.9804308086790456e-06,
+      "resolved_both": true
+    },
+    {
+      "history": 1101,
+      "context": "low",
+      "sign": -1,
+      "window": 24.0,
+      "distances": {
+        "fine": 0.26540782043850697,
+        "refined": 0.26540808736865074
+      },
+      "threshold": 0.01,
+      "waveform_timestep_max": 1.9804308086790456e-06,
+      "resolved_both": true
+    },
+    {
+      "history": 1101,
+      "context": "low",
+      "sign": 1,
+      "window": 6.0,
+      "distances": {
+        "fine": 0.529740435629453,
+        "refined": 0.5297410549195617
+      },
+      "threshold": 0.01,
+      "waveform_timestep_max": 1.9130863773142437e-06,
+      "resolved_both": true
+    },
+    {
+      "history": 1101,
+      "context": "low",
+      "sign": 1,
+      "window": 24.0,
+      "distances": {
+        "fine": 0.26488499580841823,
+        "refined": 0.26488530606022154
+      },
+      "threshold": 0.01,
+      "waveform_timestep_max": 1.9130863773142437e-06,
+      "resolved_both": true
+    }
+  ],
+  "scope": "Interim saved-array reconstruction; only history 1101 low context has both state challenges complete. No full factorial or cohort acceptance."
+}

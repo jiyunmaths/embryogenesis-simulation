@@ -1,0 +1,70 @@
+{
+  "observed_utc": "2026-10-27T12:57:26.229336+00:00",
+  "status": {
+    "state": "qualifying",
+    "job": "h1101_adhesion_refined",
+    "prefixes_complete": 3,
+    "total_paths": 24,
+    "updated_utc": "2026-10-27T12:57:21.742768+00:00"
+  },
+  "prefixes": [
+    {
+      "case": "h1101_adhesion_fine",
+      "passed": true,
+      "cpu_errors": {
+        "phase_abs_max": 5.820766091346741e-11,
+        "effective_phase_abs_max": 3.4759004485448997e-12,
+        "chemical_log_max": 2.6741561496226954e-08,
+        "polarity_abs_max": 1.7791263948185865e-10,
+        "relative_volume_max": 1.3322676295501878e-15,
+        "relative_transport_max": 4.807561352156788e-07
+      },
+      "original_gpu_errors": {
+        "phase": 0.0,
+        "effective_phase": 1.1102230246251565e-16,
+        "chemical_log": 0.0,
+        "polarity": 0.0
+      }
+    },
+    {
+      "case": "h1101_passive_fine",
+      "passed": true,
+      "cpu_errors": {
+        "phase_abs_max": 2.0679515313825692e-25,
+        "effective_phase_abs_max": 6.661338147750939e-16,
+        "chemical_log_max": 2.769955781906567e-08,
+        "polarity_abs_max": 1.346297517912376e-10,
+        "relative_volume_max": 1.1102230246251565e-15,
+        "relative_transport_max": 4.807561352156788e-07
+      },
+      "original_gpu_errors": {
+        "phase": 0.0,
+        "effective_phase": 1.1102230246251565e-16,
+        "chemical_log": 0.0,
+        "polarity": 0.0
+      }
+    },
+    {
+      "case": "h1101_passive_refined",
+      "passed": true,
+      "cpu_errors": {
+        "phase_abs_max": 6.938893903907228e-18,
+        "effective_phase_abs_max": 4.440892098500626e-16,
+        "chemical_log_max": 1.418041407568155e-08,
+        "polarity_abs_max": 8.791907913502373e-11,
+        "relative_volume_max": 1.1102230246251565e-15,
+        "relative_transport_max": 4.807561352156788e-07
+      },
+      "original_gpu_errors": {
+        "phase": 0.0,
+        "effective_phase": 1.1102230246251565e-16,
+        "chemical_log": 0.0,
+        "polarity": 0.0
+      }
+    }
+  ],
+  "protocol_sha256": "c0b81a073d0f0e6ed5624b0ff22e1b5a932350dd5ef66872db3f3a359bbdb744",
+  "focused_tests_passed": 27,
+  "full_window_validation_complete": false,
+  "scientific_acceptance": false
+}

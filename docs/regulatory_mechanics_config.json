@@ -1,0 +1,19 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics",
+  "source": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation",
+  "accepted_reference": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery",
+  "design": "docs/regulatory_mechanics.md",
+  "duration": 12.0,
+  "origin": 258.0,
+  "interval": 0.075,
+  "ramp_duration": 0.3,
+  "branches": {
+    "control": {"cg": 0.0, "ca": 0.0, "chi": 0.0},
+    "polarity": {"cg": 0.0, "ca": 0.0, "chi": 0.35},
+    "material": {"cg": 0.25, "ca": 0.35, "chi": 0.0},
+    "combined": {"cg": 0.25, "ca": 0.35, "chi": 0.35}
+  },
+  "clocks": ["fine", "refined"],
+  "workers": 8,
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e"
+}

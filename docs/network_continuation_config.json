@@ -1,0 +1,76 @@
+{
+  "kind": "network_continuation",
+  "parent": "archive/study-runs/2026-10-14-fresh-crossed-context",
+  "assessment": "docs/fresh_crossed_context_assessment.json",
+  "sources": [
+    "embryo/kinetics.py",
+    "embryo/frozen_assays.py",
+    "embryo/continuation.py",
+    "embryo/frozen_network.py",
+    "tests/test_continuation.py",
+    "docs/network_continuation.md"
+  ],
+  "starts": [
+    "untouched",
+    "exact"
+  ],
+  "steps": [
+    0.04,
+    0.02
+  ],
+  "workers": 4,
+  "slices": [
+    {
+      "kappa": 0.0,
+      "min_step": 1e-05,
+      "max_points": 1500,
+      "uniform_stop": 1e-05,
+      "name": "basal",
+      "parameter": "rho",
+      "rho": 0.0,
+      "coupling": 1.0,
+      "parameter_scale": 0.05,
+      "start": 0.0,
+      "bounds": [
+        0.0,
+        0.2
+      ],
+      "direction": 1,
+      "anchors": [
+        0.0,
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "kappa": 0.0,
+      "min_step": 1e-05,
+      "max_points": 1500,
+      "uniform_stop": 1e-05,
+      "name": "withdrawal",
+      "parameter": "coupling",
+      "rho": 0.001,
+      "coupling": 1.0,
+      "parameter_scale": 1.0,
+      "start": 1.0,
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "direction": -1,
+      "anchors": [
+        0.0,
+        0.001,
+        0.003,
+        0.01,
+        0.03,
+        0.1,
+        0.5,
+        1.0
+      ]
+    }
+  ]
+}

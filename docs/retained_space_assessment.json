@@ -1,0 +1,814 @@
+{
+  "scoped_numerical_acceptance": true,
+  "all_new_simulation_gates_passed": true,
+  "accepted_scope": "All 1,104 new paths (552 paired comparisons) and thirteen deletion replays; continuous retrospective analysis retains the original one-of-580 exclusion.",
+  "independent_histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "new_histories": 0,
+  "tests_passed": 53,
+  "protocol_sha256": "7d5677b6a15d16c686ed3848735aa8aa7da8c53fcce490f10cd1185beb3bace5",
+  "summary_sha256": "6e1281dd0496b3ca94ce0a34481a91a63dfd1600f5941ff169cb396caff9afe6",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-retained-space/review.json",
+  "review_sha256": "1e26e191e67f15172b911d0d68001a907d6246a30903de07679dad30ca27cc8b",
+  "matched_removals": 276,
+  "new_population_paths": 1104,
+  "new_population_pairs": 552,
+  "replay_paths": 13,
+  "solver_integrations": 2234,
+  "solver_log_max": 3.0612817787598864e-06,
+  "source_clock_log_max": 0.005447972658454214,
+  "replay_log_max": 8.810263630143004e-11,
+  "intervention_amount_error_max": 3.774758283725532e-15,
+  "transport_linear_programs": 9056,
+  "parent_exclusions": [
+    {
+      "key": "h1101_extended_slow_regulator",
+      "stage": "early",
+      "case": "07_fine",
+      "operation": "remove",
+      "selected": [
+        18,
+        21
+      ],
+      "gate": {
+        "clock_log": 0.018263758442309236,
+        "solver_log_max": 2.437900746460463e-07,
+        "outcomes_agree": true,
+        "passed": false
+      }
+    }
+  ],
+  "selective_removal_panels": [
+    {
+      "key": "h1101_extended_both_slow",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "n": 7,
+      "deleted_categorical": 4,
+      "deleted_continuous": 2,
+      "retained_categorical": 2,
+      "retained_continuous": 2,
+      "retained_all_threshold_improvements": 2,
+      "cleared_categorical": 3,
+      "cleared_continuous": 3,
+      "cleared_all_threshold_improvements": 3
+    },
+    {
+      "key": "h1101_extended_both_slow",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 4,
+      "deleted_continuous": 4,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1101_extended_fast",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "n": 7,
+      "deleted_categorical": 4,
+      "deleted_continuous": 2,
+      "retained_categorical": 2,
+      "retained_continuous": 2,
+      "retained_all_threshold_improvements": 2,
+      "cleared_categorical": 2,
+      "cleared_continuous": 2,
+      "cleared_all_threshold_improvements": 2
+    },
+    {
+      "key": "h1101_extended_fast",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 4,
+      "deleted_continuous": 4,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1101_extended_slow_regulator",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "n": 4,
+      "deleted_categorical": 3,
+      "deleted_continuous": 2,
+      "retained_categorical": 1,
+      "retained_continuous": 1,
+      "retained_all_threshold_improvements": 1,
+      "cleared_categorical": 1,
+      "cleared_continuous": 1,
+      "cleared_all_threshold_improvements": 1
+    },
+    {
+      "key": "h1101_extended_slow_regulator",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 4,
+      "deleted_continuous": 4,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1101_extended_slow_signal",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 4,
+      "deleted_continuous": 3,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 1,
+      "cleared_continuous": 1,
+      "cleared_all_threshold_improvements": 1
+    },
+    {
+      "key": "h1101_extended_slow_signal",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 4,
+      "deleted_continuous": 4,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1102_extended_both_slow",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 5,
+      "deleted_continuous": 5,
+      "retained_categorical": 1,
+      "retained_continuous": 1,
+      "retained_all_threshold_improvements": 1,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1102_extended_both_slow",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 0,
+      "deleted_continuous": 1,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1102_extended_fast",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 4,
+      "deleted_continuous": 4,
+      "retained_categorical": 1,
+      "retained_continuous": 1,
+      "retained_all_threshold_improvements": 1,
+      "cleared_categorical": 1,
+      "cleared_continuous": 1,
+      "cleared_all_threshold_improvements": 1
+    },
+    {
+      "key": "h1102_extended_fast",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 0,
+      "deleted_continuous": 1,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1102_extended_slow_regulator",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 5,
+      "deleted_continuous": 5,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1102_extended_slow_regulator",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 0,
+      "deleted_continuous": 1,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 1,
+      "deleted_continuous": 1,
+      "retained_categorical": 1,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 1,
+      "cleared_categorical": 1,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 1
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 0,
+      "deleted_continuous": 0,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1103_extended_both_slow",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 3,
+      "deleted_continuous": 4,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1103_extended_both_slow",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 2,
+      "deleted_continuous": 2,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1103_extended_fast",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 1,
+      "deleted_continuous": 2,
+      "retained_categorical": 1,
+      "retained_continuous": 1,
+      "retained_all_threshold_improvements": 1,
+      "cleared_categorical": 1,
+      "cleared_continuous": 1,
+      "cleared_all_threshold_improvements": 1
+    },
+    {
+      "key": "h1103_extended_fast",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 2,
+      "deleted_continuous": 2,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1103_extended_slow_regulator",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 1,
+      "deleted_continuous": 2,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1103_extended_slow_regulator",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 2,
+      "deleted_continuous": 2,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1103_extended_slow_signal",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 2,
+      "deleted_continuous": 3,
+      "retained_categorical": 1,
+      "retained_continuous": 1,
+      "retained_all_threshold_improvements": 1,
+      "cleared_categorical": 1,
+      "cleared_continuous": 1,
+      "cleared_all_threshold_improvements": 1
+    },
+    {
+      "key": "h1103_extended_slow_signal",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 2,
+      "deleted_continuous": 2,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1103_local_slow_signal",
+      "history": 1103,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "n": 5,
+      "deleted_categorical": 0,
+      "deleted_continuous": 0,
+      "retained_categorical": 0,
+      "retained_continuous": 0,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 0,
+      "cleared_continuous": 0,
+      "cleared_all_threshold_improvements": 0
+    },
+    {
+      "key": "h1103_local_slow_signal",
+      "history": 1103,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "n": 8,
+      "deleted_categorical": 0,
+      "deleted_continuous": 0,
+      "retained_categorical": 1,
+      "retained_continuous": 1,
+      "retained_all_threshold_improvements": 0,
+      "cleared_categorical": 1,
+      "cleared_continuous": 1,
+      "cleared_all_threshold_improvements": 0
+    }
+  ],
+  "parent_categorical_continuous": [
+    {
+      "categorical": "drifted",
+      "continuous": "farther",
+      "count": 35
+    },
+    {
+      "categorical": "partially_improved",
+      "continuous": "closer",
+      "count": 1
+    },
+    {
+      "categorical": "partially_improved",
+      "continuous": "farther",
+      "count": 6
+    },
+    {
+      "categorical": "partially_improved",
+      "continuous": "numerically_excluded",
+      "count": 1
+    },
+    {
+      "categorical": "preserved",
+      "continuous": "farther",
+      "count": 159
+    },
+    {
+      "categorical": "preserved",
+      "continuous": "small_or_uncertain",
+      "count": 26
+    },
+    {
+      "categorical": "restored",
+      "continuous": "closer",
+      "count": 88
+    },
+    {
+      "categorical": "unchanged",
+      "continuous": "farther",
+      "count": 221
+    },
+    {
+      "categorical": "unresolved",
+      "continuous": "closer",
+      "count": 7
+    },
+    {
+      "categorical": "unresolved",
+      "continuous": "farther",
+      "count": 34
+    },
+    {
+      "categorical": "unresolved",
+      "continuous": "unsettled",
+      "count": 1
+    },
+    {
+      "categorical": "worsened",
+      "continuous": "farther",
+      "count": 1
+    }
+  ],
+  "new_categorical_continuous": [
+    {
+      "categorical": "drifted",
+      "continuous": "farther",
+      "count": 56
+    },
+    {
+      "categorical": "partially_improved",
+      "continuous": "farther",
+      "count": 2
+    },
+    {
+      "categorical": "preserved",
+      "continuous": "farther",
+      "count": 150
+    },
+    {
+      "categorical": "restored",
+      "continuous": "closer",
+      "count": 21
+    },
+    {
+      "categorical": "unchanged",
+      "continuous": "farther",
+      "count": 314
+    },
+    {
+      "categorical": "unresolved",
+      "continuous": "farther",
+      "count": 6
+    },
+    {
+      "categorical": "worsened",
+      "continuous": "farther",
+      "count": 3
+    }
+  ],
+  "distinct_retained_cleared_endpoints": [
+    {
+      "key": "h1101_extended_both_slow",
+      "history": 1101,
+      "stage": "early",
+      "source_case": "01_fine",
+      "selected": [
+        15,
+        22
+      ],
+      "qualified": true,
+      "stationary": true,
+      "endpoint_log_range": [
+        5.692613403026306,
+        5.692614851176731
+      ],
+      "peak_log_range": [
+        5.692613403026918,
+        5.692614851183762
+      ],
+      "distinct_settled_endpoints": true
+    },
+    {
+      "key": "h1101_extended_slow_signal",
+      "history": 1101,
+      "stage": "early",
+      "source_case": "01_fine",
+      "selected": [
+        22,
+        26
+      ],
+      "qualified": true,
+      "stationary": true,
+      "endpoint_log_range": [
+        5.368404706499764,
+        5.368406759239511
+      ],
+      "peak_log_range": [
+        5.3684047064997875,
+        5.368406759254675
+      ],
+      "distinct_settled_endpoints": true
+    },
+    {
+      "key": "h1102_extended_both_slow",
+      "history": 1102,
+      "stage": "early",
+      "source_case": "01_fine",
+      "selected": [
+        22,
+        30
+      ],
+      "qualified": true,
+      "stationary": true,
+      "endpoint_log_range": [
+        4.967451857388384,
+        4.967454907615873
+      ],
+      "peak_log_range": [
+        4.967451857388393,
+        4.9674549076159815
+      ],
+      "distinct_settled_endpoints": true
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "stage": "early",
+      "source_case": "03_fine",
+      "selected": [
+        16,
+        19
+      ],
+      "qualified": true,
+      "stationary": true,
+      "endpoint_log_range": [
+        5.501681141633122,
+        5.501682007760522
+      ],
+      "peak_log_range": [
+        5.501681141633649,
+        5.501682007772821
+      ],
+      "distinct_settled_endpoints": true
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "stage": "early",
+      "source_case": "05_fine",
+      "selected": [
+        16,
+        21
+      ],
+      "qualified": true,
+      "stationary": true,
+      "endpoint_log_range": [
+        6.109548629344324,
+        6.109549166148068
+      ],
+      "peak_log_range": [
+        6.109548629344404,
+        6.109549166168473
+      ],
+      "distinct_settled_endpoints": true
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "stage": "early",
+      "source_case": "07_fine",
+      "selected": [
+        24,
+        27
+      ],
+      "qualified": true,
+      "stationary": true,
+      "endpoint_log_range": [
+        5.501869703762634,
+        5.5018705692251215
+      ],
+      "peak_log_range": [
+        5.50186970376269,
+        5.5018705692321035
+      ],
+      "distinct_settled_endpoints": true
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "stage": "early",
+      "source_case": "11_fine",
+      "selected": [
+        19,
+        30
+      ],
+      "qualified": true,
+      "stationary": true,
+      "endpoint_log_range": [
+        5.382169743989763,
+        5.3821707559889465
+      ],
+      "peak_log_range": [
+        5.38216974398982,
+        5.382170755989724
+      ],
+      "distinct_settled_endpoints": true
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "stage": "early",
+      "source_case": "17_fine",
+      "selected": [
+        26,
+        30
+      ],
+      "qualified": true,
+      "stationary": true,
+      "endpoint_log_range": [
+        5.382631698779249,
+        5.3826327092613235
+      ],
+      "peak_log_range": [
+        5.382631698779309,
+        5.382632709262173
+      ],
+      "distinct_settled_endpoints": true
+    }
+  ],
+  "same_endpoint_count": 268,
+  "same_endpoint_log_max": 1.6131762592278333e-11,
+  "new_threshold_sensitive_cases": 38,
+  "wall_seconds": 194.53355918999296,
+  "output_bytes": 160429741
+}

@@ -1,0 +1,105 @@
+{
+  "scoped_refinement_accepted": true,
+  "independent_histories": 2,
+  "paths": 2,
+  "physical_window": [
+    258,
+    264
+  ],
+  "timesteps": [
+    0.001875,
+    0.0009375
+  ],
+  "same_prepared_state": true,
+  "protocol_sha256": "6acfa187c157c933b670aa13b420a3932d036abb58e6f546b9423a434fc489fc",
+  "review_path": "archive/study-reviews/2026-10-15-fresh-moving-neighbors-refinement/review.json",
+  "review_sha256": "7b5fa5c0cde341521cdffcd35e137455470e22fe3b43514f6bb3ac9e98c4c660",
+  "reports": [
+    {
+      "history": 1101,
+      "passed": true,
+      "errors": {
+        "chemical_log_max": 0.0018956950852882127,
+        "polarity_abs_max": 6.6004317999636755e-06,
+        "relative_volume_max": 2.83103673837104e-09,
+        "relative_transport_max": 7.179331528708552e-08,
+        "unmatched_observations_max": 0.0
+      },
+      "original_error": 0.007192814763694937,
+      "improvement_factor": 3.7942888703545776,
+      "peak_elapsed": 3.3,
+      "endpoint_log_error": 0.00023421085628406955,
+      "target_endpoint": [
+        0.7858397022828401,
+        1.047875123492687
+      ],
+      "bdf_log_error": 5.816274778208396e-09,
+      "conservation_residual": 6.938893903907228e-17,
+      "identical_prepared_array_fields": [
+        "phi",
+        "target",
+        "fate",
+        "activator",
+        "inhibitor",
+        "polarity",
+        "ids",
+        "parents",
+        "due",
+        "attribute_mode",
+        "attribute_schema",
+        "phase_carry",
+        "rounding",
+        "precision_arm",
+        "chemical_correction",
+        "chemical_method",
+        "development_schema",
+        "event_audits",
+        "withdrawal"
+      ]
+    },
+    {
+      "history": 1102,
+      "passed": true,
+      "errors": {
+        "chemical_log_max": 0.001899535329639908,
+        "polarity_abs_max": 5.947676042543197e-06,
+        "relative_volume_max": 1.913210034842905e-09,
+        "relative_transport_max": 5.568835853336046e-08,
+        "unmatched_observations_max": 0.0
+      },
+      "original_error": 0.006994258606915799,
+      "improvement_factor": 3.6820892445531346,
+      "peak_elapsed": 3.15,
+      "endpoint_log_error": 0.000222628759286357,
+      "target_endpoint": [
+        0.7842973929044664,
+        1.039071992411412
+      ],
+      "bdf_log_error": 4.981340660875498e-09,
+      "conservation_residual": 5.551115123125783e-17,
+      "identical_prepared_array_fields": [
+        "phi",
+        "target",
+        "fate",
+        "activator",
+        "inhibitor",
+        "polarity",
+        "ids",
+        "parents",
+        "due",
+        "attribute_mode",
+        "attribute_schema",
+        "phase_carry",
+        "rounding",
+        "precision_arm",
+        "chemical_correction",
+        "chemical_method",
+        "development_schema",
+        "event_audits",
+        "withdrawal"
+      ]
+    }
+  ],
+  "long_window_qualified": false,
+  "followup_launched": false
+}

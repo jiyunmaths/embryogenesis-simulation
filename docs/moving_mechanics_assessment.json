@@ -1,0 +1,77 @@
+{
+  "accepted_bounded_mechanics_comparison": true,
+  "reviewed_local": "2026-10-28T08:12:09.009493-04:00",
+  "study_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-mechanics-reporting-recovery",
+  "independent_review": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-moving-mechanics/review.json",
+  "independent_review_sha256": "80166c79bf739fcebe7815132ea64c25cb65ce7659c65a4125cd837eb2b33d55",
+  "review_script_sha256": "469339d2ef8ec3bf305fc6f551cf1896ae15880aa633a7c00a2ec8236899920d",
+  "independent_histories": 3,
+  "new_histories": 0,
+  "paths": 24,
+  "full_window_timestep_pairs": 12,
+  "conditions": {
+    "passive": [
+      0,
+      0,
+      0
+    ],
+    "adhesion": [
+      0,
+      0.9,
+      0
+    ],
+    "polarity": [
+      0,
+      0,
+      0.35
+    ],
+    "combined": [
+      0,
+      0.9,
+      0.35
+    ]
+  },
+  "physical_window": [
+    258,
+    318
+  ],
+  "timesteps": [
+    0.001875,
+    0.0009375
+  ],
+  "grid": 120,
+  "sorting_histories_by_intervention": {
+    "adhesion": 0,
+    "polarity": 0,
+    "combined": 0
+  },
+  "additional_shape_histories_by_intervention": {
+    "adhesion": 0,
+    "polarity": 0,
+    "combined": 0
+  },
+  "outcome_scope": "Zero of the three existing histories passes either screen at the tested intervention settings; not a population rate.",
+  "independent_phase_field_errors": {
+    "relative_volume": 1.4432899320127035e-15,
+    "center_abs": 8.215650382226158e-15,
+    "relative_transport": 7.172638933226672e-07,
+    "axis_ratio_relative": 4.440892098500626e-16
+  },
+  "maximum_saved_observation_recomputation_error": 6.661338147750939e-16,
+  "confirmed_contact_loss": {
+    "history": 1103,
+    "branch": "combined",
+    "cell_ids": [
+      21,
+      28
+    ],
+    "first_absent_sample": 50.1,
+    "identical_at_both_timesteps": true
+  },
+  "limitations": [
+    "Mature sources, no division or new histories",
+    "No spatial convergence or general transport-closure acceptance",
+    "No biological identity or inheritance claim",
+    "CPU/GPU prefixes and exact replays checked as records, not repeated in saved-data review"
+  ]
+}

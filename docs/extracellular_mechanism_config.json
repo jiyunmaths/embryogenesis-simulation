@@ -1,0 +1,13 @@
+{
+  "kind": "network_regulation", "model": "extracellular", "assay": "retained_space_removal",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-mechanism",
+  "parent": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-regulation",
+  "assessment": "docs/extracellular_regulation_assessment.json",
+  "retained_reference": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/retained-extracellular-space",
+  "retained_assessment": "docs/retained_space_assessment.json",
+  "design": "docs/extracellular_mechanism.md", "workers": 3,
+  "selection": {"histories": [1101, 1102, 1103], "mode": "extended", "overrides": {"tau_g": 0.1, "tau_f": 0.1}, "stages": ["mature"]},
+  "arms": ["no_vacant_decay", "kron_routes"],
+  "continuous_limits": {"effect_guard": 0.0001, "late_drift": 0.001, "endpoint_difference": 0.001},
+  "extra_source_files": ["tests/test_extracellular_mechanism.py"]
+}

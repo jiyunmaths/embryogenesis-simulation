@@ -1,0 +1,360 @@
+{
+  "exploratory": true,
+  "definition": "positive conductance at endpoint using existing contact cutoff; canonical mother/daughter labels",
+  "clock_edge_identities_equal": true,
+  "comparisons": [
+    {
+      "preparation": "near_uniform",
+      "control": "control",
+      "feedback": "material",
+      "clock": "fine",
+      "cell": {
+        "gained": [
+          [
+            [
+              18,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        ],
+        "lost": [
+          [
+            [
+              17,
+              1
+            ],
+            [
+              25,
+              1
+            ]
+          ]
+        ],
+        "before_edges": 105,
+        "after_edges": 105
+      },
+      "family": {
+        "gained": [],
+        "lost": [],
+        "before_edges": 49,
+        "after_edges": 49
+      }
+    },
+    {
+      "preparation": "near_uniform",
+      "control": "control",
+      "feedback": "material",
+      "clock": "refined",
+      "cell": {
+        "gained": [
+          [
+            [
+              18,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        ],
+        "lost": [
+          [
+            [
+              17,
+              1
+            ],
+            [
+              25,
+              1
+            ]
+          ]
+        ],
+        "before_edges": 105,
+        "after_edges": 105
+      },
+      "family": {
+        "gained": [],
+        "lost": [],
+        "before_edges": 49,
+        "after_edges": 49
+      }
+    },
+    {
+      "preparation": "near_uniform",
+      "control": "polarity",
+      "feedback": "combined",
+      "clock": "fine",
+      "cell": {
+        "gained": [
+          [
+            [
+              18,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        ],
+        "lost": [],
+        "before_edges": 104,
+        "after_edges": 105
+      },
+      "family": {
+        "gained": [],
+        "lost": [],
+        "before_edges": 49,
+        "after_edges": 49
+      }
+    },
+    {
+      "preparation": "near_uniform",
+      "control": "polarity",
+      "feedback": "combined",
+      "clock": "refined",
+      "cell": {
+        "gained": [
+          [
+            [
+              18,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        ],
+        "lost": [],
+        "before_edges": 104,
+        "after_edges": 105
+      },
+      "family": {
+        "gained": [],
+        "lost": [],
+        "before_edges": 49,
+        "after_edges": 49
+      }
+    },
+    {
+      "preparation": "patterned",
+      "control": "control",
+      "feedback": "material",
+      "clock": "fine",
+      "cell": {
+        "gained": [
+          [
+            [
+              18,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        ],
+        "lost": [
+          [
+            [
+              17,
+              1
+            ],
+            [
+              25,
+              1
+            ]
+          ],
+          [
+            [
+              18,
+              1
+            ],
+            [
+              19,
+              1
+            ]
+          ]
+        ],
+        "before_edges": 105,
+        "after_edges": 104
+      },
+      "family": {
+        "gained": [],
+        "lost": [
+          [
+            18,
+            19
+          ]
+        ],
+        "before_edges": 49,
+        "after_edges": 48
+      }
+    },
+    {
+      "preparation": "patterned",
+      "control": "control",
+      "feedback": "material",
+      "clock": "refined",
+      "cell": {
+        "gained": [
+          [
+            [
+              18,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        ],
+        "lost": [
+          [
+            [
+              17,
+              1
+            ],
+            [
+              25,
+              1
+            ]
+          ],
+          [
+            [
+              18,
+              1
+            ],
+            [
+              19,
+              1
+            ]
+          ]
+        ],
+        "before_edges": 105,
+        "after_edges": 104
+      },
+      "family": {
+        "gained": [],
+        "lost": [
+          [
+            18,
+            19
+          ]
+        ],
+        "before_edges": 49,
+        "after_edges": 48
+      }
+    },
+    {
+      "preparation": "patterned",
+      "control": "polarity",
+      "feedback": "combined",
+      "clock": "fine",
+      "cell": {
+        "gained": [
+          [
+            [
+              18,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        ],
+        "lost": [
+          [
+            [
+              18,
+              1
+            ],
+            [
+              19,
+              1
+            ]
+          ]
+        ],
+        "before_edges": 104,
+        "after_edges": 104
+      },
+      "family": {
+        "gained": [],
+        "lost": [
+          [
+            18,
+            19
+          ]
+        ],
+        "before_edges": 49,
+        "after_edges": 48
+      }
+    },
+    {
+      "preparation": "patterned",
+      "control": "polarity",
+      "feedback": "combined",
+      "clock": "refined",
+      "cell": {
+        "gained": [
+          [
+            [
+              18,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ]
+        ],
+        "lost": [
+          [
+            [
+              18,
+              1
+            ],
+            [
+              19,
+              1
+            ]
+          ]
+        ],
+        "before_edges": 104,
+        "after_edges": 104
+      },
+      "family": {
+        "gained": [],
+        "lost": [
+          [
+            18,
+            19
+          ]
+        ],
+        "before_edges": 49,
+        "after_edges": 48
+      }
+    }
+  ],
+  "consumed_hashes": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/history.json": "f694abf06c5107128c3238c86ed160fee3f50348ba8b974ddfb5f2798371f244",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/history.json": "68dc1cd469850fec08eed6ae9f9c1954179da9c89903b515393971235e54bf03",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/history.json": "e55af44b0bf0abedc29b462eee5e7825262c378ce62cacbc079d8cd18efccc55",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/history.json": "2b500c1636fba540b2cb3b5adfd9f3ea8134e860adb9e1de4f0d6dc4c60941c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/history.json": "f600ef549a60d5ccf57068a2cdfd3d43b2eef33c95a6c0eec7ffbf3a346c357d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/history.json": "c8d129ac4dd02102caee7a69d77d237d49cbbe7a95ad7b217fb1166a0862d320",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/history.json": "bc339156513c0d6f485d75a3d1ebfe79edaf35081a27807a9691f25e8a120b36",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/history.json": "d9b91454e2855ec0603b48921a395d0e577e9ddeb0a6832647c0ad43c357df99",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/history.json": "a542a5f7bf47b8c65da84b9f355a6e7ffd37d94d9845d148338622218997af0b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/history.json": "74066d5989b2b7fdf33e5a6930e730a01535352d8bb6bd2e5b4449baa9bd17ee",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/history.json": "1318cc05e501fe4599ad6e940cc8448d56860846fc9fc22e9edf5a9b9ed929b7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/history.json": "7e476635f968cc71caca8f7e9826d4028825efe56b2687ce7f516f1e158291eb"
+  },
+  "source_sha256": "de88403d8d96fbe2b7984af94e7dae9675448e266d3fcc2848d98a14b22847e2"
+}

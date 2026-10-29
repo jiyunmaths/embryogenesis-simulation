@@ -1,5 +1,9 @@
 # Historical output compression — 6 October 2026
 
+> **Additional archive — October 14:** another 144 unpinned historical files recover **6.249 GiB**, bringing the two recent passes to **13.725 GiB**. Formation, maintenance and protected dependencies remain available. See [additional archive details and restore commands](../archive/output-compression/2026-10-14-qualification-duplicates/report.md).
+
+> **Latest archive — 14 October 2026 UTC (October 13 local):** 631 unpinned historical files were losslessly archived, recovering **7.475 GiB**. All fresh-zygote folders and 7,657 existing protected files remain in place. This archive uses its own manager; see the [operation report and restore commands](../archive/output-compression/2026-10-14-safe-history/report.md). The older archive instructions below remain valid for their respective archives.
+
 **Storage update, 7 October 2026:** outputs now reside on the data drive through the original directory link. The commands below use the relocation-aware wrapper; the dated archive manifests and managers remain unchanged. See [output storage and migration evidence](output_storage.md).
 
 Large files from completed historical studies are held in a lossless archive to

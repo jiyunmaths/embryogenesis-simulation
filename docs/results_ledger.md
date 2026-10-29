@@ -1,5 +1,181 @@
 # Results ledger
 
+**Current evidence is summarized in the [five core README claims](../README.md#current-claims)**,
+led by fresh-origin histories 1101–1103 and linked to their individual assessments.
+The mature-reset cohort (7–9) is separate. The table collection below is a
+**historical 2026-10-04 snapshot**, preserved for provenance; its original no-carry
+observations are not current qualified claims unless a later assessment explicitly
+revalidates the same claim and scope. Later results do not retroactively repair
+old timing, response amplitudes or spectral trajectories. See the
+[lab notebook](lab_notebook.md) for the report catalog and the
+[research priorities](plan.md) for outstanding tests.
+
+Current kinetic limitation: the [accepted basal-production/saturation screen](kinetics_robustness_assessment.md)
+shows that the fixed-neighbor low branch can disappear at finite coupling.
+Historical no-fold/weak-supply observations apply to their original zero-basal
+equations. They do not establish a kinetics-independent cellular memory mechanism.
+This new screen uses three existing fresh histories and does not revalidate
+the old whole-tissue trajectories below.
+
+For current transport robustness, the [accepted moving comparison](moving_contact_law_assessment.md)
+retains inherited patterns under both contact laws while near-uniform moving
+starts fail to form in one selected fresh-origin history (1103). The membrane
+law's initial frozen growing mode disappears during motion. This is a scoped
+carry-qualified result on mature tissue, not a revalidation of the historical
+cohort, a population rate or proof of full coupled stability.
+
+For the current shape question, the [accepted moving-mechanics comparison](moving_mechanics_assessment.md)
+finds no passing sorting or additional-shape outcome in three existing mature
+histories over sixty units, using adhesion, polarity and combined interventions
+with passive controls. All 24 trajectories and twelve timestep pairs pass.
+Chemical heterogeneity and contact reweighting persist; one threshold-defined
+contact loss is reproducible at both clocks, with no gained contact. This is a
+bounded negative result at the tested settings, not a population rate or proof
+that mechanochemical sorting is impossible. It does not revalidate the older
+shape observations below.
+
+The [completed16-to-32 pilot](inheritance_pilot_assessment.md) adds a scoped
+post-pattern division result in **one existing feedback-off history1101**.
+Chemical contrast survives;20/32daughters retain their mother's relative role,
+11switch and one is unresolved at the registered0.1threshold, versus16/16retained
+without division. Zero/standard partition noise share the late outcome.
+Retention falls to15/32at the stricter0.2threshold; frozen postdivision controls
+retain19/32. All six paths and timestep comparisons pass a separate saved-data
+audit. This establishes partial chemical-role retention, not autonomous lineage
+identity, a population rate, or ongoing formation during proliferation.
+
+The [finite extracellular regulatory comparison](extracellular_regulation_assessment.md)
+has partial scoped numerical acceptance on the same three frozen histories:
+579/580 population pairs pass, with one source-clock trajectory excluded.
+Some early composition improvement survives broader conservative transport and
+slower response times in each history; selected mature recovery remains in two.
+Weaker transport often leaves intermediate profiles, and 94/580 outcome
+classifications depend on thresholds. These are continuously active N/G/F
+comparators, separate from the live GM model and the historical evidence below.
+They establish neither a universal composition-restoring mechanism nor cell
+identity, and do not repair earlier excluded comparisons.
+
+The [retained-space comparison](retained_space_assessment.md) qualifies that
+interpretation: mature recovery under broader transport disappears when
+extracellular space is retained after removal. Some early recovery persists,
+but not across every timing/history panel. All 552 new paired comparisons
+and thirteen baseline replays pass; the original parent failure stays excluded.
+Continuous expression measurements expose changes hidden by unchanged
+composition counts. Retained versus initially cleared ligand selects different
+locally stable endpoints in eight nested early contexts in histories 1101/1102;
+the remaining 268 converge to the same endpoint. These results identify
+dependence on the extracellular intervention convention, not autonomous identity
+or a universal mechanism of proportion regulation.
+
+The [clearance/route separation](extracellular_mechanism_assessment.md) adds a
+qualified mechanistic result in the mature, broader-transport, fast-response
+sample. All 72 new pairs and three replays pass on the same three histories.
+Removing only vacant-site decay restores four selective recoveries in history
+1101; indirect routes alone remove two in history 1103. History 1102 has one
+categorical restoration, where the deleted-space endpoint already showed
+continuous improvement but an unresolved binary profile. Full zero-decay and
+stationary-reduced route models reach the same occupied-cell endpoints in all
+36 contexts. Thus both clearance and routes can matter, without a universal
+direction across histories. Early/slower-response generality and physiological
+clearance remain untested; no new identity or developmental claim follows.
+
+The [clearance-split test](clearance_split_assessment.md) accepts all 108 new
+paired comparisons and nine replays on the same three mature histories.
+Extracellular degradation and cell-associated uptake are now explicit; their
+matched splits yield exactly the same intact equations and are unidentifiable
+from those trajectories. At extracellular fractions 0.25/0.5/0.75, history 1101
+has 2/0/0 categorical recoveries among eight selective removals per setting;
+1102 and 1103 have none. History 1102 has one small continuous improvement at
+0.75 despite unchanged categorical outcome. These results restrict generality
+of removal-induced recovery without selecting a physiological clearance law.
+Coupling this regulatory model to physical extracellular geometry remains open.
+
+The [amount-kernel qualification](extracellular_amount_assessment.md) is accepted
+as a numerical prerequisite. Fifty-four frozen source-path replays, nested in
+the same three histories, reproduce the accepted concentration equations.
+Direct kernel comparisons with analytical references, independent concentration
+equations and event-budget audits pass. Closed-exchange ligand drift is below
+1.5e-15, and halving the prescribed-geometry timestep reduces concentration
+error by approximately four; the finest error is 2.39e-5, below 0.001.
+The coarsest step exceeds that absolute target. Ninety focused tests pass.
+Acceptance covers the declared volume changes, remaps and division rule;
+it does not validate phase-field extracellular reconstruction, chemical feedback
+onto mechanics or biological inheritance. No new histories or identity claims
+are added.
+
+The [recorded 16-to-32 regulatory replay](extracellular_geometry_replay_assessment.md)
+is **not qualified as a moving study**. On one reused history, its conservation,
+independent concentration reference and frozen-equivalence controls pass. Both
+patterned-start finest-step errors exceed 0.001 (0.00121/0.00132); snapshot
+downsampling errors exceed 0.01 for near-uniform and patterned starts
+(0.0883/0.0326). Original source-clock comparisons pass. Apparent chemical
+responses and final profile counts therefore remain descriptive, not new
+developmental or identity claims. Its failure is not retroactively repaired
+by the separate follow-up below; physical extracellular closure remains an
+assumption.
+
+The [event-resolved regulatory replay](extracellular_geometry_refinement_assessment.md)
+has bounded numerical acceptance on **one reused history, 1101**. Both GPU
+recordings reproduce all original observations, divisions and endpoints exactly.
+All twelve CPU jobs and the separate concentration/budget audit pass. The
+largest finest-step error is 7.90e-5 against 0.001; 0.075/0.15 snapshot differences
+are 0.00514/0.00377 against 0.01. Coarser 0.15/0.3 differences remain above 0.01.
+The original CPU attempt stopped on interpolation roundoff; its files are
+preserved, and all CPU paths were regenerated with convex graph interpolation.
+No equation, preparation, horizon or acceptance limit was changed.
+
+Over the twelve-unit 16-to-32 window, all 32 patterned-start daughters retain
+their initial maternal N/G profile class, at both source clocks and all three
+threshold settings. Near-uniform moving starts yield 16 N-high/16 G-high
+profiles. Their division-only control yields 18/14 at the primary thresholds,
+but 16/14 plus two intermediates at the stricter setting. Expression amplitudes
+still depend on geometry. These are conditional regulatory-profile results on
+prescribed mechanics, not autonomous identity, a population inheritance rate,
+or formation from a zygote under the regulatory equations. The earlier GM
+inheritance experiment used different kinetics and a longer follow-up; this is
+not a matched claim of improved inheritance over that experiment.
+
+The [online regulatory integration review](online_regulation_review.md) records
+**partial numerical acceptance**, on the same history 1101 and twelve-unit
+16-to-32 window. Both patterned-start branches pass all gates; all 32 daughters
+retain their initial maternal N/G profile class at the endpoint, across both
+mechanical clocks, both chemistry substeps, both independent solvers and all
+three profile thresholds. These are nested checks, not independent histories.
+Both near-uniform branches fail the independent Radau–BDF agreement limit:
+3.79e-5/8.50e-5 against 1e-5. Their consistent final 16/16 classification remains
+descriptive. Exact mechanics reproduction, conservation and online timestep
+checks pass, but do not repair this reference-consistency failure. The overall
+online adapter was unqualified at that review; the subsequent reference-method
+acceptance is recorded below. No new identity or developmental claim
+is added, and the original assessment remains unchanged.
+
+The [native-boundary CPU reference follow-up](online_reference_check_review.md)
+also remains failed under its predeclared combined criteria. All eight cases
+complete; the four tighter-tolerance solver pairs pass, but both original-
+tolerance near-uniform pairs and their BDF tolerance comparisons exceed 1e-5.
+Radau tolerance sensitivity is below 7e-10, whereas BDF reaches 2.93e-5.
+All sixteen reference paths pass positivity, conservation, division and
+online-reference agreement; final cellwise profiles agree throughout. This
+isolates residual numerical sensitivity in BDF without qualifying the full
+adapter or adding biological evidence. No old failure is overwritten.
+
+The [independent amount-reference audit](online_amount_reference_review.md)
+now accepts the **bounded online regulatory window** under a separately
+specified reference method. All eight clock/preparation/tolerance cases and
+sixteen reference trajectories pass. Maximum solver disagreement is 3.61e-7,
+amount/concentration disagreement 2.97e-7 and tolerance sensitivity 2.66e-7,
+against 1e-5. Maximum online/reference error is 6.88e-6 against 0.001, and
+ligand-budget residual 8.50e-15 against 1e-8. Both tolerance levels and all
+cases are included. The same history-1101 twelve-unit window yields 16/16
+near-uniform profiles and 32/32 patterned-start maternal profile retention;
+all numerical paths agree cellwise at all three thresholds. No new history
+or autonomous-identity claim is added. The new regulatory circuit still does
+not influence mechanics. The two prior failed audits and the first amount
+attempt's division-map reconstruction failure remain preserved. Exact map
+matching repairs execution without changing equations or acceptance limits.
+
+## Historical evidence snapshot
+
 Evidence snapshot: 2026-10-04T00:06:48.974327+00:00.
 
 **Replication unit: developmental history.** The core attribute-model evidence represents **three distinct histories (7, 8, 9)**, reused across experiments. Cells, graphs, branches, pulses, perturbation seeds, and timestep/backend repeats are nested measurements. Do not sum histories across rows or report intervention fractions as population success probabilities.

@@ -1,0 +1,95 @@
+{
+  "scoped_numerical_acceptance": true,
+  "accepted_scope": "Three existing frozen mature histories; broader transport and fast responses only. All 72 new paired comparisons and three deletion replays pass. One excluded parent early comparison remains excluded.",
+  "independent_histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "new_histories": 0,
+  "tests_passed": 61,
+  "protocol_sha256": "9e82d77d4f1bdfe9daa702ab9e48aba6ac17b8e5bd8f62cbdb9b5a85f0099535",
+  "summary_sha256": "7911a943c53ad9dc1d139616b1358785df509c7e22baf3d4954bcf60f0a712d1",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-mechanism/review.json",
+  "review_sha256": "1ba03beaa004c0167996c8fad4b3c3872fc97dad6672fe24f8cacfeb9973df32",
+  "review_source_sha256": "bb363382acaa8b8720ac9abf7b60681366c6ca1560f1c11ad5fc31d71bb44881",
+  "source_clock_log_max": 0.0008333116976787078,
+  "solver_log_max": 1.2429379465200272e-06,
+  "replay_log_max": 6.661338147750917e-15,
+  "intervention_amount_error_max": 3.587408148320037e-15,
+  "new_population_paths": 144,
+  "new_population_pairs": 72,
+  "replays": 3,
+  "solver_integrations": 294,
+  "algebra_checks": 552,
+  "algebra_max_error": 2.220446049250313e-16,
+  "capacity_removed_fraction_range": [
+    0.1242150753919235,
+    0.12587685636567947
+  ],
+  "extra_route_weight_fraction_range": [
+    0.06225595486443971,
+    0.1315638800653188
+  ],
+  "uniform_attenuation_range": [
+    0.0052562611736692855,
+    0.21633050711182167
+  ],
+  "mature_selective": [
+    {
+      "history": 1101,
+      "selected": 8,
+      "deleted_categorical": 4,
+      "retained_categorical": 0,
+      "zero_decay_categorical": 4,
+      "kron_categorical": 4,
+      "deleted_continuous": 4,
+      "retained_continuous": 0,
+      "zero_decay_continuous": 4,
+      "kron_continuous": 4
+    },
+    {
+      "history": 1102,
+      "selected": 8,
+      "deleted_categorical": 0,
+      "retained_categorical": 0,
+      "zero_decay_categorical": 1,
+      "kron_categorical": 1,
+      "deleted_continuous": 1,
+      "retained_continuous": 0,
+      "zero_decay_continuous": 1,
+      "kron_continuous": 1
+    },
+    {
+      "history": 1103,
+      "selected": 8,
+      "deleted_categorical": 2,
+      "retained_categorical": 0,
+      "zero_decay_categorical": 0,
+      "kron_categorical": 0,
+      "deleted_continuous": 2,
+      "retained_continuous": 0,
+      "zero_decay_continuous": 0,
+      "kron_continuous": 0
+    }
+  ],
+  "all_arm_categorical": {
+    "unchanged": 36,
+    "restored": 10,
+    "preserved": 22,
+    "drifted": 2,
+    "unresolved": 2
+  },
+  "all_arm_continuous": {
+    "farther": 62,
+    "closer": 10
+  },
+  "threshold_sensitive_new_pairs": 8,
+  "all_thresholds_agree_across_numeric_repeats": true,
+  "same_stationary_endpoints": 36,
+  "stationary_endpoint_log_max": 1.2079293120573633e-10,
+  "transient_gene_log_max": 0.029767737924620834,
+  "cross_model_residual_max": 1.474186106520392e-09,
+  "wall_seconds": 39.56937153998297,
+  "output_bytes": 22024270
+}

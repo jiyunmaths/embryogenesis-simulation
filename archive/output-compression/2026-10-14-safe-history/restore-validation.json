@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "byte-exact decompression and restoration",
+    "original modification time preserved",
+    "restored file has independent inode",
+    "matching existing file skipped",
+    "changed existing file never overwritten",
+    "corrupted archive rejected"
+  ],
+  "actual_checkpoint_restoration": {
+    "path": "output/studies/development-control-qualification/full_space120/gpu-t18.npz",
+    "sha256": "931fd4ec40e5deec30ce60394b7230055e940bbfd36307c8280a5c9aeb49d2b3",
+    "passed": true
+  }
+}

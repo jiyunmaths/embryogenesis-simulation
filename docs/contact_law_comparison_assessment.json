@@ -1,0 +1,695 @@
+{
+  "accepted_frozen_contact_law_comparison": true,
+  "independent_histories": 3,
+  "new_histories": 0,
+  "logical_trajectories": 192,
+  "solver_integrations": 384,
+  "independent_integrations": 96,
+  "calibration": {
+    "reference_length": 0.6292316671875782,
+    "permeability_a": 0.03178479571664321,
+    "permeability_b": 0.8740818822076883,
+    "reference_trace_distance": 285.42165448885896,
+    "reference_trace_membrane": 285.42165448885896
+  },
+  "counts": [
+    {
+      "age": 18,
+      "start": "inherited",
+      "law": "distance",
+      "late_counts": {
+        "0.05": 12,
+        "0.1": 12,
+        "0.2": 12
+      },
+      "by_history": {
+        "1101": 4,
+        "1102": 4,
+        "1103": 4
+      },
+      "settled": {
+        "uniform": 0,
+        "pattern": 12,
+        "unresolved": 0,
+        "intermediate": 0
+      }
+    },
+    {
+      "age": 18,
+      "start": "inherited",
+      "law": "membrane",
+      "late_counts": {
+        "0.05": 12,
+        "0.1": 12,
+        "0.2": 12
+      },
+      "by_history": {
+        "1101": 4,
+        "1102": 4,
+        "1103": 4
+      },
+      "settled": {
+        "uniform": 0,
+        "pattern": 12,
+        "unresolved": 0,
+        "intermediate": 0
+      }
+    },
+    {
+      "age": 18,
+      "start": "uniform_probe",
+      "law": "distance",
+      "late_counts": {
+        "0.05": 12,
+        "0.1": 12,
+        "0.2": 12
+      },
+      "by_history": {
+        "1101": 4,
+        "1102": 4,
+        "1103": 4
+      },
+      "settled": {
+        "uniform": 0,
+        "pattern": 12,
+        "unresolved": 0,
+        "intermediate": 0
+      }
+    },
+    {
+      "age": 18,
+      "start": "uniform_probe",
+      "law": "membrane",
+      "late_counts": {
+        "0.05": 12,
+        "0.1": 12,
+        "0.2": 12
+      },
+      "by_history": {
+        "1101": 4,
+        "1102": 4,
+        "1103": 4
+      },
+      "settled": {
+        "uniform": 0,
+        "pattern": 10,
+        "unresolved": 2,
+        "intermediate": 0
+      }
+    },
+    {
+      "age": 258,
+      "start": "inherited",
+      "law": "distance",
+      "late_counts": {
+        "0.05": 12,
+        "0.1": 12,
+        "0.2": 12
+      },
+      "by_history": {
+        "1101": 4,
+        "1102": 4,
+        "1103": 4
+      },
+      "settled": {
+        "uniform": 0,
+        "pattern": 12,
+        "unresolved": 0,
+        "intermediate": 0
+      }
+    },
+    {
+      "age": 258,
+      "start": "inherited",
+      "law": "membrane",
+      "late_counts": {
+        "0.05": 12,
+        "0.1": 12,
+        "0.2": 12
+      },
+      "by_history": {
+        "1101": 4,
+        "1102": 4,
+        "1103": 4
+      },
+      "settled": {
+        "uniform": 0,
+        "pattern": 12,
+        "unresolved": 0,
+        "intermediate": 0
+      }
+    },
+    {
+      "age": 258,
+      "start": "uniform_probe",
+      "law": "distance",
+      "late_counts": {
+        "0.05": 2,
+        "0.1": 2,
+        "0.2": 2
+      },
+      "by_history": {
+        "1101": 0,
+        "1102": 0,
+        "1103": 2
+      },
+      "settled": {
+        "uniform": 6,
+        "pattern": 2,
+        "unresolved": 4,
+        "intermediate": 0
+      }
+    },
+    {
+      "age": 258,
+      "start": "uniform_probe",
+      "law": "membrane",
+      "late_counts": {
+        "0.05": 7,
+        "0.1": 7,
+        "0.2": 7
+      },
+      "by_history": {
+        "1101": 2,
+        "1102": 2,
+        "1103": 3
+      },
+      "settled": {
+        "uniform": 4,
+        "pattern": 7,
+        "unresolved": 1,
+        "intermediate": 0
+      }
+    }
+  ],
+  "mature_spectra": [
+    {
+      "history": 1101,
+      "branch": "off",
+      "growing_modes_distance": 1,
+      "growing_modes_membrane": 5,
+      "growth_distance": 0.008501729471503516,
+      "growth_membrane": 0.1057939389097502
+    },
+    {
+      "history": 1101,
+      "branch": "tension_adhesion",
+      "growing_modes_distance": 1,
+      "growing_modes_membrane": 5,
+      "growth_distance": 0.002864654998437466,
+      "growth_membrane": 0.1008312690246358
+    },
+    {
+      "history": 1101,
+      "branch": "polarity",
+      "growing_modes_distance": 0,
+      "growing_modes_membrane": 0,
+      "growth_distance": -0.17265691513971504,
+      "growth_membrane": -0.019981180290095324
+    },
+    {
+      "history": 1101,
+      "branch": "full",
+      "growing_modes_distance": 0,
+      "growing_modes_membrane": 0,
+      "growth_distance": -0.19658414878232167,
+      "growth_membrane": -0.0367373497371668
+    },
+    {
+      "history": 1102,
+      "branch": "off",
+      "growing_modes_distance": 1,
+      "growing_modes_membrane": 5,
+      "growth_distance": 0.01109181028800954,
+      "growth_membrane": 0.10749708670245273
+    },
+    {
+      "history": 1102,
+      "branch": "tension_adhesion",
+      "growing_modes_distance": 1,
+      "growing_modes_membrane": 5,
+      "growth_distance": 0.00025486197308488556,
+      "growth_membrane": 0.09881752006741085
+    },
+    {
+      "history": 1102,
+      "branch": "polarity",
+      "growing_modes_distance": 0,
+      "growing_modes_membrane": 0,
+      "growth_distance": -0.14916759869333118,
+      "growth_membrane": -0.004823251862134725
+    },
+    {
+      "history": 1102,
+      "branch": "full",
+      "growing_modes_distance": 0,
+      "growing_modes_membrane": 0,
+      "growth_distance": -0.17280027838536816,
+      "growth_membrane": -0.021659978595733875
+    },
+    {
+      "history": 1103,
+      "branch": "off",
+      "growing_modes_distance": 2,
+      "growing_modes_membrane": 4,
+      "growth_distance": 0.07011825978176578,
+      "growth_membrane": 0.15259982842224495
+    },
+    {
+      "history": 1103,
+      "branch": "tension_adhesion",
+      "growing_modes_distance": 2,
+      "growing_modes_membrane": 4,
+      "growth_distance": 0.06309700438455046,
+      "growth_membrane": 0.14722187173075163
+    },
+    {
+      "history": 1103,
+      "branch": "polarity",
+      "growing_modes_distance": 0,
+      "growing_modes_membrane": 1,
+      "growth_distance": -0.09214974047934099,
+      "growth_membrane": 0.03909366920351953
+    },
+    {
+      "history": 1103,
+      "branch": "full",
+      "growing_modes_distance": 0,
+      "growing_modes_membrane": 1,
+      "growth_distance": -0.13313661201771865,
+      "growth_membrane": 0.01027339469973132
+    }
+  ],
+  "trace_relative_change_ranges": {
+    "18": [
+      -0.03206212643046291,
+      0.022636725077995967
+    ],
+    "78": [
+      0.15572718345144,
+      0.21877762480872343
+    ],
+    "258": [
+      0.23470290524236348,
+      0.306346072793066
+    ]
+  },
+  "descriptive_cross_law_endpoints": [
+    {
+      "history": 1101,
+      "branch": "off",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 3.622676908014488,
+      "resolved_opposite_roles": 1
+    },
+    {
+      "history": 1101,
+      "branch": "off",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 2.590382039257121,
+      "resolved_opposite_roles": 2
+    },
+    {
+      "history": 1101,
+      "branch": "off",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.26688035562917806,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "off",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 2.531659747863215,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "tension_adhesion",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 3.6222989136127453,
+      "resolved_opposite_roles": 1
+    },
+    {
+      "history": 1101,
+      "branch": "tension_adhesion",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 2.590288094029991,
+      "resolved_opposite_roles": 2
+    },
+    {
+      "history": 1101,
+      "branch": "tension_adhesion",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.27400568949417653,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "tension_adhesion",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 2.570187762010422,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "polarity",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.22425818524291544,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "polarity",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 0.24072962583488444,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "polarity",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.3045654554483154,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "polarity",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 5.448435151977397e-06,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "full",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.22422377413753194,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "full",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 0.24067408679893068,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "full",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.3142642826971096,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1101,
+      "branch": "full",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 8.136589870581252e-08,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "off",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.11728418490255224,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "off",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 3.3810587437392225,
+      "resolved_opposite_roles": 1
+    },
+    {
+      "history": 1102,
+      "branch": "off",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.25466014360342654,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "off",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 2.577306613497979,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "tension_adhesion",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.11729669059361128,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "tension_adhesion",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 3.381054880419603,
+      "resolved_opposite_roles": 1
+    },
+    {
+      "history": 1102,
+      "branch": "tension_adhesion",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.2625259778466538,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "tension_adhesion",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 2.6023707475665767,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "polarity",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.10574622428123095,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "polarity",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 2.6348660644716713,
+      "resolved_opposite_roles": 2
+    },
+    {
+      "history": 1102,
+      "branch": "polarity",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.30195856928618153,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "polarity",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 9.980983740314407e-05,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "full",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.1057487553406159,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "full",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 2.6348055849058825,
+      "resolved_opposite_roles": 2
+    },
+    {
+      "history": 1102,
+      "branch": "full",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.3109424891591364,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1102,
+      "branch": "full",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 1.949163089126369e-06,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "off",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.24177944358882103,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "off",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 3.478556081344263,
+      "resolved_opposite_roles": 5
+    },
+    {
+      "history": 1103,
+      "branch": "off",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.26603294052946985,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "off",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 0.25422411905026715,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "tension_adhesion",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.24175645976266583,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "tension_adhesion",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 3.478061739406628,
+      "resolved_opposite_roles": 5
+    },
+    {
+      "history": 1103,
+      "branch": "tension_adhesion",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.2749880232411176,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "tension_adhesion",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 0.2610016475926432,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "polarity",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.25016295071781247,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "polarity",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 3.4643844842816653,
+      "resolved_opposite_roles": 3
+    },
+    {
+      "history": 1103,
+      "branch": "polarity",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.31054557778712044,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "polarity",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 2.8591333474672442,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "full",
+      "age": 18,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.2501552657379634,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "full",
+      "age": 18,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 3.4641637023468577,
+      "resolved_opposite_roles": 3
+    },
+    {
+      "history": 1103,
+      "branch": "full",
+      "age": 258,
+      "start": "inherited",
+      "max_endpoint_log_difference": 0.3181239224799129,
+      "resolved_opposite_roles": 0
+    },
+    {
+      "history": 1103,
+      "branch": "full",
+      "age": 258,
+      "start": "uniform_probe",
+      "max_endpoint_log_difference": 0.006732612229201465,
+      "resolved_opposite_roles": 0
+    }
+  ],
+  "max_solver_log_error": 5.237772968680332e-07,
+  "max_independent_solver_log_error": 1.1097238475366034e-08,
+  "max_clock_log_error": 0.0012966583951530275,
+  "max_clock_spectrum_error": 6.736218305389185e-06,
+  "production_seconds": 94.88146561698522,
+  "audit_seconds": 38.402999106096104,
+  "live_operator_changed": false,
+  "membrane_development_validated": false,
+  "contact_area_accuracy_validated": false,
+  "protocol_sha256": "8df1cccab997228f5beff8498893e5e837b0a1b87c7a92c49444034cbab58959",
+  "summary_sha256": "bbb183e3312e1089bd82ce6d0daf98c128eb08e82b5830f7b981cf2f635b63b2",
+  "review_sha256": "4c2639277ec9520d21263d53e570659cd55a3f98dea47a3fdfb59a198864088d"
+}

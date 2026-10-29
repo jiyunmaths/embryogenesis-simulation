@@ -31,10 +31,169 @@ The no-feedback branch keeps baseline tension/attraction and removes polarity's 
 | Frozen bistability/recovery | What stable chemical states and basins does one graph support? | Fixed endpoint geometry; independent chemical integration |
 | Chemical exchange | Do states return, transfer, or reorganize? | Relocated activator/inhibitor; conservative exchange preserves both species' amounts at the intervention |
 | Moving response transfer | Does subsequent behavior follow donor chemistry or destination context? | Mature equilibrated/transplanted chemistry at t=150, moving formation to t=210, then matched pulse/control continuations |
+| Intracellular regulatory comparator | Can continuously active regulators and extracellular signaling regulate cell-profile proportions? | New N/G/F states on frozen mature graphs, early/mature stage-matched perturbations; separate from the live GM model |
 
-Current research uses a 72³ voxel grid, half-width 2.24, width parameter 0.085, and a sixteen-cell cap. The developmental/component pilots use dt=0.0075; mature response and accepted GPU continuations use dt=0.00375. The targeted seed-7 response refinement uses dt=0.001875 on CPU. No claim of full attribute-development or spatial convergence follows from these selected checks. Common/finite-reservoir chemical assays are separate experiments; a reservoir is not part of the live 3D/GPU state.
+The [finite extracellular comparator](extracellular_regulation.md) adds
+intracellular N/G regulation and signal concentration F in finite capacities
+$E_i=\eta V_i$. Exchange uses $\Delta_E=-\operatorname{diag}(E)^{-1}K_g$;
+production and decay enter an explicit signal amount balance. Timing changes
+hold the stationary signal kernel fixed. This is a contact-topology proxy for
+extracellular communication, not a resolved extracellular 3D field. Profile
+thresholds are observations and never freeze the equations. Its
+[assessment](extracellular_regulation_assessment.md) separates conditional
+population regulation, intermediate profiles and numerical exclusions.
+
+In the [retained-space removal control](retained_space.md), living cells and
+extracellular sites are separate. A removed cell loses its intracellular
+variables and secretion, while its extracellular space can remain connected
+and continue degrading ligand. A second arm clears the initial signal in that
+space without changing its later dynamics. Continuous expression measurements
+compare the full log-N/log-G distribution with a stage-matched sham, alongside
+the existing observation thresholds. The [assessment](retained_space_assessment.md)
+shows why the extracellular-removal convention limits population-regulation claims.
+
+The [clearance/route controls](extracellular_mechanism.md) make signal loss
+explicit with a site-wise decay coefficient $d_i$:
+
+$$
+\tau_F M_E\dot F=M_E C N-\operatorname{diag}(E d)F-\ell^2K_gF.
+$$
+
+Here $C$ places each living cell's secretion into its extracellular site;
+vacant sites have no source. $M_E=\operatorname{diag}(E)$ stores signal amount,
+$K_g$ carries conservative exchange, and $d_i$ controls local loss. Setting
+$d_i=0$ only at empty sites removes their ligand sink while preserving their
+volume, routes and initial ligand. This is a control, not the default decay law.
+Eliminating these zero-sink vacant variables at steady state gives effective
+indirect connections between living sites (Kron reduction). It preserves the
+stationary occupied-cell equations, but not finite-time storage dynamics.
+The [matched results](extracellular_mechanism_assessment.md) show that clearance
+and routes can each alter recovery, depending on the history. A future biological
+model must distinguish extracellular degradation from cell-associated uptake;
+the current dimensionless loss term does not identify either experimentally.
+
+The [split-clearance implementation](extracellular_clearance.md) now represents
+these separately: $d_i=k_{e,i}+(CU)_i/E_i$, where $k_e$ is extracellular decay,
+$U$ is clearance capacity carried by living cells, and $C$ maps cells to sites.
+Removing a cell removes its $U$, while retained space can still degrade ligand.
+At the frozen reference, $k_e=\theta$ and $U_j=(1-\theta)E_{s(j),0}$ leave every
+intact site at $d=1$, for any $\theta$. Intact trajectories therefore cannot
+identify the split. The [intermediate-split assay](clearance_split_assessment.md)
+finds restricted, history-dependent recovery without fitting a physiological
+value. For moving geometry, carry extracellular amount $Q=E F$ and cell-associated
+uptake separately; recomputing $U$ from changing extracellular volume would
+silently change the model. The linked note specifies the physical interpretation
+and experimental evidence.
+
+The separate [amount kernel](../embryo/extracellular_amount.py) now stores
+$A_i=V_iN_i$, $B_i=V_iG_i$ and $Q_j=E_jF_j$, recovering concentrations from
+the current positive volumes. In particular,
+
+$$
+\tau_F\dot Q=C\operatorname{diag}(q)N
+-\operatorname{diag}(E k_e)F-\operatorname{diag}(CU)F-\ell^2K_gF.
+$$
+
+Here $q_i$ is the secretion capacity carried by cell $i$, independent of changes
+in extracellular capacity $E$. With $q_i=E_{s(i),0}$, fixed reference geometry
+recovers the accepted frozen equations. A volume change alone leaves amounts
+unchanged, so concentrations dilute during expansion and rise during contraction.
+A declared nonnegative transfer matrix with columns summing to one remaps
+extracellular amounts. Division partitions intracellular amounts, cell volume,
+$q$ and $U$ between daughters, and separately partitions extracellular capacity
+and ligand; the two partition fractions can differ. Both daughters retain their
+mother's birth concentrations. New transport connections must be supplied.
+
+The [registered equations and checks](extracellular_amount.md) declare these
+inheritance and dilution assumptions. The [numerical assessment](extracellular_amount_assessment.md)
+qualifies frozen recovery, conservative events and second-order coupling under
+prescribed geometry. It does not qualify an extracellular geometry reconstructed
+from phase fields, biological receptor inheritance or coupled 3D development.
+This CPU comparator has not replaced the live GPU chemistry.
+
+The [recorded-geometry replay](extracellular_geometry_replay.md) supplies that
+kernel with one existing 16-to-32 trajectory. It interpolates volumes and
+conductances in eventual-daughter coordinates, aggregates unborn daughters into
+mothers, and transfers amounts at recorded divisions. Extracellular capacity is
+the declared proxy $E=0.1V$. Event volumes are recorded, but event conductances
+are interpolated from snapshots. A matched division-only control preserves
+the original geometry and frozen chemical dynamics. The
+[assessment](extracellular_geometry_replay_assessment.md) passes conservation
+and independent-reference checks but fails two timestep and two snapshot-spacing
+screens. That original reconstruction remains failed.
+
+The [event-resolved follow-up](extracellular_geometry_refinement_assessment.md)
+records geometry every 0.075 units and both graph limits at each division.
+Conductance interpolation stays within each interval of fixed cell identities;
+it uses a convex combination of the measured nonnegative endpoint graphs.
+This avoids cancellation below zero when a contact disappears, without clipping
+conductances. The volume, amount-transfer, secretion and uptake conventions
+are unchanged. Both source geometry paths reproduce their original endpoints
+exactly. The finer snapshot and chemistry-step comparisons, independent
+concentration equations and conservation checks pass. Acceptance covers one
+existing history and twelve units of prescribed division geometry. It does not
+validate a physical extracellular closure or regulatory feedback onto mechanics;
+the accepted N/G/F result remains a separate replay.
+
+The [online integration test](online_regulation.md) adds an opt-in Torch amount
+state alongside the unchanged optimized inheritance mechanics. It updates N/G/F
+from each newly produced geometry and partitions amounts, secretion and uptake
+only when a division actually occurs. Float64 SSP-RK2 uses positivity-limited
+substeps and compensated addition; source/loss integrals use the same stages.
+Parallel full/half geometry steps and an independent concentration solver test
+accuracy. The regulatory state has no mechanical or polarity feedback in this
+test. The original GM state remains to verify exact reproduction of the accepted
+mechanical trajectory. This experimental adapter does not replace the default
+chemistry. Its [completed audit](online_regulation_review.md) passes exact
+mechanics reproduction, conservation and online timestep checks, but the
+independent Radau/BDF references disagree beyond 1e-5 for both near-uniform
+starts. Patterned starts pass all branch gates. A
+[separate native-boundary reference check](online_reference_check_review.md)
+resolves dilution-rate changes explicitly. Radau is stable under tenfold
+tolerance tightening, but original-tolerance BDF still fails the near-uniform
+agreement/refinement limits. All tighter solver pairs pass; the registered
+combined check remains failed. The subsequent
+[independent amount-reference audit](online_amount_reference_review.md) accepts
+the declared online window at both clocks and starting preparations. Both
+amount solvers, both tolerance levels and comparison with the stable Radau
+concentration formulation pass. The reference integrates amounts within division
+epochs, avoiding explicit discontinuous dilution and per-native-step BDF
+restarts. Absolute amount tolerances scale with compartment volumes. This
+qualifies only history 1101, physical time 258–270, with geometry driving
+regulation; physical extracellular transport and regulatory feedback remain
+untested. Both historical failed audits and the division-map execution recovery
+are preserved. The experimental checkpoint writer remains disabled.
+
+Historical studies described here used a 72³ voxel grid, half-width 2.24, interface parameter 0.085 and a sixteen-cell cap, with study-specific timesteps. The qualified fresh-origin cohort uses 120³ fields and finer cleavage clocks; its post-cleavage formation and maintenance comparisons use dt=0.00375/0.001875. See the [current README](../README.md#open-failures-and-missing-evidence) and each protocol for the exact history, window and numerical scope. No general convergence claim follows from these selected checks. Common/finite-reservoir chemical assays are separate experiments; a reservoir is not part of the live 3D/GPU state.
 
 Phenotypes are described by log activator, log inhibitor, polarity magnitude, cell axis ratio, and asphericity. Location, exposure, contacts, and lineage are context. Activity-derived material coefficients do not provide independent phenotype evidence. Persistence, response, relocation, context dependence, and eventual inheritance tests are needed before assigning cell identity. See [attribute development](attribute_development.md), [cell response](cell_response.md), and [moving-history replication](cell_response_moving.md#replication-across-developmental-histories).
+
+## Kinetics sensitivity in frozen CPU assays
+
+The historical and live GPU model retains zero basal production and unsaturated
+activator autocatalysis. The parameterized CPU assay model additionally allows
+
+$$
+R_a(a,b)=\rho+\frac{a^2}{b(1+\kappa a^2)}-a,
+\qquad R_b(a,b)=\beta(a^2-b).
+$$
+
+Here $\rho$ is activator production that does not require existing activator;
+$\kappa$ limits its autocatalytic rate as activator increases. Neither is a cell
+identity parameter. Both default to zero, exactly recovering the historical
+model. The [kinetics robustness protocol](kinetics_robustness.md) defines the
+frozen-context inputs, equilibrium calculation and withdrawal schedules. These
+assays alter target kinetics while holding historical neighbors fixed; they do
+not establish robustness of a whole embryo to modified kinetics.
+
+The same CPU framework now supports full-network pseudo-arclength continuation
+through `network_continuation` configurations. All 32 chemical variables are
+free; the graph and volumes remain frozen. Positive basal production shifts
+uniform chemistry to $(1+\rho,(1+\rho)^2)$ in the unsaturated model. See the
+[full-network design and numerical scope](network_continuation.md),
+[accepted results](network_continuation_assessment.md), and
+[analytical weak-coupling limit](network_weak_coupling.md). The live GPU model
+retains its original kinetic coefficients.
 
 ## Coupled integration and computing paths
 

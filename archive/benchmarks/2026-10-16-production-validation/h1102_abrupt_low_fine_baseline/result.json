@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "arm": "baseline",
+  "job": {
+    "key": "h1102_abrupt_low_fine",
+    "seed": 1102,
+    "level": "fine",
+    "dt": 0.001875,
+    "source": "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-long/h1102_abrupt_low_fine/prepared.npz"
+  },
+  "steps": 3200,
+  "step_ms": 44.76747313845408,
+  "seconds": 349.0232573969988,
+  "audit": {
+    "max_volume_error": 0.01051549244028338,
+    "min_radius": 8.518617864987856,
+    "max_clipping": 0.0,
+    "dilution_amount_error": 4.440892098500626e-16,
+    "volume_projection_max": 0.0
+  },
+  "exact_restart_steps": 8,
+  "evidence_sha256": {
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-10-16-production-validation/h1102_abrupt_low_fine_baseline/final.npz": "9dadb55b09adffcfb0692480b3c4a802c9b5bce05061fb0ca687a9b755ec9d4b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-10-16-production-validation/h1102_abrupt_low_fine_baseline/prepared.npz": "b780606b4d9a3f972708547fbd14d7f83727a56d0c7ac767a9b82a40a5ca7f84",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-10-16-production-validation/h1102_abrupt_low_fine_baseline/restart.npz": "674e479b674c5a2a340df05b1714cf499050d77c073e762bdb342836bf47bd74",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-10-16-production-validation/h1102_abrupt_low_fine_baseline/history.json": "14a86ab33f0108cb2af4e3552803da15bf77a72c46ad2f916176a4f6b1d4b78c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-10-16-production-validation/h1102_abrupt_low_fine_baseline/prefix.json": "e0ce49df0be25c79f8d86c4472a7dd356741f9ddbac0e8201652467c8c797938"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "relaunched_at": "2026-10-25T20:31:45.248694-04:00",
+  "pid": 1405866,
+  "command": [
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-m",
+    "embryo.moving_delayed_crossed_age_recovery"
+  ],
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-delayed-crossed-age-response",
+  "protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e",
+  "recovery_manifest_sha256": "49f4d10e9882f77b32ff6c079d99c5047f1f9803e08986a5ccc6380f3cb42d02",
+  "retained_paths": 64,
+  "remaining_paths": 80,
+  "tests_passed": 61,
+  "log": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-delayed-crossed-age-response/recovery-run.log",
+  "estimated_remaining_hours": [
+    5.5,
+    7.0
+  ],
+  "estimated_finish_range": [
+    "2026-10-26T02:01:45.248694-04:00",
+    "2026-10-26T03:31:45.248694-04:00"
+  ],
+  "partial_review": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-25-moving-delayed-crossed-age-recovery/review.json",
+  "partial_review_sha256": "4d76af81bed9ed5c4c0be9f3e1ec4473b4f92e5dbcc7ba0d0beaa033083328b5",
+  "startup_confirmation": {
+    "checked_at": "2026-10-25T20:33:44.387629-04:00",
+    "state": "running",
+    "attempt": "20261026T003322389676Z",
+    "retained_completed_paths": 64,
+    "current": "h1101_high_env18_state78_high_wait_fine",
+    "scope": "Recovery input/provenance checks passed and completed-path revalidation started; progress counter recounts retained paths before new GPU work."
+  }
+}

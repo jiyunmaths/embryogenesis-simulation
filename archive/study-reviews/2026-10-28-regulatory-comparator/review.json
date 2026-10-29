@@ -1,0 +1,3697 @@
+{
+  "saved_data_consistent": true,
+  "numerical_gates_passed": false,
+  "reviewed_utc": "2026-10-28T21:33:40.281401+00:00",
+  "protocol_sha256": "df73d44f981134b7f08bc01552bc95a858c315d790e7b95970bcdc72efc1fe6f",
+  "summary_sha256": "cb7524df8b5cd0d896ccf73cdcb413ec3c18a2b90a1a578db00e35949a936b33",
+  "review_source_sha256": "0d3919d87409df7454cf69132fd60f1ea48d51339466f4dc402861c519d0ec45",
+  "independent_histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "new_histories": 0,
+  "checked_saved_paths": 576,
+  "population_paths": 516,
+  "solver_log_max": 1.6536783494526602e-06,
+  "source_clock_log_max": 0.01378768009867491,
+  "amount_accounting_absolute_max": 4.440892098500626e-15,
+  "threshold_classification_disagreements": 2,
+  "failed_gates": [
+    {
+      "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/08_coarse.npz",
+      "kind": "clock",
+      "error": 0.01378768009867491
+    }
+  ],
+  "unresolved_fine_cases": [
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "06_fine"
+    }
+  ],
+  "formation": [
+    {
+      "history": 1101,
+      "mode": "contact",
+      "uniform_growth": 1.5328566134768533,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 8.881784197001252e-15,
+        "growth": -0.5455210079133057,
+        "N_log_sd": 3.759974216388405
+      }
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "uniform_growth": 0.9902949557544258,
+      "N_high": 9,
+      "G_high": 7,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.7763568394002505e-14,
+        "growth": -0.4624694230629806,
+        "N_log_sd": 3.293841817865229
+      }
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "uniform_growth": 1.5372947316218197,
+      "N_high": 7,
+      "G_high": 9,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 8.881784197001252e-15,
+        "growth": -0.6036377565236339,
+        "N_log_sd": 3.503275387761727
+      }
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "uniform_growth": 0.9902949557544258,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 8.881784197001252e-15,
+        "growth": -0.6385121908548224,
+        "N_log_sd": 3.2096229250747563
+      }
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "uniform_growth": 1.8058001479481711,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 8.881784197001252e-15,
+        "growth": -0.9925750062590065,
+        "N_log_sd": 4.2579536758967755
+      }
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "uniform_growth": 0.9902949557544258,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.7763568394002505e-14,
+        "growth": -0.6385121908548222,
+        "N_log_sd": 3.209622925074756
+      }
+    }
+  ],
+  "stages": [
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "eligible": true,
+      "time": 3.75,
+      "progenitors": 9,
+      "cases": 26
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "eligible": true,
+      "time": 5.0,
+      "progenitors": 5,
+      "cases": 38
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "eligible": true,
+      "time": 3.75,
+      "progenitors": 4,
+      "cases": 46
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "eligible": true,
+      "time": 5.0,
+      "progenitors": 8,
+      "cases": 34
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "eligible": true,
+      "time": 3.5,
+      "progenitors": 9,
+      "cases": 34
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "eligible": true,
+      "time": 4.5,
+      "progenitors": 7,
+      "cases": 38
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    }
+  ],
+  "counts": [
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        -7.7715611723761e-16
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        1
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "drifted": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "other_original_changes": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 3,
+        "restored": 1
+      },
+      "recovery_fractions": [
+        -7.7715611723761e-16,
+        -7.7715611723761e-16,
+        -7.7715611723761e-16,
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "drifted": 1
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 2,
+        "restored": 2
+      },
+      "recovery_fractions": [
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "drifted": 1
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "partially_improved": 4
+      },
+      "recovery_fractions": [
+        0.22222222222222268,
+        0.22222222222222268,
+        0.22222222222222268,
+        0.22222222222222268
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "restored": 1
+      },
+      "recovery_fractions": [
+        0.8571428571428578
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 3,
+      "classifications": {
+        "restored": 2,
+        "partially_improved": 1
+      },
+      "recovery_fractions": [
+        0.8888888888888886,
+        0.8888888888888886,
+        0.22222222222222215
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        1,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        2
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 3,
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.8571428571428568,
+        0.8571428571428568,
+        0.0,
+        0.8571428571428568
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "drifted": 1
+      },
+      "recovery_fractions": [
+        0.0,
+        -7.999999999999975,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 3,
+      "classifications": {
+        "unchanged": 3
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 3,
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.8571428571428577,
+        0.8571428571428577,
+        0.8571428571428577,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "drifted": 1,
+        "preserved": 3
+      },
+      "recovery_fractions": [
+        -8.000000000000032,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 2,
+        "unchanged": 2
+      },
+      "recovery_fractions": [
+        0.8888888888888886,
+        0.0,
+        0.0,
+        0.8888888888888886
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 1,
+        "restored": 3
+      },
+      "recovery_fractions": [
+        0.0,
+        0.8571428571428568,
+        0.8571428571428568,
+        0.8571428571428568
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "drifted": 1,
+        "preserved": 3
+      },
+      "recovery_fractions": [
+        -7.999999999999975,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 2,
+        "unresolved": 1,
+        "restored": 1
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.8888888888888893,
+        0.8888888888888893
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "restored": 1
+      },
+      "recovery_fractions": [
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 3,
+      "classifications": {
+        "restored": 3
+      },
+      "recovery_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1,
+        1,
+        1
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "restored": 1
+      },
+      "recovery_fractions": [
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 3,
+      "classifications": {
+        "restored": 3
+      },
+      "recovery_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1,
+        1,
+        1
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 3,
+      "classifications": {
+        "unchanged": 2,
+        "restored": 1
+      },
+      "recovery_fractions": [
+        -7.7715611723761e-16,
+        1.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        5,
+        3,
+        0
+      ],
+      "other_original_changes": [
+        1,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "drifted": 2,
+        "preserved": 2
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 3,
+      "classifications": {
+        "unchanged": 3
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 4
+      },
+      "recovery_fractions": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "restored": 1
+      },
+      "recovery_fractions": [
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "challenges": [
+    {
+      "history": 1101,
+      "mode": "contact",
+      "retained": 8,
+      "switched": 8,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "retained": 7,
+      "switched": 9,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "retained": 9,
+      "switched": 7,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "retained": 8,
+      "switched": 8,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "retained": 8,
+      "switched": 8,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "retained": 8,
+      "switched": 8,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    }
+  ],
+  "arrays_sha256": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/autocrine_coarse.npz": "4953726259e8d8df64ef3bea029f05f9d6c58cf14466c755ba645963a9d297c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/autocrine_fine.npz": "38dae57bcc66a4b928abea8706bf8d3a30cddf61124b2dd9c7c4b796929612bf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/challenge_coarse.npz": "237385b2760d2b1e6518ba93cb98dd701217f4f99574254740111f2a40bda119",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/challenge_fine.npz": "3a9b3b9e4a119292c0824ceea202905755060c2bcb960a1fcd980c32e66afdd9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/00_coarse.npz": "b0756c5c62b685d4f6b9a5ab7e14431ad39784d3e6df9ee1e3dc459499988c98",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/00_fine.npz": "a97374bb68acd1249f9bdb4322259e63fa1addb2c18ab4bc8c491162cdc6590f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/01_coarse.npz": "e914b6c63fcfd4c95ac3629238b3523b0e5add2cb895f6fc73b5012ed3f979ac",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/01_fine.npz": "f0989050d32348d56d68c4786033ee695b3725179ba1e69ae19e6d95e57bb0b8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/02_coarse.npz": "0843bb76492201a9d1af3e269518c0a5d3bdc4da6fbef30e485fce76d62eb4ac",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/02_fine.npz": "f8565227c03e1adb8d2de0e0d1161e9e100372dcd1416e5ff6c26a42d82172a5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/03_coarse.npz": "67fd46b513bf0242baf998e808d9c80b64a3bcfcab346c991504a4846d8c378d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/03_fine.npz": "61bbaeb059964f975195fd96ccb42046545fff757c4e709b06ea5d7bdd4fb782",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/04_coarse.npz": "bae69d1ad353713a521ed196ba716bffdd5f6c274453c91c5f0532595724e485",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/04_fine.npz": "3c72aaf7abbb27d30a18ae824ef16002a68d1808e76bf4a066742ac1318d1d00",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/05_coarse.npz": "10e2b80a7745180808ac82ee1e0195bef0c27c63450dfd2dc1a2eb8156919edb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/05_fine.npz": "fce129b585a754ff9ae32a464354005665ecf2a09fa2d160d846b22b04562403",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/06_coarse.npz": "55c0dacfc357d5cb735e9b368c28e527eef65309bb9022d02ce59ea33dbb3e1c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/06_fine.npz": "207d7dd7e9cb6ad4290540c506380f679a4a1da69bb4c1dccff9adbc14778718",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/07_coarse.npz": "6a8a596343429d7123ea859558bfe500a2fd76202671d090e4ca2d00e59597c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/07_fine.npz": "d65babcb75e2d0413d15ad3a31532ff71992c13afcb6a8e6d0ab85f775c17be2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/08_coarse.npz": "c350136166c4fcfb427117e2a65096f014d3b063e9465be9758af99f61bd99f5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/08_fine.npz": "92a14a9fe8f3cc09315323552ad25796dae7d551fabad4589406676d599a9f8c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/09_coarse.npz": "9cfa80bddc16cc838a112926da3fcd059f528a6ddb7364267bafc8d7e8add94e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/09_fine.npz": "2d75624602667346e4608bc75ff03dec53fa95527b7c8a2e6480c09d5eff73e1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/10_coarse.npz": "1ca3e2f33273aec3a69044f2b58bd81f050d7ce04a3ce8801d6d7a2d0e034cb3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/10_fine.npz": "7a89738fe0babf3dedf14d4decf008737aba926cb24aa1112d525dc596e378f3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/11_coarse.npz": "195821a3b5cd081a73407c2de55a8562045a381c70e16cf9b9f56f1cfff4b1eb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/11_fine.npz": "3ae5544b59ee431d71616eb65b1110105f5b1eb50063fb3811ae33bbc25e7cd1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/12_coarse.npz": "e6a8aafbd078c013d037539ca7e28a8c0dc32d129ec572b263e32ece73dcdc49",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/12_fine.npz": "aada59db622937509710761f9c21ecbcbadf2546d9dc27a1602681930e4912fc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/sham_coarse.npz": "b0756c5c62b685d4f6b9a5ab7e14431ad39784d3e6df9ee1e3dc459499988c98",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/early/sham_fine.npz": "a97374bb68acd1249f9bdb4322259e63fa1addb2c18ab4bc8c491162cdc6590f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/formation_coarse.npz": "d2fcb7664df78b2722ad406693f85c7156c3359a35ab74ea6c2231db575c735b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/formation_fine.npz": "bd1f5f50a4ace7a32e600efd60973435e0f1f5b2f648040c3abcc59ef3239e7c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/00_coarse.npz": "89c42a0a466c1eb096121c90d99001b77937a61209e84f18a140a96de2c566d7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/00_fine.npz": "94af8240fa63d27206ddca522dba10e9d45ba4c75bb860a808587e1ecb30aeec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/01_coarse.npz": "b2db8074acd85b3b50fba82b726817f25080e186d438b103ba61357305c07985",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/01_fine.npz": "8a3a860fd085cb40d0b36adf4b38dc63bf30d8bc7b12f6bfa6429ada4e9bc41e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/02_coarse.npz": "b8e9eb8e9e0bb2f6d1e8029f651b12a6dfed5aa7a4c81c6c4113d24b62d0e3ec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/02_fine.npz": "eb0b35ead81194f5bf27ba0748b1384741af41ce3f12338c85998d1d9a779766",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/03_coarse.npz": "46859b933bee83fab19b94b39cb41f851b2a306f084a35fd7cc15e9d882727b3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/03_fine.npz": "69cd5e87437bf50e28687f0b07f471f691398fc0942a5fb47f237e41ce334a9e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/04_coarse.npz": "1920edde0283efe3d85b0a3bed2ac4c6607b4f5d1d5f8aa343381e977572e154",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/04_fine.npz": "3d0a0507f6beab88c7813e5488d7de1833e8aa45b71b6903ba2409c999bce82f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/05_coarse.npz": "f2c21a29a273ff32dd5aa7b8ce08422bfa1eaeb0b60a22a984d5bd8cee13f001",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/05_fine.npz": "00d9b39a4f6f7f11c574617bef05f817828ed53e6d3adbcafacf2ba18f75a225",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/06_coarse.npz": "26984d4cc8c22ad3a74b7237799fae7cec285eb87752d90ea8bbdb8c85629b50",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/06_fine.npz": "4d23d726b347b3c24c4ebc50fb7d20904b24e4574d2cc8a282e5ea83c8ba8401",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/07_coarse.npz": "cc25ac3c2109dad2a1ee4b3dfb0d4a281c5e7f2a2e7b08b06f412c399316e597",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/07_fine.npz": "44bd1a0daf35452851b06ca56e733ec009a83ae1d1635a48fc3251426af4e73f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/08_coarse.npz": "b1d2738cc0c8d95ee9a2a0f15e12c558bd379f1dfc7afb548fdf0c67c4494b5b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/08_fine.npz": "584566281be89777045e67c0479786ddc274cbaa503c5346d27ef68fa1a741dd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/09_coarse.npz": "cf381f5ed8b216111abab1b09a0e9058db68f35108eb14b53cb1000d82303903",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/09_fine.npz": "bad3c4d3dc94cdae3b89f2d0c751813f5c0da9c7f011eeb009982a699f202309",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/10_coarse.npz": "1cb20d87333a80cc6e476caa5cc233925e00e7080c7784f9bc99ba133d7732e2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/10_fine.npz": "128e41b8c3581561532e19c34ee3df7cca5ad21d3b0a568a2b331ae15982cd6e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/11_coarse.npz": "eac2729e980564bed96ee9827a59492ff7e05274a86e24453db7aa9708887cfb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/11_fine.npz": "20764adc17dfe613f0ea833f8eb7b307055390933161cf142a42542d26d6620e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/12_coarse.npz": "add2ee9add99c945eae4dd8c01263997da490d1e2a11ca1b4e6862feea8677cd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/12_fine.npz": "3d7019576adb6115736ac34b7b92a4f52ecddf2b3e4596f6a6f96c60af4b24bc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/13_coarse.npz": "fb980c4b66f207bad0fa616e974cbace32596dbaa772626e22237c3753a73fa5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/13_fine.npz": "e3071989164a3dae8d5cd538a89459f5ec6d6033dee00a1d7dfcf0687b255b4c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/14_coarse.npz": "5f7f93a841be70d024cfc35c1a60f8d633c200bffdf62ed0d63e68f25498f248",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/14_fine.npz": "7fdf5579e841fcabc89783c0e43c6456ee48a93308df0210e88e0781a8a6a595",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/15_coarse.npz": "358cf410163550443e090244022b7446995ddea89353357c4e53f511fd1004c0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/15_fine.npz": "a0160607860cf935e3acce4827d77d5bb238742c1508904589a89c9b29266d58",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/16_coarse.npz": "e5498ef3875d1bc6df672e4a3892c293dc020438dc830d0b5f56ffaca28871d5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/16_fine.npz": "91d8b80b167bb26a6064ddca7c3439def06ec8f6302c0ba17b62bb903492da54",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/17_coarse.npz": "8c11c1646c2f29a74ab787788cecf605322f40cea4cdd08318b6b913a43d80c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/17_fine.npz": "8dce6c06afa28479356392047cb7621df59107aebe8b1fb4811b80addc00479b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/18_coarse.npz": "7412dad6a94c4e204801168d188e9b8d159913e75d9df9d00b6aa42b6ee6a4ea",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/18_fine.npz": "38acee0c3b51b88a3eeff78b2015ac0cf709a19ed641281ad4290f44140824ae",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/19_coarse.npz": "00246ec2f5e70e692892a3502b41dde49106e9ca19b6fd68c45a39e98809774b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/19_fine.npz": "61ac2e6a409be2ffcb3baa8fbfbef05c5381e5c3cc91e2d1cc013e85434cc6d7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/20_coarse.npz": "c1641e3a25d40b539036e95ac1ac2dcff673e4ceb1b7212534780f1be881b1a8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/20_fine.npz": "15661a519f888c06ecaab9f01b9e125c9a16777349b1cb66d8cf22081ac7b233",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/21_coarse.npz": "a9d24292497711b9226946125d46894e5159dc9489c01133eb9fc484c3581b16",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/21_fine.npz": "e7492fb9dcfb230dbe68cfcb38a3de34d1440afa90b768ba09ca8aa5e0b9be41",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/22_coarse.npz": "50dd7b5ad8fab5341abc5ebe276362975d1a8364065ca090bca555e31107f549",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/22_fine.npz": "c09f3c9405819f7f26634f54c0ca8fc367eb86ca1bd64e2e473c010eb19fd41e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/23_coarse.npz": "ba881ea2a7e6099df0a4728cdfc16e7719edeef8ee4784fbd335c27823c85f0f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/23_fine.npz": "9ad1b1127e179ab15230677b476d8c933047d0651ffccdabdce2b0dcbae8a0cc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/24_coarse.npz": "e89c3cf26df0abd34f927f0bf745dc83675477e688bb12e912f81105eaae7261",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/24_fine.npz": "8e5b6a4413927b952e5313429a22627f3fae53a68627f5f84d438d906f7c386e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/sham_coarse.npz": "89c42a0a466c1eb096121c90d99001b77937a61209e84f18a140a96de2c566d7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_contact/mature/sham_fine.npz": "94af8240fa63d27206ddca522dba10e9d45ba4c75bb860a808587e1ecb30aeec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/autocrine_coarse.npz": "4953726259e8d8df64ef3bea029f05f9d6c58cf14466c755ba645963a9d297c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/autocrine_fine.npz": "38dae57bcc66a4b928abea8706bf8d3a30cddf61124b2dd9c7c4b796929612bf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/challenge_coarse.npz": "be6e828ed72248e4dfd074c37c85bddc86f88bd8863d81e8b48963ee6e70cb5d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/challenge_fine.npz": "07322a58b62687554f00e81834130061c45641d3f4d15edd73a3ccd5b86db2c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/00_coarse.npz": "267610e77a6af985a2dca8d4dee479cc6b662dad722e6cd59a996f547d38d6b9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/00_fine.npz": "63a0ea6d32662816f8a3329c650d41f57652f7c981d753ce4e23adfa7a0ff2d2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/01_coarse.npz": "645874319fd7e87eab7e2d39561bbfb57a57e26f1b8b30f420a90b71fc671a55",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/01_fine.npz": "946fa43fc515d8b4f06e0a974b9ca7866612f7852d0e0718a91b40ba0080cf44",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/02_coarse.npz": "6e74eb9da6dd4101140dd365c49a75223577d885db4516dd82aebacb7d15add2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/02_fine.npz": "adc25e8c17e0680d78f376f71ee812b0761c26ee3b4f34a93d086d15f3ddaabc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/03_coarse.npz": "d309e5f497b88dc843e648da083861919be7a85e9f741f0257666258bc79f564",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/03_fine.npz": "3b0d3f7ec75f3c53e6d7682fa5294b730f280091b8fa3b81c0b1e3a277cf9075",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/04_coarse.npz": "ff62de3516fb5a958691fdf8ccb846a51d31aac768ea7e710b4c9daa918901d6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/04_fine.npz": "50cb85a2b5c9fd66e36ea4a759097a2538f1fed78389329813d6fcbb29dd9034",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/05_coarse.npz": "b30b424f5561dc556d1c47884bee3d9020ba57f3843ccad638ab64ce19dec73a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/05_fine.npz": "1360c286a0ae451f76348e0a3f5e1c5e878c15864a81c260e70413e60ae4a903",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/06_coarse.npz": "31c7099bbe68a12dd4511bc6d4a658555f4f914e965d4446db9b9e3593d98ff3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/06_fine.npz": "ced16fd61db575d88ec4a29a367e85ce11df765427912c0eb91ca6ba5a2bd0ac",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/07_coarse.npz": "02f1834674a9eb544bcb15442221d23108f5eeb324668a52bb76c4c44a85f3dd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/07_fine.npz": "ceafc30d46f27c8594250354d65e75efb53c93f6f29bcb130aab361be91ea72d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/08_coarse.npz": "9356145799d58021f3274d6ac3c74d02ed2b2f06142fe31e37fec2bee6d94516",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/08_fine.npz": "e80fb85ad8dd5ab03147b18c9670b3e9e2536a0d6d1c8f063b04adbd528106b6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/09_coarse.npz": "ba44e1ce5918d13a741735ad077ea4ec8c57bbf46d7c90385f675ed8eee2b8f4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/09_fine.npz": "5bcc700e7134133ac7187f846946affa2b68096eb3af1fad9c90b65b9e0c83bc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/10_coarse.npz": "101165e0b5ea3145b1aacde30ab0fabc790a128bfd78453cf9874876fc92271e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/10_fine.npz": "8ac7927a386906d64390d062559bdf41aeb25ef3cf16e8efd2e1870b26e87d1d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/11_coarse.npz": "b4d6f885f1a2d4e54681b435b87229b6ac0c98cd9e4f89248df32b474be5ca2d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/11_fine.npz": "ebe5e03badb68583b6cc258a81f07b22d924c9b742371ada4c8ffc3b63624df4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/12_coarse.npz": "2e31c3b8cace3365216276512ee80a1d804cb9b824b15a4cb91fd56d2b6d7b3b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/12_fine.npz": "8b548714b0ae888a56c17de9d4aee4047b565b67eb71cc7fd430bbcc23114692",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/13_coarse.npz": "310fb08f4d2e814ad8def873263c1e3a4e6d9713843cf476e196fcb354e352e4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/13_fine.npz": "348c981a6c07130e1b8b87ef0c7d544578ee41dbc52866e2f7d34bd73400dccb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/14_coarse.npz": "72cb0aace532b9cfb8ffc8240d20ae8a2d3fc40487354836e44e7623aba8b687",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/14_fine.npz": "8d22c928da5168790e4aee00b3b871164dd58c47ea685b7fc8f1462e6e66f851",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/15_coarse.npz": "8037c08f63123684f7a7d84afee3cd4bb036c3c4acb48425da18e0f9ea871860",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/15_fine.npz": "86ae642e6cfb6876d24e1efb35838a37c3abdb571e0877cd7984c9143e88ee2b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/16_coarse.npz": "229b103074305a7a87b52786a8bc87508b046486883472a0a99a08ce348c1162",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/16_fine.npz": "e8ecb74567ac224fe710e3422400b595cd6fafd12cb0d9e3664201ea99441ea2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/17_coarse.npz": "32804307ec76e1e42edcd5b349ab69100c00365dff4d119dd8102b4554155e60",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/17_fine.npz": "719c621c5063baa01c3adc1a4ca74ed2fd040e41778b6bef1d4ffbfab8943e5f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/18_coarse.npz": "ed3c87013d1c145cef66bb1473654331096e9144f42c19dc6de0dbb2b53be66e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/18_fine.npz": "bda006e5ff69806b7b00825320e1d736f422cfa0ed04726c154b9153b660cc93",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/sham_coarse.npz": "267610e77a6af985a2dca8d4dee479cc6b662dad722e6cd59a996f547d38d6b9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/early/sham_fine.npz": "63a0ea6d32662816f8a3329c650d41f57652f7c981d753ce4e23adfa7a0ff2d2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/formation_coarse.npz": "074c5b25814c6234ae1c6e35bdf58d6dacbc87f7e7ce1d9c3fd95c84219b4e3c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/formation_fine.npz": "1645d2c6af0efee03f873c84d5bab3414047198933580f54846b6e3c3cc43350",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/00_coarse.npz": "683e00e2cc1e35fbdb1df99baf7d0a1b66be9e7e6081b220605c900a6b4d8276",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/00_fine.npz": "e213c542b0bbf343be4df159c9841683e67d6828c3ab3e95088352eec3117666",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/01_coarse.npz": "d78f04298c40d0966dcd80a7f7998471bce3d435dfb0e5833c04ae5863ff8d1a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/01_fine.npz": "3a2364f62786eb678e910d51c80c549f962c05c6033deb710bdeb3e4d1a511fd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/02_coarse.npz": "82bd06d43f6bc29e0ed015cdba8a61b4146ca60f2d4c5fd6438f06c7b9ddfdf1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/02_fine.npz": "caa8274b9e52f8366fcfd65d2b759a8a7d5802f299d83d34866738465434fa9b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/03_coarse.npz": "d5a0edff99f205528644d0e4e2641bb0fb23d3ac77de8fbc2e9b797b95549f08",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/03_fine.npz": "07030da68cab324d9473d731b4123aa7569cd47bfb54ce655b055d6564d32e50",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/04_coarse.npz": "89acc97cbaa4fb7fc2ba089da8e3dc55a0d2c4e5b8bc005e41e02d0eaeb53bfa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/04_fine.npz": "d97d2ad2c2cb4163fc96bc7e65621f33a5993c09c9fc293aa4e7b92afffe2014",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/05_coarse.npz": "d6983c1dc9ee780ae4be2f3edb652bf419ddb9df97b47490b2ffadeb3882fc0f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/05_fine.npz": "1a74a5c2522e80d244979a142bab05aba137d16adf8c6531ba20dc7dbe997ffb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/06_coarse.npz": "f7fea640afde1d2321d66578901520ecddd46e2c3f1e53c42b1edb8428ee1f6a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/06_fine.npz": "aa2b561b56f0b39d0e0670090deb450241ccecf5a1da50e12ca9ebbdca0480da",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/07_coarse.npz": "e6b0839e23a8d367b1086982c1733ddcc5cc8571769317b89cb46b69e674d4be",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/07_fine.npz": "d00acd19a906a4552a0c152d6eff93119c6f1b8626aab075a5ca9962b6643a4c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/08_coarse.npz": "b39c858e997e1054501b3731829b789c2fe6186c6a2a3edea58ddca2df171bc9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/08_fine.npz": "d352652f7f9db625bd3dea28169da28be1d9fe2b56823e7f2660da5fa61815db",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/09_coarse.npz": "395c037c2f1a02a85bf46755fccdbaf66d9dca5f5d0ed7b723c75df1d5d4764a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/09_fine.npz": "d5f551dc596f6452716e99d54c559a6793d190068e40254920d803a88ccbfa91",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/10_coarse.npz": "5910baabc0d756cb4022106e40e051a68a83ab9d4f9597a78b6be6930d5a790d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/10_fine.npz": "9c364c20046645d2dc5c7dcd76678fb1091a4eb5fa10ba2e0252d7b19112cfda",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/11_coarse.npz": "a4782499d84e33969eddf536ddf54cd989d4426ac6d1061f1d6af7b6441a0ec0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/11_fine.npz": "a09e54c1eb638902cda4abf7f4e67c2eea19d286be805a4e03ed01aeed3d0bdc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/12_coarse.npz": "604c8e49efff0e63fd50697c7443e33f6af825f0fe31b4a169d7d5464f4ddf70",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/12_fine.npz": "df35a83928217899e93ca0dcd83318d69bbac5c48d216611f12acd9f5c973558",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/13_coarse.npz": "ff04975272e839c3b8468572885b1eedc658d7dd7df086860586c9ad39ef38a2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/13_fine.npz": "aa5a9bae2af138aaec87c109def82d7b1cc6cf6f1aedf4ad255e19ffae74c82e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/14_coarse.npz": "8889ed8f14799c2a31091ef33d1da0b2d67297a6a1bcd3899ebbaac9aa060fa8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/14_fine.npz": "4862d2f0324733ded24a4093cf502cab059005ae18521c9883b65724e486e1b6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/15_coarse.npz": "edb24a89d06e5c5951ab96b1e7087fc476edfc683c72d6aaf5e0618ddb2fc749",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/15_fine.npz": "c05cf33a894fe1c95431bedd1c4a2c70f87cf0a7f7b0a430ff68ab391cab7b5d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/16_coarse.npz": "62924f8beee7187bc2fdabfc5456d8db4cebb1999f1d65ce28bf5e9c1838072e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/16_fine.npz": "2a3c80c81dc41334b49897f398a058ed0a2ebd8a6aaac4e65be2357bc8d07e79",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/17_coarse.npz": "003b9a87b150e717f8c8c17fbe3cb80d2bd18e46c15debf34328a75a6f529f1f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/17_fine.npz": "452c0554105f17086f09ea760d278755a3f4a3fb4eadf85da29f38d25b559b62",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/18_coarse.npz": "494d6092690eac8343820f8a1df4483b6927f71397b617ba3551bb5d00078e4f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/18_fine.npz": "2a99ddee3b64cce22ea8bd0b08804275b253da65ac606fba314ffeb22b68d7d7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/19_coarse.npz": "5e5b01afa5db032fd7d81b5c0333c8ae6823180e0ef933bb8d027cc294fe93c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/19_fine.npz": "8d5b3d675e458b4bb7d9325ae6eefdaa438a42a97b3199f6bceece1d70323624",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/20_coarse.npz": "e6ddf1289836bf095fd7518f836c8686120769f0baad75d1ca5df0e1afde6806",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/20_fine.npz": "2b59d847a96ef6229c7c2a18a8f6e382b665e499d3823d9059f60076eb326294",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/21_coarse.npz": "4120dda5e2653b2b0ec268d400c1656648bdebad8576c5249f08e34e862718a1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/21_fine.npz": "3efc34a4b1288c016351e3324aa4316d6c9b6825cb4afd1be0f5d23ad0432b88",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/22_coarse.npz": "63c2dc3b6133aae4d87d3f4b137760cb04679305f77db3d0fcaf2379333a1304",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/22_fine.npz": "a2e04fe08df39740b5294395280cc249fd6679eda06136821d9146ef786d5392",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/23_coarse.npz": "32689774b14b8da1b941a9a81d2e868054830379d847f4eda88a0f38066575ad",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/23_fine.npz": "b81a75624356681743ed6463b81337e48b92b0a9bf56159c257f930e97956a09",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/24_coarse.npz": "c058b960236b62628cedea3411810b776c953981248dc4a54822bdaa15131415",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/24_fine.npz": "5bccc089fe2313c36855927864507c379e66b178e8ea18ade3a3e42400367e42",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/sham_coarse.npz": "683e00e2cc1e35fbdb1df99baf7d0a1b66be9e7e6081b220605c900a6b4d8276",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1101_global/mature/sham_fine.npz": "e213c542b0bbf343be4df159c9841683e67d6828c3ab3e95088352eec3117666",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/autocrine_coarse.npz": "8c3007e0b36777aae7d51e71b0d34536377e00316beda16b7a7d0bf742664960",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/autocrine_fine.npz": "d1af5d93aa75709d7150f6ad80dd8840797f0eeb78353873e1a396ffe4cce42b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/challenge_coarse.npz": "e8f4959171e15dbcaca0fee7497671d6b8ff38440ababf3942b93432a9ff2207",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/challenge_fine.npz": "e802764578a7020a03a30a05911e8b2c7cda16136d435aa10c8c7284dc6e2b6b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/00_coarse.npz": "d40bed8584c473bcf9dad014ab685cedb30258e83f37d7825f5bc37425e44759",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/00_fine.npz": "4ece4bc679318c6543de06b35cba298b0e4f9bbfb53c6a03cdeb0b2dfafcec44",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/01_coarse.npz": "340719d41d01fed8ef2615de1b965697354d488dd5fe7ccb1b4358781eb02877",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/01_fine.npz": "aabffbc694ebfa60488a495e895dcee3a5f06d87d0848f96a74c68d92530380f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/02_coarse.npz": "c1fb0e84ecde25d6ffc83ab3365f4c9e9e417805261272a7cbeb0cb9eaec79ad",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/02_fine.npz": "9007dbdf7d4961b110d8fd37340e3b0d0c9458183b032520e26b9c35bc4e154a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/03_coarse.npz": "a4f56be42d745533253edda37825a1a70ebbdd32963530604b35a68051d10deb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/03_fine.npz": "b954bb4bd538d6f849968dbe2347bf61ebb54ed741e7ce798b55e7a77e628926",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/04_coarse.npz": "40f45615f131bf563868f6a7cd046efd4a590c7d9ffce29b05e218fa888338ed",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/04_fine.npz": "53fdf554f7be4689634f36388e1d86c2d76899a0b21a7723b79be9c53543369b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/05_coarse.npz": "207b1bdda5d8003ca51f998d9e4180d80af81d7122a6d8a7db517e8f3dbff1e8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/05_fine.npz": "358d534064dd3ec4891d940fb752759e01ae2d4c2a7c7580262c1c3df3c7de18",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/06_coarse.npz": "e8171e76e9138c47f7d5cda3ae0882cef7f5fccdb50bba13920403da18630719",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/06_fine.npz": "1c9675823d5ff1e2d012b07e10723fa7e20880ad5562376469594a363718c890",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/07_coarse.npz": "ef600acb16d6348fee839d8f40beaffcac78be6f6a343fe4e29faa89b896d486",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/07_fine.npz": "043d2b6437462df784c3c0f555ad2547b8751c5fc1bb68ddd7df07b0028458fb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/08_coarse.npz": "05f70e791a33bc7054cc43a6b70bd11be98d2d3b0695b1d6682c0a445128992d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/08_fine.npz": "4c0c9b33bb7f5f41927abcca4373e7480b3e3b46789c5d8808a38fa261e64371",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/09_coarse.npz": "e5ee5082c881e61ed3a7725875179805dd83f7f8f2135f8cb74c2f27e7787e6b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/09_fine.npz": "2689fafe3ccaaa0c8cf535e8db6799fa5b906e82910d30215cf331e7185752fc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/10_coarse.npz": "9960dac5788ec4daab796db653b72bc43bae7c0e4731c6da9fc1cde34e18c6b4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/10_fine.npz": "d5bd524ece74010aeaf060a848cad79f7bec0fcff4df85fc60861aec0e365274",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/11_coarse.npz": "30ef9e98c311744d0c771433de3ac620f5d29f600b63e33dece26eb55e658f7b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/11_fine.npz": "105b891fe0b46ef95dcb6b9c5eb7c7dea09de1d7c202f432654c5a3de25d8532",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/12_coarse.npz": "443634743a525e220717e348d4d62f19b7ad18a124cb69c5516fa037437eb656",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/12_fine.npz": "0aaf2aed271b634d81c05b11e0bee51a2641ec225b79a029bc418562850c54aa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/13_coarse.npz": "c0845f14a48033f71e2967c6195e5abaef7a687eef841eab7c8ff4e67ab85bbd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/13_fine.npz": "3d87f1f3bb84b0b29f81e528ff97cc4f206591345928549715eaf585edee6441",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/14_coarse.npz": "a70bb69784fb269e61aaacf211d8e31783d8fbfddf2dd45da3f326f03175eb32",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/14_fine.npz": "f330eadc633245014fe640df8af203ac9215ede68d6f8897597403e014ed686c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/15_coarse.npz": "7219abd8931fb4271403b7b12196095d0ae47cd4163ddeee89dc8679a9181e94",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/15_fine.npz": "e9e2506eb8c2d4a2130d5137a2a2d4f6296be50d8a0ae2a4ee36c4dc602391bb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/16_coarse.npz": "ab1599b80bb4f42b37c94fe5f8d78a82e4fb47c042a834feebc6eb99eeef534a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/16_fine.npz": "916698c2bb0dd90454d0383127acc0205a99341e78d99e006a6cfcde2f91ddfd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/17_coarse.npz": "dd830e2228c46893a4273d7d59b5eceac48b04f9145b9da4875de20e3cbfe841",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/17_fine.npz": "9307d9c9fd40f9ec7acfc42f8df8a202b232a99ee663a451012adcaf2cdc49d9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/18_coarse.npz": "0050c3d7225c5cdbecf1249117236e6dfff1dbdbb87b37e2e934d40c54bd2717",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/18_fine.npz": "0e55369d9f22413c57657c108529ec0a6a9b06ccfd2d452c55d90a116bc02960",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/19_coarse.npz": "f1f019e7bc8ed6b02281a37b3a74286bff2f0f006e273c3ccc5d65569555aaf2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/19_fine.npz": "5cd229916bf260e910980372c0dfa412be75c5a8471925f787fa3c6caae7d406",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/20_coarse.npz": "c38e9685a2d63a3a5a5083aa7eabe1a6d9baf863602627eb441435e39638f989",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/20_fine.npz": "9d34da6eb34c9838b3aaca289cb14c1921ac7bd6e790f6941a930255ca7d8643",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/21_coarse.npz": "8bb6cb790d3d881257da077b806a809fac3a1f4072faec365f7b47b35a651055",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/21_fine.npz": "424e8079fd7172c9b8a26e5fcc269581644bf1ef81725c4fd5393cce54aad656",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/22_coarse.npz": "9a84c1e02b21ded45ef8a2be54bd443ce57143c308a9ab0e6b761982d28b862b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/22_fine.npz": "530bc05b5be230e74491f82c65d0483c8f90d60ac93558c9602f3dbaca163752",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/sham_coarse.npz": "d40bed8584c473bcf9dad014ab685cedb30258e83f37d7825f5bc37425e44759",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/early/sham_fine.npz": "4ece4bc679318c6543de06b35cba298b0e4f9bbfb53c6a03cdeb0b2dfafcec44",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/formation_coarse.npz": "506a30362d8c14eca7b7adac36a845fdea508b1444767f8585c04820d520bd94",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/formation_fine.npz": "03c9caaa86456ea8027c57d2ff29c5f6480509f31636a0025ee8da493a8476c8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/00_coarse.npz": "69e3907e6334bcbc250eb0309a058bf1e96473e8a6a0859127cd0e2c5e3fd3be",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/00_fine.npz": "3dddce6d6d3a04719ef39aeff664de25ecc0635fd7043eb299701fbf21b4aed5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/01_coarse.npz": "b06196c30d4e73d1b8b32f4dfcb49cf17154a0cf211021244a4637a9f5cb7219",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/01_fine.npz": "b73bf95affc8cf73e4d5f4a054dce1f0d5c3601a457e4635c5a8401efd701ef1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/02_coarse.npz": "f06df4ba961b8fb8d9b5b7f3a7683460824eafd893bfff615902475f3a07c961",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/02_fine.npz": "662668e3784673e844fa91ef80e38accd8ff645d4c63eeb86e0bda61fd2d9a44",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/03_coarse.npz": "4948ad47efd15cc34fe4f11d8da2da0c43a51ca4894ceff5a06f67d0d6b0dcea",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/03_fine.npz": "97cba8eac15c0ac63fde6204d058f53d8ac999f275bed22dc989a4fd6a50c317",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/04_coarse.npz": "b39a0c80e280252af284ffddabf6d3261197988296b1cb5395bd6b6751d3763c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/04_fine.npz": "7e2553f88e35f710be20eb435f0837884f9fd6813314dd1a3f3c358489613a06",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/05_coarse.npz": "5ea4abca98c76dc71110fc100556e53be2d042baa83789539029c081f681ad2e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/05_fine.npz": "f7a6a6e5ee480bd568fa8bc13b3ed8b101426f1856f91811261e1254b86157c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/06_coarse.npz": "a3fd1b872b1f07c8de3c1f67691bf9f11135bfc2c06586b2bd46468b25987076",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/06_fine.npz": "27a9f04a3b56f50f9d0a49f3dc7a8a94717845eb9073ff294922ad1abd780c1e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/07_coarse.npz": "0ee5239eeb7f7bdca624f525c4886fbd562cc6a571f0b22f25084c81db61bb62",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/07_fine.npz": "1da79814cd00d0ff4a60cb89bf0a225f1619537023234c3f8b1ff9021a66949a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/08_coarse.npz": "64df75f13e9fc87caf32a582acecb78d0feaad1c22db5d239c74ed6e667e6642",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/08_fine.npz": "f277dd4d0d8510528eaef407d13dbd82f7786a78d5977232aea7f04e65934eda",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/09_coarse.npz": "6fd4cec83b087d1c17028766542549e232877da476bd0b9ba37837fee4812994",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/09_fine.npz": "0f9f5c74d2122548bc3f1285a5880b1e58ff4bb38cec466735d54375daf1916c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/10_coarse.npz": "a4900d0bb844bec595404fa5d6b0deacd0f8d84e5bb3e4ff5d5b9d50667fe964",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/10_fine.npz": "49dfb29f16b98ad41475d18c5686e9711b667b27abadabc96d2d102acec484ad",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/11_coarse.npz": "e3d940e2ab753a60a6b117c4c17f324ba80ab8fd4dc01e95dc2e46c1fd321155",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/11_fine.npz": "3dce7bca8a5365af9673708763fadf7dcda4fc27a1fd4ddb168929f26f79cec0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/12_coarse.npz": "8a382eebd4224037455780c1f5d17e5f8cb60f7c9b3b4671b07a58ac683726b4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/12_fine.npz": "fa8ef0cac8ec0563979c562c9eebd46fef112cad4ec52b6a99d2f4cd54566375",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/13_coarse.npz": "fb7adadaf08bc78f048e7bdba77b6b242d7ee4b90aa605490bb9a147c68f397d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/13_fine.npz": "8cbb181c389dfa8daa9f0f7b325adae3134a5d29c647d21370fa1e399cdee59d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/14_coarse.npz": "426a26892c55f3e7c9938b368cd1a9823b0b72cfc62710c2734c6fafedaf97de",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/14_fine.npz": "164ba476c02a12b4257a90f72d1ff03af0c2f91147d9244b3774e385319e51bc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/15_coarse.npz": "f09b74731a48dfc079d85a94555c92a07c2f27efd3a352bd09ec6882047f51b4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/15_fine.npz": "a760e9f01c7436f3bc3cfe3137a99fe41df2d2dd240f9f310170445645c42f50",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/16_coarse.npz": "2d0a92f851583b51c2a1034bb1615de599b8a8f770fed5f006a7e1e3e048a360",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/16_fine.npz": "c6afb1ccbc113ebbc9c4f9429eec6e7c0a1dc72ec7f7b9b01785f48b1f65d90c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/17_coarse.npz": "379c00696551d01ca420e9ddba91a9549cc8746b8f67d0b335d6716eabf0121b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/17_fine.npz": "acf27fb51e0a67388cc7cdcfc0a54737fdefe8a97eabaed56eae56719d524cb8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/18_coarse.npz": "f18a2ad29f65b787875eacbd7ef8b2a94e6da4a0d94e7f3e56dec69e28deb969",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/18_fine.npz": "b0ca908899f5c0908dc357539917cec8a8a9ff8b05eb433fb8ee751ee3f96d77",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/19_coarse.npz": "99960ad00c52e2a8edc09f94386708c043dcc2863c85d0fa06c848ca2695da92",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/19_fine.npz": "d2548f516a88c8cceefdc869074453381e1c0a65fbdb1d5e49bb93b6ca45d4f6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/20_coarse.npz": "8d00527ab3ea5e3b631b45826ceceb3241dc629b91b8c9a48b320a39079ae097",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/20_fine.npz": "9e7a0c86878c2718e1f95559c8739f779836ef2b14a235c72583a0867b296175",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/21_coarse.npz": "7392a0d3fa4ad135c279442252cc848916ebc1d50eccbd53fcdd69a4b91e8997",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/21_fine.npz": "7cf9766c859748af727eba34517509634e61f998f701b80c94a096874e1d8b73",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/22_coarse.npz": "c17a0c9ed9e1e92738c4629b564fe188de01182cbbf3d3f58958da4ab41e4737",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/22_fine.npz": "9bb80f030f67f9b597bbb820648e268db29d36834a627165a64ac591666c314a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/23_coarse.npz": "e9dd15c4cb2bb002a1881cf64b47ef5f6a6303503851c114fe3f3d1c62cde696",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/23_fine.npz": "ae2c8a2d0203ea05f768c5a44861924ac82a8ee72acbb8a7dd82be4195a3ba35",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/24_coarse.npz": "278889bca02cdee43e823efdf571bd7456cb32d9345a7887f21bc74b82167442",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/24_fine.npz": "740d31827f2d0880d3d9ff1db9a830a0de151e8372a5eb5aa060f8b5b5a541c5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/sham_coarse.npz": "69e3907e6334bcbc250eb0309a058bf1e96473e8a6a0859127cd0e2c5e3fd3be",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_contact/mature/sham_fine.npz": "3dddce6d6d3a04719ef39aeff664de25ecc0635fd7043eb299701fbf21b4aed5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/autocrine_coarse.npz": "8c3007e0b36777aae7d51e71b0d34536377e00316beda16b7a7d0bf742664960",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/autocrine_fine.npz": "d1af5d93aa75709d7150f6ad80dd8840797f0eeb78353873e1a396ffe4cce42b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/challenge_coarse.npz": "1d30dc7baba7b383fd296322800486d950ba1a0275c648643d70c6b74cc5da9c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/challenge_fine.npz": "ca4fc3ce5d09b44fce27031f23312fe5c37bee3e5859f5e97c5f7d6c98220554",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/00_coarse.npz": "c61c70a4c3da2abae0ad2643619c3d4c46d788b6eec333a9ba5d23bbb2cf50a3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/00_fine.npz": "149c31df9e197bb5866f2b4172979ae62426088ee1258a99a67ac95b2e654641",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/01_coarse.npz": "673954be6c9a2a37498752eb5b848160137cf90d3c3690cbc735f8c3f504d4cc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/01_fine.npz": "7b7580a9be1a4115c38031d206917e47dc8e1dae4beeb14eeb5b29801deb163f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/02_coarse.npz": "90b2e884561d9894a3461c615616d485e4c23f99fb6864a4b0316a1e33c65edb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/02_fine.npz": "832f78d934e265ab7995245f861308d32b8e6198598aedc0554af9e5558ebe83",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/03_coarse.npz": "461ef67ef0b225246acfe9600feb57399a80ceb8b30371ce2398b434d195ee6e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/03_fine.npz": "e38683afc3207c224abc4a47701bb08c7eb5c5d858b44b3499cb7527e313bc42",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/04_coarse.npz": "d8a1cce2944548878b9e8acb3266b59425c42e1ace85e8d3c273b6ae9f2b97c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/04_fine.npz": "bb7cdb99134db3def6776ee54e20a1e1093adfd8179c844866d84462c0b8127d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/05_coarse.npz": "42069270e5a104beaad87513208e20ffa5580c53a1843026decb5777ae6870b3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/05_fine.npz": "9b2178fc7c89e6af3c88946ef61abca5595809df143e04adf929f86edf6fd1cc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/06_coarse.npz": "6c1e6d516cb34e70725740a6592fcc90bb8cc3369b3d20edc7f0aaddfe0c3953",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/06_fine.npz": "b89f880cb5a691983e769833a7d4a98cfe05b244f4535573fed80383d1d200d6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/07_coarse.npz": "7989a755cf489aeed32e305a209140cd1dc4b7ae048c27df8cfa8689bb19a3e1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/07_fine.npz": "d63dc4ec722d44389105531ed050c5d547cf01cbcbe5fa19cfc18cd05dbf7802",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/08_coarse.npz": "4914b3396ad9ce127cf886b0b06ee6ce35763eec2ec7c03f37de1c1a6a75189a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/08_fine.npz": "66213cd2d98962d7974d4489a03ee55bf294042439becdd99953467036c0d4da",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/09_coarse.npz": "e134c69492d947580f84d8e8afb3b9f99034fecc18954f51aab3a339ca36de5c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/09_fine.npz": "dd78652d6d4f757d1314a65a99e2d428944dce950fb0a7cb32aea6689d9fcf02",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/10_coarse.npz": "b4449b06de6c867d2f3789173dd6ae5087d50249b8a0c4caf83e6915c5d9954b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/10_fine.npz": "4f66ce4f02c175a061b1f9c1274befe7439378112e920795461bb5127e701a0e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/11_coarse.npz": "2ab136b33f29ee64a20e9de4c0d092191a85f6052c34b6be58393ed8ba587204",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/11_fine.npz": "4832aae6f6738c59b2d957b22906cab086a2aff4e886241b10a63b91afc8b13c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/12_coarse.npz": "0dc284d63861bf421ed985825dfbebb81f2c6f66a932ad969cd596f2c827d4be",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/12_fine.npz": "28cc7489bba71b853865530a69cd6c3436eaf9440115d3b4dedd3a771024b086",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/13_coarse.npz": "9cbc0a468e4917e842524350f240e3271604d55d46f99eb4d7d75a94e1d1f434",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/13_fine.npz": "f6036f66d57d9104d0d8b25007ef9c33c3a63e95aedbd089992497346e9121c7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/14_coarse.npz": "bfcb586271b99c881b287d9aa11eb7bec02175e52fe4705da5ea511e503f100a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/14_fine.npz": "634049eef32681c612c2dab35d6d705e88349776fbe8d4be914533a3ba800f29",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/15_coarse.npz": "5349e379758f2152a1b59a1320708ab38d8e69b5c675cde7dff63929d9ec033f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/15_fine.npz": "526d52de3f4be52a5b167e7267543f30fd8c3e40cc1f7f85761d77f981b76ccd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/16_coarse.npz": "cf9d01cfeb7a7e0f459c02833483b380b1819d119840830747ee970beaa0905d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/16_fine.npz": "42477736288b6c0de346e973a23f9eecb67fbd2c0339f18044574ec17f82c1c7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/sham_coarse.npz": "c61c70a4c3da2abae0ad2643619c3d4c46d788b6eec333a9ba5d23bbb2cf50a3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/early/sham_fine.npz": "149c31df9e197bb5866f2b4172979ae62426088ee1258a99a67ac95b2e654641",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/formation_coarse.npz": "a252af0250481c5ac4476623b836f4ba32b71e2a7fd70e998a67664e475a3120",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/formation_fine.npz": "2149224d22ad1d116f9ca101284c2c804ddde74b8845f8ce1e31ae7a80082e06",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/00_coarse.npz": "ad91f55d6e17715f5a0cd3f248c8a6f59046548ded0cf42e0c0a171904c3cb2f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/00_fine.npz": "a258b24b2a412bb5fe939e225c98b78cab43fe40a121052eeabc4e470f833a98",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/01_coarse.npz": "af23dedd84aac20ee489ce6a6f43c10cd69312069968e805752b7bcba8ce1f13",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/01_fine.npz": "bd5de737ca916db28eba50772885d079a0579dc7dcf7a60345f632fd1d0167dd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/02_coarse.npz": "da6820f438d01139d41bb5ed42e9a8fe9ffaeb353ba94fb9a69853b35d2d23b2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/02_fine.npz": "c8afe509292ca364c375396f9525b9944907e0921df300f83d2f5668bdf540f6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/03_coarse.npz": "8784edf3173e707a60e43b21a58a9c3bd1f4f89625bd50b2766e0f5f282ec054",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/03_fine.npz": "bd38827b802e8e3e7c1b6239bb313405725c6a2b548daee19b44adc744d7414b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/04_coarse.npz": "a7ae613e71ee1b1d50cc74da477ef7bced9405e5669de36d5c7db96747cf7756",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/04_fine.npz": "e5705ee6b7b412879e61ce7e5986b3c17003956afd8cb4e39d27767245c31f7d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/05_coarse.npz": "cd3b6893ed99dd484a24fd09a4d31131578539737dff602096254164148bdd6d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/05_fine.npz": "7e39a043f553b419e8552fec7a1b594e0004e3e0c800825d03fd934074dd0d29",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/06_coarse.npz": "aa2d1ced5b195ea2357947ac772d60b5892921ce5f02bbc7ae96a8cedd8bf40a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/06_fine.npz": "1929a49700f624695c9b4dc1ac506ca8779beb10ac68d9f099f408934785dbee",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/07_coarse.npz": "6d80c11d3bec4b28f483daee3b938656f8560fc41002e7687079980a82ff3b02",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/07_fine.npz": "1ab38ce333a34c4355aca9f979288c254449acba2bca0cb70ccfeabffb8ded9f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/08_coarse.npz": "5699d22277737e0ff79bc66fd26f631e8a16363bc86e12fe4fc3295915d84375",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/08_fine.npz": "699b6c0db00de53add5ccc39f545a3969c2ea8fa035d1e1a60b18bd54d5c9bc9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/09_coarse.npz": "7b10aa95aa029de37a55172fef967b42878c3a926aede27b6cd3180e9eb8200b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/09_fine.npz": "a2ec9520501f5f148025857e97a7984d812557862ad00e359a67b8397a41848f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/10_coarse.npz": "c3c67015a8c636e8d96d8edc04790a4042731ed12533fe1f83581f99135fef81",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/10_fine.npz": "72f0a52e045a078ff0005071d69ac657e47e82106d4e23edeac784a8cd6f1442",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/11_coarse.npz": "cd75fe5d73ec8dc865fcf6e94c56c1253f7972cba1fa95bc9964400cb5b617d4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/11_fine.npz": "5a009374f50eeec8d8421655f764afc864f400a50a6a572bf5ea3beaf11b8ce5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/12_coarse.npz": "c6665f3de4fd233c0268b67a289daba6692f51984ba7e712c85e7ac6b324b1e7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/12_fine.npz": "7db53372c969510957ca23e332b1bd12f290cef1a69b4a0c7cc3c0cf2e94cc96",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/13_coarse.npz": "8e15b318ef9aa0b7f3d85f9bbc7f2050413b9217429f4ddf2a1c85eff952b2f2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/13_fine.npz": "860c6adef124311f09b2ae9af1c0f6dad3de532da711d0ea21679c02e922e799",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/14_coarse.npz": "a401cc8ec4a86c59c89c9cb9e38abcde68442bd5307e36cb74a23c9b0e78c5db",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/14_fine.npz": "2188ea6407d6240bc59ede70ccb7d675d1e48a022704f8050996ff0d9bf27c8d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/15_coarse.npz": "0d96dc70585bde813f029fcf1ca5f1ffc7c09ba725d12568fedf5f0362272140",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/15_fine.npz": "9b94e2abd6020b455bb0ddfeb511b2af6f005cab94b37a260908532985fecb9c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/16_coarse.npz": "02865fbfd17ac340341d4be19caa906497882e4c01180df48249b5eb90ca12b5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/16_fine.npz": "30307a248292c9fb33757b276d92981a159b39d6a88f927e4f0869b9e54a3373",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/17_coarse.npz": "39b54a17cadd14e59d0e96c1fff84481905199d362118524e6f4aeea71e24526",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/17_fine.npz": "f9936298245b1906a52a6fa20eb72fb19cc80bbdfbe08ed7a81faf805750d2d3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/18_coarse.npz": "2bbc005fe88aae0ef808f302c2d35262bca29561ebf6fefcb63f870c999f5d81",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/18_fine.npz": "ccf4d33a089c2477afe108dbf4c33013614e24e694ebc960e9e0b58bf1016fa4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/19_coarse.npz": "79c1b2cda2a6fb9f5c509252a39c4eb65ffbf8c24870b276f959cd706c4e9340",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/19_fine.npz": "f42fd782f27f9407027acddcc25e48a70427f8c5d4ad522368da56067295b4df",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/20_coarse.npz": "63c1dce898d8a5e8644b9fb53bcd71640b4b63e4098f149bca9a809ee3f2fe23",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/20_fine.npz": "63c2c467bfddc0c60e59cfead1fccb67127221a9b3afd1460304861aadf06d25",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/21_coarse.npz": "ee4dc8293fafa873d1c8f126eab9b5d4767754e5f89ff9946dff89fd20dcc12c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/21_fine.npz": "b113b00effbcb13df03f51796651cc665d06e43c7bab907b727fa7425c5ae1d3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/22_coarse.npz": "38763dd87612f202221ff8a014d136b3597e01bced0e254efe9f409429d39750",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/22_fine.npz": "bc947b9262b8ace366643b3b64ef42c2cbf7c9416841a7d6c7877207c593a9ba",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/23_coarse.npz": "315c17aa4ead8717667f2db691c2fec3ecf4e3935e080b0f9cb5361a14ef90e3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/23_fine.npz": "b02fdbc4d5ce7de82f71a1db884b84d0135d23edf401302605bfaa13dbf562e2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/24_coarse.npz": "c8138c46659dcac19f9af2ee0bfc038de8fe76d3732b106d9542275c71b9b000",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/24_fine.npz": "3330b211ecdda50721e7bd83a432c2cd85043085ffcfc5999a953963ce46de28",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/sham_coarse.npz": "ad91f55d6e17715f5a0cd3f248c8a6f59046548ded0cf42e0c0a171904c3cb2f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1102_global/mature/sham_fine.npz": "a258b24b2a412bb5fe939e225c98b78cab43fe40a121052eeabc4e470f833a98",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/autocrine_coarse.npz": "9aab7813d0a63b446949abfa3e663a5005318e518314e2fe0ef827bc61c2123a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/autocrine_fine.npz": "74ccc0197a4b593898f379d34d049f047df76528615698c20ef83489052793f2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/challenge_coarse.npz": "417e768cf192a0eb2e86c5a3b09e799e7dc565f639f0a6cf22f6e8282437287c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/challenge_fine.npz": "ba39adcc0a6f660d9039cec8bf572ea45a806eefa2e93c8f354c517fb59e7002",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/00_coarse.npz": "b78bddce75018b427b59de3ed21fad60091a2279c341ddaa16fc00a3385cd100",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/00_fine.npz": "9912d3b1e7431a6fbc554516428dd0f78e067772da1d66276f92b4c33c6c6c8f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/01_coarse.npz": "c25730b022212f5aecef01178cc5af1733a513d3fdbddacb03ef09800113788c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/01_fine.npz": "521c522ac2ae7eef355b92501a09f3ed799a072141ad7cfa356134de60437c8c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/02_coarse.npz": "10e0be574ca56261979162e8ebe35b9acbb7d169ec9c695d53d2015e69dd0579",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/02_fine.npz": "6b5532e68105988c23e2d624409346a64bd0e95ed515b61c4fb7b9d46e8c6058",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/03_coarse.npz": "cbea1e2561c923ce175dc9b9575131fb0ec6af0a4929c8f7cdce70cb301f990c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/03_fine.npz": "2df2748d63725165d6e2f1d4b1ab494f19daf5139db953c1c55009a713652854",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/04_coarse.npz": "a2a079c11e3443435804734d8bfc6a589188c3fa035b93ae9274b9be5295d28e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/04_fine.npz": "83e88951cf96d690b39d68bcd07545f91782161e17f67c588984ab827350a8f7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/05_coarse.npz": "e15b700a0fd8817389bd3b40a61c1fbb1487da9ca2a42fe8403886943ba1bb2c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/05_fine.npz": "17076cc990952cc019d0bce8b5f4005d389508617f05afe335c4f1cac7ddf097",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/06_coarse.npz": "86d1af7b1c13d94c90cb9de872fd3222758cc89ea9e458e3b91926b20c3f013f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/06_fine.npz": "3c3c5b35c60e666fa9486cd9321258c7ce33c0cf1f59133b29d08b720f05aae3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/07_coarse.npz": "93b0da0242a244a54d86b40559a724ba1a07fcb5b97614a9ebcbcae08c4277c6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/07_fine.npz": "dfbc7eb3caf788b20963a609a4111280ce8d29113020463bc90c05508889ee45",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/08_coarse.npz": "e45568127498241bcb9e90e69b7709431e90894c65acb6b937139521f414f015",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/08_fine.npz": "4ed91a0ccb7f7a0e3bc57eda22d9abe0c8aa46a018cb5ede3bbcad1bed940cc4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/09_coarse.npz": "3c5f5649895c157f6f9825d50feba585e43d2675ab7181a598f9fd7ab5aef5d1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/09_fine.npz": "098b80c5815688a3ecbf164d3324557af441fbe4c5ec7614b40dd9dfeb60b63b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/10_coarse.npz": "1dc602af8278f4e6845c7d3637c8a0594eb8beac940452940ea9b3761d2aaa0d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/10_fine.npz": "c001e0bcb4c58ec208d1283f56402738eac549706d8218833f4a791f2cd8bca8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/11_coarse.npz": "f42054965a8f277f82f9fbdac8e0ddffb7addbdff2f3773573bc1ab34f19ceca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/11_fine.npz": "b425bf05044a00155d68da858ae12737059aeef71e4d5f2f8d7b748a0e31a3b4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/12_coarse.npz": "e71fbcbd3a41d9a6fd6a6cd736f571cc50424bcb7caf9653121ab7ef303de63a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/12_fine.npz": "cd836da7163e80eb3a935d335e1a48f3271fafdbd423f923d921dcb1f3bd1e33",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/13_coarse.npz": "984e413babe3ed7a143f8e2a0c049a2fac8ebbdee0224d2988f15fbd1e5e11d2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/13_fine.npz": "9008eadaa086eadfed73fefb3658359f91694b639d619414cfd78274d0586e47",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/14_coarse.npz": "b70d2dac3c5076f8386720755e8ac2f6728cdffe058f3a151f945d3e23cf9565",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/14_fine.npz": "17689a77bbc490dd6449520f978c6b19e000ad637a40192c7701e92ab275c0f1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/15_coarse.npz": "1be1a304de6e6f87f524c3ab17ef7ee0b2eef178d5d2b632aee1f6f4c4724839",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/15_fine.npz": "dab15be27158c242201d419bc9356036a2588a714af5f4955bb65b20e4a26496",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/16_coarse.npz": "60b27b3e104164065d5c827da25f1508ddc861e0779e8efb7d547de0408537fc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/16_fine.npz": "42328983ff9b5dc202348e7d73149c47a747fa694714e85782125ad6232659ca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/sham_coarse.npz": "b78bddce75018b427b59de3ed21fad60091a2279c341ddaa16fc00a3385cd100",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/early/sham_fine.npz": "9912d3b1e7431a6fbc554516428dd0f78e067772da1d66276f92b4c33c6c6c8f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/formation_coarse.npz": "f43aae909d5ff94fc83b52b5dad61e8d7d35f6d75aa0d4c1d464020d2fa58e39",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/formation_fine.npz": "0fddc5e872dce9684b55a261a738c942faa70fd472a4f5bf39978534c663eb61",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/00_coarse.npz": "f71f927cbfda596d85b40af9eeb1e7c15ff8d87cdaf1d90bbdbeaa077088e277",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/00_fine.npz": "3f09ab084c9e3b4135c8a32708c9510fde60a9313d562b0304036e57e225e0bc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/01_coarse.npz": "696445bebf6cbe60fe994d44e342e1f10aa48ced0c059f740e6f42485b894516",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/01_fine.npz": "fdfaa40299d2fef652d13cb370308713cf24c0e83e165d9e777a80e8ff9118e0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/02_coarse.npz": "8fcb4cd515e1367b225cbbb9d0bf6f5f32d2d9d6f1c46950b0137e3057d70fb6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/02_fine.npz": "a95531ca92e53e27dbc71eafe0579cca04b6464171936c0c1628323fdc7e3d22",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/03_coarse.npz": "6aee5b63e805ec35eda9781236e6e7610631d7da1ade9b2725b69d163341f694",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/03_fine.npz": "48ef94a5c44e3d7c252a9c3f7914153319f2f7418a7c63b95cfeb844050dab1a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/04_coarse.npz": "4aefd2d5936ed1f9ae79a555d864e2f0f19323abf375ed9a7232f0b506e4dac0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/04_fine.npz": "3c4963af0c75b7e7843b10eaa6c7b641533815274d970cdc017d4d6b85265510",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/05_coarse.npz": "91f57985c0ec21d17e31dbb9bc7a63d787c218b0c4c96159a1aba408cee86e1d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/05_fine.npz": "5dcf1a25bab9924df4aa6f928dc74c9795bcb2bc00f6c4b68710c1819598a360",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/06_coarse.npz": "8d772b2bd21b3e8685b5d68ed16589fd2e2ca525d45b78dceabf9138412d51ca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/06_fine.npz": "3b2fe0851012a9f3e942851a5892da7656b7debca3dddb8f4666e319e882730c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/07_coarse.npz": "fdae2023f84d0acf4cb415bcb8bb0899e2e00fd7b04813d8192bc96b85af4bdb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/07_fine.npz": "5ac28165f674ec6691fdfd5323dd6d5330ab8a6b29926f31b758a63a6d788672",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/08_coarse.npz": "e7da86127eae033061ce0dc1772557e3b219e902a623ea32919910986207c5e6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/08_fine.npz": "f3a57363dc9d39459b0800578097bdff2ce7d784c382e636d2d7173e8b4fffd6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/09_coarse.npz": "6d05bb1694545da6da9ad79a3ec70c9d0412230d636b34f650f98e216df435ca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/09_fine.npz": "67137e397607059cff448683eaafdd522706520e4fad09c9167e361cf66a9dd4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/10_coarse.npz": "816f18f4914d0da42b464e9a7a4c58599258021158d8e36732096b23468f8eb3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/10_fine.npz": "1a62e241c7d42a935f9909606abda80e5427f1bb5375fdb9cc8a9de503606249",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/11_coarse.npz": "4d8e61609ebc9f63dfb299d4acf167ab643f26e1a4ef330ac9b3fa3b3fb2a94d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/11_fine.npz": "59a651b4bc4301f5cfe132348dd5510031c3173788e64ba91a41c5d33b0e8c21",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/12_coarse.npz": "e997a3ebe4592d02e4151032b4e77a4f296dc15429fe1f5453c3d5d51a5c3226",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/12_fine.npz": "2e2379c872fb4b772083f6a892b6d0ebed39c656c9ce678b3d7c51d1b3962310",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/13_coarse.npz": "52b030b2cd350d0f4957376c0081f96999e80bcf38cf7ca300f81ea27b2150c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/13_fine.npz": "ba211b99978a72577c40b68085abb6b4ad358d4edaf332fe32d3a832648abf4b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/14_coarse.npz": "befd1b4b545d737c963e6af4acccbbca8ef30b9228aaefc1eb019d7e3ae3029f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/14_fine.npz": "9f4539260249f814d33f9401445f3d5739656cccd207d6be160763ff0a21094f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/15_coarse.npz": "27adcc5a4466a5b19c0b37763c69425d73dfbaf948f9296059d72029c73c1a3e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/15_fine.npz": "190407f897febe3ef60d7212f516e042aa8d8dac495c0e4da9fd793238b407eb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/16_coarse.npz": "5fa19febabe47ba285a1761cf366cc9021fe079c3bb3f292184ee121280c2d79",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/16_fine.npz": "5db9f2a412bbc2c1e7d47540cb1d8d0529d79288d9a7de193b39dadd5b974f96",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/17_coarse.npz": "878331176c614680165c68196baa01181f0240e3443c47cbf762923b3458ae41",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/17_fine.npz": "0a5e97187b8fcc6857faa3df00319fc221ae29b16f002541cf370e7c8b4b61f8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/18_coarse.npz": "44bfd9762bc3b3bfb29fa42ad88604ff218416727d6216aed94859fd2118521a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/18_fine.npz": "b4449dab26f215653b20fd30a06303eff2bca751d36f318f44c2c0ecf5822a4d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/19_coarse.npz": "b7dbc4835709fc3377fb13f0b704d21df66f8b17c0da7e6aa433fbecf2b13cdc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/19_fine.npz": "438981dce5dcf2b312e07dcdf4256ef9d8490706b540842d723465374d336290",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/20_coarse.npz": "e6ec3e95ac3abe4c91a405207ecd8a715f08b066ad1c24c307f77efa00f9439e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/20_fine.npz": "4595ee27b5535d539d5143d6e472e6c1e7ff9eb34299aba6bd60a0eb18e4d7f5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/21_coarse.npz": "187658e7c781459a06da1033aafd7a2931038593aa0dc96f8db5cd4d76395391",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/21_fine.npz": "44a7773b5578dce757e1e2bd0d922af6b78fe39a2bdc31d911d43d905bf19cc0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/22_coarse.npz": "0f415b794b8148505babf8cb22a20b338dfcae56c3dd00120efe60ebdd5ac2bf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/22_fine.npz": "f98edf8828b9be7fd1373704429432c9ed4d5ce4c753dea4bbb2ab614c915fc7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/23_coarse.npz": "cf7287b07d436bf2666af7f2205b298f9e3aaa97627afeb9da6232f252adab02",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/23_fine.npz": "36840e7b4e95558be8f03732a0968df85a60c3926cdd7a65b90d67abe63c9ce5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/24_coarse.npz": "09282ee4683049ccfddb4302ee3f67f1872aed2a83f949c878d7d64d734bcbe2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/24_fine.npz": "e224abf37e843da18eaf53bb2072bfff7126b2b00ec6cee4d4195f1dacec6f7d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/sham_coarse.npz": "f71f927cbfda596d85b40af9eeb1e7c15ff8d87cdaf1d90bbdbeaa077088e277",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_contact/mature/sham_fine.npz": "3f09ab084c9e3b4135c8a32708c9510fde60a9313d562b0304036e57e225e0bc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/autocrine_coarse.npz": "9aab7813d0a63b446949abfa3e663a5005318e518314e2fe0ef827bc61c2123a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/autocrine_fine.npz": "74ccc0197a4b593898f379d34d049f047df76528615698c20ef83489052793f2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/challenge_coarse.npz": "a7dfcd9fc5157c2234069c415896c7f5f47dab9da49ef2bd3760d0096c67131e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/challenge_fine.npz": "1e0582c1a2b53fc6c52295c8003f49fb80e4bb53694d086b38b8c58855c7ec84",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/00_coarse.npz": "3fbcc9fc0e85e44747cc371cef7ab6db4225f3b2c2890d71b886e97253a062a7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/00_fine.npz": "246cd472d02a7fc67a3352d2c9f5f4f05ef27aa34b640cda95b259f63a1b3cbf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/01_coarse.npz": "b25f8b759caf0aa8cd17db4e4d178c716e8867a1c17d8ac00775220b8b0dc65b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/01_fine.npz": "99f4d23ebbaffce64ec32d22279b8ddcef33af313b3c666004473629b2e7a620",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/02_coarse.npz": "2fc08e9fc04ed05e1f72724132405b93f5c65ba2575083958e7c4d8f2345a690",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/02_fine.npz": "44415949e52c0bb8a65383897b14b10299acb97b11e218d3ba3514901c37f1af",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/03_coarse.npz": "c80499fc9a45f1cbe62203ff5762a86a718de0dc66311be72033680e1b2848e4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/03_fine.npz": "621fc945bdd3704c727e93b5b082f667f302a410757b60ae9cc11d0f35faa287",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/04_coarse.npz": "0dc8c878cbe78fe9b4c0307f41d0a125a6501c43a8231266ebf0bbb5ca9380cb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/04_fine.npz": "09a1237a83b2c50cf04290765c209496fa93834a1c80eb6d4a93869a1d94a9e3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/05_coarse.npz": "04ca56071c6eddf132540603815e56fa14f9280a67b5063cf7c24acb9ed1d7ce",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/05_fine.npz": "acfba2f47f43175d7030fca1bdcb2925a0241bc53cf78f27afaa060b7eb245bd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/06_coarse.npz": "6e886bf30a78f7df0e02ae2fe091f4fadd28c62c96c6cb4f0ca5d6fbec0f5a3d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/06_fine.npz": "110e3c7ca67e08c98dced83332b3ed0439fe65d72bc6c3af8d2d22dfc65d3710",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/07_coarse.npz": "0e8d17f936f62ead2a3738c31553cfe7c8466bd42a9eb8466b3375ee82c1d2bd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/07_fine.npz": "3226826a90381d490349c84cad02b95a7913fd2e8e1e68698c2e329a7cbde5c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/08_coarse.npz": "dbcb1dea442714685c24e97dcf295a828d2b1f63334c6845787b6b35cded830e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/08_fine.npz": "2194f463885a49ee84e9c85d403555368b3cf78864e0c350860f4cc2886843fe",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/09_coarse.npz": "89a3960dd7e2593729c1de1dfddc5eaa7c408fc5ab4c854720cbc11b10b7a5dd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/09_fine.npz": "c0de24a2ad57536cb1c8bb29934044bddad1682f95ccc51d76915bae53eca830",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/10_coarse.npz": "2500d49b96e03c1fe205ce1243d0f271dd2ee0dc4c864ab1add3c147abf604a2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/10_fine.npz": "563b62f1e6ee99198d2d423ced39ecc072d5eb042563f33123529f31c3508e6b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/11_coarse.npz": "51c7ebd78cfc8806a62aa8a437cfb5137d97a8f968b990b941b182cecdc2e32c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/11_fine.npz": "a360369b6f72ec0b481c5021fa3bb0b81174559a7399b3a5642bd00489566973",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/12_coarse.npz": "6df704e0e701cc60df0672c675875a5594227816b1858e5fa01db9c433e6ac68",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/12_fine.npz": "c9c358a5141e0b9d11a4fb3c6222dfded28c6878edaed6bf3ffc16579fa0fd78",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/13_coarse.npz": "e2611203416ca33d7f0727758730ae99ca7df5680941dfd4b02a91e224983055",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/13_fine.npz": "0ef42df4ec61c725e4f6c289eb629ee69f9abbcc6906135c3bd1daff6935ba34",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/14_coarse.npz": "1119261b8b4291ee8973db887bf0652df0efa307380d05409b7902e8239a6691",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/14_fine.npz": "f0d207c2e1b52a178641a8237dee341411d7d781f4624045339ea707a38b3a00",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/15_coarse.npz": "253eb5e1cc29303ca9bb3f9b3354e310ef7ee9ba8b65067724ae2e0325ad1850",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/15_fine.npz": "7756168c6b04651728da9c1c91e75e55ba35be524a42db6c2ead9c00651f8786",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/16_coarse.npz": "d475dfbaafe5b5c66dc595a8b615601cf7b61728aa938af7eac9fcd98a9ad9d5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/16_fine.npz": "096a5a57a36743e52c69596f125ad6de52cba722b387de0765d7831db8546aec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/17_coarse.npz": "4fb744e7ddb5032fa2751a57eb4be0e33c8fe5bb9d9888fc7bb13eb0c76cb902",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/17_fine.npz": "0b830d7527f4ad7af84a9f64d64fa249c0250d534ced69894f20ec99b431fb3f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/18_coarse.npz": "9a8d28cf8ab848fdbc49dc6bf546d1bb9d6b48d0a17beefe16721e7e4dfbde84",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/18_fine.npz": "cb2b1dc00d40446e6270a60340396d05038b093f5b66330b5a25514eef811144",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/sham_coarse.npz": "3fbcc9fc0e85e44747cc371cef7ab6db4225f3b2c2890d71b886e97253a062a7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/early/sham_fine.npz": "246cd472d02a7fc67a3352d2c9f5f4f05ef27aa34b640cda95b259f63a1b3cbf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/formation_coarse.npz": "b0eb65b27e79a72327fbe37911a78044f4f87f7aa24fc784d2dbc68897723378",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/formation_fine.npz": "1bcdae06934d255803c2e6046b694444223164019c3592825ce061aa8fe794cb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/00_coarse.npz": "70b4bd92697c401149a4c9816551d4c9755d5ca712f03c58c20ac4a3052a1737",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/00_fine.npz": "295d3c3635fda27fde91d184d5cab46fc648ba7f6fccf8d9294867f27606e44c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/01_coarse.npz": "c331b7c51694eb32fe4e0ab995120b784fbc2efc635d12430fd659e13b37d045",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/01_fine.npz": "81a737bc58f474aa3631855e7d24a5b19d801c32b51d137b92c6b6eb03645e23",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/02_coarse.npz": "0db61b1616cb750710f9f1bacb4667086d9657caccc09675e7c9074a447efe5c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/02_fine.npz": "639ab95146bd3488ad97d0c5856b8fd01ac8428a140bdbe1d556c2690b7d6fa1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/03_coarse.npz": "725f778b1a0b86336901a06bf0cfdcc9e42bc797400d467e70f0cc682f9736e8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/03_fine.npz": "5fa59f4713541686f1ec516e09a2870fc40095d663a3e168b383c4195a3471c5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/04_coarse.npz": "22d739d93ea8c52c6892ac217f1d5af8bf480d8d2f4fe8e619f801bc5fe520c2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/04_fine.npz": "fcaa3cd224473937f4298a2127c8b6ab6ee3cc0e79d4f5eb81cc4116e39198ca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/05_coarse.npz": "eceb69d1cf267acbc064a661550de80d68f1d11c2d14ead78769a47bf7f397b7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/05_fine.npz": "cf2ace7374a5f433d83f6cb89b9af34f81841cf15ead6698a26317677a82f707",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/06_coarse.npz": "15d51134594e4d2a8eaea103ccdfa9b5786c8bf3bcc06948b79949fe2ca63840",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/06_fine.npz": "1b377e6e8b2651a63dc424801d82a8df112ec5189dff609017c564bf34e927ac",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/07_coarse.npz": "ab24865cf449e786083bc07be5eb84c920c7e5701856a88dedc4c8c81541b564",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/07_fine.npz": "612828df325d9f07b2ec2b360de3cd4581999e6a9fd1057d6e2be5885348defc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/08_coarse.npz": "1e5f5e4a90a55dfb4bd1b909e57dc38a133bca83256282aec2fa43e266e0a2ef",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/08_fine.npz": "36d9f5b90ad9a41a6d6c747889c102d817525e2ab6fe539752ccf2d978cb0b87",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/09_coarse.npz": "7ce51e79e653c42d65bf9622646167ef12bae0c1fea5adf07ec82a3a2d2f0e62",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/09_fine.npz": "b4aa4dbc18e6b5c7870e89a7824610bc1ab34daaf5143a3ed2f2d10e24618c1f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/10_coarse.npz": "0c06dad5873d26c1e27c66c78ce3cb894a05220c9df64e3f5f7d97ba35d3259e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/10_fine.npz": "acd50102f670fd43e678e0941c91d4ea697a86040a28ff5ba3ee7da57e447c60",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/11_coarse.npz": "2ef7a9427736765a868df0f6e5e5236b2e186252f7fbeea610786b9086955187",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/11_fine.npz": "75bc58b24f108055bd3e93fa55af6eff0b777e59caf443af5502d481141c33c7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/12_coarse.npz": "6de202cbd1e394e5a08859d3cc8ba34e0a324c111d0176d8e872bcebc698d2b2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/12_fine.npz": "92343c9c2e0c37bf48d6ee019f0212b7d7fb4525825cbff7025297f15b2e3490",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/13_coarse.npz": "3eed859900fc545784dc2f608b40a32a452b2dc48b17cfb659e25bf005085e68",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/13_fine.npz": "0d4a7d6fe7938118341c70121acaaf690527193f22f77c1f1149108807320d60",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/14_coarse.npz": "d42307bfafccdb3fc43b3532c7224c264d72cd144c522ec0c1001f477c65839d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/14_fine.npz": "9ebc98b2a84902793dda9627b177e3f361cdf90f06bf6ddeb06b46b5c3c9cf35",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/15_coarse.npz": "96ed245d9cd9edce89c71325dd5b4597aa97c0134ad04ecc54d560fcc0ad9ab9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/15_fine.npz": "d8c0562e8381c6521658bb26695622d1538dbe3fa610552dbac4e39026a74538",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/16_coarse.npz": "88bd92dab933af0e86af694eb326e9c7b16e7cb2dcf1e8ef4cbc973432271f7c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/16_fine.npz": "599238ddb497ef7751c443a44a6c15eaa223c1af0efa6314e0e9ca26cec61206",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/17_coarse.npz": "9e56dd1c4bda86f6d59c618127329e1a4bd73a2ea448e2d0f06b3afaa2b5a261",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/17_fine.npz": "15509f1467a9da13559cd740282c3ab9f09d679f0d75a485bbab820f49e25427",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/18_coarse.npz": "d05e67e51ac1d2c2489f4d13c01bf8e9a1139dfb014d00c452fdf1304a3b0c92",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/18_fine.npz": "fa81f3c45508dc21c2cc7a3d8ebbd427f93db872a1f812800b1d353788e5b887",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/19_coarse.npz": "f0f3fee473b94e7fa2ae9d9a8f1dea726f2315864febc49e73fa225975852650",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/19_fine.npz": "fd2eefb64140833dfed3ff992207fef9a950105c741b332a5ccf03e98c9391e3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/20_coarse.npz": "287ef870af0666d1676ed110fef54d1bf3461f4772ca753e3de1425d875f7e0c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/20_fine.npz": "eedb960423fbd307d3690578dfced580b1e5996ca6e73e06825616e22142d906",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/21_coarse.npz": "ebb9efea08d0885fb3220be338f75670907fe1d89ac70bf8190d2bd765af97fa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/21_fine.npz": "527c68bf0d95165aaf7f6390478c8316abcc3a156f25710a800fb2f032f0afad",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/22_coarse.npz": "f269fbc3c01ac0434f5f58540b0048950994fe7b15a1c51d3efce77d0e934cc4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/22_fine.npz": "4d0ffac1e15e32dc882b6f97c2cca5f9bbfbba0534b76eacbf189ca8db20b3b3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/23_coarse.npz": "82ebbf6c54f2eb7f380d3e282f112025719a9322b0c292b51e49720c76ca23e6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/23_fine.npz": "31598663813f9237e073938b2805970944565f98a2ad5ee2ca7beaa2dcf9c771",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/24_coarse.npz": "12eda6621833356760cd01f5b412549dcfcd4bf2d2506f8ddcfb16c9b91e785f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/24_fine.npz": "627e40012b785949890f79f4c5f7757c2dc4bc6593d8cf59ea2788833222c1fe",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/sham_coarse.npz": "70b4bd92697c401149a4c9816551d4c9755d5ca712f03c58c20ac4a3052a1737",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-comparator/h1103_global/mature/sham_fine.npz": "295d3c3635fda27fde91d184d5cab46fc648ba7f6fccf8d9294867f27606e44c"
+  }
+}

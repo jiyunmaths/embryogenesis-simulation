@@ -1,0 +1,395 @@
+{
+  "scoped_long_withdrawal_accepted": true,
+  "independent_histories": 3,
+  "paths": 36,
+  "timestep_pairs": 18,
+  "physical_window": [
+    258,
+    330
+  ],
+  "late_elapsed_window": [
+    48,
+    72
+  ],
+  "timesteps": [
+    0.001875,
+    0.0009375
+  ],
+  "protocol_sha256": "5dff00bb05ab245bd5f7e98a62340de60997f458e289a4162ef3811752777215",
+  "review_path": "archive/study-reviews/2026-10-16-fresh-moving-neighbors-long/review.json",
+  "review_sha256": "b6ee5bd9fc05ebb36758e53078a9dc80dc80c84c2e2970b73ba7e38672b1f029",
+  "completed_at": "2026-10-16T06:12:20-04:00",
+  "reviewed_at": "2026-10-16T08:00:56-04:00",
+  "max_pair_errors": {
+    "chemical_log_max": 0.001899535329639908,
+    "polarity_abs_max": 6.6004317999636755e-06,
+    "relative_volume_max": 4.041113221830983e-09,
+    "relative_transport_max": 4.681830402691519e-07,
+    "unmatched_observations_max": 0.0
+  },
+  "max_bdf_log_error": 5.816274778208396e-09,
+  "max_conservation_error": 6.661338147750939e-16,
+  "outcomes": [
+    {
+      "history": 1101,
+      "schedule": "intact",
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.730866279963061,
+            "late_max": 2.766869334463781,
+            "endpoint": 2.766869334463781,
+            "other_cells_endpoint_log_rms": 0.07142471668529336
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.652669299260802,
+            "late_max": 2.6526692992776275,
+            "endpoint": 2.6526692992691596,
+            "other_cells_endpoint_log_rms": 0.07221106857000734
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.730867098298515,
+            "late_max": 2.7668701170267687,
+            "endpoint": 2.7668701170267687,
+            "other_cells_endpoint_log_rms": 0.07142477802283202
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.652669299260802,
+            "late_max": 2.6526692992776275,
+            "endpoint": 2.6526692992691596,
+            "other_cells_endpoint_log_rms": 0.07221106857000734
+          }
+        }
+      ]
+    },
+    {
+      "history": 1101,
+      "schedule": "abrupt",
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "late-target-convergence",
+            "late_min": 1.951469333102549e-06,
+            "late_max": 2.163600433935224e-06,
+            "endpoint": 1.952503720614132e-06,
+            "other_cells_endpoint_log_rms": 8.548381914321788e-05
+          },
+          "frozen": {
+            "classification": "late-target-convergence",
+            "late_min": 6.473657049138939e-16,
+            "late_max": 3.272026466486486e-10,
+            "endpoint": 1.7554167342883483e-15,
+            "other_cells_endpoint_log_rms": 4.4555040325561435e-13
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "late-target-convergence",
+            "late_min": 1.951258370873253e-06,
+            "late_max": 2.1626940970924123e-06,
+            "endpoint": 1.951258370873253e-06,
+            "other_cells_endpoint_log_rms": 8.550550694990407e-05
+          },
+          "frozen": {
+            "classification": "late-target-convergence",
+            "late_min": 6.473657049138939e-16,
+            "late_max": 3.272026466486486e-10,
+            "endpoint": 1.7554167342883483e-15,
+            "other_cells_endpoint_log_rms": 4.4555040325561435e-13
+          }
+        }
+      ]
+    },
+    {
+      "history": 1101,
+      "schedule": "ramp10",
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 7.059706784524036,
+            "late_max": 7.096487298224924,
+            "endpoint": 7.096487298224924,
+            "other_cells_endpoint_log_rms": 0.002207272903924558
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 6.980435677210922,
+            "late_max": 6.980435677245774,
+            "endpoint": 6.980435677219945,
+            "other_cells_endpoint_log_rms": 0.0009445388205668485
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 7.059707621632703,
+            "late_max": 7.096488104062657,
+            "endpoint": 7.096488104062657,
+            "other_cells_endpoint_log_rms": 0.0022072620955473385
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 6.980435677210922,
+            "late_max": 6.980435677245774,
+            "endpoint": 6.980435677219945,
+            "other_cells_endpoint_log_rms": 0.0009445388205668485
+          }
+        }
+      ]
+    },
+    {
+      "history": 1102,
+      "schedule": "intact",
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.7275064550795087,
+            "late_max": 2.7636000011983834,
+            "endpoint": 2.7636000011983834,
+            "other_cells_endpoint_log_rms": 0.07192998291830886
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.6425543857611484,
+            "late_max": 2.6425543857687983,
+            "endpoint": 2.642554385764723,
+            "other_cells_endpoint_log_rms": 0.07250850083981106
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.727507273383848,
+            "late_max": 2.763600782019048,
+            "endpoint": 2.763600782019048,
+            "other_cells_endpoint_log_rms": 0.07193004325423659
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.6425543857611484,
+            "late_max": 2.6425543857687983,
+            "endpoint": 2.642554385764723,
+            "other_cells_endpoint_log_rms": 0.07250850083981106
+          }
+        }
+      ]
+    },
+    {
+      "history": 1102,
+      "schedule": "abrupt",
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "late-target-convergence",
+            "late_min": 1.927965365319044e-06,
+            "late_max": 1.9935807368321818e-06,
+            "endpoint": 1.927965365319044e-06,
+            "other_cells_endpoint_log_rms": 8.773340096382736e-05
+          },
+          "frozen": {
+            "classification": "late-target-convergence",
+            "late_min": 3.140184917367551e-16,
+            "late_max": 3.2339372727451244e-10,
+            "endpoint": 1.6011864169946868e-15,
+            "other_cells_endpoint_log_rms": 4.782220218138076e-13
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "late-target-convergence",
+            "late_min": 1.929670513321058e-06,
+            "late_max": 1.994585813879354e-06,
+            "endpoint": 1.9296923742484026e-06,
+            "other_cells_endpoint_log_rms": 8.775454520784788e-05
+          },
+          "frozen": {
+            "classification": "late-target-convergence",
+            "late_min": 3.140184917367551e-16,
+            "late_max": 3.2339372727451244e-10,
+            "endpoint": 1.6011864169946868e-15,
+            "other_cells_endpoint_log_rms": 4.782220218138076e-13
+          }
+        }
+      ]
+    },
+    {
+      "history": 1102,
+      "schedule": "ramp10",
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 7.0552860187339155,
+            "late_max": 7.094422551682231,
+            "endpoint": 7.094422551682231,
+            "other_cells_endpoint_log_rms": 0.002276602503759803
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 6.970065306912494,
+            "late_max": 6.970065306946098,
+            "endpoint": 6.97006530692118,
+            "other_cells_endpoint_log_rms": 0.0009505997406964335
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 7.055289201424144,
+            "late_max": 7.094423353424174,
+            "endpoint": 7.094423353424174,
+            "other_cells_endpoint_log_rms": 0.0022765929040010867
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 6.970065306912494,
+            "late_max": 6.970065306946098,
+            "endpoint": 6.97006530692118,
+            "other_cells_endpoint_log_rms": 0.0009505997406964335
+          }
+        }
+      ]
+    },
+    {
+      "history": 1103,
+      "schedule": "intact",
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 5.29552016083505,
+            "late_max": 5.338313626794082,
+            "endpoint": 5.338313626794082,
+            "other_cells_endpoint_log_rms": 0.19847597737835507
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 5.204087798406788,
+            "late_max": 5.204087798465576,
+            "endpoint": 5.204087798436126,
+            "other_cells_endpoint_log_rms": 0.20421015504024156
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 5.295521916169801,
+            "late_max": 5.33831529719163,
+            "endpoint": 5.33831529719163,
+            "other_cells_endpoint_log_rms": 0.1984760220381912
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 5.204087798406788,
+            "late_max": 5.204087798465576,
+            "endpoint": 5.204087798436126,
+            "other_cells_endpoint_log_rms": 0.20421015504024156
+          }
+        }
+      ]
+    },
+    {
+      "history": 1103,
+      "schedule": "abrupt",
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 9.221616847483137,
+            "late_max": 9.273895821908704,
+            "endpoint": 9.273895821908704,
+            "other_cells_endpoint_log_rms": 0.003220185809424985
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 9.109301997820767,
+            "late_max": 9.109301997846112,
+            "endpoint": 9.109301997828993,
+            "other_cells_endpoint_log_rms": 0.0021092474690665
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 9.221618959994155,
+            "late_max": 9.273897816676476,
+            "endpoint": 9.273897816676476,
+            "other_cells_endpoint_log_rms": 0.003220161706764886
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 9.109301997820767,
+            "late_max": 9.109301997846112,
+            "endpoint": 9.109301997828993,
+            "other_cells_endpoint_log_rms": 0.0021092474690665
+          }
+        }
+      ]
+    },
+    {
+      "history": 1103,
+      "schedule": "ramp10",
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 9.221642332570454,
+            "late_max": 9.27391994553623,
+            "endpoint": 9.27391994553623,
+            "other_cells_endpoint_log_rms": 0.0032842594315829984
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 9.109301997760575,
+            "late_max": 9.10930199798266,
+            "endpoint": 9.109301997829037,
+            "other_cells_endpoint_log_rms": 0.0021092474690320613
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 9.221644439896005,
+            "late_max": 9.273921944142884,
+            "endpoint": 9.273921944142884,
+            "other_cells_endpoint_log_rms": 0.0032842285244074902
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 9.109301997760575,
+            "late_max": 9.10930199798266,
+            "endpoint": 9.109301997829037,
+            "other_cells_endpoint_log_rms": 0.0021092474690320613
+          }
+        }
+      ]
+    }
+  ],
+  "limitation": "Saved-data audit with independent BDF controls. GPU replay and every-step checks are verified execution records, not rerun. Three existing histories; mature interventions, finite window, residual coupling 1%; not autonomous cell identity."
+}

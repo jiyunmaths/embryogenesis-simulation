@@ -1,0 +1,58 @@
+{
+  "pid": 673370,
+  "started": "2026-10-20T22:38:53.738037-04:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/native-development-response",
+  "protocol_sha256": "47308b4f9eb8fb5a40dd2393aa77af7cfda883b9c3ff62ddbcbac700347a10a6",
+  "paths": 72,
+  "tests_passed": 19,
+  "selected_ids": [
+    {
+      "history": 1101,
+      "ids": {
+        "low": 23,
+        "high": 24
+      },
+      "dose": 0.00041760009181237125
+    },
+    {
+      "history": 1102,
+      "ids": {
+        "low": 26,
+        "high": 21
+      },
+      "dose": 0.0004430254169254179
+    },
+    {
+      "history": 1103,
+      "ids": {
+        "low": 26,
+        "high": 15
+      },
+      "dose": 0.0005392555844744958
+    }
+  ],
+  "first_path_prefix": {
+    "passed": true,
+    "steps": 8,
+    "errors": {
+      "phase_abs_max": 1.1641532182693481e-10,
+      "effective_phase_abs_max": 7.039415708329222e-12,
+      "chemical_log_max": 2.2236576776926813e-08,
+      "polarity_abs_max": 1.349165785601708e-10,
+      "relative_volume_max": 1.1102230246251565e-15,
+      "relative_transport_max": 6.339928486474927e-07
+    },
+    "exact_restore": true
+  },
+  "first_observed_progress": {
+    "elapsed": 0.15,
+    "horizon": 24.0,
+    "seconds": 62.085286294983234,
+    "audit": {
+      "max_volume_error": 0.010518495662733551,
+      "min_radius": 8.513391554410376,
+      "max_clipping": 0.0,
+      "dilution_amount_error": 3.3306690738754696e-16
+    }
+  }
+}

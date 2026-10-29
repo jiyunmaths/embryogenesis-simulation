@@ -285,6 +285,9 @@ class DevelopmentGpu(MovingSimulation):
     @classmethod
     def restore(cls,path,device='cuda:0'):
         with np.load(path,allow_pickle=False) as z:
+            backend=str(z.get('numerical_backend',''))
+            if backend and backend!=getattr(cls,'numerical_backend',''):
+                raise ValueError('Checkpoint requires its explicitly named numerical backend')
             if str(z.get('chemical_method',''))!=METHOD or int(z.get('development_schema',-1))!=SCHEMA:raise ValueError('Mandatory developmental correction/method/schema required')
             carry=z['phase_carry'].copy();counts=z['rounding'].copy();e=z['chemical_correction'].copy()
             validate_correction(np.stack((z['activator'],z['inhibitor'])),e)

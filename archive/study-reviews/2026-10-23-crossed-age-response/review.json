@@ -1,0 +1,3355 @@
+{
+  "passed": true,
+  "contexts": 48,
+  "trajectories": 144,
+  "reused": 72,
+  "new_trajectories": 72,
+  "comparisons": [
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.0007502860998901868,
+        "radau": 0.00075028610011015
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.0007502862019913413
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5086890225495244,
+        "radau": 0.5086890225642369
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.508689022364688
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.000551501818343645,
+        "radau": 0.0005515018156431942
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.0005515018184108764
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.5298047727609768,
+        "radau": 0.5298047727388565
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.5298047724281582
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5084099461458187,
+        "radau": 0.5084099461810231
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.5084099460520386
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.5296565045082992,
+        "radau": 0.5296565044885736
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.5296565041757351
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.0002236997330306881,
+        "radau": 0.0002236997384799026
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.00022369972912385718
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.06358328561157953,
+        "radau": 0.06358328563603874
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.06358328577756639
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.06341616832447117,
+        "radau": 0.0634161683340966
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.06341616838942073
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.0792566408054795,
+        "radau": 0.07925664080900618
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.0792566409822749
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.28349289542073325,
+        "radau": 0.28349289542692735
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.28349289531400784
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0006568834366210719,
+        "radau": 0.0006568834404712418
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.0006568834425647373
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.27104785790852803,
+        "radau": 0.2710478579095518
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.27104785774066875
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.29390773566543266,
+        "radau": 0.2939077356802046
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.2939077356457779
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.27086567749041524,
+        "radau": 0.2708656774911861
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.2708656773218451
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.0791128757280874,
+        "radau": 0.07911287573373751
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.07911287590378463
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.08180642950192041,
+        "radau": 0.08180642947586945
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.08180642952068896
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.11854527654298795,
+        "radau": 0.11854527653243717
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.919715912958921e-09,
+      "bdf_distance": 0.11854527663030108
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.0007378244044165683,
+        "radau": 0.0007378243772816365
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.0007378243150469308
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.507454119930194,
+        "radau": 0.5074541199242052
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.5074541197382557
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0005416628146208963,
+        "radau": 0.0005416628155836059
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.000541662814672366
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.5289330841006574,
+        "radau": 0.5289330840995585
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.528933083754651
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5071811467848079,
+        "radau": 0.5071811468068328
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.5071811465430565
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.5287885843632133,
+        "radau": 0.5287885843620906
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.5287885840175771
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.00022074272842195755,
+        "radau": 0.0002207427185645082
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.00022074275858521738
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.06331913770407809,
+        "radau": 0.06331913775002676
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.06331913785589956
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.06315507442505634,
+        "radau": 0.06315507446963933
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.06315507463345914
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.36167120947526044,
+        "radau": 0.36167120946155545
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.3616712093448791
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.28252430598491435,
+        "radau": 0.28252430598258416
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.2825243058742018
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0006306903744466721,
+        "radau": 0.0006306903705974067
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.0006306903676729876
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.27054574266301845,
+        "radau": 0.27054574266010617
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.2705457424727609
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.4571807409923042,
+        "radau": 0.45718074098782097
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.4571807408157827
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.2703702504158569,
+        "radau": 0.27037025041382107
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.2703702502268568
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.36143756826007406,
+        "radau": 0.3614375682354866
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.3614375681301725
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.08123772148686273,
+        "radau": 0.08123772149810997
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.08123772153712211
+    },
+    {
+      "history": 1101,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.37777839718925643,
+        "radau": 0.37777839716810985
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 5.071533415446083e-09,
+      "bdf_distance": 0.377778397073571
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.001036674323335703,
+        "radau": 0.0010366743282245266
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.0010366743671119318
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5632461167968716,
+        "radau": 0.5632461167022946
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.5632461166686793
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.00013715332504877256,
+        "radau": 0.0001371533349885251
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.00013715333037902518
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.4571480432297892,
+        "radau": 0.4571480432192701
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.4571480428119751
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5628663260659873,
+        "radau": 0.5628663259929557
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.5628663263254555
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.45712695369000517,
+        "radau": 0.45712695367369305
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.4571269532709798
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.0010406478175096058,
+        "radau": 0.0010406478197152232
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.0010406478682134354
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.4514666427816524,
+        "radau": 0.45146664267269493
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.45146664369202705
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.45091183184546363,
+        "radau": 0.45091183172070204
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.4509118326184617
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 7.518763565526523,
+        "radau": 7.518763565543411
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 7.518763564387436
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.30777801620527884,
+        "radau": 0.3077780161807626
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.3077780161631427
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 6.857799798866085e-05,
+        "radau": 6.857800318363255e-05
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 6.857800088080994e-05
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.2285754994025767,
+        "radau": 0.2285754993973355
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.22857549919694084
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 7.585361000159125,
+        "radau": 7.5853610001745
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 7.585360999027486
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.22856495360185514,
+        "radau": 0.2285649535937063
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.22856495339560565
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 7.518763565664055,
+        "radau": 7.518763565679728
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 7.5187635645232955
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.25760714912077576,
+        "radau": 0.2576071490961977
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 0.2576071496429309
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 7.583489715821998,
+        "radau": 7.583489715846092
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.474462392707437e-09,
+      "bdf_distance": 7.583489714735447
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.0010671924069482724,
+        "radau": 0.0010671924005878192
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.0010671923733002154
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5601869160574091,
+        "radau": 0.5601869160149973
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.5601869159899848
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0001356431962502436,
+        "radau": 0.00013564318399036357
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.00013564319628617762
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.456896802493584,
+        "radau": 0.4568968025123658
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.45689680263028914
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5597836298367697,
+        "radau": 0.5597836296955521
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.5597836292976626
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.45687667928037196,
+        "radau": 0.45687667930712866
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.4568766794168985
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.0010708606394187737,
+        "radau": 0.0010708606149703959
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.001070860575244411
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.44918241031555767,
+        "radau": 0.4491824102956772
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.449182411680706
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.44859588036658954,
+        "radau": 0.4485958803377639
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.4485958818349593
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 7.87751155048636,
+        "radau": 7.877511550502449
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 7.877511549914781
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.30604573514795225,
+        "radau": 0.30604573514470546
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.3060457351329237
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 6.782291021478362e-05,
+        "radau": 6.782290406129573e-05
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 6.78229102295081e-05
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.22844989360672996,
+        "radau": 0.2284498936161372
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.22844989367895358
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 7.817577631782382,
+        "radau": 7.817577631796065
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 7.817577631200508
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.22843983099204873,
+        "radau": 0.22843983100544604
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.228439831064181
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 7.877511550610117,
+        "radau": 7.877511550624049
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 7.877511550036771
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.25621314413471014,
+        "radau": 0.25621314414240065
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 0.2562131447193203
+    },
+    {
+      "history": 1101,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 7.815784102671115,
+        "radau": 7.815784102693535
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 8.389937629850756e-09,
+      "bdf_distance": 7.815784102093712
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.008609842792685207,
+        "radau": 0.00860984269578607
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.00860984379689437
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5092627159194945,
+        "radau": 0.509262715954773
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.5092627157292869
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0057345008907615765,
+        "radau": 0.005734500892875819
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.005734500891410485
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.5244370881929751,
+        "radau": 0.5244370881875765
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.5244370878529646
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5122634883251449,
+        "radau": 0.5122634883066035
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.5122634891081311
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.5255465208736317,
+        "radau": 0.5255465208633184
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.5255465205334244
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.0035074022763202867,
+        "radau": 0.003507402136195912
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.003507402739611754
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.07729341880499867,
+        "radau": 0.07729341877835441
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.07729341896893915
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.08003597849228182,
+        "radau": 0.08003597840306553
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.08003597919576134
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 1.9066600889637153,
+        "radau": 1.906660088944446
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 1.9066600912864435
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.28765040275532516,
+        "radau": 0.2876504027710369
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.28765040264071884
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.003778112963977823,
+        "radau": 0.0037781129657091165
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.003778112964542528
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.27063428529476713,
+        "radau": 0.27063428529547756
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.2706342851052339
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 1.9133810398820612,
+        "radau": 1.9133810398625617
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 1.9133810421349242
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.27178604297108255,
+        "radau": 0.27178604296989606
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.27178604278108986
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 1.9068241199007343,
+        "radau": 1.9068241198801947
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 1.9068241222163573
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.07942257938716372,
+        "radau": 0.07942257937328455
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 0.07942257945842762
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 1.9005247605527644,
+        "radau": 1.900524760532356
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.1125963867163478e-08,
+      "bdf_distance": 1.9005247628069908
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.00846489624266558,
+        "radau": 0.008464896185528942
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.008464895316057467
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5079369691197448,
+        "radau": 0.5079369691166721
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.5079369689245847
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.005629489535904061,
+        "radau": 0.005629489544532298
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.005629489548550715
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.523582358102964,
+        "radau": 0.5235823581284127
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.5235823578097055
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5108648666025413,
+        "radau": 0.5108648665373107
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.5108648652062796
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.5246522345529349,
+        "radau": 0.5246522345952666
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.5246522342611643
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.0034552626849276673,
+        "radau": 0.0034552626401888006
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.003455262577943206
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.07684785527162552,
+        "radau": 0.07684785526629244
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.07684785540383739
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.07954586258085267,
+        "radau": 0.0795458625508517
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.07954586242916371
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 1.967869849159495,
+        "radau": 1.9678698491737898
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 1.967869843954904
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.28674855484517126,
+        "radau": 0.28674855484354483
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.28674855472729566
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0036866371512168966,
+        "radau": 0.003686637156593885
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.0036866371586315705
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.27018191003830144,
+        "radau": 0.27018191005608194
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.2701819098717431
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 1.9743573739614304,
+        "radau": 1.9743573739719107
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 1.9743573688580938
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.2712938946629019,
+        "radau": 0.27129389468997755
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.2712938944977406
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 1.9680042898601247,
+        "radau": 1.9680042898752113
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 1.9680042846636399
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.07883773192423903,
+        "radau": 0.07883773190629621
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 0.07883773198578259
+    },
+    {
+      "history": 1102,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 1.9612479653203936,
+        "radau": 1.961247965336466
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 2.7332766161514144e-08,
+      "bdf_distance": 1.9612479601428834
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.010833650145617308,
+        "radau": 0.010833650183667816
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.01083364952372545
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5564378241298348,
+        "radau": 0.5564378240949102
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.5564378240867209
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0016253975546924601,
+        "radau": 0.001625397399165241
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.0016253973687871117
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.4555414452511165,
+        "radau": 0.455541445221152
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.4555414447486581
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5599492853630442,
+        "radau": 0.5599492848517154
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.5599492855740372
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.4555251043787224,
+        "radau": 0.45552510430415
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.4555251038235751
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.010900546365175968,
+        "radau": 0.010900546390285374
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.010900545695111199
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.4419108742917636,
+        "radau": 0.4419108742774587
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.44191087523759104
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.44723842318426027,
+        "radau": 0.4472384226799784
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.4472384236337617
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 91.34363523914077,
+        "radau": 91.3436352391754
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 91.34363526127811
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.3017054969275542,
+        "radau": 0.30170549690188025
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.3017054968989652
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0008127145112216838,
+        "radau": 0.0008127144330946218
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.0008127144179093164
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.22777204950766253,
+        "radau": 0.22777204949272395
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.227772049259307
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 91.39423119213778,
+        "radau": 91.39423119217193
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 91.39423121427193
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.2277638902380445,
+        "radau": 0.22776389020066073
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.22776388996322164
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 91.34363524112935,
+        "radau": 91.3436352411674
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 91.34363526326831
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.24986640197381593,
+        "radau": 0.24986640195293872
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 0.24986640247564965
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 91.39407595213079,
+        "radau": 91.3940759521674
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 7.375861388325688e-08,
+      "bdf_distance": 91.39407597428814
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.011189920686016134,
+        "radau": 0.01118992073236051
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.011189921373181776
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5532911882244277,
+        "radau": 0.5532911882455296
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.5532911882932824
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0016074723699822876,
+        "radau": 0.0016074722698351416
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.0016074722572345594
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.45525343041496036,
+        "radau": 0.45525343044823074
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.4552534304182629
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5570865717691693,
+        "radau": 0.5570865721054064
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.5570865725800123
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.4552264735961512,
+        "radau": 0.4552264735964744
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.45522647357435075
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.011251616070639224,
+        "radau": 0.011251616112493677
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.0112516168512974
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.439547551265813,
+        "radau": 0.4395475513241555
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.43954755249547967
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.44525745232966407,
+        "radau": 0.44525745291849606
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.4452574556286805
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 15.466471377248888,
+        "radau": 15.46647137724325
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 15.466471380723942
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.29975945687433875,
+        "radau": 0.2997594568805623
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.29975945690137973
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0008037516465094522,
+        "radau": 0.0008037515967860239
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.000803751590491876
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.2276280564880607,
+        "radau": 0.2276280565047101
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.22762805649339626
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 15.531536182867248,
+        "radau": 15.531536182865493
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 15.531536186343644
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.22761458899227247,
+        "radau": 0.22761458899246056
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.22761458898508988
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 15.46647138827693,
+        "radau": 15.466471388262923
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 15.466471391731204
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.2482276892563346,
+        "radau": 0.24822768927762584
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 0.24822768980821416
+    },
+    {
+      "history": 1102,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 15.530634283662557,
+        "radau": 15.530634283652272
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.0234233482897537e-07,
+      "bdf_distance": 15.530634287250486
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.004764252912155585,
+        "radau": 0.0047642528717685454
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.004764253455911971
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5106947172941888,
+        "radau": 0.5106947172861244
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.5106947171026781
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0035764644697708235,
+        "radau": 0.0035764644732560837
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.0035764644718309104
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.5545166602314526,
+        "radau": 0.5545166602078478
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.5545166599421518
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5125203987448876,
+        "radau": 0.5125203987175105
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.512520399234824
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.5556695784292675,
+        "radau": 0.5556695783989813
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.5556695781413015
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.0013577238678583437,
+        "radau": 0.0013577238063147217
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.001357724589213629
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.049248734735286945,
+        "radau": 0.049248734718711815
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.04924873467080351
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.04841711381476751,
+        "radau": 0.04841711384024544
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.04841711281345648
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 1.36186469406765,
+        "radau": 1.3618646940572223
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 1.3618646940349162
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.29161734655589977,
+        "radau": 0.29161734655293536
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.2916173464433027
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0035671283226481405,
+        "radau": 0.003567128327158992
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.003567128327702672
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.3748771174543118,
+        "radau": 0.3748771174458648
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.37487711722466727
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 1.4004477018117378,
+        "radau": 1.400447701796203
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 1.400447701759756
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.37470722144118934,
+        "radau": 0.37470722142892327
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.3747072212099555
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 1.3619120374617666,
+        "radau": 1.3619120374525373
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 1.3619120374294214
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.13753285505125265,
+        "radau": 0.13753285504312057
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 0.1375328549245005
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 1.3631774566296802,
+        "radau": 1.3631774565138988
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.355443867810587e-08,
+      "bdf_distance": 1.3631774564897596
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.004667605183593208,
+        "radau": 0.004667605333686364
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.004667604820480862
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5088940399705763,
+        "radau": 0.5088940399815572
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.5088940397807861
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.003542135146711822,
+        "radau": 0.0035421351468485044
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.0035421351476857235
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.5529329617241718,
+        "radau": 0.5529329617152796
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.5529329614535509
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.51066856706339,
+        "radau": 0.5106685671690663
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.5106685662826254
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.5540678705708405,
+        "radau": 0.5540678705617219
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.5540678703007655
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.0012916341507348773,
+        "radau": 0.0012916343469779553
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.00129163362265735
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.04933877445120095,
+        "radau": 0.049338774420336226
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.04933877440744769
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.048539765533195715,
+        "radau": 0.048539765333669306
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.04853976628683208
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.6479958497933451,
+        "radau": 0.6479958497998947
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.6479958511098464
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.29012717387457765,
+        "radau": 0.29012717387862436
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.29012717376263686
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0035423443867604316,
+        "radau": 0.0035423443812430434
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.00354234437848508
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.37298166763841195,
+        "radau": 0.37298166763225865
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.3729816674156288
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.7258017911496335,
+        "radau": 0.7258017911728353
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.7258017923663093
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.3728598659508698,
+        "radau": 0.3728598659789141
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.3728598657670289
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.6480894162223583,
+        "radau": 0.6480894162014647
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.6480894175153145
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.1367510123225581,
+        "radau": 0.13675101235837267
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.13675101224805988
+    },
+    {
+      "history": 1103,
+      "position": "low",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.6541525107129976,
+        "radau": 0.6541525108957711
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 3.871694698870387e-08,
+      "bdf_distance": 0.6541525120460878
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.005254905310972238,
+        "radau": 0.005254905321634685
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.005254905197896997
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5478082310564373,
+        "radau": 0.5478082309695707
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.5478082309372203
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0011581326418375558,
+        "radau": 0.0011581325963400699
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.001158132643672895
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.4504047348289062,
+        "radau": 0.4504047348696956
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.4504047338853725
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5492227420666621,
+        "radau": 0.5492227419979746
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.5492227421822061
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.4505188098176586,
+        "radau": 0.4505188098431375
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.45051880887134305
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.005296707611728842,
+        "radau": 0.005296707589571988
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.005296707358911955
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.41379163721093615,
+        "radau": 0.4137916372022366
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.4137916377734919
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.41591635712437186,
+        "radau": 0.4159163571736367
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.41591635793268034
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 17.333446682538067,
+        "radau": 17.333446682529623
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 17.333446682925615
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.30311301996070145,
+        "radau": 0.3031130199194252
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.30311301990269474
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0005790733502068095,
+        "radau": 0.000579073327586146
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.0005790733512548886
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.22520349836923467,
+        "radau": 0.22520349838958828
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.2252034979001162
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 17.325026380768175,
+        "radau": 17.325026380755013
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 17.325026381130947
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.2252605364352929,
+        "radau": 0.22526053644803606
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.22526053596482384
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 17.333446685777393,
+        "radau": 17.333446685771143
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 17.333446686075842
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.24431266152550518,
+        "radau": 0.24431266151860453
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 0.24431266182981584
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": -1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 17.324099054966567,
+        "radau": 17.32409905500463
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 1.8267244050740317e-08,
+      "bdf_distance": 17.324099055232878
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 0.005469574226375791,
+        "radau": 0.005469574198580382
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.005469574342069687
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.5437719201809994,
+        "radau": 0.5437719200622234
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.5437719200432833
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0011404088675900062,
+        "radau": 0.0011404088956958253
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.0011404088859235516
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.4498065510549337,
+        "radau": 0.4498065510467468
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.4498065507102213
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 0.5453863304105631,
+        "radau": 0.5453863300867982
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.5453863299122671
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.44991177267832216,
+        "radau": 0.4499117726895307
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.4499117723302163
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 0.00550505467438164,
+        "radau": 0.005505054574574821
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.0055050548417597015
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.41021260813301896,
+        "radau": 0.4102126079957863
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.41021260916635255
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 6.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 0.4126225596913717,
+        "radau": 0.4126225590047229
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.41262256003226716
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state18",
+      "distances": {
+        "dop": 15.75529348915293,
+        "radau": 15.755293489140893
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 15.75529349407793
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env18_state78",
+      "distances": {
+        "dop": 0.3005367606505502,
+        "radau": 0.30053676059541695
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.3005367605844157
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state18",
+      "distances": {
+        "dop": 0.0005702113462834848,
+        "radau": 0.0005702113601087574
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.0005702113552200255
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_separation_env78_state78",
+      "distances": {
+        "dop": 0.22490442971650332,
+        "radau": 0.2249044297124245
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.22490442954713769
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env18",
+      "distances": {
+        "dop": 15.792563673294039,
+        "radau": 15.792563673292118
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 15.792563678282216
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "state_age_at_env78",
+      "distances": {
+        "dop": 0.22495704104372638,
+        "radau": 0.22495704104937764
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.22495704087271334
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state18",
+      "distances": {
+        "dop": 15.755293492267365,
+        "radau": 15.755293492250269
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 15.755293497121507
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "environment_age_at_state78",
+      "distances": {
+        "dop": 0.24186630281774757,
+        "radau": 0.24186630276159732
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 0.24186630313882557
+    },
+    {
+      "history": 1103,
+      "position": "high",
+      "sign": 1,
+      "window": 24.0,
+      "effect": "age_interaction",
+      "distances": {
+        "dop": 15.791558139722206,
+        "radau": 15.791558139727153
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "solver_waveform_max": 6.711843758555602e-08,
+      "bdf_distance": 15.791558144641384
+    }
+  ],
+  "max_bdf_log_error": 2.138747070623619e-09,
+  "max_bdf_waveform_error": 1.1237721087020702e-07,
+  "protocol_sha256": "6660e33274aba38c3451926c4ba3c2477d2cdfe5e715495dc0721b98753946b6",
+  "evidence_sha256": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env18_state18_low/paths.npz": "39ee2755b625c7a4ddba301e9e253801eeccd25fa33fc29996b0cc159a286448",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env18_state18_low/result.json": "751d4a996993ac6fb805e7cd9919d78d2edb497d0d1e6d44d3e09bfcaf6f3ddf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env18_state18_high/paths.npz": "96d9b86d4a31e7a95598e72e6e7d126fcbc94241c2ed67984f4b3c0fe1f5671c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env18_state18_high/result.json": "8ca263fda4057ee5df54fa020de6dcb4614f79ddb0972385e808fd98fc7f91d6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env18_state78_low/paths.npz": "836d7e3008f59bebb863b8d4dd04c5cdc158a9b5f3acf5a8e4c17de4a8d5aad4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env18_state78_low/result.json": "ddb2fab6be65e2668fb2422f79fc9cabdc1dd78792ba98dafa691eb9e46dfe7b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env18_state78_high/paths.npz": "81dd0a5a7ef9e5aed7cc6f69a3cf77ff6417413de6b0a417efd292a8ca80070e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env18_state78_high/result.json": "b564324580b7614916aeb336dcfeb0b36e1ad5b5d29b8fad9fab26bdad9bb6b1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env78_state18_low/paths.npz": "0d6abc14d42e05cb131454f94370ea0407d73e435065153b139c688620b47d41",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env78_state18_low/result.json": "572b85cebe421e0365deb5c6858cedbbe1dba6018ad4b1e5066343df7afd78eb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env78_state18_high/paths.npz": "aa42a9a69f2e90ebb9424434b6e7b3df2ee591e3c73d7afa549a6dee7d810bbd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env78_state18_high/result.json": "2e7c8d92ef36e69fcac853066663d54ea224acd0ac8b2dfa44faf77440dab4ca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env78_state78_low/paths.npz": "d32022a238d27e9bb78c1f5b9c7d2c390be04d95a4c3d444b3eafc68ce0ec923",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env78_state78_low/result.json": "46321fc71880a6558e7aa69d09aaa636a811a4d63df04fe0593d708d51814053",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env78_state78_high/paths.npz": "b23bb914d58d99b83dc16e1e328f5aeb635f1e23ae7223545ebd7509091ba716",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_low_env78_state78_high/result.json": "fa19bb4979f90c477749c77192c7929086972c512843da8ae5be1b16bbeed116",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env18_state18_low/paths.npz": "e67d15dabdd512802218f78c03157a4ec9fb2ab911c93eba62b54ab705dbe1ce",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env18_state18_low/result.json": "51dd7b3e620b29623adbec636d8ae0f0ec549603d3486a12076b2f5c3df6805e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env18_state18_high/paths.npz": "5a8fcdf92c5626e19de85d163eacf9b390a4fadbd9d65424bb531d013a1ea973",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env18_state18_high/result.json": "d6d6ec840f94d4d554fb2807bddd9c0b92a01a57209beea6ce6d82fba5af6439",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env18_state78_low/paths.npz": "cd08100ae2bad346d0725633e73d17f2af9b0e12f18348c4559880b12b1da871",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env18_state78_low/result.json": "39c50c8e74182e1d57c37fd795dbadfd200d4288a61ac11ea9633bd1a32d2830",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env18_state78_high/paths.npz": "e7363e48d3bed25eef679554788dc35151eb1e55bb00142d2ad21d0e93221c65",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env18_state78_high/result.json": "34ccc428978075f045b2b67a5e4283a64d7dae71c635642f52689dd3858835df",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env78_state18_low/paths.npz": "c8341734106a0b231a9ceae33317ddc86b1cecc160a34b2134c21465799777af",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env78_state18_low/result.json": "a27280a9eed499f932984bdae52a91fde2099e87b32a3cd0bc08e3b7e57a8720",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env78_state18_high/paths.npz": "e63c72f6074aab3fc104b3b5073f1a4ca0519f73d9085d1c6929ad45b51b7d15",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env78_state18_high/result.json": "70c7fbc55b9490256b441d645ce1ecf76668cdd7fdddc24a663d91110f5fd195",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env78_state78_low/paths.npz": "e3c152f9171cc23a040bb4b0ca60d2510c5a9839195010502f857a2d5184dab7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env78_state78_low/result.json": "e9a7600c15ec67a1a9e8bab1683b9e77191f15387ea3200ddcffb9ef3ce8b13b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env78_state78_high/paths.npz": "52cc43061bf262021d121e4e7ea988583bebb21c549101f609d1b2eab39ce5b5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1101_high_env78_state78_high/result.json": "bc17dc6e88c4b00d5a504d739ecc03251616935c83365bae74cd5f351cf2c23a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env18_state18_low/paths.npz": "76b000e876857e77f2e0c7afa201eee8505cf53cc0815250865931766e6d217a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env18_state18_low/result.json": "a9bb1d6ed8c8123b9a6c6105a0967f24218e89bb526e738a89a6269206f348da",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env18_state18_high/paths.npz": "e35725eeb868fd688c3afd27fcf74abb0b33c9ffe2e21823231fa47a6b8af17f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env18_state18_high/result.json": "b9179567abdaa732f4fa0f593f1ee75afa770eb8e9eb9ca12ee6cbf314efa320",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env18_state78_low/paths.npz": "a2468018b33b8273f76ca9844bd3d604694b827580c01de691b7b23215b4b568",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env18_state78_low/result.json": "7d7a7f8b7c336a24ae7d4883519942fe6182c291e14ddf77de2f1c0b8d045570",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env18_state78_high/paths.npz": "061148aee4e82a1fcf7746732c39895491006dbfccae39dbe2d208b2623cce02",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env18_state78_high/result.json": "70542365e1254bf6d9ccfb327ee7cf3d5a810a0448ba582baeacb4e0699a9273",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env78_state18_low/paths.npz": "fd77ae90656496f67623c07a1bec428e298e9ba3b50ab298f925af6b399ec28d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env78_state18_low/result.json": "070a435852056b4ea4b83d66bbb4d3b87ebcfa0c7fdaa05669b32b4c53e15f7b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env78_state18_high/paths.npz": "eea0b0bdf6856fc81bdebf2c94daa344fde722832f8be2d2a819e08549148d3d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env78_state18_high/result.json": "621744b696c2d8bb6d07c56c10f3eedb44ccf13ef9936cbf81577e242b639080",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env78_state78_low/paths.npz": "ff727013e3b39fbd72d8f30705a0436ca4d98755c8409b089c698001fef9a837",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env78_state78_low/result.json": "da56afa6b0c0e4ca830b3d9310e9722504307e9c099b24bd16fec6ec04704223",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env78_state78_high/paths.npz": "a49afc6b4fc9142cef90c5595984a16e9be3e2498beaf3f622e8cc870245ac9d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_low_env78_state78_high/result.json": "609dd36c0ca9529be944470cd3df559c4bbe6688e0a6d0c87cb4001d01df753f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env18_state18_low/paths.npz": "b385cb5f8e454e92cd19fb3e1b5f458bb83506a76f130350d85a1b2bb71afb5b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env18_state18_low/result.json": "59917057135aee523073846ee16e5e6852c1eafbf0438a80491cd4e2d26b7911",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env18_state18_high/paths.npz": "debaea782438776fdc7f597327c4c44505e5b81d29bb40c29455b202eb67f7ff",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env18_state18_high/result.json": "f644b87b92faaec8bf93be38f97730f4754a5937bbee12a64166270b100b31ff",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env18_state78_low/paths.npz": "20383541c391d936effbdf5251d86ab67d57ab06f91970037ccf4170ab4c25a1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env18_state78_low/result.json": "82fb047eadfc4e6da9507b6aa08e92f32a47d0d1aa324bc66bf003066e5f02de",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env18_state78_high/paths.npz": "c1a3cf49295ee132bc5d11a8bbca747ecf568dccf94fbfb81fce2e8b42fbbd5e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env18_state78_high/result.json": "e41e8b5b26f3d90c13b25ac7596b8ef8a51b03a0e44f58e11df8c461898bb9ef",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env78_state18_low/paths.npz": "f4d36e22ae31f2f9ab932b1441e40f9273baf5b2d53a4db020d22d567b1f7c8b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env78_state18_low/result.json": "827f4ae2baffa144d504ff167d84180cb034915bee62537ac714680bf12e4fab",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env78_state18_high/paths.npz": "65a5d9d04562f623ea4548a9f867b5bbf913aea4781be07aef7cb78e72a58bb8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env78_state18_high/result.json": "9016e413209f863443f040ef302fda2370779beca1da494b8f9520206eb33bd3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env78_state78_low/paths.npz": "83de72d2801315c53f51dde8fbb65e9a2843cb02a580e058dae237643d25c19e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env78_state78_low/result.json": "47a49f108f5b109043e61f912e14237beb12c6ef7368709ef5b47137567bbc9c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env78_state78_high/paths.npz": "f0d959323794cf8c260cc2d6c21e501f78915a1d017020e7579946f3257e76e9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1102_high_env78_state78_high/result.json": "2ac090a90577e3ccc91cd9f7f29b6f2e5f0c2a214c2709eb23a80f53f57991e3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env18_state18_low/paths.npz": "5600d8a9b8de970bd0cdbd494767103c2bd70c19369fbc8d712e481197ec8f5f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env18_state18_low/result.json": "9751d3063c17995c68865a80e6b26abeee887f4a649a970a97088c11b2441f4c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env18_state18_high/paths.npz": "13e6535f91efdcef632db609973559aed62d18b8a01feebad80ddfe49cc5b768",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env18_state18_high/result.json": "c7c7f17860dff8e507356e1bfca8957ccac189120f9eaea310d8189625cbfa72",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env18_state78_low/paths.npz": "3601a53bdfc1f682200b8faaf81a4cb3ab9dee019dcee938a5e76e4d3980332c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env18_state78_low/result.json": "fdcf6c7b58341d7e6b6f217454772cb072d4ef590fbc17c15d2d45dceb49f4fa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env18_state78_high/paths.npz": "2dfc64552db4b4a23141dde315e25803efcfb3d90d5fa5d337ce36bf4b75bd20",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env18_state78_high/result.json": "4c620499acfd7562de644ec507cfb46f884768c4a454ee2465d32a133ded9f3b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env78_state18_low/paths.npz": "3b5f71a6f9df29e57464954235a651efd79b0fbea05f2038f2ecadb738d1727b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env78_state18_low/result.json": "0f8c79ea3527487bf26ffe81e7a8ddf446d150b5334ee4df00efcd11d733459a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env78_state18_high/paths.npz": "3ed0f9588b328f12293185e25247d432463b32c4bad569355ab7210ace46d0e7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env78_state18_high/result.json": "1c0255c7facff7f167553a6c69241fd6f9cb14d1071af9d68b7d4899100a386e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env78_state78_low/paths.npz": "a98818b917be66dc05be5f9c84c88068c4495acfbc80a4e31b053db5f486e82a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env78_state78_low/result.json": "0aa23bf23decd21dfd79dbe9c720e3407c6aea20d4a8e536ce040f4c0bceb045",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env78_state78_high/paths.npz": "d0b45258f6cfa220313a7ad0e082916ffa1a78a89e7c01aed3031d2a8e143170",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_low_env78_state78_high/result.json": "2731d0beb4e579855408b4cb9613f6a02734ddd8c3e428a901d2f9a4dd47a744",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env18_state18_low/paths.npz": "485867d4b702aa8d5ac93e56d93abe801c4882f1431a81615055e0463136cf9c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env18_state18_low/result.json": "499ddc40203d7c2e848acb1c7b0c91adfbd718213c075758c6b5b7a399127dd8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env18_state18_high/paths.npz": "7451abd144d5600a152c0c2b1a784b14a43d6ef94e9f48ad392cc99b7923f466",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env18_state18_high/result.json": "8cede2144ce411cc9fbb5624d8424644cf0cf67269e14ce2d38d249d80dd1811",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env18_state78_low/paths.npz": "4a29b1c99bca2fcdc4ee92b63fbc529797a7eb2eec55f46db82523085a7986e9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env18_state78_low/result.json": "0e6495a5fdff76b5dce51b919688792abea2f90715e12ee770477d87efac932a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env18_state78_high/paths.npz": "47e7c9c95988a231200fe1fe810137e6761c100cfc8cbce153a691e7cd59bc22",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env18_state78_high/result.json": "df2feac5a09239c85111d7bfcb25a02215f681118e6ef823ed9dfab7747eac65",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env78_state18_low/paths.npz": "1127a5af32e830f76a50cb90e4603f8108f43b671455ceb2d4ad0c7eec463d44",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env78_state18_low/result.json": "74903feb26d60267cdec023519ceeedc6ed3c62b7b99622732ddbfad5d48a863",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env78_state18_high/paths.npz": "ba4c773191a3ac0750d791d29fab6af5b4d8daf42c87cfbd1187696176a64210",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env78_state18_high/result.json": "ec4bca704cc14b8793d0a4fad15e1ea304f55e706eed88dc457e2895c497189f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env78_state78_low/paths.npz": "f30b4590813b23eb3efd77d69504748b1a5e510d6138b5e22084079bd8e50f68",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env78_state78_low/result.json": "b5520e14311687a18088ec105dafb19411d4dde18c3fd6476098ec931b0907ed",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env78_state78_high/paths.npz": "b6df302369423d638d3c35e0fa9c874c304eeab93ea75910579a5f6f8ebd2e89",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/h1103_high_env78_state78_high/result.json": "07e7cfc770ce027ee3504365e43d6345637c4434151b7c25cf41bd18ffbf960b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/protocol.json": "6660e33274aba38c3451926c4ba3c2477d2cdfe5e715495dc0721b98753946b6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/summary.json": "065cd8563dfc02c24432cef587c3a21f6c041f4ae684a78a3ab91d3445863c64",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/crossed-age-response/status.json": "b396bd19865c61390d027a868b2aa285a1f9fc862ca61b9c5fe12f166129c915"
+  },
+  "review_source_sha256": "e8880150e79d5c7a1be9a61b78e0213d33973482a162c11e09991de4f6cb341c",
+  "seconds": 25.802984129986726
+}

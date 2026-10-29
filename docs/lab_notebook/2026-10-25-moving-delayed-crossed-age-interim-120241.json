@@ -1,0 +1,236 @@
+{
+  "observed_at": "2026-10-25T12:02:41.981517-04:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-delayed-crossed-age-response",
+  "protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e",
+  "coordinator_status": {
+    "protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e",
+    "total": 144,
+    "attempt": "20261025T123534525553Z",
+    "state": "running",
+    "completed": 21,
+    "current": "h1103_high_env78_state18_low_wait_refined",
+    "stage": "wait",
+    "seconds": 12416.895228020032
+  },
+  "completed_wait_tails": 21,
+  "planned_wait_tails": 24,
+  "total_planned_new_paths": 144,
+  "completed_timestep_pairs": 10,
+  "all_recorded_checks_pass": true,
+  "progress": null,
+  "max_timestep_errors": {
+    "chemical_log_max": 0.0003229526958838944,
+    "polarity_abs_max": 6.422873183545286e-06,
+    "relative_volume_max": 1.365494628480235e-08,
+    "relative_transport_max": 5.584374891063863e-06,
+    "unmatched_observations_max": 0
+  },
+  "physical_extrema": {
+    "max_volume_error": 0.011249582945265901,
+    "min_radius": 8.511899295024849,
+    "max_clipping": 0.0,
+    "dilution_amount_error": 4.440892098500626e-16
+  },
+  "max_boundary_occupancy": 1.2703965657223648e-09,
+  "max_conservative_residual": 3.3306690738754696e-16,
+  "max_frozen_solver_log_error": 6.783595906992576e-11,
+  "completed_wait_endpoints": [
+    {
+      "history": 1101,
+      "environment_age": 18,
+      "state_age": 78,
+      "levels": {
+        "fine": {
+          "target_log_rms": 1.8149832312999823,
+          "neighbor_log_rms": 1.0895188020832705,
+          "target_low": [
+            0.13296295588630958,
+            0.6976893533825964
+          ],
+          "target_high": [
+            1.5590153308190846,
+            1.4430671388778757
+          ],
+          "relative_network_difference": 0.011188332993278611
+        },
+        "refined": {
+          "target_log_rms": 1.8149793730284887,
+          "neighbor_log_rms": 1.089524540060475,
+          "target_low": [
+            0.13296346498854986,
+            0.6976924791572356
+          ],
+          "target_high": [
+            1.559014626561679,
+            1.443066718639543
+          ],
+          "relative_network_difference": 0.011187584051347446
+        }
+      },
+      "interpretation": "Descriptive unpulsed chemical separation after 24 moving units; no response or identity classification."
+    },
+    {
+      "history": 1101,
+      "environment_age": 78,
+      "state_age": 18,
+      "levels": {
+        "fine": {
+          "target_log_rms": 4.030995211332122e-08,
+          "neighbor_log_rms": 4.79434911976261e-08,
+          "target_low": [
+            1.4449671170181584,
+            1.3704988734615657
+          ],
+          "target_high": [
+            1.444967180252893,
+            1.3704989235301288
+          ],
+          "relative_network_difference": 1.4324148743850006e-07
+        },
+        "refined": {
+          "target_log_rms": 3.93058122784787e-08,
+          "neighbor_log_rms": 4.862939401468777e-08,
+          "target_low": [
+            1.4449666777932335,
+            1.3704985677546069
+          ],
+          "target_high": [
+            1.4449667399238837,
+            1.37049861603561
+          ],
+          "relative_network_difference": 6.664351967094325e-08
+        }
+      },
+      "interpretation": "Descriptive unpulsed chemical separation after 24 moving units; no response or identity classification."
+    },
+    {
+      "history": 1102,
+      "environment_age": 18,
+      "state_age": 78,
+      "levels": {
+        "fine": {
+          "target_log_rms": 1.7868862706496835,
+          "neighbor_log_rms": 1.069320099080205,
+          "target_low": [
+            0.13938705879949942,
+            0.7202486808467489
+          ],
+          "target_high": [
+            1.5779767695368085,
+            1.4579813797553953
+          ],
+          "relative_network_difference": 0.012270844913818831
+        },
+        "refined": {
+          "target_log_rms": 1.786883447779533,
+          "neighbor_log_rms": 1.0693043472739556,
+          "target_low": [
+            0.13938741969083351,
+            0.7202506848289627
+          ],
+          "target_high": [
+            1.5779757881889407,
+            1.4579806889636269
+          ],
+          "relative_network_difference": 0.01227011409114521
+        }
+      },
+      "interpretation": "Descriptive unpulsed chemical separation after 24 moving units; no response or identity classification."
+    },
+    {
+      "history": 1102,
+      "environment_age": 78,
+      "state_age": 18,
+      "levels": {
+        "fine": {
+          "target_log_rms": 4.84937139610848e-07,
+          "neighbor_log_rms": 6.163212746172693e-07,
+          "target_low": [
+            1.4537425272454152,
+            1.3769240901025481
+          ],
+          "target_high": [
+            1.4537417522370746,
+            1.3769234960768948
+          ],
+          "relative_network_difference": 8.305489161481512e-07
+        },
+        "refined": {
+          "target_log_rms": 4.826971529579346e-07,
+          "neighbor_log_rms": 6.141753092085646e-07,
+          "target_low": [
+            1.4537420715279896,
+            1.3769237700458465
+          ],
+          "target_high": [
+            1.4537412991929322,
+            1.3769231798271615
+          ],
+          "relative_network_difference": 8.038735348845754e-07
+        }
+      },
+      "interpretation": "Descriptive unpulsed chemical separation after 24 moving units; no response or identity classification."
+    },
+    {
+      "history": 1103,
+      "environment_age": 18,
+      "state_age": 78,
+      "levels": {
+        "fine": {
+          "target_log_rms": 1.6606388467698845,
+          "neighbor_log_rms": 1.23430065462794,
+          "target_low": [
+            0.16496765369723676,
+            0.790011131433854
+          ],
+          "target_high": [
+            1.5918986380230506,
+            1.4591470902207386
+          ],
+          "relative_network_difference": 0.01094513500311129
+        },
+        "refined": {
+          "target_log_rms": 1.6606391766348805,
+          "neighbor_log_rms": 1.2343118014517989,
+          "target_low": [
+            0.16496735222701836,
+            0.7900107246881741
+          ],
+          "target_high": [
+            1.5918967166565672,
+            1.459145599289388
+          ],
+          "relative_network_difference": 0.010944422283029883
+        }
+      },
+      "interpretation": "Descriptive unpulsed chemical separation after 24 moving units; no response or identity classification."
+    }
+  ],
+  "delayed_response_status": "Not started: all waiting endpoints must pass before common-dose calibration and challenges.",
+  "timing": {
+    "completed_wait_mean_seconds_by_clock": {
+      "fine": 435.9838701933411,
+      "refined": 758.7719648202067
+    },
+    "prior_six_unit_mean_seconds_by_clock": {
+      "fine": 196.95835085824365,
+      "refined": 305.4038795730901
+    },
+    "remaining_wait_hours": 0.5426466110649318,
+    "remaining_challenge_paths": 120,
+    "remaining_challenge_hours": 8.37270384052223,
+    "setup_allowance_minutes": 9,
+    "remaining_central_hours": 9.065350451587161,
+    "remaining_range_hours": [
+      8.0,
+      11.0
+    ],
+    "central_finish": "2026-10-25T21:06:37.243143-04:00",
+    "finish_range": [
+      "2026-10-25T20:02:41.981517-04:00",
+      "2026-10-25T23:02:41.981517-04:00"
+    ],
+    "basis": "Observed 18-unit wait means, current progress, and accepted six-unit timings for 60 fine plus 60 refined challenge paths; interval allows challenge throughput and checkpoint overhead variation. Final independent audit excluded."
+  },
+  "scope": "Interim inspection of saved completed results, timestep reports and endpoint chemistry; no complete-checkpoint rehash or independent final response audit and no acceptance."
+}

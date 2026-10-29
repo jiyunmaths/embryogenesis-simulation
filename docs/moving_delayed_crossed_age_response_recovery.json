@@ -1,0 +1,35 @@
+{
+  "kind": "reporting-only-stopiteration-recovery",
+  "stopped_status": {
+    "protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e",
+    "total": 144,
+    "attempt": "20261025T123534525553Z",
+    "state": "failed",
+    "completed": 64,
+    "error": "StopIteration()",
+    "seconds": 25079.663341204054
+  },
+  "protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-25-moving-delayed-crossed-age-recovery/review.json",
+  "review_sha256": "4d76af81bed9ed5c4c0be9f3e1ec4473b4f92e5dbcc7ba0d0beaa033083328b5",
+  "recovery_sources_sha256": {
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/moving_delayed_crossed_age_recovery.py": "91bd80d524b42bef0a71f4d78ee891d1c7c038a3dbc7b6d484755ac842c652d0",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_moving_delayed_crossed_age_recovery.py": "89672b0fd4835be4c6e504ad921f936d41206f79ebd1764e1d831ae049c42b37",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/moving_delayed_crossed_age_recovery.md": "2b4567aad0317e527191b339cb045d68acb7053dc7fff149d7d66a24468d6a2c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-25-moving-delayed-crossed-age-recovery/review.py": "83351eb347580b478d21d243e77d5e2e3c15a1693f69828b906eec85d8f84d29",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-launches/2026-10-25-moving-delayed-crossed-age-recovery/launch.py": "39e92a7c0418f5144244e19d53a50ae6ee5a011898246eb702d1f65868738e6a"
+  },
+  "historical_evidence_relocations": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-delayed-crossed-age-response/status.json": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-25-moving-delayed-crossed-age-recovery/failed-status.json",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-delayed-crossed-age-response/run.log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-25-moving-delayed-crossed-age-recovery/failed-run.log"
+  },
+  "preserved_failure_sha256": {
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-25-moving-delayed-crossed-age-recovery/failed-status.json": "36e9b92a409b6b09f1a086a2ff56d368f947ee739b34f54c9a2ff2847cf75107",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-25-moving-delayed-crossed-age-recovery/failed-run.log": "17392646896f041a49b380956c37faf3e56fb9f7c63b49d328ade72f5102f270"
+  },
+  "modification": "Add timestep level to the waiting-report lookup; numerical runner and all gates unchanged.",
+  "tests_passed": 61,
+  "reused_completed_paths": 64,
+  "remaining_paths": 80,
+  "scope": "Scoped reporting recovery following partial saved-data/BDF review; no final three-history acceptance."
+}

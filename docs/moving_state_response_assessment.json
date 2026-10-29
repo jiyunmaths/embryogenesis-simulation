@@ -1,0 +1,1185 @@
+{
+  "scoped_response_accepted": true,
+  "independent_histories": 3,
+  "moving_paths": 36,
+  "timestep_pairs": 18,
+  "physical_window": [
+    330,
+    354
+  ],
+  "response_windows": [
+    6,
+    24
+  ],
+  "backend": "original WithdrawalGpu",
+  "review_path": "archive/study-reviews/2026-10-16-moving-state-response/review.json",
+  "review_sha256": "932a1872bad6dc25208a7447d8b7d4e8117d5a2e01d4764c6fb69c17e99a2d24",
+  "protocol_sha256": "dd5c747df7d395a4574891f591329c930cde07429a0acda7385e3242d54647eb",
+  "reviewed_at": "2026-10-16T23:00:57-04:00",
+  "completed_at": "2026-10-16T21:34:02-04:00",
+  "max_timestep_errors": {
+    "chemical_log_max": 1.0597516171412094e-06,
+    "polarity_abs_max": 1.0769603086581425e-07,
+    "relative_volume_max": 2.643244734201744e-09,
+    "relative_transport_max": 7.564922920420354e-08,
+    "unmatched_observations_max": 0.0
+  },
+  "max_bdf_log_error": 1.0732881250995242e-10,
+  "max_bdf_normalized_wave_error": 1.04685146315453e-09,
+  "max_waveform_timestep_error": 2.965558525414025e-06,
+  "outcomes": [
+    {
+      "history": 1101,
+      "factor": 0.9,
+      "arm": "moving",
+      "window": 6.0,
+      "waveform_timestep_max": 1.783767807017611e-06,
+      "rms_timestep_uncertainty": 8.049249827582728e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.551883131524035,
+        "refined": 0.5518836974514005
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0006961846428065259,
+        "high": 0.07591666463277658
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002235527731120831
+        ],
+        "high": [
+          1.185586427319457,
+          1.5411649923782038
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1701629132658735,
+          0.004679734984813782
+        ],
+        "high": [
+          1.9704435600143457,
+          2.877782618125124
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -0.006707803899125783,
+          -1.5487669632334387e-05
+        ],
+        "high": [
+          -0.006812736621565665,
+          -0.016625857605107833
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 0.9,
+      "arm": "moving",
+      "window": 24.0,
+      "waveform_timestep_max": 1.783767807017611e-06,
+      "rms_timestep_uncertainty": 4.109547563810968e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2759488347547594,
+        "refined": 0.2759491177907153
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0006961846428065259,
+        "high": 0.07591666463277658
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002235527731120831
+        ],
+        "high": [
+          1.185586427319457,
+          1.5411649923782038
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.17846445455856,
+          0.005113310871487324
+        ],
+        "high": [
+          1.979611669590095,
+          2.8978177149354414
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          3.4411770677152446e-05,
+          2.5582273915429398e-05
+        ],
+        "high": [
+          9.122347421785799e-05,
+          7.984989312104931e-05
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 0.9,
+      "arm": "frozen",
+      "window": 6.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5518789893882167,
+        "refined": 0.5518789893882167
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0006959414245112334,
+        "high": 0.07595081041410333
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002235808694499655
+        ],
+        "high": [
+          1.1855914892554165,
+          1.5408892080059977
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1691372418084554,
+          0.004762576918766436
+        ],
+        "high": [
+          1.9743070852847358,
+          2.878752538007831
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -0.006684684607821658,
+          -4.1116656617738023e-05
+        ],
+        "high": [
+          -0.0071124244757647115,
+          -0.017095922479404408
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 0.9,
+      "arm": "frozen",
+      "window": 24.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2759468796963523,
+        "refined": 0.2759468796963523
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0006959414245112334,
+        "high": 0.07595081041410333
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002235808694499655
+        ],
+        "high": [
+          1.1855914892554165,
+          1.5408892080059977
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1772581816663423,
+          0.004814667842631568
+        ],
+        "high": [
+          1.98240866672459,
+          2.8981251081426302
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -2.4475355855713887e-09,
+          -1.1653280503306957e-11
+        ],
+        "high": [
+          -5.342350624368125e-08,
+          -3.2702735273505e-08
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 1.1,
+      "arm": "moving",
+      "window": 6.0,
+      "waveform_timestep_max": 1.810440332095098e-06,
+      "rms_timestep_uncertainty": 7.720681947733444e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5357390548310498,
+        "refined": 0.5357396195267466
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0007762210719868678,
+        "high": 0.08385103737219457
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002676517237592079
+        ],
+        "high": [
+          1.1587938617247102,
+          1.5637636915143964
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.2448812434587309,
+          0.005485580260102408
+        ],
+        "high": [
+          1.7850678604173644,
+          2.781005210316541
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          0.00759485767488238,
+          1.8337189352066494e-05
+        ],
+        "high": [
+          0.006990755557004926,
+          0.019908356619987487
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 1.1,
+      "arm": "moving",
+      "window": 24.0,
+      "waveform_timestep_max": 1.810440332095098e-06,
+      "rms_timestep_uncertainty": 4.002452966410197e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2678793342199433,
+        "refined": 0.267879616655385
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0007762210719868678,
+        "high": 0.08385103737219457
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002676517237592079
+        ],
+        "high": [
+          1.1587938617247102,
+          1.5637636915143964
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.2542813543976679,
+          0.005969210580677017
+        ],
+        "high": [
+          1.7950695383519937,
+          2.8031902888481923
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -3.8365213232277094e-05,
+          -2.8537507376103247e-05
+        ],
+        "high": [
+          -8.39168147723636e-05,
+          -7.351908588581087e-05
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 1.1,
+      "arm": "frozen",
+      "window": 6.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5356819169995838,
+        "refined": 0.5356819169995838
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0007759526463728783,
+        "high": 0.08388626911507488
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.0026767368353905192
+        ],
+        "high": [
+          1.1587946599492587,
+          1.5635177384532408
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.2437588360783967,
+          0.005577413161600088
+        ],
+        "high": [
+          1.7868115331684669,
+          2.7812177393338797
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          0.007567864344866515,
+          4.680020658542623e-05
+        ],
+        "high": [
+          0.007258277371158617,
+          0.02031864348361798
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 1.1,
+      "arm": "frozen",
+      "window": 24.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.26785082890446976,
+        "refined": 0.26785082890446976
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0007759526463728783,
+        "high": 0.08388626911507488
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.0026767368353905192
+        ],
+        "high": [
+          1.1587946599492587,
+          1.5635177384532408
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.2529566760001138,
+          0.005636402132043253
+        ],
+        "high": [
+          1.7958324127921734,
+          2.802767235810149
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          2.7733158082333493e-09,
+          1.2927533189611387e-11
+        ],
+        "high": [
+          7.083074853625298e-08,
+          7.136912472648742e-08
+        ]
+      }
+    },
+    {
+      "history": 1102,
+      "factor": 0.9,
+      "arm": "moving",
+      "window": 6.0,
+      "waveform_timestep_max": 1.770378586840593e-06,
+      "rms_timestep_uncertainty": 8.026719422410273e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5521416975435658,
+        "refined": 0.5521422619648517
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0007039528420032896,
+        "high": 0.07620122445380935
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002248265262419987
+        ],
+        "high": [
+          1.185740218928362,
+          1.5392168548404066
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1705762930161354,
+          0.004708297317147731
+        ],
+        "high": [
+          1.9829957646576624,
+          2.8841823831585574
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -0.0067192625550528155,
+          -1.5046660565469575e-05
+        ],
+        "high": [
+          -0.007124312842138135,
+          -0.01715431910391091
+        ]
+      }
+    },
+    {
+      "history": 1102,
+      "factor": 0.9,
+      "arm": "moving",
+      "window": 24.0,
+      "waveform_timestep_max": 1.770378586840593e-06,
+      "rms_timestep_uncertainty": 4.222759427204249e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.276078322706502,
+        "refined": 0.2760786049782009
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0007039528420032896,
+        "high": 0.07620122445380935
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002248265262419987
+        ],
+        "high": [
+          1.185740218928362,
+          1.5392168548404066
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1788999047773765,
+          0.005151685493760428
+        ],
+        "high": [
+          1.9921709732411257,
+          2.9044014940303344
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          3.538273236484806e-05,
+          2.6293311732517157e-05
+        ],
+        "high": [
+          9.07644721627668e-05,
+          7.945538254561064e-05
+        ]
+      }
+    },
+    {
+      "history": 1102,
+      "factor": 0.9,
+      "arm": "frozen",
+      "window": 6.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5521409465349343,
+        "refined": 0.5521409465349343
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0007037058999913592,
+        "high": 0.07623459451209195
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.00224856526849367
+        ],
+        "high": [
+          1.1857453211150528,
+          1.5389368551236708
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1695519085939003,
+          0.004793479884094688
+        ],
+        "high": [
+          1.9869626450967959,
+          2.8859373462883013
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -0.006696969008812028,
+          -4.1333397338400516e-05
+        ],
+        "high": [
+          -0.007443420167233923,
+          -0.017650994448119156
+        ]
+      }
+    },
+    {
+      "history": 1102,
+      "factor": 0.9,
+      "arm": "frozen",
+      "window": 24.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2760780922637162,
+        "refined": 0.2760780922637162
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0007037058999913592,
+        "high": 0.07623459451209195
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.00224856526849367
+        ],
+        "high": [
+          1.1857453211150528,
+          1.5389368551236708
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1776908025842319,
+          0.004845906165087958
+        ],
+        "high": [
+          1.995083975238988,
+          2.905504942894405
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -2.4648706174557718e-09,
+          -1.1002070868525523e-11
+        ],
+        "high": [
+          -4.773732492528486e-08,
+          -2.1718717000458258e-08
+        ]
+      }
+    },
+    {
+      "history": 1102,
+      "factor": 1.1,
+      "arm": "moving",
+      "window": 6.0,
+      "waveform_timestep_max": 1.8180217342678162e-06,
+      "rms_timestep_uncertainty": 7.693554842738235e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5357187090830186,
+        "refined": 0.5357192853963786
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.00078489744212885,
+        "high": 0.08412428105070005
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.0026917550647737086
+        ],
+        "high": [
+          1.1588403692657807,
+          1.5621697337869775
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.245350874800932,
+          0.005518847646347503
+        ],
+        "high": [
+          1.7919042552584026,
+          2.783856506756692
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          0.0076081344053756505,
+          1.7704021346145814e-05
+        ],
+        "high": [
+          0.007287014572569972,
+          0.020392885304244445
+        ]
+      }
+    },
+    {
+      "history": 1102,
+      "factor": 1.1,
+      "arm": "moving",
+      "window": 24.0,
+      "waveform_timestep_max": 1.8180217342678162e-06,
+      "rms_timestep_uncertainty": 4.0638348773599197e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2678693373744896,
+        "refined": 0.267869625627803
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.00078489744212885,
+        "high": 0.08412428105070005
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.0026917550647737086
+        ],
+        "high": [
+          1.1588403692657807,
+          1.5621697337869775
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.254776354983221,
+          0.006013976222812684
+        ],
+        "high": [
+          1.8018825222448953,
+          2.806160361120328
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -3.951074552904719e-05,
+          -2.9316577009744457e-05
+        ],
+        "high": [
+          -8.343652050649311e-05,
+          -7.30929815880853e-05
+        ]
+      }
+    },
+    {
+      "history": 1102,
+      "factor": 1.1,
+      "arm": "frozen",
+      "window": 6.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5356632622234355,
+        "refined": 0.5356632622234355
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.000784622016710712,
+        "high": 0.08415872690555773
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.0026920033955121067
+        ],
+        "high": [
+          1.1588411634746716,
+          1.5619200480319009
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.2442299462038267,
+          0.005613412840744303
+        ],
+        "high": [
+          1.7942759782817281,
+          2.784088282906333
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          0.007582132328253964,
+          4.705133521178615e-05
+        ],
+        "high": [
+          0.007571199854022543,
+          0.020825643072821233
+        ]
+      }
+    },
+    {
+      "history": 1102,
+      "factor": 1.1,
+      "arm": "frozen",
+      "window": 24.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2678417002800893,
+        "refined": 0.2678417002800893
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.000784622016710712,
+        "high": 0.08415872690555773
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.0026920033955121067
+        ],
+        "high": [
+          1.1588411634746716,
+          1.5619200480319009
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.2534485691034005,
+          0.0056727884657123695
+        ],
+        "high": [
+          1.803269359389316,
+          2.8057529633266216
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          2.793183532690338e-09,
+          1.2748145902604816e-11
+        ],
+        "high": [
+          6.495995481060244e-08,
+          5.8115029876035277e-08
+        ]
+      }
+    },
+    {
+      "history": 1103,
+      "factor": 0.9,
+      "arm": "moving",
+      "window": 6.0,
+      "waveform_timestep_max": 2.965558525414025e-06,
+      "rms_timestep_uncertainty": 1.1001178332499315e-06,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5222882086275951,
+        "refined": 0.522289215403026
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 6.26110431187845e-05,
+        "high": 0.18090529421903484
+      },
+      "peak_absolute_gain": {
+        "low": [
+          0.9999999999999988,
+          9.845627097590357e-06
+        ],
+        "high": [
+          1.143919789622029,
+          1.691940514264952
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          0.9624962871368573,
+          1.8451222386527237e-05
+        ],
+        "high": [
+          1.5178813981595134,
+          2.610317638062917
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -0.002220934359636628,
+          1.1819078646635195e-06
+        ],
+        "high": [
+          -0.007672348847525495,
+          -0.021342735823090327
+        ]
+      }
+    },
+    {
+      "history": 1103,
+      "factor": 0.9,
+      "arm": "moving",
+      "window": 24.0,
+      "waveform_timestep_max": 2.965558525414025e-06,
+      "rms_timestep_uncertainty": 5.582767248369827e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2611516497440304,
+        "refined": 0.26115215330745273
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 6.26110431187845e-05,
+        "high": 0.18090529421903484
+      },
+      "peak_absolute_gain": {
+        "low": [
+          0.9999999999999988,
+          9.845627097590357e-06
+        ],
+        "high": [
+          1.143919789622029,
+          1.691940514264952
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          0.9647196263489358,
+          4.3549850001498e-05
+        ],
+        "high": [
+          1.5253486868997215,
+          2.6283618212136766
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          2.0905497674568302e-06,
+          1.3715906641848208e-06
+        ],
+        "high": [
+          9.683176991569987e-05,
+          8.115121610505636e-05
+        ]
+      }
+    },
+    {
+      "history": 1103,
+      "factor": 0.9,
+      "arm": "frozen",
+      "window": 6.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5221927025138432,
+        "refined": 0.5221927025138432
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 6.260535272105393e-05,
+        "high": 0.18094387480005575
+      },
+      "peak_absolute_gain": {
+        "low": [
+          0.9999999999999988,
+          9.897259256601757e-06
+        ],
+        "high": [
+          1.1439213696579738,
+          1.6918417416532503
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          0.9618348544480428,
+          1.9807896765700413e-05
+        ],
+        "high": [
+          1.5174010053827687,
+          2.6091078166404245
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -0.0022005394598757447,
+          -1.7476229147308668e-07
+        ],
+        "high": [
+          -0.007728899467623419,
+          -0.021282565925845497
+        ]
+      }
+    },
+    {
+      "history": 1103,
+      "factor": 0.9,
+      "arm": "frozen",
+      "window": 24.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.26110380131653477,
+        "refined": 0.26110380131653477
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 6.260535272105393e-05,
+        "high": 0.18094387480005575
+      },
+      "peak_absolute_gain": {
+        "low": [
+          0.9999999999999988,
+          9.897259256601757e-06
+        ],
+        "high": [
+          1.1439213696579738,
+          1.6918417416532503
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          0.9640263408606603,
+          2.0027778982960422e-05
+        ],
+        "high": [
+          1.5235822043948237,
+          2.6260867657551263
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -6.854139466682123e-11,
+          5.121163147304052e-13
+        ],
+        "high": [
+          -9.813625934965217e-09,
+          -2.0326973472910183e-08
+        ]
+      }
+    },
+    {
+      "history": 1103,
+      "factor": 1.1,
+      "arm": "moving",
+      "window": 6.0,
+      "waveform_timestep_max": 2.7844828851542047e-06,
+      "rms_timestep_uncertainty": 9.96340170868958e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5233110528434531,
+        "refined": 0.5233119175726448
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 6.9273181744876e-05,
+        "high": 0.19915327523281354
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          1.1671433216547366e-05
+        ],
+        "high": [
+          1.1246831395567731,
+          1.6940856197338217
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.012862643121841,
+          2.135904663706639e-05
+        ],
+        "high": [
+          1.4717651781860346,
+          2.649196368560794
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          0.002460630496577731,
+          -1.2537578930438727e-06
+        ],
+        "high": [
+          0.0080136907404455,
+          0.021694433732353472
+        ]
+      }
+    },
+    {
+      "history": 1103,
+      "factor": 1.1,
+      "arm": "moving",
+      "window": 24.0,
+      "waveform_timestep_max": 2.7844828851542047e-06,
+      "rms_timestep_uncertainty": 5.071045417663411e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2616635028473169,
+        "refined": 0.26166393538020705
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 6.9273181744876e-05,
+        "high": 0.19915327523281354
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          1.1671433216547366e-05
+        ],
+        "high": [
+          1.1246831395567731,
+          1.6940856197338217
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.015326159937532,
+          4.9095225042009946e-05
+        ],
+        "high": [
+          1.4793357285945223,
+          2.6676551353369544
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -2.321900427512568e-06,
+          -1.548933689785625e-06
+        ],
+        "high": [
+          -9.23202102021617e-05,
+          -7.739318554911594e-05
+        ]
+      }
+    },
+    {
+      "history": 1103,
+      "factor": 1.1,
+      "arm": "frozen",
+      "window": 6.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5232097283601956,
+        "refined": 0.5232097283601956
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 6.926877304625899e-05,
+        "high": 0.19918985764623331
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          1.1732951299247084e-05
+        ],
+        "high": [
+          1.1246841788059758,
+          1.693988197609638
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.0121502862539822,
+          2.2887847472664862e-05
+        ],
+        "high": [
+          1.4712694584039223,
+          2.647911330276658
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          0.0024379901092674216,
+          1.9372041331963477e-07
+        ],
+        "high": [
+          0.00806046962012354,
+          0.021625064872697147
+        ]
+      }
+    },
+    {
+      "history": 1103,
+      "factor": 1.1,
+      "arm": "frozen",
+      "window": 24.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2616127388861016,
+        "refined": 0.2616127388861016
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 6.926877304625899e-05,
+        "high": 0.19918985764623331
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          1.1732951299247084e-05
+        ],
+        "high": [
+          1.1246841788059758,
+          1.693988197609638
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.014578523587459,
+          2.3131476593857982e-05
+        ],
+        "high": [
+          1.4776118973768184,
+          2.6653465030177377
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          7.595537296443218e-11,
+          -2.2132197747591486e-13
+        ],
+        "high": [
+          1.0251624672855813e-08,
+          2.105836212938546e-08
+        ]
+      }
+    }
+  ],
+  "limitations": "Saved-data audit; original CPU-prefix/GPU restart and every-step checks verified as records, not rerun. Three existing mature histories, intact coupling, unequal absolute doses and potentially differing geometry. No autonomous or lineage identity claim."
+}

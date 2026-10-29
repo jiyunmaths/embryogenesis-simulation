@@ -1,0 +1,322 @@
+{
+  "accepted_moving_contact_law_comparison": true,
+  "independent_histories": 1,
+  "selected_history": 1103,
+  "new_histories": 0,
+  "paths": 8,
+  "timestep_pairs": 4,
+  "elapsed_model_time": 240.0,
+  "origin": 258.0,
+  "final_time": 498.0,
+  "refined_results": [
+    {
+      "job": "h1103_membrane_uniform_probe_refined",
+      "law": "membrane",
+      "start": "uniform_probe",
+      "clock": "refined",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 5.53422826831288e-09,
+        "late_min_contrast": 5.53422826831288e-09,
+        "contrast_at_60": 0.0007224274896149321
+      },
+      "initial_contrast": 0.0006896405948620619,
+      "max_contrast": 0.0008664862949768893,
+      "max_contrast_at": 40.5,
+      "minimum_contrast": 5.53422826831288e-09,
+      "initial_growth": 0.03909366920351953,
+      "final_growth": -0.16902248006885134,
+      "first_zero_mode_elapsed": 40.5,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -30.775109766324825,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3978053789717737,
+      "axis_change_percent": -1.0602858056933617,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 123.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 137.5,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 146.5,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.5072882518394746,
+        "late_min_contrast": 1.5072882518394735,
+        "contrast_at_60": 0.004089764338212346
+      }
+    },
+    {
+      "job": "h1103_membrane_inherited_refined",
+      "law": "membrane",
+      "start": "inherited",
+      "clock": "refined",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.6638995092056796,
+        "late_min_contrast": 1.651285893315677,
+        "contrast_at_60": 1.5543727407732546
+      },
+      "initial_contrast": 1.6345829825935205,
+      "max_contrast": 1.6638995092056796,
+      "max_contrast_at": 240.0,
+      "minimum_contrast": 1.5130750028604387,
+      "initial_growth": 0.03909366920351953,
+      "final_growth": -0.13622264880629098,
+      "first_zero_mode_elapsed": 49.5,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -26.42401978560669,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3981818695410855,
+      "axis_change_percent": -1.0336369818406799,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.5079913820457194,
+        "late_min_contrast": 1.5079913820457194,
+        "contrast_at_60": 1.5079913820457183
+      }
+    },
+    {
+      "job": "h1103_distance_uniform_probe_refined",
+      "law": "distance",
+      "start": "uniform_probe",
+      "clock": "refined",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 4.530385707683896e-09,
+        "late_min_contrast": 4.3121913691010535e-09,
+        "contrast_at_60": 1.322784371518859e-07
+      },
+      "initial_contrast": 0.0006896405948620619,
+      "max_contrast": 0.0006914836412947887,
+      "max_contrast_at": 0.75,
+      "minimum_contrast": 4.3121913691010535e-09,
+      "initial_growth": -0.09214974047934099,
+      "final_growth": -0.41952158827128816,
+      "first_zero_mode_elapsed": 0.0,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -34.10857850454531,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3978039243996703,
+      "axis_change_percent": -1.0603887634801579,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 1.1323490775790876e-13,
+        "late_min_contrast": 1.1323490775790876e-13,
+        "contrast_at_60": 1.6513189886080005e-06
+      }
+    },
+    {
+      "job": "h1103_distance_inherited_refined",
+      "law": "distance",
+      "start": "inherited",
+      "clock": "refined",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.809568212324812,
+        "late_min_contrast": 1.7955798029327155,
+        "contrast_at_60": 1.6877867204597787
+      },
+      "initial_contrast": 1.6345829825935205,
+      "max_contrast": 1.809568212324812,
+      "max_contrast_at": 240.0,
+      "minimum_contrast": 1.6345829825935205,
+      "initial_growth": -0.09214974047934099,
+      "final_growth": -0.3571058520879564,
+      "first_zero_mode_elapsed": 0.0,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -29.106158704699205,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3985204989314846,
+      "axis_change_percent": -1.009668054829882,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.6359084194790123,
+        "late_min_contrast": 1.6359084194790123,
+        "contrast_at_60": 1.6359084194790126
+      }
+    }
+  ],
+  "maximum_timestep_errors": {
+    "chemical_log_max": 1.0688199795431529e-06,
+    "polarity_abs_max": 1.4275047266303076e-06,
+    "relative_volume_max": 4.783993201584735e-09,
+    "relative_transport_max": 5.790098834098409e-07,
+    "unmatched_observations_max": 0
+  },
+  "maximum_checkpoint_geometry_errors": {
+    "relative_volume": 1.4432899320127035e-15,
+    "centers_abs": 6.661338147750939e-15,
+    "relative_transport": 6.671058790107356e-07
+  },
+  "max_conservation_residual": 7.771561172376096e-16,
+  "max_spectrum_error": 4.6629367034256575e-14,
+  "max_volume_error": 0.010522207681559204,
+  "clipping_max": 0.0,
+  "max_dilution_error": 4.440892098500626e-16,
+  "max_effective_phase_error": 5.276903869422256e-07,
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery",
+  "protocol_sha256": "e37a3857e117a6cbbd1db0352f5677d984f3019e0213736b1f1408a5e200fd5c",
+  "summary_sha256": "1151b28b94882864e1130b8b168a43bf4f911d5cce00263e6f9fee9c324600cf",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-27-moving-contact-law/review.json",
+  "review_sha256": "ff0150fb747a391c127cfebb4b46420d04f1c0cfc4ad3aa116c8ef6fcf491d84",
+  "execution_seconds": 56839.29351234599,
+  "completed_local": "2026-10-27T03:30:01.384644-04:00",
+  "review_seconds": 113.673568612081,
+  "scope": "One selected mature polarity-only history, two laws, two chemical starts and two same-start timesteps, 240 elapsed units; saved-data numerical and finite-window outcome acceptance.",
+  "new_biological_identity_evidence": false,
+  "additional_shape_axis_demonstrated": false,
+  "full_development_under_membrane_law_tested": false,
+  "passive_and_polarity_effects_separated": false,
+  "independent_mechanics_rerun": false,
+  "next_priority": "Mechanics/shape controls with surrogate qualification; no new simulation launched by this review"
+}

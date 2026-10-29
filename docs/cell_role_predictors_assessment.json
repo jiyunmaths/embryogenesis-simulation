@@ -1,0 +1,436 @@
+{
+  "accepted_exploratory_analysis": true,
+  "independent_histories": 3,
+  "new_histories": 0,
+  "new_simulations": 0,
+  "main_fine_results": [
+    {
+      "history": 1101,
+      "window": "formation",
+      "r2": 0.3384564470901572,
+      "rank_correlation": 0.7838235294117646,
+      "role_scores": {
+        "0.05": {
+          "balanced_accuracy": 0.9087301587301588,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.1": {
+          "balanced_accuracy": 0.9226190476190477,
+          "excluded": 1,
+          "contexts": 4
+        },
+        "0.2": {
+          "balanced_accuracy": 0.9226190476190477,
+          "excluded": 1,
+          "contexts": 4
+        }
+      }
+    },
+    {
+      "history": 1102,
+      "window": "formation",
+      "r2": 0.37667959472690615,
+      "rank_correlation": 0.7691176470588235,
+      "role_scores": {
+        "0.05": {
+          "balanced_accuracy": 1.0,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.1": {
+          "balanced_accuracy": 1.0,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.2": {
+          "balanced_accuracy": 1.0,
+          "excluded": 0,
+          "contexts": 4
+        }
+      }
+    },
+    {
+      "history": 1103,
+      "window": "formation",
+      "r2": 0.38373924593023545,
+      "rank_correlation": 0.6727941176470588,
+      "role_scores": {
+        "0.05": {
+          "balanced_accuracy": 0.78125,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.1": {
+          "balanced_accuracy": 0.78125,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.2": {
+          "balanced_accuracy": 0.78125,
+          "excluded": 0,
+          "contexts": 4
+        }
+      }
+    },
+    {
+      "history": 1101,
+      "window": "maintenance",
+      "r2": 0.33465633818060303,
+      "rank_correlation": 0.7830882352941175,
+      "role_scores": {
+        "0.05": {
+          "balanced_accuracy": 0.9409722222222223,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.1": {
+          "balanced_accuracy": 0.9409722222222223,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.2": {
+          "balanced_accuracy": 0.9409722222222223,
+          "excluded": 0,
+          "contexts": 4
+        }
+      }
+    },
+    {
+      "history": 1102,
+      "window": "maintenance",
+      "r2": 0.3900637111489931,
+      "rank_correlation": 0.7551470588235294,
+      "role_scores": {
+        "0.05": {
+          "balanced_accuracy": 1.0,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.1": {
+          "balanced_accuracy": 1.0,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.2": {
+          "balanced_accuracy": 1.0,
+          "excluded": 0,
+          "contexts": 4
+        }
+      }
+    },
+    {
+      "history": 1103,
+      "window": "maintenance",
+      "r2": 0.36438762200034236,
+      "rank_correlation": 0.5492647058823529,
+      "role_scores": {
+        "0.05": {
+          "balanced_accuracy": 0.78125,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.1": {
+          "balanced_accuracy": 0.78125,
+          "excluded": 0,
+          "contexts": 4
+        },
+        "0.2": {
+          "balanced_accuracy": 0.78125,
+          "excluded": 0,
+          "contexts": 4
+        }
+      }
+    }
+  ],
+  "geometry_only_r2_range": [
+    -0.02136837357255783,
+    0.005038396033313131
+  ],
+  "geometric_increment_r2": {
+    "degree": {
+      "formation": [
+        -0.0150999744601088,
+        0.008582327783756227,
+        0.0007793402181917042
+      ],
+      "maintenance": [
+        -0.0176620972103394,
+        -0.0017056186756758684,
+        0.00024611661069284807
+      ]
+    },
+    "log_strength": {
+      "formation": [
+        -0.01814592862345321,
+        0.010183475238604411,
+        0.0031098317953766053
+      ],
+      "maintenance": [
+        -0.02058293394505406,
+        -0.0006145868523845799,
+        0.0008226885910449511
+      ]
+    },
+    "log_volume": {
+      "formation": [
+        -0.002407310193742296,
+        0.0009999300752453477,
+        0.006956175718694224
+      ],
+      "maintenance": [
+        -0.005776018930102045,
+        -0.0004958951123340549,
+        -0.0021384239856991893
+      ]
+    },
+    "unstable_loading": {
+      "formation": [
+        -0.012971654640734132,
+        0.008380209799132565,
+        0.0023594713586514438
+      ],
+      "maintenance": [
+        -0.014827643498732557,
+        -0.0011106672343065283,
+        0.00039924757071552186
+      ]
+    },
+    "polarity_magnitude": {
+      "formation": [
+        -3.699527592970764e-05,
+        -0.006402814065223472,
+        -0.04322486848574503
+      ],
+      "maintenance": [
+        -3.964451950533299e-05,
+        -0.0035899960215217686,
+        -0.03251663746725186
+      ]
+    },
+    "radial_alignment": {
+      "formation": [
+        -0.013426648760575643,
+        0.0067391946731172325,
+        0.00820732078459896
+      ],
+      "maintenance": [
+        -0.016429582612427995,
+        -0.00030975121465015576,
+        -0.0034233000773671307
+      ]
+    },
+    "radius": {
+      "formation": [
+        -0.016374756215335573,
+        0.007560769225333552,
+        0.001408411097010287
+      ],
+      "maintenance": [
+        -0.018051631689309566,
+        -0.0027573725538493354,
+        4.153767437786726e-05
+      ]
+    },
+    "exposure_proxy": {
+      "formation": [
+        -0.02061471487278288,
+        0.011336631166578015,
+        0.0033881566229940763
+      ],
+      "maintenance": [
+        -0.02273002323561868,
+        -0.0001383897756649377,
+        0.0010882221737031905
+      ]
+    },
+    "log_free_area": {
+      "formation": [
+        -0.017893509351827208,
+        0.010461460802680955,
+        0.005263885799158263
+      ],
+      "maintenance": [
+        -0.020241348225452205,
+        0.0007375360747050586,
+        0.001505037622778982
+      ]
+    }
+  },
+  "sister_ratios": [
+    {
+      "history": 1101,
+      "initial": 1.4995475403379153,
+      "formation": 1.8435536972351798,
+      "maintenance": 1.8865853075748897
+    },
+    {
+      "history": 1102,
+      "initial": 1.2815924364651083,
+      "formation": 1.9892948611310937,
+      "maintenance": 1.9920560419699838
+    },
+    {
+      "history": 1103,
+      "initial": 1.427703318432378,
+      "formation": 1.9743374519277914,
+      "maintenance": 1.9848546378835246
+    }
+  ],
+  "supplementary_posthoc_opposite_sister_counts": [
+    {
+      "history": 1101,
+      "branch": "off",
+      "window": "formation",
+      "opposite_sister_pairs": 7
+    },
+    {
+      "history": 1101,
+      "branch": "off",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1101,
+      "branch": "tension_adhesion",
+      "window": "formation",
+      "opposite_sister_pairs": 7
+    },
+    {
+      "history": 1101,
+      "branch": "tension_adhesion",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1101,
+      "branch": "polarity",
+      "window": "formation",
+      "opposite_sister_pairs": 7
+    },
+    {
+      "history": 1101,
+      "branch": "polarity",
+      "window": "maintenance",
+      "opposite_sister_pairs": 7
+    },
+    {
+      "history": 1101,
+      "branch": "full",
+      "window": "formation",
+      "opposite_sister_pairs": 7
+    },
+    {
+      "history": 1101,
+      "branch": "full",
+      "window": "maintenance",
+      "opposite_sister_pairs": 7
+    },
+    {
+      "history": 1102,
+      "branch": "off",
+      "window": "formation",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1102,
+      "branch": "off",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1102,
+      "branch": "tension_adhesion",
+      "window": "formation",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1102,
+      "branch": "tension_adhesion",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1102,
+      "branch": "polarity",
+      "window": "formation",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1102,
+      "branch": "polarity",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1102,
+      "branch": "full",
+      "window": "formation",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1102,
+      "branch": "full",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1103,
+      "branch": "off",
+      "window": "formation",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1103,
+      "branch": "off",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1103,
+      "branch": "tension_adhesion",
+      "window": "formation",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1103,
+      "branch": "tension_adhesion",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1103,
+      "branch": "polarity",
+      "window": "formation",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1103,
+      "branch": "polarity",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1103,
+      "branch": "full",
+      "window": "formation",
+      "opposite_sister_pairs": 8
+    },
+    {
+      "history": 1103,
+      "branch": "full",
+      "window": "maintenance",
+      "opposite_sister_pairs": 8
+    }
+  ],
+  "max_outcome_clock_difference": 0.0012670824594781527,
+  "max_r2_clock_difference": 3.786079954271049e-05,
+  "extraction_seconds": 109.03578012704384,
+  "fit_seconds": 1.0047049839049578,
+  "review_seconds": 28.065316215972416,
+  "causal_selection_established": false,
+  "biological_identity_established": false,
+  "protocol_sha256": "f34b3098e04c5341428510497c0cc58b52a61b5e9b711a5bb9e0b86587d90d64",
+  "analysis_sha256": "9b9198f83cbb0a62dd730f0731d462447551cc56cbdc65899c445ebba34d3d66",
+  "review_sha256": "b502225f58baf391fede77e9554b2785db9a988188fc76cea33679460ab6d862"
+}

@@ -1,0 +1,310 @@
+{
+  "scoped_delayed_crossed_age_response_accepted": true,
+  "reviewed_at": "2026-10-25T00:31:51.901551-04:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/delayed-crossed-age-response",
+  "protocol_sha256": "b124f55516fe0e0328c45595b95c41ac2ad8341cb98f0c67357d2202cafebfe0",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-25-delayed-crossed-age-response/review.json",
+  "review_sha256": "8370cac4b67b8844005680e60d73e8d7ede94febf078326ae8424c1e9bd4a1d5",
+  "histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "independent_histories": 3,
+  "new_trajectories": 120,
+  "new_delayed_trajectories": 72,
+  "new_matched_immediate_pulses": 48,
+  "reused_wait_trajectories": 24,
+  "reused_immediate_control_prefixes": 24,
+  "comparison_records": 54,
+  "registered_classifications": 108,
+  "primary_delayed_cross_age_comparisons": 12,
+  "tests_passed": 29,
+  "delay": 24.0,
+  "challenge_duration": 6.0,
+  "dose_plan": [
+    {
+      "history": 1101,
+      "original_dose": 0.00041760009181237125,
+      "dose": 4.3041412717964496e-05,
+      "minimum_post_wait_amount": 0.0004782379190884944
+    },
+    {
+      "history": 1102,
+      "original_dose": 0.0004430254169254179,
+      "dose": 4.384150467497718e-05,
+      "minimum_post_wait_amount": 0.00048712782972196866
+    },
+    {
+      "history": 1103,
+      "original_dose": 0.0005392555844744958,
+      "dose": 5.854581985162899e-05,
+      "minimum_post_wait_amount": 0.0006505091094625444
+    }
+  ],
+  "metrics": {
+    "max_bdf_wait_log_error": 9.587648457531733e-10,
+    "max_bdf_challenge_log_error": 2.0252235423710407e-09,
+    "max_bdf_immediate_log_error": 4.3456216393672707e-10,
+    "max_bdf_waveform_error": 9.551304072097366e-07,
+    "max_production_delayed_log_error": 3.3869018694991787e-10,
+    "max_production_immediate_log_error": 4.4208292591998117e-10,
+    "max_production_delayed_waveform_error": 9.126249051465574e-07,
+    "max_production_immediate_waveform_error": 9.4881131573743e-07
+  },
+  "effects": {
+    "state_separation_env18_state18": {
+      "immediate": {
+        "dop853_rms_range": [
+          0.0010505733409164608,
+          0.011031674076339136
+        ],
+        "resolved_nested_comparisons": 2,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1102
+        ]
+      },
+      "delayed": {
+        "dop853_rms_range": [
+          0.028563920313919855,
+          0.2818692639211631
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      }
+    },
+    "state_separation_env18_state78": {
+      "immediate": {
+        "dop853_rms_range": [
+          0.5455626579062366,
+          0.5618697181568992
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      },
+      "delayed": {
+        "dop853_rms_range": [
+          0.35724828468646436,
+          0.3674597503595383
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      }
+    },
+    "state_separation_env78_state18": {
+      "immediate": {
+        "dop853_rms_range": [
+          0.00013631656317052184,
+          0.0016172728609619564
+        ],
+        "resolved_nested_comparisons": 0,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": []
+      },
+      "delayed": {
+        "dop853_rms_range": [
+          5.188319318131362e-10,
+          4.9471590556018456e-09
+        ],
+        "resolved_nested_comparisons": 0,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [],
+        "interpretation": "Unresolved; precise sub-resolution estimates differ between solvers and are not physical residual measurements."
+      }
+    },
+    "state_separation_env78_state78": {
+      "immediate": {
+        "dop853_rms_range": [
+          0.45007204314518695,
+          0.45703333100865634
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      },
+      "delayed": {
+        "dop853_rms_range": [
+          0.46512967840252006,
+          0.4676451420063511
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      }
+    },
+    "state_age_at_env18": {
+      "immediate": {
+        "dop853_rms_range": [
+          0.5470900077538293,
+          0.5614791546751549
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      },
+      "delayed": {
+        "dop853_rms_range": [
+          0.36413899057570925,
+          0.40311560601517804
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      }
+    },
+    "state_age_at_env78": {
+      "immediate": {
+        "dop853_rms_range": [
+          0.4501812136963336,
+          0.4570126745367722
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      },
+      "delayed": {
+        "dop853_rms_range": [
+          0.4651296784900821,
+          0.46764514191991235
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      }
+    },
+    "environment_age_at_state18": {
+      "immediate": {
+        "dop853_rms_range": [
+          0.001054406248657296,
+          0.011095645938341994
+        ],
+        "resolved_nested_comparisons": 2,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1102
+        ]
+      },
+      "delayed": {
+        "dop853_rms_range": [
+          0.02856392031316426,
+          0.2818692639152707
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      }
+    },
+    "environment_age_at_state78": {
+      "immediate": {
+        "dop853_rms_range": [
+          0.41178753425520326,
+          0.45042546493248237
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      },
+      "delayed": {
+        "dop853_rms_range": [
+          0.11356195446222285,
+          0.1756986674390121
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      }
+    },
+    "age_interaction": {
+      "immediate": {
+        "dop853_rms_range": [
+          0.414072999318871,
+          0.44985612788095164
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      },
+      "delayed": {
+        "dop853_rms_range": [
+          0.11438816776608877,
+          0.25504911269982344
+        ],
+        "resolved_nested_comparisons": 6,
+        "total_nested_comparisons": 6,
+        "histories_resolved_both_signs": [
+          1101,
+          1102,
+          1103
+        ]
+      }
+    }
+  },
+  "production_seconds": 21.009168136981316,
+  "audit_seconds": 9.948647657060064,
+  "study_bytes": 5231458,
+  "scope": "Frozen geometry with evolving finite neighbors, 24-unit wait plus six-unit challenge, high recipient, three existing histories. Includes solver error through the full wait. No equilibrium, moving-geometry or cell-intrinsic memory claim. Retrospective target selection in three known histories, not an independent validation cohort. Original-dose precheck failure preserved; immediate responses recomputed at the amended doses.",
+  "next_decision": "Focused moving transfer-wait-challenge confirmation using the accepted optimized GPU backend, followed by current-neighbor matching if retention survives; no automatic 3D launch.",
+  "supplementary_sha256": {
+    "archive/study-reviews/2026-10-25-delayed-crossed-age-response/review.py": "ea2f064394f7bf77ab4d2d42de5abc4c43f7754d06b14669554a51fd0392b5c1",
+    "archive/study-reviews/2026-10-25-delayed-crossed-age-response/plot.py": "58cf5b3d35b8e6ba5c750fd0ddf0e9d4a34fdbe81e83e9a3e69bf3570126ff16",
+    "archive/study-reviews/2026-10-25-delayed-crossed-age-response/delayed-crossed-age-responses.png": "efc543721416cc0f55f16edfcf3148e8d1d55eb9733cb7b0096d210de117f973",
+    "archive/study-reviews/2026-10-25-delayed-crossed-age-response/delayed-crossed-age-responses.svg": "b989d14ea8c57a88d5fba37df68cd58addb2d8551ab2e7918db8408a02131122",
+    "docs/delayed_crossed_age_response_assessment.md": "86176e11544a14869fd25a5dc75e1205a35d2c4f0fd31e897ae8861c1346ff41"
+  }
+}

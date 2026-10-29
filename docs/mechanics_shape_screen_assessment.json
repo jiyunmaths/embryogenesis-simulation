@@ -1,0 +1,455 @@
+{
+  "local_screen_accepted": true,
+  "independent_histories": 3,
+  "new_histories": 0,
+  "sources": 6,
+  "evaluations": 288,
+  "protocol_sha256": "0e15eab0a1d5d576c42f2bdd39a0e18d3c48b33b795b34d4dfdef5cd1f74aa51",
+  "result_sha256": {
+    "h1101_off_coarse.json": "8a4dd6921cb70cd1985dd9700dc0194b6fe8eea7a873023bd86777bef662194a",
+    "h1101_off_fine.json": "85aa03dfe5aed3127471716e889d0ac41c7b233ba6de443cb19f824068e5bd0d",
+    "h1102_off_coarse.json": "5ee959c2538666c86f3d5f6bb0ce00d2f5ad136ed57e4cec2e4f7e1878509255",
+    "h1102_off_fine.json": "0f1df1aefd1efd4c1145c8b91aa673f47e3356e93b70361f6459c1dba32d41f2",
+    "h1103_off_coarse.json": "d8b5ffacf8a4d3308619b32086b7f4524c93f8d4d5ed0f9709255fd1984b3f38",
+    "h1103_off_fine.json": "1d878bc7415f84b47d52da5cf80fd95a812659d2ce725cf3840ada0e486c1691"
+  },
+  "seconds": 190.58086960599758,
+  "max_independently_recomputed_metric_error": 2.3708248905740525e-15,
+  "max_force_decomposition_error": 5.27529409044547e-15,
+  "source_clock_pairs": [
+    {
+      "history": 1101,
+      "maximum_rate_errors": {
+        "moran_conductance": 1.9114131735720186e-07,
+        "moran_area": 1.624900684005226e-07,
+        "axis_ratio": 8.473660104840741e-08,
+        "segregation": 1.1111161285346687e-09,
+        "total_conductance": 7.739282308349971e-07,
+        "total_area": 4.2965895619140326e-07
+      },
+      "passed": true
+    },
+    {
+      "history": 1102,
+      "maximum_rate_errors": {
+        "moran_conductance": 3.7430117789949424e-08,
+        "moran_area": 4.0870116055358174e-08,
+        "axis_ratio": 4.975794938534214e-08,
+        "segregation": 1.7164333070910764e-09,
+        "total_conductance": 5.36858002997409e-07,
+        "total_area": 2.8418185560319387e-07
+      },
+      "passed": true
+    },
+    {
+      "history": 1103,
+      "maximum_rate_errors": {
+        "moran_conductance": 1.6738104541280663e-08,
+        "moran_area": 1.4806380711773759e-08,
+        "axis_ratio": 3.6572109833273893e-09,
+        "segregation": 8.517831430693377e-10,
+        "total_conductance": 5.464234126284495e-07,
+        "total_area": 2.927926191498287e-07
+      },
+      "passed": true
+    }
+  ],
+  "selection": {
+    "moran_conductance": {
+      "positive_direction": true,
+      "best_minimum_excess": 0.059187715524864876,
+      "parameters": [
+        0.9,
+        0.9,
+        0.7
+      ],
+      "histories": [
+        {
+          "history": 1101,
+          "c_gamma": 0.9,
+          "c_A": 0.9,
+          "chi": 0.7,
+          "rate": {
+            "moran_conductance": 0.07965616712723603,
+            "moran_area": 0.0786777541497633,
+            "axis_ratio": -0.04308729083956251,
+            "segregation": 0.00010932145659539129,
+            "total_conductance": 0.44365417893676934,
+            "total_area": 0.3524576487116939
+          },
+          "excess_over_passive": {
+            "moran_conductance": 0.0795571524268668,
+            "moran_area": 0.07860004094821169,
+            "axis_ratio": -0.043134632691238725,
+            "segregation": 9.006386625577604e-05,
+            "total_conductance": 0.4462158495179281,
+            "total_area": 0.35418879747148224
+          },
+          "tension_lower_bound": 0.33115870382267715,
+          "adhesion_min": 2.9666711961485293,
+          "max_relative_volume_rate": 0.2995260917978044,
+          "max_centroid_speed": 0.001552711827756291
+        },
+        {
+          "history": 1102,
+          "c_gamma": 0.9,
+          "c_A": 0.9,
+          "chi": 0.7,
+          "rate": {
+            "moran_conductance": 0.05930893881398083,
+            "moran_area": 0.059761540969653436,
+            "axis_ratio": -0.000725102942950087,
+            "segregation": 0.00015550440396033417,
+            "total_conductance": 0.43528440145263236,
+            "total_area": 0.34645517768634987
+          },
+          "excess_over_passive": {
+            "moran_conductance": 0.059187715524864876,
+            "moran_area": 0.05966499485667045,
+            "axis_ratio": -0.0007722232505452735,
+            "segregation": 0.00012734484243635144,
+            "total_conductance": 0.4379038471235664,
+            "total_area": 0.348221506503492
+          },
+          "tension_lower_bound": 0.3299812702369899,
+          "adhesion_min": 2.9700934601504754,
+          "max_relative_volume_rate": 0.2992043576137361,
+          "max_centroid_speed": 0.0015240967220487578
+        },
+        {
+          "history": 1103,
+          "c_gamma": 0.9,
+          "c_A": 0.9,
+          "chi": 0.7,
+          "rate": {
+            "moran_conductance": 0.07828494806493116,
+            "moran_area": 0.07882981319201786,
+            "axis_ratio": 0.0006218316729696319,
+            "segregation": 0.0001838340525075184,
+            "total_conductance": 0.42722072014238477,
+            "total_area": 0.3362066560566721
+          },
+          "excess_over_passive": {
+            "moran_conductance": 0.07818366592574862,
+            "moran_area": 0.07874396213326391,
+            "axis_ratio": 0.0006480912370406267,
+            "segregation": 0.0001472363191646338,
+            "total_conductance": 0.43019072646493495,
+            "total_area": 0.3381553819150918
+          },
+          "tension_lower_bound": 0.3231841224929339,
+          "adhesion_min": 2.9061454207772903,
+          "max_relative_volume_rate": 0.30242897676940095,
+          "max_centroid_speed": 0.00152254914497722
+        }
+      ]
+    },
+    "axis_ratio": {
+      "positive_direction": true,
+      "best_minimum_excess": 4.176456531335343e-05,
+      "parameters": [
+        0,
+        0.9,
+        0.35
+      ],
+      "histories": [
+        {
+          "history": 1101,
+          "c_gamma": 0,
+          "c_A": 0.9,
+          "chi": 0.35,
+          "rate": {
+            "moran_conductance": 0.04076652886259144,
+            "moran_area": 0.04056201288642447,
+            "axis_ratio": 0.00011739094487386448,
+            "segregation": 6.807594563833032e-05,
+            "total_conductance": -0.06364910570808309,
+            "total_area": -0.04811589529920085
+          },
+          "excess_over_passive": {
+            "moran_conductance": 0.04066751416222221,
+            "moran_area": 0.040484299684872854,
+            "axis_ratio": 7.004909319764912e-05,
+            "segregation": 4.881835529871507e-05,
+            "total_conductance": -0.06108743512692432,
+            "total_area": -0.046384746539412484
+          },
+          "tension_lower_bound": 0.9899240892054403,
+          "adhesion_min": 2.9666711961485293,
+          "max_relative_volume_rate": 0.0013355235587171048,
+          "max_centroid_speed": 0.0008191950692416425
+        },
+        {
+          "history": 1102,
+          "c_gamma": 0,
+          "c_A": 0.9,
+          "chi": 0.35,
+          "rate": {
+            "moran_conductance": 0.0394193968747983,
+            "moran_area": 0.03940451423516183,
+            "axis_ratio": 8.88848729085399e-05,
+            "segregation": 9.38453561241438e-05,
+            "total_conductance": -0.05939498011781851,
+            "total_area": -0.04459685544784734
+          },
+          "excess_over_passive": {
+            "moran_conductance": 0.03929817358568234,
+            "moran_area": 0.03930796812217884,
+            "axis_ratio": 4.176456531335343e-05,
+            "segregation": 6.568579460016107e-05,
+            "total_conductance": -0.05677553444688447,
+            "total_area": -0.042830526630705246
+          },
+          "tension_lower_bound": 0.98981998309145,
+          "adhesion_min": 2.9700934601504754,
+          "max_relative_volume_rate": 0.0013322012761531389,
+          "max_centroid_speed": 0.0008075280379461861
+        },
+        {
+          "history": 1103,
+          "c_gamma": 0,
+          "c_A": 0.9,
+          "chi": 0.35,
+          "rate": {
+            "moran_conductance": 0.041833270255990096,
+            "moran_area": 0.04184004798625168,
+            "axis_ratio": 6.349241334136889e-05,
+            "segregation": 0.00011088945035717624,
+            "total_conductance": -0.06525322822608767,
+            "total_area": -0.048720641844105704
+          },
+          "excess_over_passive": {
+            "moran_conductance": 0.04173198811680755,
+            "moran_area": 0.041754196927497746,
+            "axis_ratio": 8.975197741236361e-05,
+            "segregation": 7.429171701429165e-05,
+            "total_conductance": -0.062283221903537495,
+            "total_area": -0.046771915985686
+          },
+          "tension_lower_bound": 0.9901889652315284,
+          "adhesion_min": 2.9061454207772903,
+          "max_relative_volume_rate": 0.0015645616356671438,
+          "max_centroid_speed": 0.0008256347556988541
+        }
+      ]
+    }
+  },
+  "initial": [
+    {
+      "history": 1101,
+      "moran_conductance": -0.5223024285951348,
+      "moran_area": -0.5118948545823439,
+      "axis_ratio": 1.4312371736887206,
+      "segregation": 0.11739523849702853,
+      "total_conductance": 2.60222752643691,
+      "total_area": 2.04697481774424,
+      "permutation_null": {
+        "count": 9999,
+        "seed": 88341,
+        "mean": -0.06530784174288408,
+        "sd": 0.1907656807929096,
+        "clustering_upper_p": 0.9945,
+        "anticorrelation_lower_p": 0.0056
+      }
+    },
+    {
+      "history": 1102,
+      "moran_conductance": -0.49574531195941335,
+      "moran_area": -0.48518689595643166,
+      "axis_ratio": 1.4241531870924158,
+      "segregation": 0.08778510116396285,
+      "total_conductance": 2.6143987916270333,
+      "total_area": 2.0540702018531176,
+      "permutation_null": {
+        "count": 9999,
+        "seed": 88342,
+        "mean": -0.06499459527491662,
+        "sd": 0.18983074918610146,
+        "clustering_upper_p": 0.9871,
+        "anticorrelation_lower_p": 0.013
+      }
+    },
+    {
+      "history": 1103,
+      "moran_conductance": -0.4522872952161093,
+      "moran_area": -0.4446355035291356,
+      "axis_ratio": 1.4133787156969466,
+      "segregation": 0.2200724249882596,
+      "total_conductance": 2.657900151434579,
+      "total_area": 2.06509890732503,
+      "permutation_null": {
+        "count": 9999,
+        "seed": 88343,
+        "mean": -0.06635203663748143,
+        "sd": 0.19630655837921027,
+        "clustering_upper_p": 0.973,
+        "anticorrelation_lower_p": 0.0271
+      }
+    }
+  ],
+  "fine_basis": [
+    {
+      "history": 1101,
+      "names": [
+        "passive",
+        "tension",
+        "adhesion",
+        "polarity",
+        "tension_polarity"
+      ],
+      "rates": [
+        {
+          "moran_conductance": 9.901470036922998e-05,
+          "moran_area": 7.771320155161777e-05,
+          "axis_ratio": 4.734185167621535e-05,
+          "segregation": 1.9257590339615254e-05,
+          "total_conductance": -0.0025616705811587668,
+          "total_area": -0.0017311487597883668
+        },
+        {
+          "moran_conductance": 0.04290577538274526,
+          "moran_area": 0.042108024449017734,
+          "axis_ratio": -0.04811007279945052,
+          "segregation": 2.389457108494906e-06,
+          "total_conductance": 0.5714164840312447,
+          "total_area": 0.4503846937821069
+        },
+        {
+          "moran_conductance": 0.04525508854007988,
+          "moran_area": 0.045057261660278146,
+          "axis_ratio": 1.4165991915818409e-05,
+          "segregation": 1.866284214131409e-05,
+          "total_conductance": -0.06132906040620375,
+          "total_area": -0.04705312040863737
+        },
+        {
+          "moran_conductance": -0.00017733006814195677,
+          "moran_area": -0.0001921023125070801,
+          "axis_ratio": 0.0001637134299240359,
+          "segregation": 9.149084963294967e-05,
+          "total_conductance": -0.01683223074668841,
+          "total_area": -0.011534109061825285
+        },
+        {
+          "moran_conductance": 0.0005341364190849871,
+          "moran_area": 0.00045357947396880893,
+          "axis_ratio": 5.886354697728033e-05,
+          "segregation": 1.1227305060132021e-05,
+          "total_conductance": -0.0017147146379792458,
+          "total_area": -0.0011678447958136874
+        }
+      ]
+    },
+    {
+      "history": 1102,
+      "names": [
+        "passive",
+        "tension",
+        "adhesion",
+        "polarity",
+        "tension_polarity"
+      ],
+      "rates": [
+        {
+          "moran_conductance": 0.00012122328911595671,
+          "moran_area": 9.654611298298612e-05,
+          "axis_ratio": 4.7120307595186467e-05,
+          "segregation": 2.815956152398274e-05,
+          "total_conductance": -0.00261944567093404,
+          "total_area": -0.0017663288171420957
+        },
+        {
+          "moran_conductance": 0.021870471773671185,
+          "moran_area": 0.022442661721251325,
+          "axis_ratio": -0.0008471513393795477,
+          "segregation": 2.9884221483288084e-06,
+          "total_conductance": 0.5567273723194852,
+          "total_area": 0.4393483262684573
+        },
+        {
+          "moran_conductance": 0.04372122233032511,
+          "moran_area": 0.043742513845573316,
+          "axis_ratio": 0.0001017825049127876,
+          "segregation": 3.083615526638029e-05,
+          "total_conductance": -0.05699104280236578,
+          "total_area": -0.04341693076502065
+        },
+        {
+          "moran_conductance": -0.0001455043188864592,
+          "moran_area": -0.00017226953953469043,
+          "axis_ratio": -0.0001423991117375869,
+          "segregation": 0.00010838072817262513,
+          "total_conductance": -0.01566741692787219,
+          "total_area": -0.010729396977676171
+        },
+        {
+          "moran_conductance": 0.0004080061182360749,
+          "moran_area": 0.0003475008320675473,
+          "axis_ratio": -2.717335410918533e-06,
+          "segregation": 3.339081435281848e-05,
+          "total_conductance": -0.0014153295116358052,
+          "total_area": -0.0009621770876630273
+        }
+      ]
+    },
+    {
+      "history": 1103,
+      "names": [
+        "passive",
+        "tension",
+        "adhesion",
+        "polarity",
+        "tension_polarity"
+      ],
+      "rates": [
+        {
+          "moran_conductance": 0.0001012821391825475,
+          "moran_area": 8.585105875393858e-05,
+          "axis_ratio": -2.625956407099473e-05,
+          "segregation": 3.6597733342884596e-05,
+          "total_conductance": -0.002970006322550179,
+          "total_area": -0.0019487258584196991
+        },
+        {
+          "moran_conductance": 0.04023351502029146,
+          "moran_area": 0.040876377565100507,
+          "axis_ratio": 0.0007634645964552809,
+          "segregation": 4.510534479371908e-06,
+          "total_conductance": 0.5541501243953495,
+          "total_area": 0.43238595308293015
+        },
+        {
+          "moran_conductance": 0.04643971202187858,
+          "moran_area": 0.046463886209166166,
+          "axis_ratio": 0.00022866030880932546,
+          "segregation": 2.8177613998482572e-05,
+          "total_conductance": -0.06318026890761358,
+          "total_area": -0.04790978405442405
+        },
+        {
+          "moran_conductance": -0.00018215057966620594,
+          "moran_area": -0.0001808590307194385,
+          "axis_ratio": -0.000331549430045798,
+          "segregation": 0.00013980532690187808,
+          "total_conductance": -0.015488513961957912,
+          "total_area": -0.010437458104869585
+        },
+        {
+          "moran_conductance": 0.00048455078343161937,
+          "moran_area": 0.0004195651713135277,
+          "axis_ratio": -2.0216788357873832e-05,
+          "segregation": 3.167183603690494e-05,
+          "total_conductance": -0.0013336249216775661,
+          "total_area": -0.0008999199002460477
+        }
+      ]
+    }
+  ],
+  "scope": "Local fixed-state derivative screen, not a surrogate qualification, evolved sorting, persistent axis, or general coupling phase diagram.",
+  "audit_script_sha256": "a6a2d6bcb70faae92093c151d49377e33e223021bce7eca9ef392debac6c4f67",
+  "audit_json_sha256": "4a0dc1cd1df978ce2c238ab3cf828844475806a76d70db19bd51d050027c714c",
+  "tests": {
+    "passed": 12,
+    "command": "python -m pytest -q tests/test_mechanics_screen.py tests/test_mechanics_float64_reference.py"
+  }
+}

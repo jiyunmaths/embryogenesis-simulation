@@ -1,0 +1,43 @@
+@torch.inference_mode()
+def step(self):
+    c=self.config;_,delta,normalized,_=self.matrices()
+    u,e=chemical.TorchStepper(delta,c.dt,c.signal_beta,c.signal_da,c.signal_dh)(torch.stack((self.activator,self.inhibitor)),self.chemical_correction)
+    self.activator,self.inhibitor=u;self.chemical_correction=e
+    if c.polarity_enabled:
+        p=torch.empty_like(self.polarity);aligned=(normalized@self.polarity).contiguous()
+        call('gpu_polarity',[self.polarity,self.geometry[:,4:].contiguous(),self.activator,aligned,p],
+             (len(self.ids),c.dt,c.polarity_rate,c.polarity_alignment,c.polarity_decay));self.polarity=p
+    response=torch.tanh(self.activator-1)
+    tensions=torch.full_like(self.activator,c.surface_tension);adhesion=torch.full_like(delta,c.adhesion)
+    if c.feedback:
+        tensions*=1+c.fate_tension*response;adhesion*=1+c.fate_adhesion*response[:,None]*response[None,:]
+    adhesion.fill_diagonal_(0);attraction=attraction_sum(self.shell2,c.adhesion)
+    old=self.geometry[:,0].clone();centers=self.geometry[:,1:4].contiguous();vf=c.volume_stiffness*(self.target-old)/self.target
+    before=(u*old).sum(1);contrast=c.polarity_tension if c.feedback and c.polarity_enabled else 0.
+    tensors=[self.phi,self.excluded,attraction,centers,self.polarity,tensions,vf,self.gamma,self.updated,self.quality,self.phase_carry,self.rounding]
+    if self.host.divisions:
+        events=np.zeros((len(self.ids),7))
+        for i,cell in enumerate(self.ids):
+            ev=self.host.divisions.get(int(cell))
+            if ev is not None:
+                progress=np.clip((self.time-ev['start'])/c.cytokinesis_duration,0,1);ramp=progress**2*(3-2*progress)
+                events[i]=[1,*ev['axis'],ev['offset'],ev['radius'],ramp]
+        packed=torch.as_tensor(events,device=self.device)
+        ring_force(tensors+[packed],(len(self.ids),c.grid,self.dx,c.extent,c.interface_width,contrast,c.repulsion,c.dt,c.ring_strength))
+    else:
+        force(tensors,(len(self.ids),c.grid,1,self.dx,c.extent,c.interface_width,contrast,c.repulsion,c.dt))
+    self.phi,self.updated=self.updated,self.phi
+    self.clipped_fraction=float(self.quality[0])/self.phi.numel();self.volume_projection_max=0.
+    if bool(self.quality[1]):raise FloatingPointError('Nonfinite developmental force')
+    if self.clipped_fraction:raise FloatingPointError('Developmental force clipped; preserve failure and refine')
+    for i,cell in enumerate(self.ids):
+        ev=self.host.divisions.get(int(cell))
+        if ev is not None:
+            field,carry,shift=project_phase(self.phi[i],self.phase_carry[i],ev['volume'],self.dx)
+            self.phi[i].copy_(field);self.phase_carry[i].copy_(carry);self.volume_projection_max=max(self.volume_projection_max,shift)
+    self.refresh();u,e=torch_scale(u,self.chemical_correction,old/self.geometry[:,0])
+    self.activator,self.inhibitor=u;self.chemical_correction=e
+    self._dilution_error=(((u*self.geometry[:,0]).sum(1)/before)-1).abs().max()
+    self.step_number+=1;self.time=self.step_number*c.dt;self._finish_divisions()
+    self.host.time,self.host.step_number=self.time,self.step_number
+    while len(self.ids)+len(self.host.divisions)<c.max_cells and np.any(self.host.due<=self.time):self.divide(int(np.argmin(self.host.due)))

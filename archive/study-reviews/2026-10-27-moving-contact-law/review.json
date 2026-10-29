@@ -1,0 +1,1471 @@
+{
+  "accepted": true,
+  "reviewed_utc": "2026-10-27T11:50:52.687767+00:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery",
+  "protocol_sha256": "e37a3857e117a6cbbd1db0352f5677d984f3019e0213736b1f1408a5e200fd5c",
+  "summary_sha256": "1151b28b94882864e1130b8b168a43bf4f911d5cce00263e6f9fee9c324600cf",
+  "review_source_sha256": "15c8afda30167977c1f0a26f336f395dd8a02fbc5966ef72b387c59d1ae05794",
+  "independent_histories": 1,
+  "selected_history": 1103,
+  "new_histories": 0,
+  "paths": [
+    {
+      "job": "h1103_membrane_uniform_probe_fine",
+      "law": "membrane",
+      "start": "uniform_probe",
+      "clock": "fine",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 5.691473755381906e-09,
+        "late_min_contrast": 5.618009378685377e-09,
+        "contrast_at_60": 0.0007224392944756079
+      },
+      "initial_contrast": 0.0006896405948620619,
+      "max_contrast": 0.0008664960447170208,
+      "max_contrast_at": 40.5,
+      "minimum_contrast": 5.618009378685377e-09,
+      "initial_growth": 0.03909366920351953,
+      "final_growth": -0.16902250642772065,
+      "first_zero_mode_elapsed": 40.5,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -30.775111920747065,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3978053910368484,
+      "axis_change_percent": -1.0602849517010515,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 123.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 137.5,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 146.5,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.5072882518394746,
+        "late_min_contrast": 1.5072882518394735,
+        "contrast_at_60": 0.004089764338212346
+      }
+    },
+    {
+      "job": "h1103_membrane_uniform_probe_refined",
+      "law": "membrane",
+      "start": "uniform_probe",
+      "clock": "refined",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 5.53422826831288e-09,
+        "late_min_contrast": 5.53422826831288e-09,
+        "contrast_at_60": 0.0007224274896149321
+      },
+      "initial_contrast": 0.0006896405948620619,
+      "max_contrast": 0.0008664862949768893,
+      "max_contrast_at": 40.5,
+      "minimum_contrast": 5.53422826831288e-09,
+      "initial_growth": 0.03909366920351953,
+      "final_growth": -0.16902248006885134,
+      "first_zero_mode_elapsed": 40.5,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -30.775109766324825,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3978053789717737,
+      "axis_change_percent": -1.0602858056933617,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 123.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 137.5,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 146.5,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.5072882518394746,
+        "late_min_contrast": 1.5072882518394735,
+        "contrast_at_60": 0.004089764338212346
+      }
+    },
+    {
+      "job": "h1103_membrane_inherited_fine",
+      "law": "membrane",
+      "start": "inherited",
+      "clock": "fine",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.6638992204643959,
+        "late_min_contrast": 1.6512856022663878,
+        "contrast_at_60": 1.5543724087098822
+      },
+      "initial_contrast": 1.6345829825935205,
+      "max_contrast": 1.6638992204643959,
+      "max_contrast_at": 240.0,
+      "minimum_contrast": 1.513074635377686,
+      "initial_growth": 0.03909366920351953,
+      "final_growth": -0.13622262287000053,
+      "first_zero_mode_elapsed": 49.5,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -26.42401465389259,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3981818789179976,
+      "axis_change_percent": -1.0336363181223773,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.5079913820457194,
+        "late_min_contrast": 1.5079913820457194,
+        "contrast_at_60": 1.5079913820457183
+      }
+    },
+    {
+      "job": "h1103_membrane_inherited_refined",
+      "law": "membrane",
+      "start": "inherited",
+      "clock": "refined",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.6638995092056796,
+        "late_min_contrast": 1.651285893315677,
+        "contrast_at_60": 1.5543727407732546
+      },
+      "initial_contrast": 1.6345829825935205,
+      "max_contrast": 1.6638995092056796,
+      "max_contrast_at": 240.0,
+      "minimum_contrast": 1.5130750028604387,
+      "initial_growth": 0.03909366920351953,
+      "final_growth": -0.13622264880629098,
+      "first_zero_mode_elapsed": 49.5,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -26.42401978560669,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3981818695410855,
+      "axis_change_percent": -1.0336369818406799,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.5079913820457194,
+        "late_min_contrast": 1.5079913820457194,
+        "contrast_at_60": 1.5079913820457183
+      }
+    },
+    {
+      "job": "h1103_distance_uniform_probe_fine",
+      "law": "distance",
+      "start": "uniform_probe",
+      "clock": "fine",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 4.5820304134331665e-09,
+        "late_min_contrast": 4.481915698734904e-09,
+        "contrast_at_60": 1.3216830676061586e-07
+      },
+      "initial_contrast": 0.0006896405948620619,
+      "max_contrast": 0.0006914833567835856,
+      "max_contrast_at": 0.75,
+      "minimum_contrast": 4.481915698734904e-09,
+      "initial_growth": -0.09214974047934099,
+      "final_growth": -0.41952160816307504,
+      "first_zero_mode_elapsed": 0.0,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -34.10858114865918,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3978039359345777,
+      "axis_change_percent": -1.0603879470142408,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 1.1323490775790876e-13,
+        "late_min_contrast": 1.1323490775790876e-13,
+        "contrast_at_60": 1.6513189886080005e-06
+      }
+    },
+    {
+      "job": "h1103_distance_uniform_probe_refined",
+      "law": "distance",
+      "start": "uniform_probe",
+      "clock": "refined",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 4.530385707683896e-09,
+        "late_min_contrast": 4.3121913691010535e-09,
+        "contrast_at_60": 1.322784371518859e-07
+      },
+      "initial_contrast": 0.0006896405948620619,
+      "max_contrast": 0.0006914836412947887,
+      "max_contrast_at": 0.75,
+      "minimum_contrast": 4.3121913691010535e-09,
+      "initial_growth": -0.09214974047934099,
+      "final_growth": -0.41952158827128816,
+      "first_zero_mode_elapsed": 0.0,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -34.10857850454531,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3978039243996703,
+      "axis_change_percent": -1.0603887634801579,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": null,
+            "sustained": false,
+            "late_persistent": false
+          }
+        ],
+        "final_contrast": 1.1323490775790876e-13,
+        "late_min_contrast": 1.1323490775790876e-13,
+        "contrast_at_60": 1.6513189886080005e-06
+      }
+    },
+    {
+      "job": "h1103_distance_inherited_fine",
+      "law": "distance",
+      "start": "inherited",
+      "clock": "fine",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.8095678806675277,
+        "late_min_contrast": 1.7955794662380988,
+        "contrast_at_60": 1.6877863249199632
+      },
+      "initial_contrast": 1.6345829825935205,
+      "max_contrast": 1.8095678806675277,
+      "max_contrast_at": 240.0,
+      "minimum_contrast": 1.6345829825935205,
+      "initial_growth": -0.09214974047934099,
+      "final_growth": -0.3571057719930857,
+      "first_zero_mode_elapsed": 0.0,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -29.106150875462067,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3985205096822313,
+      "axis_change_percent": -1.0096672938685658,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.6359084194790123,
+        "late_min_contrast": 1.6359084194790123,
+        "contrast_at_60": 1.6359084194790126
+      }
+    },
+    {
+      "job": "h1103_distance_inherited_refined",
+      "law": "distance",
+      "start": "inherited",
+      "clock": "refined",
+      "outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.809568212324812,
+        "late_min_contrast": 1.7955798029327155,
+        "contrast_at_60": 1.6877867204597787
+      },
+      "initial_contrast": 1.6345829825935205,
+      "max_contrast": 1.809568212324812,
+      "max_contrast_at": 240.0,
+      "minimum_contrast": 1.6345829825935205,
+      "initial_growth": -0.09214974047934099,
+      "final_growth": -0.3571058520879564,
+      "first_zero_mode_elapsed": 0.0,
+      "zero_modes_through_end": true,
+      "conductance_change_percent": -29.106158704699205,
+      "initial_axis": 1.412784937125085,
+      "final_axis": 1.3985204989314846,
+      "axis_change_percent": -1.009668054829882,
+      "resolved_opposite_role_ids": [],
+      "frozen_outcomes": {
+        "thresholds": [
+          {
+            "threshold": 0.05,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.1,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          },
+          {
+            "threshold": 0.2,
+            "first_sustained_onset": 0.0,
+            "sustained": true,
+            "late_persistent": true
+          }
+        ],
+        "final_contrast": 1.6359084194790123,
+        "late_min_contrast": 1.6359084194790123,
+        "contrast_at_60": 1.6359084194790126
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "jobs": [
+        "h1103_membrane_uniform_probe_fine",
+        "h1103_membrane_uniform_probe_refined"
+      ],
+      "errors": {
+        "chemical_log_max": 1.8233991261623642e-08,
+        "polarity_abs_max": 1.4275047266303076e-06,
+        "relative_volume_max": 3.7678327124979205e-09,
+        "relative_transport_max": 4.990640179654606e-07,
+        "unmatched_observations_max": 0
+      },
+      "phase_error": 5.364418029785156e-07,
+      "effective_phase_error": 5.276903869422256e-07,
+      "passed": true
+    },
+    {
+      "jobs": [
+        "h1103_membrane_inherited_fine",
+        "h1103_membrane_inherited_refined"
+      ],
+      "errors": {
+        "chemical_log_max": 8.975438277011257e-07,
+        "polarity_abs_max": 9.33989925816503e-08,
+        "relative_volume_max": 3.1136146994015235e-09,
+        "relative_transport_max": 1.4480862035667878e-07,
+        "unmatched_observations_max": 0
+      },
+      "phase_error": 1.1920928955078125e-07,
+      "effective_phase_error": 1.0814466444575288e-07,
+      "passed": true
+    },
+    {
+      "jobs": [
+        "h1103_distance_uniform_probe_fine",
+        "h1103_distance_uniform_probe_refined"
+      ],
+      "errors": {
+        "chemical_log_max": 4.783261687073606e-09,
+        "polarity_abs_max": 1.427418922575474e-06,
+        "relative_volume_max": 4.783993201584735e-09,
+        "relative_transport_max": 5.790098834098409e-07,
+        "unmatched_observations_max": 0
+      },
+      "phase_error": 5.364418029785156e-07,
+      "effective_phase_error": 5.247011010678371e-07,
+      "passed": true
+    },
+    {
+      "jobs": [
+        "h1103_distance_inherited_fine",
+        "h1103_distance_inherited_refined"
+      ],
+      "errors": {
+        "chemical_log_max": 1.0688199795431529e-06,
+        "polarity_abs_max": 2.7840810659478243e-09,
+        "relative_volume_max": 2.61448263039199e-09,
+        "relative_transport_max": 1.6031446626774016e-07,
+        "unmatched_observations_max": 0
+      },
+      "phase_error": 1.1920928955078125e-07,
+      "effective_phase_error": 1.0881950462948708e-07,
+      "passed": true
+    }
+  ],
+  "checkpoints": [
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_fine/prepared.npz",
+      "elapsed": 0.0,
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "centers_abs": 6.661338147750939e-15,
+        "relative_transport": 3.6949286749032967e-07
+      },
+      "boundary": 1.405492433548261e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_fine/restart.npz",
+      "elapsed": 120.0,
+      "errors": {
+        "relative_volume": 7.771561172376096e-16,
+        "centers_abs": 6.106226635438361e-15,
+        "relative_transport": 5.54052975681846e-07
+      },
+      "boundary": 3.591379282852358e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_fine/final.npz",
+      "elapsed": 240.0,
+      "errors": {
+        "relative_volume": 8.881784197001252e-16,
+        "centers_abs": 6.217248937900877e-15,
+        "relative_transport": 5.877859872266345e-07
+      },
+      "boundary": 6.893280612985109e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_refined/prepared.npz",
+      "elapsed": 0.0,
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "centers_abs": 6.661338147750939e-15,
+        "relative_transport": 3.6949286749032967e-07
+      },
+      "boundary": 1.405492433548261e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_refined/restart.npz",
+      "elapsed": 120.0,
+      "errors": {
+        "relative_volume": 6.661338147750939e-16,
+        "centers_abs": 5.995204332975845e-15,
+        "relative_transport": 5.426384708950197e-07
+      },
+      "boundary": 3.591383190837405e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_refined/final.npz",
+      "elapsed": 240.0,
+      "errors": {
+        "relative_volume": 9.992007221626409e-16,
+        "centers_abs": 6.439293542825908e-15,
+        "relative_transport": 5.935732607492607e-07
+      },
+      "boundary": 6.893291271126145e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_fine/prepared.npz",
+      "elapsed": 0.0,
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "centers_abs": 6.661338147750939e-15,
+        "relative_transport": 3.6949286749032967e-07
+      },
+      "boundary": 1.405492433548261e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_fine/restart.npz",
+      "elapsed": 120.0,
+      "errors": {
+        "relative_volume": 9.992007221626409e-16,
+        "centers_abs": 6.328271240363392e-15,
+        "relative_transport": 5.902958500450885e-07
+      },
+      "boundary": 3.723762986851398e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_fine/final.npz",
+      "elapsed": 240.0,
+      "errors": {
+        "relative_volume": 8.881784197001252e-16,
+        "centers_abs": 6.106226635438361e-15,
+        "relative_transport": 4.416655632263101e-07
+      },
+      "boundary": 7.533051871178031e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_refined/prepared.npz",
+      "elapsed": 0.0,
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "centers_abs": 6.661338147750939e-15,
+        "relative_transport": 3.6949286749032967e-07
+      },
+      "boundary": 1.405492433548261e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_refined/restart.npz",
+      "elapsed": 120.0,
+      "errors": {
+        "relative_volume": 7.771561172376096e-16,
+        "centers_abs": 5.995204332975845e-15,
+        "relative_transport": 5.802721239355342e-07
+      },
+      "boundary": 3.723764407936869e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_refined/final.npz",
+      "elapsed": 240.0,
+      "errors": {
+        "relative_volume": 9.992007221626409e-16,
+        "centers_abs": 5.995204332975845e-15,
+        "relative_transport": 4.539613151367577e-07
+      },
+      "boundary": 7.533056844977182e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_fine/prepared.npz",
+      "elapsed": 0.0,
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "centers_abs": 6.661338147750939e-15,
+        "relative_transport": 3.701257430064833e-07
+      },
+      "boundary": 1.405492433548261e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_fine/restart.npz",
+      "elapsed": 120.0,
+      "errors": {
+        "relative_volume": 7.771561172376096e-16,
+        "centers_abs": 5.440092820663267e-15,
+        "relative_transport": 5.705397613702302e-07
+      },
+      "boundary": 3.591721409179627e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_fine/final.npz",
+      "elapsed": 240.0,
+      "errors": {
+        "relative_volume": 7.771561172376096e-16,
+        "centers_abs": 6.5503158452884236e-15,
+        "relative_transport": 6.655829181496541e-07
+      },
+      "boundary": 6.893831283605323e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_refined/prepared.npz",
+      "elapsed": 0.0,
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "centers_abs": 6.661338147750939e-15,
+        "relative_transport": 3.701257430064833e-07
+      },
+      "boundary": 1.405492433548261e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_refined/restart.npz",
+      "elapsed": 120.0,
+      "errors": {
+        "relative_volume": 9.992007221626409e-16,
+        "centers_abs": 6.217248937900877e-15,
+        "relative_transport": 5.75887442699804e-07
+      },
+      "boundary": 3.5917249618933056e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_refined/final.npz",
+      "elapsed": 240.0,
+      "errors": {
+        "relative_volume": 9.992007221626409e-16,
+        "centers_abs": 6.5503158452884236e-15,
+        "relative_transport": 6.671058790107356e-07
+      },
+      "boundary": 6.893843362831831e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_fine/prepared.npz",
+      "elapsed": 0.0,
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "centers_abs": 6.661338147750939e-15,
+        "relative_transport": 3.701257430064833e-07
+      },
+      "boundary": 1.405492433548261e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_fine/restart.npz",
+      "elapsed": 120.0,
+      "errors": {
+        "relative_volume": 7.771561172376096e-16,
+        "centers_abs": 5.995204332975845e-15,
+        "relative_transport": 4.394288908982241e-07
+      },
+      "boundary": 3.673573445439615e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_fine/final.npz",
+      "elapsed": 240.0,
+      "errors": {
+        "relative_volume": 1.4432899320127035e-15,
+        "centers_abs": 5.440092820663267e-15,
+        "relative_transport": 5.367649107183504e-07
+      },
+      "boundary": 7.372864985200067e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_refined/prepared.npz",
+      "elapsed": 0.0,
+      "errors": {
+        "relative_volume": 1.1102230246251565e-15,
+        "centers_abs": 6.661338147750939e-15,
+        "relative_transport": 3.701257430064833e-07
+      },
+      "boundary": 1.405492433548261e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_refined/restart.npz",
+      "elapsed": 120.0,
+      "errors": {
+        "relative_volume": 1.2212453270876722e-15,
+        "centers_abs": 6.328271240363392e-15,
+        "relative_transport": 4.277395983932136e-07
+      },
+      "boundary": 3.673574866525087e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_refined/final.npz",
+      "elapsed": 240.0,
+      "errors": {
+        "relative_volume": 7.771561172376096e-16,
+        "centers_abs": 5.773159728050814e-15,
+        "relative_transport": 5.263819592128397e-07
+      },
+      "boundary": 7.372870669541953e-08,
+      "components": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "max_conservation_residual": 7.771561172376096e-16,
+  "max_spectrum_error": 4.6629367034256575e-14,
+  "max_contrast_reconstruction_error": 0.0,
+  "exact_source_preparations_checked": true,
+  "recorded_cpu_gpu_prefixes": 8,
+  "recorded_midrun_replays": 8,
+  "independent_full_mechanics_rerun": false,
+  "independent_restart_rerun": false,
+  "frozen_references_reused_after_hash_check": true,
+  "original_reporting_failure_preserved": true,
+  "scope": "One selected mature polarity-only history, two laws, two chemical starts and two same-start timesteps, 240 elapsed units; saved-data numerical and finite-window outcome acceptance.",
+  "seconds": 113.673568612081,
+  "evidence_sha256": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/protocol.json": "e37a3857e117a6cbbd1db0352f5677d984f3019e0213736b1f1408a5e200fd5c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fast_mechanics.c": "cde4e3658c50d91e77d8f9cac44699763dfebf942f69267f27e41d191a8f7784",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_crossed_context.py": "716b9d0152c3be5e805182433049ee040ea9e1c86e071450ee198fc31fdc086a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_reference.py": "df59cdf08c3c1b37b2ba55f6e59a1197903ff067055155ade5e5f5861491514f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_precision_control.py": "8f40252be6ca3d88f79ada7ebdc138cf115af251aa7896054c6519c49dc03d2f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/native_mechanics.cpp": "96dbf041fd896095263f3adfa5424d6efea84b56912a4859877c7b454f846807",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_convergence.py": "d119fa7dcd567939d0343cffbee8ed54710a33d4eb0ab319c3ad97db9470e752",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/qualify_repeated_development.py": "cfa07b8d2b24d7b1c94f403892310dac0846fafc4b726046f81b8adfe117c87f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/optimized_mature_gpu.py": "de14f73fe3dd65c5703d07523053b3d6d83959747070bf7818543869c3cabe14",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/frozen_network.py": "0eb9031765c729b370bd99db5209b1e3cc1972ed4cc10d1e12559f8a4c0992aa",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/resolution.py": "951b467623d332bd48b7025ea5f4445dbeda9b00437e50c587e7648c0501011a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/network_assays.py": "29ff402cf44364f5c7bd8d2939320ec90c21a46628df19471e82fa6ad2d3c26c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_zygote_pilot.py": "60780a11a67a5e4f49da3133824ca019d8f4e3a47e211107469fd753e95bb657",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity_robustness_refinement.py": "fa79709c6b7ef072ea467cf0683b9dfa112132bd78a1625e41987a6a503658b6",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/kinetics.py": "fe81dc564b6bf5086507f8e2326a2f43add215f8fa0ee1ed67ec76dfe837f8f2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/attribute_exchange.py": "0184d0fc60218fe9355fcb806e81ac56e1ed4c1dc0076143b1c8f9814369de50",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/benchmark_gpu_backend.py": "c628f5b18d21232ff79b004b810010fff33d1549867e4cc8551f5555878227e9",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_control_qualification.py": "a04d4e81f6e329b87971abe974292aad4048d056c1f65dcaff5ebfec9d982450",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/signaling.py": "fd7ed395c602eabf84cc145e52b6c364d12db4581d567ca07f69f3af7772fb31",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_precision_kernels.cu": "e936ef8580bc403ff2d7e54dc9fce74fd58362f16b826e0dc4f135380dfe5874",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_cell_response.py": "66b2cda3ca0ea89d8860ff6d512e265de216394638196d9bae95fb915802eee4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/transport.py": "ec6fbf0b38327a170f05c93cefa86060295538ecd84cb04eb1ab6d4fa144131e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/graph_analysis.py": "2dd5b81cb46e3d531a639c195fc994c152b3c1800c885aca6428ae3fee993973",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/moving_assays.py": "fa7c069d3c80d4dccbe1f399194236b4eae53dc07537577b4e4532b8a9183960",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/model.py": "0c0e5d8b43ec58bb99198b36d4f83a7fe1702640025cb1228ffa06c34c73039f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/contact_exchange_gpu.py": "4b014e49f1118dbc4ec96bc09a7a6968b28604e772f2399c16b081c33646d60b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_spectrum.py": "6f1a7e271c9618152e980830df9a8775815459eeacd4fbcd2b4a6daec3dc51de",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response.py": "7ad6d1f1617100c69793dbc59c2557a9a3e94854109ff83c16368d96c56d71ea",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/frozen_assays.py": "7e5475b16f1a8b3d2e2ed6784a7f417db381be12a27bfe5de2b8e2a91a9a339b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_clamped_neighbors.py": "f03a50652c45b5a9f752d80e75b74139a6fd86cb0a7b6ddb2f1172317a7428b5",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_development_kernels.cu": "afb406b026f3c106b8cd375fa18e72896284c0f0aebbfedb3455967f4e8f2f8b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_moving_neighbors.py": "58cfe0ba8c993477c2af3199f4b8b496f0da034b254a84e41a048f4c33fc7668",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/moving_initiation_controls.py": "d60de79470dc29da44095cb57750e3c7707f29f8e9937272d8876d4603e101dc",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/attribute_development.py": "742ed709ef48edb7d1cdd34ea28e44a92fd3abb808ff4450ea40bba87edfc0a8",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_zygote_mature_qualification.py": "62c03a594208b6cddd4a1275019271a663f0d8f8def96e5068827151d8aadfaa",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/causal_signaling.py": "c0f952c16c1a92227533de7bcf6c105f814c16d8acf01524c5f497cb1e725a5a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_finite_neighbors.py": "57c4f7f4b800a797f8a512514ecb5d6b9654aa7e4e37ddc60ee61b3db08eb12f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity.py": "80fcc4a88f4801fd68ac0c3d4f9da9a39c4b09f0e811209dc30ce86fdcabf590",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_initiation_controls.py": "f097f456b0259fde80aec02d9c41bd9af79c84da4462c98a07790d1f2468d685",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_exchange_response_moving.py": "b8d1a83fa20cc3af62878bbdb60df1ee1638be7df3ca1c6a018532de80832d2c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_moving_assays.py": "611c39a4addbc514e6fe2af982e8afb64bddab9ae1cac0f41a0cbeec920ef40c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/projection_audit.py": "4161a52161128e1910d32bb62346375730412ad32ccce5908e518797349e5e3c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_long.py": "b6405a02033266bf8c33e308fcc29a2b5b78721eae13b212f1e0d23694b61a41",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/mechanics_float64_reference.py": "544596a5b8db0cd355c36327c11bfd1cb1d2bfebd08c53259cd25e80c869f64a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/domain.py": "15c0a45266b0df355db956b909a524718ffb61484ad0c620772ba98ce62a9490",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity_robustness.py": "ba54be6325c4faad6dacae8fb41d57c7e583d709de053c65f5071dad7781fa5a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_survival.py": "77f1f20a373a80f93583cd48d88cedcdb400181920d7e44825621b71aed5246e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/parameter_robustness_moving.py": "2cd9a4946d7f093675a4b625892c905f5932860111a251f73aa9ad4fb2db700f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity_conductance_controls.py": "e55de53bc80a99a5f71c936ed19aa2e5186d34071ee2e2b39f824443554f94df",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_backend.py": "c96694455939db05026eae0c731c55f4a27cf4452f260b7fda5b7229e288d8b4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fast_mechanics.py": "abb048cd98ec5fe315bb080c56b21a0e137750604ec8e21be2e5e8a37978213d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/native_mechanics.py": "39ad8daf28b79e1ecb3fd7b430d6f249bf14d5a8fb4e69aecb9bfd4f39071b79",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_withdrawal_map.py": "650b34171029c8ea004a9d72d06c13b3e3c3b7dd822977861c9c9992d702fce7",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_gpu.py": "8c8713987e669a340985a6ecf5c62e8611c76259c9be9d1929aabb13c04dca62",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_space_refinement.py": "2e2c29055adae42e938446482aef5c80a8aa2020033bab65c246fb140ef17eb4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response_moving.py": "f88f1a820c49afb9334083e193bf2ee3d1a5b05c430567444d0adbeb411b6921",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_maintenance.py": "2a87d7ed4587b3acc13009c4190d1f9a22ac023af5a1b89fcd0a2c4255dc3afb",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_survival_validation.py": "d86acec93a06f7ad4cbbc94c4e2d8d295dfe863074a6c55413edf0f0dd6d4019",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_exchange_response.py": "8d8362846cb564b1a23e9f6f87e54fd1ce703b7f89c71201fd73086ea7954b3d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response_moving_refinement.py": "861a82bf7aee7e2539862c7b30fc7083bfd37526c59e3bacfc6e278a8f4fc689",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/checkpoint_io.py": "3f2ad705cfbffedb81f7018507f86967e7806c9cf39ce9084cca8f9ac41669b3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/neighbor_context.py": "a6b7a2f17133a16dca157016415a4fadee81c86746c0e0dfde0019fdbe690d55",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/attribute_persistence.py": "7eb638e84a66d06e910af1dea69b0e9202b1753cc87683bd0554790444350d57",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_polarity.py": "a381607dcfcda1b22b37d711757e0ab73561deaf837be7c330007fa399c6d468",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/contact_exchange.py": "b1c164f3ea5fd950bf9c5271ae9a9c00fc535002838b512f320cd9e4f3086182",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response_exchange.py": "7e62bf8c2471b786e0cb04ee8ac785abd5d9b036a86b3f4de7b017b967903221",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/shape.py": "f60888429c9e208a1c3770c900bce29492d4cde53157cdd6a4a07de969b87a28",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cuda_mechanics.cu": "6430d26b3959187581420dce1c44922ebfcabeeced1bbeb257f6cc5058cf952d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/validate_gpu_backend.py": "584608cc2b85f38b4fa041a0d776e9078004e5415fdcd5bf8a70b6440d708d98",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/parameter_robustness.py": "38ebbffe4e9a9f5490a098a4a62507c051f9a05391f7a91cf0fa27fa8d4679ea",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cleavage_measurement.py": "231b85133bb8ca166eda8e49b4476219f3b8f80acde7b820c52c205d4a6a3b3a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_kernels.cu": "33c1d3f557919c46bac061542d460fc107fd14e26600f0ab9cea4dd64ecc16cf",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_optimized_mature.cu": "17e2f5dc0503ba6659043f0fec13266fc391251e5c823dc6e8128863ff1dac41",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_zygote_mature_clock_fix.py": "cfa7bba938ee23ccbadd563d8c07f24c11445fd3d83adda1eee6d884d6c068a3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/continuation.py": "c500e4c05d6c3ce9d32a67b446a676149aad297e32a827256fc9d3769c4bb786",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_endpoint_bistability.py": "074fda2b22f24e3e3a21012deee519f053f466cec05ddfdd0c09f83889a1d9c3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/qualify_development_gpu.py": "227a8ca4d7b71ab17b98717aad6ae85afd30690d17e88c96c7914aff4ad08650",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/compensated_moving.py": "f2dd90cc3c9a93364011482367c86558c1a930e093839fab2f5dee65e27495d2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/geometry_precision.py": "e41e13eca2d9d498d2d3adcd47571c33b14a983bcbf3d2b094b9979fd9bbe1f4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/compensated_chemistry.py": "2cd3bfa3fc1ea9e880280e9690aa3b2abe893eda4787a59fc766965887ed9d11",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cuda_spatial_bench.cu": "0e6f0560bbb21b3a5d492c53c72ec1eae73acc635c06238f727603b00027d8ed",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_response_runner.py": "1ff752551042cd4d6ed2463929e15f51897577273fe9b09ed3f6785ffd156e38",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_time_diagnosis.py": "e34e1beb8cfd888377f28ac96958ca7ce30c7026a0381d466a913ac7516550d9",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-26-moving-contact-law/reporting_recovery.py": "4d66c21791650278bb715c1f5d4cc043078493e2feae0b236bb203ff8f9e06b7",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_moving_assay_recovery.py": "c4b5ed85a34a0fe5568342cff313f780667bf658175b9cfbf95c14322c8130ce",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/moving_contact_law_config.json": "1b42fb00c834e5430520be7997bfd296b1cec523e3d16aaa86fe8134b48615b1",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/moving_contact_law.md": "486232590cd9da44addac6cf15ade991a4d4792907a51a29f0aaf2af73a012df",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/contact_law_comparison_assessment.json": "f72d15e8fd4003a682322ac8bf98f71f7f6e2b98074c54385a4a550ecd29da40",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-26-contact-law-comparison/review.json": "4c2639277ec9520d21263d53e570659cd55a3f98dea47a3fdfb59a198864088d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/protocol.json": "8df1cccab997228f5beff8498893e5e837b0a1b87c7a92c49444034cbab58959",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/fresh_zygote_maintenance_assessment.json": "df029a67ae9c35bc6bed40029b02ea8311725dde8a73e1f2bbfeb6b018dbcc1c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-14-fresh-zygote-maintenance/independent_review.json": "b4973c2df88fee958c67f1694131755e3ded637e780ff9a9836d816759c053d5",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/protocol.json": "78f7a98bdb2a3d0ecdaa825f94898d9111b664ba197654014d2ecc02ed656bfd",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/h1103_polarity_fine/gpu-e180.npz": "17fbac2f1ab9d5fac2d9aad46c6d71f04635acf24056560c09d24cdbcfab89f3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/protocol.json": "733e602510e2405a1ac9f58c3c4867fa36845dc8e36eb8344de0c4226ff8b075",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/status.json": "571db12cb2d82461c642c3cee81011d81e11c14236c159b4025190bb51342cdd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/qualification.json": "53e557e700f5f8e574f120a5fe012df49443aae9f48c2a6fef2f13350a6b3814",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_uniform_probe_fine/failure.json": "90f9ebd0a8b14e592cc4c427c8dcc40871c5d78bbb07d3545866317e8cda8ad2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_uniform_probe_fine/failure.npz": "9c65007915905f55a8cf242024968e8377b659b2eb3ff246e6e43780e48966ec",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-26-moving-contact-law/startup_review.json": "968dc4b52c7b989816d627bf614a3c2e704101ea36c1e83b4c2cb69d00a5f031",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-26-moving-contact-law/startup_review.py": "ca3c6525cb2fe99b1fe647d89b52dbacdbe28de126352b02965a1c21ba240e85",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_uniform_probe_fine/prepared.npz": "9c65007915905f55a8cf242024968e8377b659b2eb3ff246e6e43780e48966ec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_uniform_probe_fine/prefix.json": "38eda0addb47356586dbd2bbe4344d7ef18cb49f1de1608c89485789e1fd5d29",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_uniform_probe_refined/prepared.npz": "cb34d657c6a9647f9257daf50566edb01d8d648b56c1e253c79c407c72a89ffe",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_uniform_probe_refined/prefix.json": "5199e8859eebc4c87ae7ac3aa3504a4cab03ba833ae005a7501303c7839e0aea",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_inherited_fine/prepared.npz": "25a5a2941fe44cea7048323ed6eb8040ce953d72d2a5ad689cbdc92e373187c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_inherited_fine/prefix.json": "535dcc255b93d909ef6fb881fa61376ed283a53948e3e40b24d4512f77ad3b05",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_inherited_refined/prepared.npz": "8a688f7102fa9687dd08a2eff7663078d862f2fbff814ccfb31375edea13a979",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_membrane_inherited_refined/prefix.json": "f19cde55293b2b714b7af70f161c0ce6d492696b2888ef911b72748fa0e2a4af",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_distance_uniform_probe_fine/prepared.npz": "62bf9869cc385ab4e03b427e1f57105c79e3d4ef18ddae548895b3b2c7fb9225",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_distance_uniform_probe_fine/prefix.json": "866c236ed2656215d7fefdd185588f99ea9d412be9fe2882bfc63499ccf1f5ac",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_distance_uniform_probe_refined/prepared.npz": "cdac0a5f50bbd09625a02ff18f0d3e003dfb5fbec2dfe3abd556ee1e27432b82",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_distance_uniform_probe_refined/prefix.json": "f9bb3636319301a13bf96038044454f5c47ca87392b1cf2e94f3819b83314863",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_distance_inherited_fine/prepared.npz": "34d08620502dcfd2685a057c37de20b41e8666666c74530dd83110cb1e895707",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_distance_inherited_fine/prefix.json": "9becf94cb99762e66eb82006456d8ca0a2fac8af17146e3283d7950fe37c0406",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_distance_inherited_refined/prepared.npz": "5dea385ae66ab40663998ae767b208990f9ed6ccb75d8bb43c31b89743cbf3e3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law/h1103_distance_inherited_refined/prefix.json": "e658b4cc2eb345cce154a2c4d85031230f71887b1fdd0b98a6ce24d1a16e47ef",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/summary.json": "bbb183e3312e1089bd82ce6d0daf98c128eb08e82b5830f7b981cf2f635b63b2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_fine/history.json": "279d03f7a0046d4a453162719c90806e50ac5084cfab8b3e51157e4018122c13",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_fine/restart.npz": "d5100e0f9a1754847f20af784e838fd2e5ed8b7d40272c66132bd72511800530",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_fine/final.npz": "123db93d385573537e1fefbec5b2f6fc619b30e5e4f5e2b7c54a5999e2d1fd0d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/h1103_polarity_fine_t258_membrane_uniform_probe/result.json": "232a2e0011242d4bd18082087956424ab20754377964d3d147ae2653050f2ccc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/h1103_polarity_fine_t258_membrane_uniform_probe/paths.npz": "0565706f7b33b7ff9a0e2e6a3945264607a9a820a172628b99447cc0b60edcea",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_refined/history.json": "8d68055384e9d2a995aea6152c6c00a0a0ddedea0cbd49a52aa215159ab55fdc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_refined/restart.npz": "d46c631a1175e4339194366e0db6c7e242247c018c015195feb1aff73a7d566d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_uniform_probe_refined/final.npz": "5d949f6fd8565f24df5a9a4b8b461654a0c5fd3e1a5d860ea07833cad3640e59",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_fine/history.json": "efea8879859b4976df27631d67e0aefe9e0d1c34b92bf5539d6a750dfc0a0060",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_fine/restart.npz": "47a2c0914044d73cd5eea71200b0722f811dca80e3b09de152d82d64c7be13cc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_fine/final.npz": "41a91b8d68e905cb2ee36a29357c4ca732d63ffe52f1e5ec2cc0b71ac62eb570",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/h1103_polarity_fine_t258_membrane_inherited/result.json": "80cff21888bd9e93d29a4051d35468c6e9bc06c45784fe15711c3dc71641cbe2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/h1103_polarity_fine_t258_membrane_inherited/paths.npz": "3ea687aede5859d6fdb412320f033b0a254c434760949e2388343c560aeae097",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_refined/history.json": "299f7fef28f00599a960dc9ec074a03e4c8356b2052afebf0e67e11c6e76bff8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_refined/restart.npz": "7bf9a4cc4a5cf8d62a2f4b1c50c5dadf44560da672a21c798bde6eec40f29925",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_membrane_inherited_refined/final.npz": "39eb687c67538ed1a9011ecedc19243c29c6203f0e26ad572c5d3baaecb4df47",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_fine/history.json": "9d26d7619113c3af21c52df423538598e5f73be3af1a1406ccc3d39a9207a972",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_fine/restart.npz": "007df840c82fb027d17d5db24adc33cc9bdc33f49118107c46f81ee2837f7ed8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_fine/final.npz": "8fc0d46f81add4f8c9b84ba4678658feaef3c242cfb6fa9671ee92fa79a2664a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/h1103_polarity_fine_t258_distance_uniform_probe/result.json": "fed080b366e00aa407f6168c0fbf5543e40b0cc62712b217d333f3526438eb4c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/h1103_polarity_fine_t258_distance_uniform_probe/paths.npz": "26f786cf487a373725e25c1eb5b74c2a44cf65dcc30b9a092b45ce59bf4c4420",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_refined/history.json": "d041d5fb5644f8e7f42a097349ad96f3002a869bd0d83c0904242cc0a1050b95",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_refined/restart.npz": "ae341d72fffc7bdf7b8a067e13409568d47d8f60e5fe431e4276cc89125587b5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_uniform_probe_refined/final.npz": "1f1a5acff394091cc9cf8a54ff2c74056db8ec4d787bca3a1fbfa6346e9c50d0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_fine/history.json": "6718d5f9f984860e40d1003e68c3c5d0bce27c96631f633c9ee8240937af67c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_fine/restart.npz": "813148584d8f827291f666d7b00c309370a2563d9049a10b174b5a194c393529",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_fine/final.npz": "5b8b6f30860b341e70258ac6b7b57997c1ff74fda9825046c08d03866490aadb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/h1103_polarity_fine_t258_distance_inherited/result.json": "3e6284039585c8fec9ee9e94438418ae2fb185eac8551dbdcddcf6b34a582347",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-law-comparison/h1103_polarity_fine_t258_distance_inherited/paths.npz": "298248a9bb5c23636cb757ec7d9c380e0ef3f26a63c34c5fca92c5b4804662b2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_refined/history.json": "7df27ed41ce0360721af05515036d0864d3375a92fc9b385ea59b0ca64604b4e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_refined/restart.npz": "b7b3a07113758a361d5c2ee4835be792bc0553d4cba225294d05baae02d5d9b8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/h1103_distance_inherited_refined/final.npz": "9e2b319fa67840ede374946fc93a4681ede759aa3a286d9061d9af32ea106a8e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery/summary.json": "1151b28b94882864e1130b8b168a43bf4f911d5cce00263e6f9fee9c324600cf",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-27-moving-contact-law/review.py": "15c8afda30167977c1f0a26f336f395dd8a02fbc5966ef72b387c59d1ae05794"
+  }
+}

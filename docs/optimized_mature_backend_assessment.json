@@ -1,0 +1,41 @@
+{
+  "integrated": true,
+  "opt_in": true,
+  "default_changed": false,
+  "tests_passed": 27,
+  "report_path": "archive/benchmarks/2026-10-16-integration/report.json",
+  "report_sha256": "c5feb1379930acc34d1f59cc586d447656faa42e29cd369969750034372b9e2c",
+  "reviewed_at": "2026-10-16T09:53:14-04:00",
+  "provenance": {
+    "backend": "optimized-mature-withdrawal-v1",
+    "sources": {
+      "optimized_mature_gpu.py": "de14f73fe3dd65c5703d07523053b3d6d83959747070bf7818543869c3cabe14",
+      "gpu_optimized_mature.cu": "17e2f5dc0503ba6659043f0fec13266fc391251e5c823dc6e8128863ff1dac41",
+      "gpu_precision_kernels.cu": "e936ef8580bc403ff2d7e54dc9fce74fd58362f16b826e0dc4f135380dfe5874",
+      "gpu_kernels.cu": "33c1d3f557919c46bac061542d460fc107fd14e26600f0ab9cea4dd64ecc16cf",
+      "cuda_spatial_bench.cu": "0e6f0560bbb21b3a5d492c53c72ec1eae73acc635c06238f727603b00027d8ed",
+      "cuda_mechanics.cu": "6430d26b3959187581420dce1c44922ebfcabeeced1bbeb257f6cc5058cf952d",
+      "development_gpu.py": "8c8713987e669a340985a6ecf5c62e8611c76259c9be9d1929aabb13c04dca62",
+      "fresh_moving_neighbors.py": "58cfe0ba8c993477c2af3199f4b8b496f0da034b254a84e41a048f4c33fc7668",
+      "compensated_chemistry.py": "2cd3bfa3fc1ea9e880280e9690aa3b2abe893eda4787a59fc766965887ed9d11",
+      "compensated_moving.py": "f2dd90cc3c9a93364011482367c86558c1a930e093839fab2f5dee65e27495d2",
+      "gpu_backend.py": "c96694455939db05026eae0c731c55f4a27cf4452f260b7fda5b7229e288d8b4"
+    },
+    "binary_sha256": "bb77a7e084c0ba088d7a9181d441f63098cf76f2de7c89f055b609bcc537af57",
+    "flags": [
+      "-O3",
+      "-std=c++17",
+      "-arch=sm_61",
+      "--fmad=false",
+      "--ftz=false",
+      "--prec-div=true",
+      "--prec-sqrt=true",
+      "-ccbin",
+      "/usr/bin/g++-12",
+      "-shared",
+      "-Xcompiler",
+      "-fPIC"
+    ]
+  },
+  "scope": "Integrated vs isolated candidate, four 200-step comparisons with exact replay and CPU prefixes. Does not extend six-unit scientific qualification."
+}

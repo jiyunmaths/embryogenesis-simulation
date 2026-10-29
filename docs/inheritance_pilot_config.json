@@ -1,0 +1,23 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot",
+  "design": "docs/inheritance_pilot.md",
+  "source_catalog": "docs/mechanics_shape_screen_config.json",
+  "maintenance_protocol": "output/studies/fresh-zygote-maintenance/protocol.json",
+  "history": 1101,
+  "origin": 258.0,
+  "conditions": {"no_division": null, "zero_noise": 0.0, "standard_noise": 0.001},
+  "clocks": {"fine": 0.001875, "refined": 0.0009375},
+  "first_division": 0.3,
+  "division_spacing": 0.15,
+  "active_probe": 0.6,
+  "cleavage_deadline": 12.0,
+  "duration": 60.0,
+  "interval": 0.3,
+  "checkpoint_interval": 6.0,
+  "late_window": 12.0,
+  "prefix_steps": 8,
+  "deadbands": [0.05, 0.1, 0.2],
+  "permutations": 9999,
+  "permutation_seed": 310132,
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e"
+}

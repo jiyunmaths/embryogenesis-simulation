@@ -1,0 +1,88 @@
+{
+  "pid": 1825802,
+  "created_utc": "2026-10-28T14:34:12.050699+00:00",
+  "command": [
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-B",
+    "-u",
+    "-m",
+    "embryo.inheritance_assays",
+    "run",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot"
+  ],
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-launches/2026-10-28-inheritance-pilot/run.log",
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+  "source_snapshot": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-source-snapshots/2026-10-28-inheritance-pilot",
+  "state": "complete_reviewed",
+  "independent_histories": 1,
+  "verified_utc": "2026-10-28T14:40:52.857235+00:00",
+  "initial_reference": {
+    "passed": true,
+    "cpu_checked": true,
+    "cpu_errors": {
+      "phase_abs_max": 2.0679515313825692e-25,
+      "effective_phase_abs_max": 6.661338147750939e-16,
+      "chemical_log_max": 2.769955781906567e-08,
+      "polarity_abs_max": 1.346297517912376e-10,
+      "relative_volume_max": 1.1102230246251565e-15,
+      "relative_transport_max": 4.807561352156788e-07
+    },
+    "original_gpu_errors": {
+      "phase_abs_max": 0.0,
+      "effective_phase_abs_max": 1.1102230246251565e-16,
+      "chemical_log_max": 0.0,
+      "polarity_abs_max": 0.0,
+      "relative_volume_max": 0.0,
+      "relative_transport_max": 0.0
+    },
+    "exact_restart_steps": 8,
+    "seconds": 63.606131408014335,
+    "checkpoint_sha256": "4472ff3f559253115d78bf2c5e9cc23220388bc2693224be59b3f3b930c2292f"
+  },
+  "focused_tests": {
+    "passed": 25,
+    "seconds": 8.13,
+    "files": [
+      "tests/test_inheritance_assays.py",
+      "tests/test_development_gpu.py",
+      "tests/test_development_gpu_cuda.py",
+      "tests/test_mechanics_assays.py"
+    ]
+  },
+  "scientific_acceptance": true,
+  "live_furrow_reference": {
+    "passed": true,
+    "cpu_checked": true,
+    "cpu_errors": {
+      "phase_abs_max": 0.0,
+      "effective_phase_abs_max": 7.771561172376096e-16,
+      "chemical_log_max": 2.8869133999640406e-08,
+      "polarity_abs_max": 2.383838725375509e-10,
+      "relative_volume_max": 1.1102230246251565e-15,
+      "relative_transport_max": 4.834319966909588e-07
+    },
+    "original_gpu_errors": {
+      "phase_abs_max": 0.0,
+      "effective_phase_abs_max": 0.0,
+      "chemical_log_max": 0.0,
+      "polarity_abs_max": 0.0,
+      "relative_volume_max": 0.0,
+      "relative_transport_max": 0.0
+    },
+    "exact_restart_steps": 8,
+    "seconds": 69.2263148430502,
+    "checkpoint_sha256": "feb0bac885843f5cc9ac62efdfb83f42f8157a4d4e0b252efa9f1e31d062e04f"
+  },
+  "verified_observation": {
+    "elapsed": 4.199999999999989,
+    "cells": 32,
+    "completed_divisions": 16,
+    "all_daughters_connected": true,
+    "chemical_amount_jump_max": 2.220446049250313e-16,
+    "occupancy_volume_jump_max": 1.1972467461873748e-10
+  },
+  "completed_utc": "2026-10-28T20:47:47.498360+00:00",
+  "assessment": "docs/inheritance_pilot_assessment.json",
+  "accepted_scope": "Bounded one-history chemical-role pilot only; see assessment limitations"
+}

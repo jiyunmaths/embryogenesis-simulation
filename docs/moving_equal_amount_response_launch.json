@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-10-16T23:44:12-04:00",
+  "state": "launch_blocked_storage",
+  "tests_passed": 29,
+  "planned_paths": 24,
+  "reused_controls": 12,
+  "output_root": "/mnt/data2/Documents/Python/embryogenesis-simulation/output/studies/moving-equal-amount-response",
+  "failure": "OSError errno 5 while checking output directory before protocol preparation",
+  "observations": [
+    "findmnt reports /dev/sda1 ext4 rw,relatime,shutdown at /mnt/data2",
+    "Kernel logged sda write errors, journal abort and ext4 shutdown at 23:42:29 EDT on 2026-10-16",
+    "Backing device absent from current lsblk; directories return I/O error"
+  ],
+  "simulation_launched": false,
+  "repair_attempted": false,
+  "next_action": "Restore storage accessibility, reverify equal-amount frozen evidence and prepare/run on requested destination; no silent fallback"
+}

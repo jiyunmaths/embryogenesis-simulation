@@ -1,0 +1,71 @@
+{
+  "observed_at": "2026-10-18T16:39:25.562015-04:00",
+  "status": {
+    "state": "running",
+    "completed": 93,
+    "total": 96,
+    "current": "h1103_high_high_minus_refined",
+    "seconds": 116014.48949636401
+  },
+  "paired_checks": 46,
+  "partial_comparisons": [
+    {
+      "history": 1103,
+      "context": "low",
+      "sign": -1,
+      "window": 6.0,
+      "distances": {
+        "fine": 0.504086237082557,
+        "refined": 0.5040871136441681
+      },
+      "threshold": 0.01,
+      "waveform_timestep_max": 1.9202053053470088e-05,
+      "resolved_both": true
+    },
+    {
+      "history": 1103,
+      "context": "low",
+      "sign": -1,
+      "window": 24.0,
+      "distances": {
+        "fine": 0.2520500794439948,
+        "refined": 0.25205052265372235
+      },
+      "threshold": 0.01,
+      "waveform_timestep_max": 1.9202053053470088e-05,
+      "resolved_both": true
+    },
+    {
+      "history": 1103,
+      "context": "low",
+      "sign": 1,
+      "window": 6.0,
+      "distances": {
+        "fine": 0.5040560930813234,
+        "refined": 0.5040564938350941
+      },
+      "threshold": 0.01,
+      "waveform_timestep_max": 2.5234580549822797e-05,
+      "resolved_both": true
+    },
+    {
+      "history": 1103,
+      "context": "low",
+      "sign": 1,
+      "window": 24.0,
+      "distances": {
+        "fine": 0.2520350227851651,
+        "refined": 0.25203521844705024
+      },
+      "threshold": 0.01,
+      "waveform_timestep_max": 2.5234580549822797e-05,
+      "resolved_both": true
+    }
+  ],
+  "estimated_remaining_minutes": [
+    45,
+    65
+  ],
+  "central_completion": "2026-10-18T17:30:00-04:00",
+  "scope": "Interim production records and partial saved-array reconstruction; final independent review pending."
+}

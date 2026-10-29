@@ -1,0 +1,1827 @@
+{
+  "scoped_numerical_acceptance": false,
+  "partial_scoped_acceptance": true,
+  "all_study_gates_passed": false,
+  "accepted_scope": "All formation/autocrine/sham comparisons and 579/580 population pairs; one source-clock trajectory excluded. Stage ineligibility and threshold-dependent or intermediate profiles remain explicit.",
+  "independent_histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "new_histories": 0,
+  "protocol_sha256": "43e00f4544b4cf482c8775b46ea00255342788b98da94e7ecca797a4e13eca02",
+  "summary_sha256": "cef9358667988bf1bea31dd242352abdea8b8f830820328d960621fb617a21a1",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-regulation/review.json",
+  "review_sha256": "53e4a586bd2a683dd49f723fc895bd750e49a21e74ca6028bd95c1a6babf44b0",
+  "tests_passed": 40,
+  "families": 24,
+  "families_passing_all_numerical_gates": 23,
+  "population_pairs": 580,
+  "qualified_population_pairs": 579,
+  "excluded_population_pairs": [
+    {
+      "key": "h1101_extended_slow_regulator",
+      "stage": "early",
+      "case": "07_fine",
+      "operation": "remove",
+      "selected": [
+        18,
+        21
+      ],
+      "gate": {
+        "clock_log": 0.018263758442309236,
+        "solver_log_max": 2.437900746460463e-07,
+        "outcomes_agree": true,
+        "passed": false
+      }
+    }
+  ],
+  "saved_paths": 1324,
+  "solver_integrations": 2544,
+  "solver_log_max": 2.1464821149581224e-06,
+  "source_clock_log_max": 0.018263758442309236,
+  "amount_accounting_absolute_max": 4.673345044281518e-15,
+  "unresolved_primary_cases": {
+    "stationary_intermediate_profile": 41,
+    "not_stationary": 1
+  },
+  "threshold_sensitive_primary_case_count": 94,
+  "wall_seconds": 203.5195204060292,
+  "output_bytes": 217801946,
+  "selective_panels": [
+    {
+      "key": "h1101_extended_both_slow",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "stage_time": 13.25,
+      "progenitors": 7,
+      "qualified_selective": 14,
+      "excluded": 0,
+      "improved": 6,
+      "improved_at_all_thresholds": 5,
+      "classifications": {
+        "unchanged": 8,
+        "restored": 4,
+        "partially_improved": 2
+      },
+      "improvement_operations": {
+        "add_high": 2,
+        "remove_low": 4
+      },
+      "original_progenitor_changes": 6,
+      "other_original_changes": 2,
+      "added_changes": 0
+    },
+    {
+      "key": "h1101_extended_both_slow",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 4,
+      "improved_at_all_thresholds": 1,
+      "classifications": {
+        "unchanged": 11,
+        "unresolved": 1,
+        "restored": 4
+      },
+      "improvement_operations": {
+        "remove_low": 4
+      },
+      "original_progenitor_changes": 0,
+      "other_original_changes": 4,
+      "added_changes": 0
+    },
+    {
+      "key": "h1101_extended_fast",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "stage_time": 6.0,
+      "progenitors": 6,
+      "qualified_selective": 14,
+      "excluded": 0,
+      "improved": 6,
+      "improved_at_all_thresholds": 4,
+      "classifications": {
+        "unchanged": 7,
+        "restored": 4,
+        "worsened": 1,
+        "partially_improved": 2
+      },
+      "improvement_operations": {
+        "add_high": 2,
+        "remove_low": 4
+      },
+      "original_progenitor_changes": 8,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1101_extended_fast",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 4,
+      "improved_at_all_thresholds": 1,
+      "classifications": {
+        "unchanged": 11,
+        "unresolved": 1,
+        "restored": 4
+      },
+      "improvement_operations": {
+        "remove_low": 4
+      },
+      "original_progenitor_changes": 0,
+      "other_original_changes": 4,
+      "added_changes": 0
+    },
+    {
+      "key": "h1101_extended_slow_regulator",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "stage_time": 12.25,
+      "progenitors": 8,
+      "qualified_selective": 9,
+      "excluded": 1,
+      "improved": 4,
+      "improved_at_all_thresholds": 3,
+      "classifications": {
+        "unchanged": 5,
+        "restored": 2,
+        "partially_improved": 2
+      },
+      "improvement_operations": {
+        "add_high": 1,
+        "remove_low": 3
+      },
+      "original_progenitor_changes": 6,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1101_extended_slow_regulator",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 4,
+      "improved_at_all_thresholds": 1,
+      "classifications": {
+        "unchanged": 11,
+        "unresolved": 1,
+        "restored": 4
+      },
+      "improvement_operations": {
+        "remove_low": 4
+      },
+      "original_progenitor_changes": 0,
+      "other_original_changes": 4,
+      "added_changes": 0
+    },
+    {
+      "key": "h1101_extended_slow_signal",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "stage_time": 7.25,
+      "progenitors": 5,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 5,
+      "improved_at_all_thresholds": 4,
+      "classifications": {
+        "unchanged": 5,
+        "restored": 4,
+        "partially_improved": 1
+      },
+      "improvement_operations": {
+        "add_high": 1,
+        "remove_low": 4
+      },
+      "original_progenitor_changes": 5,
+      "other_original_changes": 1,
+      "added_changes": 0
+    },
+    {
+      "key": "h1101_extended_slow_signal",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 4,
+      "improved_at_all_thresholds": 1,
+      "classifications": {
+        "unchanged": 11,
+        "unresolved": 1,
+        "restored": 4
+      },
+      "improvement_operations": {
+        "remove_low": 4
+      },
+      "original_progenitor_changes": 0,
+      "other_original_changes": 4,
+      "added_changes": 0
+    },
+    {
+      "key": "h1102_extended_both_slow",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "stage_time": 12.75,
+      "progenitors": 9,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 10,
+      "improved_at_all_thresholds": 10,
+      "classifications": {
+        "restored": 10
+      },
+      "improvement_operations": {
+        "remove_high": 1,
+        "add_high": 1,
+        "remove_low": 4,
+        "add_low": 4
+      },
+      "original_progenitor_changes": 10,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1102_extended_both_slow",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 0,
+      "improved_at_all_thresholds": 0,
+      "classifications": {
+        "unchanged": 14,
+        "unresolved": 2
+      },
+      "improvement_operations": {},
+      "original_progenitor_changes": 0,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1102_extended_fast",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "stage_time": 5.75,
+      "progenitors": 5,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 5,
+      "improved_at_all_thresholds": 5,
+      "classifications": {
+        "unchanged": 5,
+        "restored": 5
+      },
+      "improvement_operations": {
+        "add_high": 1,
+        "remove_low": 4
+      },
+      "original_progenitor_changes": 5,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1102_extended_fast",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 0,
+      "improved_at_all_thresholds": 0,
+      "classifications": {
+        "unchanged": 14,
+        "unresolved": 2
+      },
+      "improvement_operations": {},
+      "original_progenitor_changes": 0,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1102_extended_slow_regulator",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "stage_time": 12.0,
+      "progenitors": 8,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 8,
+      "improved_at_all_thresholds": 8,
+      "classifications": {
+        "restored": 8,
+        "unchanged": 2
+      },
+      "improvement_operations": {
+        "remove_high": 1,
+        "add_high": 1,
+        "remove_low": 4,
+        "add_low": 2
+      },
+      "original_progenitor_changes": 8,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1102_extended_slow_regulator",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 0,
+      "improved_at_all_thresholds": 0,
+      "classifications": {
+        "unchanged": 14,
+        "unresolved": 2
+      },
+      "improvement_operations": {},
+      "original_progenitor_changes": 0,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "stage_time": 7.25,
+      "progenitors": 3,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 4,
+      "improved_at_all_thresholds": 4,
+      "classifications": {
+        "restored": 4,
+        "unchanged": 6
+      },
+      "improvement_operations": {
+        "remove_high": 1,
+        "add_low": 3
+      },
+      "original_progenitor_changes": 4,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 0,
+      "improved_at_all_thresholds": 0,
+      "classifications": {
+        "unchanged": 16
+      },
+      "improvement_operations": {},
+      "original_progenitor_changes": 0,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_extended_both_slow",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "stage_time": 13.0,
+      "progenitors": 6,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 7,
+      "improved_at_all_thresholds": 7,
+      "classifications": {
+        "unresolved": 1,
+        "unchanged": 2,
+        "restored": 7
+      },
+      "improvement_operations": {
+        "add_low": 4,
+        "remove_low": 3
+      },
+      "original_progenitor_changes": 6,
+      "other_original_changes": 3,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_extended_both_slow",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 2,
+      "improved_at_all_thresholds": 2,
+      "classifications": {
+        "unchanged": 14,
+        "restored": 2
+      },
+      "improvement_operations": {
+        "remove_low": 2
+      },
+      "original_progenitor_changes": 0,
+      "other_original_changes": 2,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_extended_fast",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "stage_time": 6.0,
+      "progenitors": 5,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 5,
+      "improved_at_all_thresholds": 5,
+      "classifications": {
+        "unresolved": 1,
+        "unchanged": 4,
+        "restored": 5
+      },
+      "improvement_operations": {
+        "add_low": 4,
+        "remove_low": 1
+      },
+      "original_progenitor_changes": 1,
+      "other_original_changes": 6,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_extended_fast",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 2,
+      "improved_at_all_thresholds": 2,
+      "classifications": {
+        "unchanged": 14,
+        "restored": 2
+      },
+      "improvement_operations": {
+        "remove_low": 2
+      },
+      "original_progenitor_changes": 0,
+      "other_original_changes": 2,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_extended_slow_regulator",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "early",
+      "stage_time": 12.0,
+      "progenitors": 7,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 5,
+      "improved_at_all_thresholds": 5,
+      "classifications": {
+        "unresolved": 1,
+        "unchanged": 4,
+        "restored": 5
+      },
+      "improvement_operations": {
+        "add_low": 4,
+        "remove_low": 1
+      },
+      "original_progenitor_changes": 6,
+      "other_original_changes": 1,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_extended_slow_regulator",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 2,
+      "improved_at_all_thresholds": 2,
+      "classifications": {
+        "unchanged": 14,
+        "restored": 2
+      },
+      "improvement_operations": {
+        "remove_low": 2
+      },
+      "original_progenitor_changes": 0,
+      "other_original_changes": 2,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_extended_slow_signal",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "stage_time": 7.25,
+      "progenitors": 4,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 6,
+      "improved_at_all_thresholds": 6,
+      "classifications": {
+        "unresolved": 1,
+        "unchanged": 3,
+        "restored": 6
+      },
+      "improvement_operations": {
+        "add_low": 4,
+        "remove_low": 2
+      },
+      "original_progenitor_changes": 3,
+      "other_original_changes": 5,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_extended_slow_signal",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 2,
+      "improved_at_all_thresholds": 2,
+      "classifications": {
+        "unchanged": 14,
+        "restored": 2
+      },
+      "improvement_operations": {
+        "remove_low": 2
+      },
+      "original_progenitor_changes": 0,
+      "other_original_changes": 2,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_local_slow_signal",
+      "history": 1103,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "early",
+      "stage_time": 20.75,
+      "progenitors": 5,
+      "qualified_selective": 10,
+      "excluded": 0,
+      "improved": 0,
+      "improved_at_all_thresholds": 0,
+      "classifications": {
+        "unchanged": 5,
+        "unresolved": 5
+      },
+      "improvement_operations": {},
+      "original_progenitor_changes": 0,
+      "other_original_changes": 0,
+      "added_changes": 0
+    },
+    {
+      "key": "h1103_local_slow_signal",
+      "history": 1103,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "stage": "mature",
+      "stage_time": 120.0,
+      "progenitors": 0,
+      "qualified_selective": 16,
+      "excluded": 0,
+      "improved": 0,
+      "improved_at_all_thresholds": 0,
+      "classifications": {
+        "unchanged": 7,
+        "unresolved": 9
+      },
+      "improvement_operations": {},
+      "original_progenitor_changes": 0,
+      "other_original_changes": 0,
+      "added_changes": 0
+    }
+  ],
+  "formation": [
+    {
+      "key": "h1101_extended_both_slow",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 5.8668062155521915e-06,
+        "solver_log_max": 4.310782668259464e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.43380062556826304,
+      "N_high": 9,
+      "G_high": 7,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 2.5517365997984598e-11,
+        "growth": -0.19826999020938083,
+        "N_log_sd": 3.0703915091352925
+      },
+      "N_log_sd": 3.0703915091352925
+    },
+    {
+      "key": "h1101_extended_fast",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 8.807725935742397e-06,
+        "solver_log_max": 6.258227178300192e-09,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.9011877917980105,
+      "N_high": 9,
+      "G_high": 7,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.2612133559741778e-13,
+        "growth": -0.34093658458507164,
+        "N_log_sd": 3.070391509134388
+      },
+      "N_log_sd": 3.070391509134388
+    },
+    {
+      "key": "h1101_extended_slow_regulator",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 5.455410075669857e-06,
+        "solver_log_max": 6.554179325338e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.43296174619904343,
+      "N_high": 9,
+      "G_high": 7,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 5.275246905966924e-11,
+        "growth": -0.19692151925871162,
+        "N_log_sd": 3.070391509136405
+      },
+      "N_log_sd": 3.070391509136405
+    },
+    {
+      "key": "h1101_extended_slow_signal",
+      "history": 1101,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 4.6624922404983125e-06,
+        "solver_log_max": 2.4880168679500914e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.9045207117510764,
+      "N_high": 9,
+      "G_high": 7,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.0658141036401503e-14,
+        "growth": -0.34475256857704056,
+        "N_log_sd": 3.0703915091343856
+      },
+      "N_log_sd": 3.0703915091343856
+    },
+    {
+      "key": "h1101_local_both_slow",
+      "history": 1101,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 8.50448110798872e-05,
+        "solver_log_max": 3.587030803438995e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.18054341333311402,
+      "N_high": 1,
+      "G_high": 6,
+      "intermediate": 9,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.0013145441010662395,
+        "growth": -0.019360813762322286,
+        "N_log_sd": 1.9080237432984029
+      },
+      "N_log_sd": 1.9080237432984029
+    },
+    {
+      "key": "h1101_local_fast",
+      "history": 1101,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 5.517874814641333e-05,
+        "solver_log_max": 1.1961454232029963e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.3616584002938772,
+      "N_high": 1,
+      "G_high": 6,
+      "intermediate": 9,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.00028665784753023615,
+        "growth": -0.03917113260972031,
+        "N_log_sd": 1.9078678698003573
+      },
+      "N_log_sd": 1.9078678698003573
+    },
+    {
+      "key": "h1101_local_slow_regulator",
+      "history": 1101,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 8.939879391956515e-05,
+        "solver_log_max": 6.125880748215682e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.1646843286567526,
+      "N_high": 1,
+      "G_high": 6,
+      "intermediate": 9,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.001563746502959873,
+        "growth": -0.016103157025548192,
+        "N_log_sd": 1.9080657943578534
+      },
+      "N_log_sd": 1.9080657943578534
+    },
+    {
+      "key": "h1101_local_slow_signal",
+      "history": 1101,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 0.00010517728230997395,
+        "solver_log_max": 1.415558736624436e-07,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.4363390219366718,
+      "N_high": 1,
+      "G_high": 6,
+      "intermediate": 9,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.00048503013577949616,
+        "growth": -0.054093378074400435,
+        "N_log_sd": 1.9078750041690176
+      },
+      "N_log_sd": 1.9078750041690176
+    },
+    {
+      "key": "h1102_extended_both_slow",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 4.826666634254327e-05,
+        "solver_log_max": 5.719165293913219e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.43401465660341854,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.957012329967256e-11,
+        "growth": -0.25147257079638335,
+        "N_log_sd": 2.968396211053838
+      },
+      "N_log_sd": 2.968396211053838
+    },
+    {
+      "key": "h1102_extended_fast",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 9.232774112377186e-06,
+        "solver_log_max": 7.543750484696286e-09,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.9016184802634319,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 2.2737367544323206e-13,
+        "growth": -0.4217703236540276,
+        "N_log_sd": 2.968396211053977
+      },
+      "N_log_sd": 2.968396211053977
+    },
+    {
+      "key": "h1102_extended_slow_regulator",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 2.676680705253571e-05,
+        "solver_log_max": 3.94887270685741e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.4331833628029461,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.191757803553628e-11,
+        "growth": -0.2506194063097163,
+        "N_log_sd": 2.9683962110538955
+      },
+      "N_log_sd": 2.9683962110538955
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 2.575375598308166e-05,
+        "solver_log_max": 1.7251174034043867e-07,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.9049212509940182,
+      "N_high": 7,
+      "G_high": 9,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.1546319456101628e-14,
+        "growth": -0.7047284840174086,
+        "N_log_sd": 2.8281504875724583
+      },
+      "N_log_sd": 2.8281504875724583
+    },
+    {
+      "key": "h1102_local_both_slow",
+      "history": 1102,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 0.00011787430108722194,
+        "solver_log_max": 3.576614524115416e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.18156795507484616,
+      "N_high": 3,
+      "G_high": 7,
+      "intermediate": 6,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.0014608248395910906,
+        "growth": -0.024095905785271196,
+        "N_log_sd": 1.7901375791489493
+      },
+      "N_log_sd": 1.7901375791489493
+    },
+    {
+      "key": "h1102_local_fast",
+      "history": 1102,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 0.00011435507343145826,
+        "solver_log_max": 1.1033300434588619e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.3638523361893088,
+      "N_high": 3,
+      "G_high": 7,
+      "intermediate": 6,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.00012889193676191013,
+        "growth": -0.04309161280639877,
+        "N_log_sd": 1.7905122961603825
+      },
+      "N_log_sd": 1.7905122961603825
+    },
+    {
+      "key": "h1102_local_slow_regulator",
+      "history": 1102,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 0.00015224538058446847,
+        "solver_log_max": 4.766197367548751e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.16572709303379232,
+      "N_high": 3,
+      "G_high": 7,
+      "intermediate": 6,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.0013237735569662235,
+        "growth": -0.021088026954714213,
+        "N_log_sd": 1.790127061438731
+      },
+      "N_log_sd": 1.790127061438731
+    },
+    {
+      "key": "h1102_local_slow_signal",
+      "history": 1102,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 0.0002262672577776849,
+        "solver_log_max": 1.3590638827486924e-07,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.43833278812625515,
+      "N_high": 3,
+      "G_high": 8,
+      "intermediate": 5,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 3.7569600763731614e-09,
+        "growth": -0.17569041190133955,
+        "N_log_sd": 1.7756969755669882
+      },
+      "N_log_sd": 1.7756969755669882
+    },
+    {
+      "key": "h1103_extended_both_slow",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 0.0004214223961567743,
+        "solver_log_max": 5.481521972771551e-07,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.4389156918169489,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.4768630762773682e-11,
+        "growth": -0.37135719897605224,
+        "N_log_sd": 3.0390185770196005
+      },
+      "N_log_sd": 3.0390185770196005
+    },
+    {
+      "key": "h1103_extended_fast",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 0.00030227054981574094,
+        "solver_log_max": 2.2963946938393456e-07,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.911459503111887,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.4921397450962104e-13,
+        "growth": -0.5889438754959692,
+        "N_log_sd": 3.039018577019739
+      },
+      "N_log_sd": 3.039018577019739
+    },
+    {
+      "key": "h1103_extended_slow_regulator",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 0.0004229715335581503,
+        "solver_log_max": 5.586034271483596e-07,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.43824951287588043,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.9911183812837407e-11,
+        "growth": -0.3698975801556289,
+        "N_log_sd": 3.039018577019549
+      },
+      "N_log_sd": 3.039018577019549
+    },
+    {
+      "key": "h1103_extended_slow_signal",
+      "history": 1103,
+      "mode": "extended",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 0.00029853130550008236,
+        "solver_log_max": 2.325379120956638e-07,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.9141062119629874,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 3.375077994860476e-14,
+        "growth": -0.5923118502223726,
+        "N_log_sd": 3.039018577019739
+      },
+      "N_log_sd": 3.039018577019739
+    },
+    {
+      "key": "h1103_local_both_slow",
+      "history": 1103,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 6.312905151202838e-05,
+        "solver_log_max": 4.123435844520192e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.20560981381911306,
+      "N_high": 4,
+      "G_high": 6,
+      "intermediate": 6,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.01269105398198711,
+        "growth": 0.03712623050919988,
+        "N_log_sd": 1.9072375836077597
+      },
+      "N_log_sd": 1.9072375836077597
+    },
+    {
+      "key": "h1103_local_fast",
+      "history": 1103,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 0.000222048993876522,
+        "solver_log_max": 5.71376045999873e-07,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.41555845410278985,
+      "N_high": 4,
+      "G_high": 7,
+      "intermediate": 5,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.0005615708471333747,
+        "growth": -0.1968736192302823,
+        "N_log_sd": 1.9341889075292875
+      },
+      "N_log_sd": 1.9341889075292875
+    },
+    {
+      "key": "h1103_local_slow_regulator",
+      "history": 1103,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 1.0,
+        "tau_f": 0.1
+      },
+      "numerical_gate": {
+        "clock_log": 6.435049116928991e-05,
+        "solver_log_max": 5.110658832098412e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.19043811727381454,
+      "N_high": 4,
+      "G_high": 6,
+      "intermediate": 6,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 0.006712348585559802,
+        "growth": 0.013672857205845212,
+        "N_log_sd": 1.908983644588506
+      },
+      "N_log_sd": 1.908983644588506
+    },
+    {
+      "key": "h1103_local_slow_signal",
+      "history": 1103,
+      "mode": "local",
+      "overrides": {
+        "tau_g": 0.1,
+        "tau_f": 1.0
+      },
+      "numerical_gate": {
+        "clock_log": 8.2129975738661e-05,
+        "solver_log_max": 5.057819834942664e-08,
+        "outcomes_agree": true,
+        "passed": true
+      },
+      "uniform_growth": 0.484553689304023,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.3322676295501878e-14,
+        "growth": -0.6421433770213733,
+        "N_log_sd": 2.103372285289745
+      },
+      "N_log_sd": 2.103372285289745
+    }
+  ],
+  "stage_eligibility": [
+    {
+      "key": "h1101_extended_both_slow",
+      "history": 1101,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 13.25,
+      "progenitors": 7,
+      "cases": 46
+    },
+    {
+      "key": "h1101_extended_both_slow",
+      "history": 1101,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1101_extended_fast",
+      "history": 1101,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 6.0,
+      "progenitors": 6,
+      "cases": 46
+    },
+    {
+      "key": "h1101_extended_fast",
+      "history": 1101,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1101_extended_slow_regulator",
+      "history": 1101,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 12.25,
+      "progenitors": 8,
+      "cases": 38
+    },
+    {
+      "key": "h1101_extended_slow_regulator",
+      "history": 1101,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1101_extended_slow_signal",
+      "history": 1101,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 7.25,
+      "progenitors": 5,
+      "cases": 38
+    },
+    {
+      "key": "h1101_extended_slow_signal",
+      "history": 1101,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1101_local_both_slow",
+      "history": 1101,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "reason": "no_early_window"
+    },
+    {
+      "key": "h1101_local_both_slow",
+      "history": 1101,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1101_local_fast",
+      "history": 1101,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "reason": "no_early_window"
+    },
+    {
+      "key": "h1101_local_fast",
+      "history": 1101,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1101_local_slow_regulator",
+      "history": 1101,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "reason": "no_early_window"
+    },
+    {
+      "key": "h1101_local_slow_regulator",
+      "history": 1101,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1101_local_slow_signal",
+      "history": 1101,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "time": 21.5,
+      "reason": "matched_sham_unresolved"
+    },
+    {
+      "key": "h1101_local_slow_signal",
+      "history": 1101,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1102_extended_both_slow",
+      "history": 1102,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 12.75,
+      "progenitors": 9,
+      "cases": 38
+    },
+    {
+      "key": "h1102_extended_both_slow",
+      "history": 1102,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1102_extended_fast",
+      "history": 1102,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 5.75,
+      "progenitors": 5,
+      "cases": 38
+    },
+    {
+      "key": "h1102_extended_fast",
+      "history": 1102,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1102_extended_slow_regulator",
+      "history": 1102,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 12.0,
+      "progenitors": 8,
+      "cases": 38
+    },
+    {
+      "key": "h1102_extended_slow_regulator",
+      "history": 1102,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 7.25,
+      "progenitors": 3,
+      "cases": 38
+    },
+    {
+      "key": "h1102_extended_slow_signal",
+      "history": 1102,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1102_local_both_slow",
+      "history": 1102,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "time": 44.0,
+      "reason": "matched_sham_unresolved"
+    },
+    {
+      "key": "h1102_local_both_slow",
+      "history": 1102,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1102_local_fast",
+      "history": 1102,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "time": 21.0,
+      "reason": "matched_sham_unresolved"
+    },
+    {
+      "key": "h1102_local_fast",
+      "history": 1102,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1102_local_slow_regulator",
+      "history": 1102,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "time": 45.25,
+      "reason": "matched_sham_unresolved"
+    },
+    {
+      "key": "h1102_local_slow_regulator",
+      "history": 1102,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1102_local_slow_signal",
+      "history": 1102,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "time": 21.25,
+      "reason": "matched_sham_unresolved"
+    },
+    {
+      "key": "h1102_local_slow_signal",
+      "history": 1102,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1103_extended_both_slow",
+      "history": 1103,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 13.0,
+      "progenitors": 6,
+      "cases": 38
+    },
+    {
+      "key": "h1103_extended_both_slow",
+      "history": 1103,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1103_extended_fast",
+      "history": 1103,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 6.0,
+      "progenitors": 5,
+      "cases": 38
+    },
+    {
+      "key": "h1103_extended_fast",
+      "history": 1103,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1103_extended_slow_regulator",
+      "history": 1103,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 12.0,
+      "progenitors": 7,
+      "cases": 38
+    },
+    {
+      "key": "h1103_extended_slow_regulator",
+      "history": 1103,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1103_extended_slow_signal",
+      "history": 1103,
+      "mode": "extended",
+      "stage": "early",
+      "eligible": true,
+      "time": 7.25,
+      "progenitors": 4,
+      "cases": 38
+    },
+    {
+      "key": "h1103_extended_slow_signal",
+      "history": 1103,
+      "mode": "extended",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    },
+    {
+      "key": "h1103_local_both_slow",
+      "history": 1103,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "time": 38.0,
+      "reason": "matched_sham_unresolved"
+    },
+    {
+      "key": "h1103_local_both_slow",
+      "history": 1103,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1103_local_fast",
+      "history": 1103,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "time": 18.25,
+      "reason": "matched_sham_unresolved"
+    },
+    {
+      "key": "h1103_local_fast",
+      "history": 1103,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1103_local_slow_regulator",
+      "history": 1103,
+      "mode": "local",
+      "stage": "early",
+      "eligible": false,
+      "time": 38.25,
+      "reason": "matched_sham_unresolved"
+    },
+    {
+      "key": "h1103_local_slow_regulator",
+      "history": 1103,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": false,
+      "time": 120.0,
+      "reason": "stage_prerequisite_unresolved"
+    },
+    {
+      "key": "h1103_local_slow_signal",
+      "history": 1103,
+      "mode": "local",
+      "stage": "early",
+      "eligible": true,
+      "time": 20.75,
+      "progenitors": 5,
+      "cases": 38
+    },
+    {
+      "key": "h1103_local_slow_signal",
+      "history": 1103,
+      "mode": "local",
+      "stage": "mature",
+      "eligible": true,
+      "time": 120.0,
+      "progenitors": 0,
+      "cases": 50
+    }
+  ]
+}

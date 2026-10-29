@@ -1,0 +1,26 @@
+{
+  "scoped_backend_validation_accepted": true,
+  "production_integrated": false,
+  "independent_histories": 2,
+  "paths": 8,
+  "physical_window": [
+    258,
+    264
+  ],
+  "timesteps": [
+    0.001875,
+    0.0009375
+  ],
+  "review_path": "archive/benchmarks/2026-10-16-production-validation/review.json",
+  "review_sha256": "0aff24a93a3ee0ca6b48d8b410a458e6bed424cc6faade9e14bec55aa6a2cdb8",
+  "protocol_sha256": "d2a4c9a5fa79566734b1d807d922985e3296497e41bedb81e7be826244ef853c",
+  "reviewed_at": "2026-10-16T09:36:29-04:00",
+  "finished_at": "2026-10-16T08:59:07-04:00",
+  "step_speedup": 1.3227145206863844,
+  "step_time_saved_percent": 24.397896570978983,
+  "full_path_speedup_range": [
+    1.1114607352147043,
+    1.1743249433928675
+  ],
+  "scope": "Recorded CPU prefixes and exact GPU replays checked, not rerun. Numerical scope: two mature 16-cell constant-adhesion abrupt-low histories, six units, two clocks. Full path timings include CPU prefix/observations/checkpoint/replay, not evidence hashing. Not full-development or 72-unit qualification; no production integration."
+}

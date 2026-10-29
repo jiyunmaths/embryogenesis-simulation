@@ -1,0 +1,232 @@
+{
+  "timestamp": "2026-10-15T19:22:41.489632-04:00",
+  "status": {
+    "state": "running",
+    "completed": 23,
+    "total": 36,
+    "current": "h1102_ramp10_low_refined",
+    "seconds": 67543.86689742189
+  },
+  "progress": {
+    "elapsed": 5.85,
+    "horizon": 72.0,
+    "seconds": 378.9805961670354,
+    "audit": {
+      "max_volume_error": 0.010515492455741016,
+      "min_radius": 8.518617864943495,
+      "max_clipping": 0.0,
+      "dilution_amount_error": 3.3306690738754696e-16
+    }
+  },
+  "completed_results": 23,
+  "all_results_passed": true,
+  "pairs": 11,
+  "all_pairs_passed": true,
+  "max_pair_errors": {
+    "chemical_log_max": 0.001899535329639908,
+    "polarity_abs_max": 6.6004317999636755e-06,
+    "relative_volume_max": 4.041113221830983e-09,
+    "relative_transport_max": 3.2444170494285667e-07,
+    "unmatched_observations_max": 0
+  },
+  "audit": {
+    "max_volume_error": 0.010518495662733551,
+    "min_radius": 8.513391554410376,
+    "max_clipping": 0.0,
+    "dilution_amount_error": 4.440892098500626e-16
+  },
+  "states": [
+    {
+      "history": 1101,
+      "schedule": "intact",
+      "agree": true,
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.730866279963061,
+            "late_max": 2.766869334463781,
+            "endpoint": 2.766869334463781
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.652669299260802,
+            "late_max": 2.6526692992776275,
+            "endpoint": 2.6526692992691596
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.730867098298515,
+            "late_max": 2.7668701170267687,
+            "endpoint": 2.7668701170267687
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.652669299260802,
+            "late_max": 2.6526692992776275,
+            "endpoint": 2.6526692992691596
+          }
+        }
+      ]
+    },
+    {
+      "history": 1101,
+      "schedule": "abrupt",
+      "agree": true,
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "late-target-convergence",
+            "late_min": 1.951469333102549e-06,
+            "late_max": 2.163600433935224e-06,
+            "endpoint": 1.952503720614132e-06
+          },
+          "frozen": {
+            "classification": "late-target-convergence",
+            "late_min": 6.473657049138939e-16,
+            "late_max": 3.272026466486486e-10,
+            "endpoint": 1.7554167342883483e-15
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "late-target-convergence",
+            "late_min": 1.951258370873253e-06,
+            "late_max": 2.1626940970924123e-06,
+            "endpoint": 1.951258370873253e-06
+          },
+          "frozen": {
+            "classification": "late-target-convergence",
+            "late_min": 6.473657049138939e-16,
+            "late_max": 3.272026466486486e-10,
+            "endpoint": 1.7554167342883483e-15
+          }
+        }
+      ]
+    },
+    {
+      "history": 1101,
+      "schedule": "ramp10",
+      "agree": true,
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 7.059706784524036,
+            "late_max": 7.096487298224924,
+            "endpoint": 7.096487298224924
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 6.980435677210922,
+            "late_max": 6.980435677245774,
+            "endpoint": 6.980435677219945
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 7.059707621632703,
+            "late_max": 7.096488104062657,
+            "endpoint": 7.096488104062657
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 6.980435677210922,
+            "late_max": 6.980435677245774,
+            "endpoint": 6.980435677219945
+          }
+        }
+      ]
+    },
+    {
+      "history": 1102,
+      "schedule": "intact",
+      "agree": true,
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.7275064550795087,
+            "late_max": 2.7636000011983834,
+            "endpoint": 2.7636000011983834
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.6425543857611484,
+            "late_max": 2.6425543857687983,
+            "endpoint": 2.642554385764723
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.727507273383848,
+            "late_max": 2.763600782019048,
+            "endpoint": 2.763600782019048
+          },
+          "frozen": {
+            "classification": "sustained-late-separation",
+            "late_min": 2.6425543857611484,
+            "late_max": 2.6425543857687983,
+            "endpoint": 2.642554385764723
+          }
+        }
+      ]
+    },
+    {
+      "history": 1102,
+      "schedule": "abrupt",
+      "agree": true,
+      "levels": [
+        {
+          "level": "fine",
+          "moving": {
+            "classification": "late-target-convergence",
+            "late_min": 1.927965365319044e-06,
+            "late_max": 1.9935807368321818e-06,
+            "endpoint": 1.927965365319044e-06
+          },
+          "frozen": {
+            "classification": "late-target-convergence",
+            "late_min": 3.140184917367551e-16,
+            "late_max": 3.2339372727451244e-10,
+            "endpoint": 1.6011864169946868e-15
+          }
+        },
+        {
+          "level": "refined",
+          "moving": {
+            "classification": "late-target-convergence",
+            "late_min": 1.929670513321058e-06,
+            "late_max": 1.994585813879354e-06,
+            "endpoint": 1.9296923742484026e-06
+          },
+          "frozen": {
+            "classification": "late-target-convergence",
+            "late_min": 3.140184917367551e-16,
+            "late_max": 3.2339372727451244e-10,
+            "endpoint": 1.6011864169946868e-15
+          }
+        }
+      ]
+    }
+  ],
+  "mean_path_seconds": {
+    "fine": 2103.549886050421,
+    "refined": 3840.9946436766345
+  },
+  "estimated_remaining_hours": 10.869244784964424,
+  "central_completion_local": "2026-10-16T06:14:50.770858-04:00",
+  "failure_files": []
+}

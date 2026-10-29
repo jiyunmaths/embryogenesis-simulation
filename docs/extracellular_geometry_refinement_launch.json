@@ -1,0 +1,70 @@
+{
+  "pid": 1900234,
+  "command": [
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "archive/study-reviews/2026-10-28-extracellular-geometry-refinement/collect.py",
+    "run"
+  ],
+  "created_utc": "2026-10-29T00:49:11.015510+00:00",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-refinement/geometry-run-registered.log",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement",
+  "stage": "complete_reviewed_after_cpu_recovery",
+  "preflight_record": "archive/study-reviews/2026-10-28-extracellular-geometry-refinement/preflight-launch.json",
+  "focused_tests": {
+    "passed": 108,
+    "skipped": 2,
+    "seconds": 11.32
+  },
+  "queued_followup": {
+    "pid": 1900817,
+    "command": [
+      "/home/sji/miniforge3/envs/deeplearning/bin/python",
+      "-u",
+      "archive/study-reviews/2026-10-28-extracellular-geometry-refinement/after_geometry.py"
+    ],
+    "created_utc": "2026-10-29T00:52:20.833489+00:00",
+    "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-refinement/queue.log",
+    "stages": [
+      "CPU replay",
+      "independent concentration and budget audit",
+      "assessment"
+    ]
+  },
+  "verified_utc": "2026-10-29T00:52:53.944160+00:00",
+  "observer_prefix": {
+    "passed": true,
+    "steps": 8,
+    "seconds": 4.744073065929115
+  },
+  "verified_progress": {
+    "state": "recording_geometry",
+    "clock": "fine",
+    "elapsed": 4.578749999999999,
+    "duration": 12.0,
+    "steps": 2442,
+    "total_steps": 6400,
+    "seconds": 210.3540260780137,
+    "observations": 62,
+    "events": 16,
+    "matched_old_observations": 16,
+    "quality": {
+      "max_volume_error": 0.01842673151156915,
+      "min_radius": 6.730964240208872,
+      "max_clipping": 0.0,
+      "dilution_amount_error": 4.440892098500626e-16
+    },
+    "updated_utc": "2026-10-29T00:52:53.243868+00:00"
+  },
+  "estimated_remaining_minutes": [
+    25,
+    40
+  ],
+  "estimate_scope": "Conditional on reproduction gates; includes second geometry clock, CPU replay and independent audit.",
+  "completed": true,
+  "reviewed_utc": "2026-10-29T01:36:09.745626+00:00",
+  "scoped_numerical_acceptance": true,
+  "recovery_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/chemistry-recovery",
+  "recovery_protocol_sha256": "f431bbdef11a0f1724c85b47c4cb8a940184fb58d2327993938c5c939fa6d2eb",
+  "assessment": "docs/extracellular_geometry_refinement_assessment.json"
+}

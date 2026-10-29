@@ -1,0 +1,46 @@
+{
+  "changes": [
+    {
+      "case": "fine_near_uniform_original",
+      "method": "Radau",
+      "max_log": 2.2351855943928205e-07
+    },
+    {
+      "case": "fine_near_uniform_original",
+      "method": "BDF",
+      "max_log": 7.498568303211123e-08
+    },
+    {
+      "case": "fine_near_uniform_tighter",
+      "method": "Radau",
+      "max_log": 1.2035655732891784e-08
+    },
+    {
+      "case": "fine_near_uniform_tighter",
+      "method": "BDF",
+      "max_log": 3.6613084115937766e-08
+    },
+    {
+      "case": "fine_patterned_original",
+      "method": "Radau",
+      "max_log": 4.514936789096954e-08
+    },
+    {
+      "case": "fine_patterned_original",
+      "method": "BDF",
+      "max_log": 5.898551754472232e-08
+    },
+    {
+      "case": "fine_patterned_tighter",
+      "method": "Radau",
+      "max_log": 1.1644451359888751e-08
+    },
+    {
+      "case": "fine_patterned_tighter",
+      "method": "BDF",
+      "max_log": 7.076193989153555e-09
+    }
+  ],
+  "max_log": 2.2351855943928205e-07,
+  "scope": "Four completed fine-clock cases in the first attempt versus recovery; unchanged preparations/equations."
+}

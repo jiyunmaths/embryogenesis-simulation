@@ -1,0 +1,64 @@
+{
+  "pid": 2018034,
+  "started_utc": "2026-10-29T18:27:25.317863+00:00",
+  "command": [
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-29-regulatory-checkpoint/recovery.py",
+    "run"
+  ],
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-checkpoint/serialization-recovery",
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+  "protocol_sha256": "96f6ecab24009ee3cfb1623e4199d4ca83300e8db650ed26c323d427a454a68e",
+  "paths": 4,
+  "checkpoints": 24,
+  "initial_estimate_minutes": [
+    75,
+    90
+  ],
+  "original_attempt": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-checkpoint",
+  "independent_histories": [
+    1101
+  ],
+  "new_histories": 0,
+  "verified_status": {
+    "state": "replay_running",
+    "job": "control_both_fine",
+    "elapsed": 1.7249999999999999,
+    "duration": 12.0,
+    "seconds": 131.32950517511927,
+    "checkpoints": 4,
+    "divisions": 4,
+    "updated_utc": "2026-10-29T18:29:45.689327+00:00"
+  },
+  "verified_roundtrips": [
+    {
+      "elapsed": 0.15,
+      "cells": 16,
+      "active_divisions": 0,
+      "roundtrip_passed": true,
+      "continuation_passed": true
+    },
+    {
+      "elapsed": 0.6,
+      "cells": 16,
+      "active_divisions": 2,
+      "roundtrip_passed": true,
+      "continuation_passed": true
+    },
+    {
+      "elapsed": 1.2,
+      "cells": 16,
+      "active_divisions": 7,
+      "roundtrip_passed": true,
+      "continuation_passed": true
+    },
+    {
+      "elapsed": 1.275,
+      "cells": 17,
+      "active_divisions": 6,
+      "roundtrip_passed": true,
+      "continuation_passed": true
+    }
+  ]
+}

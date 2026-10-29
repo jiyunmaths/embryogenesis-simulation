@@ -1,0 +1,25 @@
+{
+  "kind": "network_regulation", "model": "extracellular",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-regulation",
+  "parent": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation",
+  "assessment": "docs/population_regulation_assessment.json",
+  "design": "docs/extracellular_regulation.md",
+  "histories": [1101, 1102, 1103],
+  "modes": ["local", "extended"], "transport_scales": {"local": 1.0, "extended": 10.0},
+  "extracellular_volume_fraction": 0.1,
+  "alpha": 10.0, "K": 0.9, "tau_g": 0.1, "tau_f": 0.1,
+  "variants": [
+    {"name": "fast", "overrides": {"tau_g": 0.1, "tau_f": 0.1}},
+    {"name": "slow_regulator", "overrides": {"tau_g": 1.0, "tau_f": 0.1}},
+    {"name": "slow_signal", "overrides": {"tau_g": 0.1, "tau_f": 1.0}},
+    {"name": "both_slow", "overrides": {"tau_g": 1.0, "tau_f": 1.0}}
+  ],
+  "initial_N": 3.0, "initial_noise": 0.01, "seed": 20261029,
+  "formation_duration": 120.0, "formation_interval": 0.25,
+  "duration": 240.0, "interval": 0.5, "late_window": 24.0,
+  "challenge_enabled": false,
+  "thresholds": [[0.15, 0.85], [0.2, 0.8], [0.25, 0.75]],
+  "primary": [0.2, 0.8], "pairs_per_class": 4,
+  "rtol": 1e-10, "atol": 1e-12, "workers": 6,
+  "limits": {"solver_log": 1e-5, "clock_log": 0.01, "residual": 1e-6, "growth": -1e-8}
+}

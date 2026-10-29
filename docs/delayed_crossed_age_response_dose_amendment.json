@@ -1,0 +1,43 @@
+{
+  "recorded_at": "2026-10-25T00:26:20.229139-04:00",
+  "status": "Original-dose precheck failed before registration; no challenges executed",
+  "error": "Original common dose exceeds the post-wait 10% bound",
+  "tests_passed_before_amendment": 28,
+  "delay_unchanged": 24.0,
+  "amendment": "Per-history Q=min(original Q,0.09*minimum post-wait target amount across all preparations and both solvers). The 9% calibration leaves numerical margin below the hard 10% limit. Recompute immediate signed pulses at matched Q; reuse immediate controls.",
+  "cases": [
+    {
+      "history": 1101,
+      "minimum_post_wait_amount": 0.0004782379190884944,
+      "limiting_case": "h1101_high_env78_state78_low",
+      "limiting_solver": "dop",
+      "original_dose": 0.00041760009181237125,
+      "maximum_original_fraction": 0.8732057311731014,
+      "amended_common_dose": 4.3041412717964496e-05
+    },
+    {
+      "history": 1102,
+      "minimum_post_wait_amount": 0.00048712782972196866,
+      "limiting_case": "h1102_high_env78_state78_low",
+      "limiting_solver": "radau",
+      "original_dose": 0.0004430254169254179,
+      "maximum_original_fraction": 0.9094643949582546,
+      "amended_common_dose": 4.384150467497718e-05
+    },
+    {
+      "history": 1103,
+      "minimum_post_wait_amount": 0.0006505091094625444,
+      "limiting_case": "h1103_high_env78_state78_low",
+      "limiting_solver": "radau",
+      "original_dose": 0.0005392555844744958,
+      "maximum_original_fraction": 0.8289746855659453,
+      "amended_common_dose": 5.854581985162899e-05
+    }
+  ],
+  "archived_initial_design_sha256": {
+    "archive/study-reviews/2026-10-25-delayed-crossed-age-response/dose-precheck/delayed_crossed_age_response.md": "177e2a7d4d20d84537601d8379cb0ad8102873c4d281515c2e4dfd30412258b9",
+    "archive/study-reviews/2026-10-25-delayed-crossed-age-response/dose-precheck/delayed_crossed_age_response.py": "00ba88433b256c30a4946db12cdb606aed63b9d85c5df64099fc15eae0505609",
+    "archive/study-reviews/2026-10-25-delayed-crossed-age-response/dose-precheck/test_delayed_crossed_age_response.py": "2e13b6706e06bc663c1714db698bcc35b150cfe081cb1ad990945d15c518ba71"
+  },
+  "precheck_record": "archive/study-reviews/2026-10-25-delayed-crossed-age-response/dose-precheck/precheck.json"
+}

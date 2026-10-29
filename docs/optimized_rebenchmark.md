@@ -1,0 +1,11 @@
+# Optimized mature GPU rebenchmark
+
+User requested renewed optimized-backend use on 18 October 2026. Benchmark before switching scientific execution. Preserve original solver references and old failed/stopped qualification records.
+
+Use six reviewed prepared checkpoints from the completed moving delayed-response study: history 1101 low-context/high-state wait, history 1102 high-context/low-state wait, and history 1103 high-context/high-state negative challenge, each at both qualified timesteps. This samples transfer and post-adjustment challenge chemistry but is not exhaustive or random coverage.
+
+Restore original and explicitly convert optimized from the same exact baseline checkpoint. On the same GTX 1080 Ti, warm both for ten steps, then time three sequential 100-step blocks per backend, alternating order across rounds and cases, with CUDA synchronization around each block. Exclude compilation, loading, diagnostics and checkpoint writes from step timings; report this distinction. Both backends traverse identical starting states and step counts for each timed block. No fast-math or precision changes.
+
+Check agreement initially, after warmup and each block: chemical log, polarity, relative volume and relative transport <=1e-5; visible/effective phase absolute errors <=2e-5. Require positive finite chemistry and existing physical/no-clipping gates at checks. Exact optimized checkpoint restore plus eight-step replay in every case. Record checkpoint/restore time separately; do not infer end-to-end speed from step-only timing. This short benchmark does not re-run every-step production quality checks or independent CPU prefixes; existing integration qualifications are not extended by inference.
+
+Stop on discrepancies without changing thresholds. Save all simulation/checkpoint data under `/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/2026-10-18-mature-rebenchmark`. The numerical implementation remains unchanged and explicitly tagged. Do not silently route developmental/dividing or activity-dependent-adhesion configurations into this mature constant-adhesion backend. Successful short timings warrant a scoped full-window comparison against reviewed original trajectories before new scientific claims rely on optimized results.

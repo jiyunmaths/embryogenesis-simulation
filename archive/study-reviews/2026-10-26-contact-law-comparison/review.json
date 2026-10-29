@@ -1,0 +1,1461 @@
+{
+  "accepted": true,
+  "scope": "Frozen transport sensitivity on existing distance-law developmental geometries; no moving-law acceptance.",
+  "independent_histories": 3,
+  "graph_count": 144,
+  "logical_trajectories": 192,
+  "independent_integrations": 96,
+  "reference_length": 0.6292316671875782,
+  "graph_error": 3.552713678800501e-15,
+  "spectrum_error": 1.2434497875841386e-14,
+  "growth_error": 3.6193270602780103e-14,
+  "max_solver_log_error": 5.237772968680332e-07,
+  "max_independent_solver_log_error": 1.1097238475366034e-08,
+  "max_clock_log_error": 0.0012966583951530275,
+  "cases": [
+    {
+      "key": "h1101_off_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 9.026803615697077e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_off_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 6.35364130197047e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_off_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 3.988767094398327e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_off_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 3.122307457026352e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_off_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0230738478611556e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_off_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.7699688519305298e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_off_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.668801568628254e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_off_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.8685906022497534e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_off_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 9.026803615697077e-08,
+        "independent_solver_log": 8.443166166216542e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_off_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 6.35364130197047e-08,
+        "independent_solver_log": 7.458700629348058e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_off_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 3.988767094398327e-09,
+        "independent_solver_log": 9.38181005105676e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_off_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 3.122307457026352e-08,
+        "independent_solver_log": 3.2531136616963108e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_off_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0247624970816105e-10,
+        "independent_solver_log": 2.2822377321318754e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_off_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.7699533120607916e-10,
+        "independent_solver_log": 1.369982782816262e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_off_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.668827936425089e-10,
+        "independent_solver_log": 1.9885186830492785e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_off_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.8685838987231307e-07,
+        "independent_solver_log": 2.7502300437021177e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_tension_adhesion_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 7.499469445448881e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_tension_adhesion_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 6.344825687065736e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_tension_adhesion_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 3.982493002041565e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_tension_adhesion_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 3.1222451291057496e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_tension_adhesion_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0382350534854368e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_tension_adhesion_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.7990321130598522e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_tension_adhesion_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.6858015811370706e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_tension_adhesion_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.1859002630186808e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_tension_adhesion_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 7.499469445448881e-08,
+        "independent_solver_log": 1.925620607412526e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_tension_adhesion_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 6.344825687065736e-08,
+        "independent_solver_log": 2.3146088604791837e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_tension_adhesion_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 3.982493002041565e-09,
+        "independent_solver_log": 8.641770077311151e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_tension_adhesion_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 3.1222451291057496e-08,
+        "independent_solver_log": 3.256944304747336e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_tension_adhesion_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.044255792947979e-10,
+        "independent_solver_log": 3.209451593377821e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_tension_adhesion_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.7990365517835463e-10,
+        "independent_solver_log": 1.8011286147430472e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_tension_adhesion_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.6858421042774694e-10,
+        "independent_solver_log": 1.7387347117647778e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_tension_adhesion_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.1856505094675072e-07,
+        "independent_solver_log": 9.925708033264868e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_polarity_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.7572454380498925e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_polarity_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.8633728155778044e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_polarity_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 3.757545163907139e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_polarity_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.289722442177066e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_polarity_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.2531825577255518e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_polarity_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.9222682487115596e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_polarity_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.9653440813959264e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_polarity_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.7913135398292014e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_polarity_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.7572454380498925e-08,
+        "independent_solver_log": 1.5184867668827096e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_polarity_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.8633728155778044e-08,
+        "independent_solver_log": 4.1178376567960195e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_polarity_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 3.757545163907139e-09,
+        "independent_solver_log": 2.975859808573844e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_polarity_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.289722442177066e-07,
+        "independent_solver_log": 3.087568980434524e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_polarity_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.2528661441635336e-10,
+        "independent_solver_log": 2.6717028589473557e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_polarity_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.9222882286602447e-10,
+        "independent_solver_log": 4.4186733922861436e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_polarity_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.965437340129995e-10,
+        "independent_solver_log": 2.6670443631360286e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_polarity_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.791320200083147e-10,
+        "independent_solver_log": 2.66445378455972e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_full_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.7127490536950063e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_full_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.858829050213842e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_full_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 3.718902297222826e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_full_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.2846990071757602e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_full_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.2671250160245506e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_full_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.0356669805767294e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_full_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.949417376996166e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_full_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.8481484162610924e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1101_full_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.7127490536950063e-08,
+        "independent_solver_log": 2.328831419373678e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_full_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.858829050213842e-08,
+        "independent_solver_log": 4.124640839379273e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_full_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 3.718902297222826e-09,
+        "independent_solver_log": 2.931500930891673e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_full_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.2846990071757602e-07,
+        "independent_solver_log": 3.1219433843654443e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_full_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.2730283494022387e-10,
+        "independent_solver_log": 2.7531710244943497e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_full_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.0356447812661972e-10,
+        "independent_solver_log": 1.8267087857744905e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_full_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.949365474069765e-10,
+        "independent_solver_log": 1.9617729662968486e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1101_full_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.8481528563400393e-10,
+        "independent_solver_log": 1.485066077374492e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_off_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 8.62732441042624e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_off_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.127200128792083e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_off_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 4.747039650254692e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_off_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 6.281470144031687e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_off_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0264211702804005e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_off_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.1913825584034627e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_off_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.6503327310578584e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_off_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.4418626365374507e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_off_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 8.62732441042624e-09,
+        "independent_solver_log": 3.6277555959252084e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_off_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.127200128792083e-07,
+        "independent_solver_log": 1.4888840334237319e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_off_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 4.747039650254692e-09,
+        "independent_solver_log": 4.432893718764319e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_off_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 6.281470144031687e-08,
+        "independent_solver_log": 3.4040840741914394e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_off_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0227418911767927e-10,
+        "independent_solver_log": 1.9971724274370217e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_off_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.1913825571837353e-10,
+        "independent_solver_log": 6.263197868325299e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_off_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.650252517444329e-10,
+        "independent_solver_log": 1.820998907220428e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_off_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.44451603848006e-07,
+        "independent_solver_log": 4.023623656479458e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_tension_adhesion_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 8.557606401282669e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_tension_adhesion_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.1879770545064616e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_tension_adhesion_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 4.697792155283764e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_tension_adhesion_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 6.279381836726827e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_tension_adhesion_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0326950405925572e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_tension_adhesion_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.2011990298374693e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_tension_adhesion_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.631789786100569e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_tension_adhesion_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 5.237772968680332e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_tension_adhesion_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 8.557606401282669e-09,
+        "independent_solver_log": 2.4802212783558986e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_tension_adhesion_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.1879770545064616e-07,
+        "independent_solver_log": 2.443885149805425e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_tension_adhesion_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 4.697792155283764e-09,
+        "independent_solver_log": 4.624174806955317e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_tension_adhesion_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 6.279381836726827e-08,
+        "independent_solver_log": 3.4029305344710978e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_tension_adhesion_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0409750839102117e-10,
+        "independent_solver_log": 1.7982648703451787e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_tension_adhesion_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.2012056895493138e-10,
+        "independent_solver_log": 1.1418340803035984e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_tension_adhesion_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.6318028312211084e-10,
+        "independent_solver_log": 2.095785767153302e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_tension_adhesion_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 5.236567495181532e-07,
+        "independent_solver_log": 3.879220278335538e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_polarity_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 8.869506240571923e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_polarity_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.1137311806130867e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_polarity_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 5.0550947872096685e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_polarity_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.888416738069168e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_polarity_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.14505127601916e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_polarity_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.585026513929418e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_polarity_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.7496546706196057e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_polarity_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.3230223675235377e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_polarity_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 8.869506240571923e-09,
+        "independent_solver_log": 2.038065410880918e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_polarity_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.1137311806130867e-07,
+        "independent_solver_log": 1.1097238475366034e-08
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_polarity_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 5.0550947872096685e-09,
+        "independent_solver_log": 2.0594898425541075e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_polarity_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.888416738069168e-08,
+        "independent_solver_log": 4.049124505416286e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_polarity_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.1530487675770473e-10,
+        "independent_solver_log": 2.425579737064254e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_polarity_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.585008748870246e-10,
+        "independent_solver_log": 1.7975343573437097e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_polarity_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.74960887391984e-10,
+        "independent_solver_log": 2.742092108931615e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_polarity_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.3230290288616855e-10,
+        "independent_solver_log": 2.0738948649763958e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_full_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 8.774363680075226e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_full_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.1096280383426915e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_full_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 4.991322910541385e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_full_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.88977209833763e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_full_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.1799508592424957e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_full_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.6343344619263941e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_full_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.7423824322525547e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_full_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.3365826376449466e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1102_full_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 8.774363680075226e-09,
+        "independent_solver_log": 2.0368778330670523e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_full_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.1096280383426915e-07,
+        "independent_solver_log": 2.399107367845668e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_full_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 4.991322910541385e-09,
+        "independent_solver_log": 1.6134537872414256e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_full_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.88977209833763e-08,
+        "independent_solver_log": 4.053609419700857e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_full_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.185074816056897e-10,
+        "independent_solver_log": 2.533100396107102e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_full_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.6343666616467148e-10,
+        "independent_solver_log": 2.9202567911713407e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_full_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.7422933368548286e-10,
+        "independent_solver_log": 2.0131429856462546e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1102_full_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.3365870786725704e-10,
+        "independent_solver_log": 1.7046162005936389e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_off_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 7.729448858739829e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_off_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.4678649917776454e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_off_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 5.5281375477278516e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_off_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.850596124761353e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_off_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0481332468614823e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_off_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.275096708803659e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_off_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.6168001099335925e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_off_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 5.386173551613638e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_off_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 7.729448858739829e-09,
+        "independent_solver_log": 1.524713041586856e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_off_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.4678649917776454e-07,
+        "independent_solver_log": 4.60832110665832e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_off_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 5.5281375477278516e-08,
+        "independent_solver_log": 6.1617708851935404e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_off_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.850596124761353e-08,
+        "independent_solver_log": 6.320306750184912e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_off_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0462736232952352e-10,
+        "independent_solver_log": 2.583475655626444e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_off_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.274966419690827e-07,
+        "independent_solver_log": 1.175604058545332e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_off_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.616774574804026e-10,
+        "independent_solver_log": 6.003728625358917e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_off_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 5.3857212911623265e-08,
+        "independent_solver_log": 7.405542845617674e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_tension_adhesion_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 7.576962612887428e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_tension_adhesion_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.4915265422743573e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_tension_adhesion_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 5.998370200543945e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_tension_adhesion_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.849396062489575e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_tension_adhesion_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0716832976598312e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_tension_adhesion_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.1708581754431577e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_tension_adhesion_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.621503569777417e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_tension_adhesion_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 5.41869384917959e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_tension_adhesion_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 7.576962612887428e-09,
+        "independent_solver_log": 1.5298071611574704e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_tension_adhesion_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.4915265422743573e-07,
+        "independent_solver_log": 4.379560165912455e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_tension_adhesion_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 5.998370200543945e-08,
+        "independent_solver_log": 6.129942803356769e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_tension_adhesion_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.849396062489575e-08,
+        "independent_solver_log": 2.135921592372192e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_tension_adhesion_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.0720396792507358e-10,
+        "independent_solver_log": 2.2928903220531538e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_tension_adhesion_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.1710192110724336e-07,
+        "independent_solver_log": 5.504593447724915e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_tension_adhesion_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.6215207782342986e-10,
+        "independent_solver_log": 1.6098633537353635e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_tension_adhesion_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 5.418676440882564e-08,
+        "independent_solver_log": 1.9014145813400773e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_polarity_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.743992572578179e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_polarity_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.3823602906803956e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_polarity_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 7.528757617336623e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_polarity_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.3248684855612396e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_polarity_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.1600742588768753e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_polarity_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.8049442989482786e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_polarity_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.695568490640454e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_polarity_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.4389289399759946e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_polarity_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.743992572578179e-08,
+        "independent_solver_log": 1.7370905269764592e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_polarity_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.3823602906803956e-07,
+        "independent_solver_log": 4.307505774812925e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_polarity_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 7.528757617336623e-09,
+        "independent_solver_log": 9.708546189202139e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_polarity_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.3248684855612396e-08,
+        "independent_solver_log": 1.7969133902194512e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_polarity_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.1573986213875287e-10,
+        "independent_solver_log": 1.2653811332086207e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_polarity_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.804935416893031e-10,
+        "independent_solver_log": 1.7824865081807239e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_polarity_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.6955995768851437e-10,
+        "independent_solver_log": 1.4267032000248037e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_polarity_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.439030583114345e-07,
+        "independent_solver_log": 3.4654301650505204e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_full_coarse_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.7317611566980418e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_full_coarse_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.3769744144909168e-07
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_full_coarse_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 7.496909981696831e-09
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_full_coarse_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.323892954793962e-08
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_full_coarse_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.1541589906016725e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_full_coarse_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.865721587098433e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_full_coarse_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.7189325790821783e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_full_coarse_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.8828288107379807e-10
+      },
+      "independent_integration": false
+    },
+    {
+      "key": "h1103_full_fine_t18_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.7317611566980418e-08,
+        "independent_solver_log": 1.7604314395125442e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_full_fine_t18_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.3769744144909168e-07,
+        "independent_solver_log": 4.324860878712061e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_full_fine_t18_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 7.496909981696831e-09,
+        "independent_solver_log": 8.688718633464987e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_full_fine_t18_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 4.323892954793962e-08,
+        "independent_solver_log": 1.7907480576520585e-09
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_full_fine_t258_distance_inherited",
+      "errors": {
+        "saved_solver_log": 1.1613554562472928e-10,
+        "independent_solver_log": 1.720791287240786e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_full_fine_t258_distance_uniform_probe",
+      "errors": {
+        "saved_solver_log": 1.865720477146459e-10,
+        "independent_solver_log": 3.5840549431045076e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_full_fine_t258_membrane_inherited",
+      "errors": {
+        "saved_solver_log": 2.7188618023643585e-10,
+        "independent_solver_log": 3.1834423985799276e-10
+      },
+      "independent_integration": true
+    },
+    {
+      "key": "h1103_full_fine_t258_membrane_uniform_probe",
+      "errors": {
+        "saved_solver_log": 2.883150688678948e-10,
+        "independent_solver_log": 7.044280628644775e-10
+      },
+      "independent_integration": true
+    }
+  ],
+  "seconds": 38.402999106096104,
+  "protocol_sha256": "8df1cccab997228f5beff8498893e5e837b0a1b87c7a92c49444034cbab58959",
+  "summary_sha256": "bbb183e3312e1089bd82ce6d0daf98c128eb08e82b5830f7b981cf2f635b63b2",
+  "review_source_sha256": "c6a7c36e5ba1e8ef42fbd14e20fd731f4776af1503c493b12e1a332ad23cd00f"
+}

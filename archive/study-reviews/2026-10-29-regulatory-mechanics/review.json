@@ -1,0 +1,1526 @@
+{
+  "passed": true,
+  "scope": "one reused history 1101; t258-270; no new histories",
+  "mechanical_paths": 12,
+  "timestep_pairs": 6,
+  "chemical_conditions": 16,
+  "reference_trajectories": 64,
+  "source_pins": 246,
+  "consumed_hashes": {
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_maintenance.py": "2a87d7ed4587b3acc13009c4190d1f9a22ac023af5a1b89fcd0a2c4255dc3afb",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_time_diagnosis.py": "e34e1beb8cfd888377f28ac96958ca7ce30c7026a0381d466a913ac7516550d9",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/graph_analysis.py": "2dd5b81cb46e3d531a639c195fc994c152b3c1800c885aca6428ae3fee993973",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity_robustness_refinement.py": "fa79709c6b7ef072ea467cf0683b9dfa112132bd78a1625e41987a6a503658b6",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/geometry_precision.py": "e41e13eca2d9d498d2d3adcd47571c33b14a983bcbf3d2b094b9979fd9bbe1f4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fast_mechanics.c": "cde4e3658c50d91e77d8f9cac44699763dfebf942f69267f27e41d191a8f7784",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cleavage_measurement.py": "231b85133bb8ca166eda8e49b4476219f3b8f80acde7b820c52c205d4a6a3b3a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/attribute_development.py": "742ed709ef48edb7d1cdd34ea28e44a92fd3abb808ff4450ea40bba87edfc0a8",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_survival.py": "77f1f20a373a80f93583cd48d88cedcdb400181920d7e44825621b71aed5246e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/qualify_development_gpu.py": "227a8ca4d7b71ab17b98717aad6ae85afd30690d17e88c96c7914aff4ad08650",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_convergence.py": "d119fa7dcd567939d0343cffbee8ed54710a33d4eb0ab319c3ad97db9470e752",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/causal_signaling.py": "c0f952c16c1a92227533de7bcf6c105f814c16d8acf01524c5f497cb1e725a5a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_kernels.cu": "33c1d3f557919c46bac061542d460fc107fd14e26600f0ab9cea4dd64ecc16cf",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_gpu.py": "8c8713987e669a340985a6ecf5c62e8611c76259c9be9d1929aabb13c04dca62",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_finite_neighbors.py": "57c4f7f4b800a797f8a512514ecb5d6b9654aa7e4e37ddc60ee61b3db08eb12f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_precision_kernels.cu": "e936ef8580bc403ff2d7e54dc9fce74fd58362f16b826e0dc4f135380dfe5874",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_exchange_response_moving.py": "b8d1a83fa20cc3af62878bbdb60df1ee1638be7df3ca1c6a018532de80832d2c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cuda_mechanics.cu": "6430d26b3959187581420dce1c44922ebfcabeeced1bbeb257f6cc5058cf952d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_polarity.py": "a381607dcfcda1b22b37d711757e0ab73561deaf837be7c330007fa399c6d468",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/domain.py": "15c0a45266b0df355db956b909a524718ffb61484ad0c620772ba98ce62a9490",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/attribute_persistence.py": "7eb638e84a66d06e910af1dea69b0e9202b1753cc87683bd0554790444350d57",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_development_kernels.cu": "afb406b026f3c106b8cd375fa18e72896284c0f0aebbfedb3455967f4e8f2f8b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/optimized_mature_gpu.py": "de14f73fe3dd65c5703d07523053b3d6d83959747070bf7818543869c3cabe14",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_zygote_mature_qualification.py": "62c03a594208b6cddd4a1275019271a663f0d8f8def96e5068827151d8aadfaa",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/shape.py": "f60888429c9e208a1c3770c900bce29492d4cde53157cdd6a4a07de969b87a28",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/attribute_exchange.py": "0184d0fc60218fe9355fcb806e81ac56e1ed4c1dc0076143b1c8f9814369de50",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/mechanics_float64_reference.py": "544596a5b8db0cd355c36327c11bfd1cb1d2bfebd08c53259cd25e80c869f64a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cuda_spatial_bench.cu": "0e6f0560bbb21b3a5d492c53c72ec1eae73acc635c06238f727603b00027d8ed",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/inheritance_gpu.py": "6d3b3635c1a9a7d08028307dd8ff47520bc0b8d2b57e6141a0a811847620065e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/compensated_chemistry.py": "2cd3bfa3fc1ea9e880280e9690aa3b2abe893eda4787a59fc766965887ed9d11",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/validate_gpu_backend.py": "584608cc2b85f38b4fa041a0d776e9078004e5415fdcd5bf8a70b6440d708d98",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_space_refinement.py": "2e2c29055adae42e938446482aef5c80a8aa2020033bab65c246fb140ef17eb4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/moving_initiation_controls.py": "d60de79470dc29da44095cb57750e3c7707f29f8e9937272d8876d4603e101dc",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/native_mechanics.cpp": "96dbf041fd896095263f3adfa5424d6efea84b56912a4859877c7b454f846807",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response_moving_refinement.py": "861a82bf7aee7e2539862c7b30fc7083bfd37526c59e3bacfc6e278a8f4fc689",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/frozen_assays.py": "3ad2ce1f9c9b9e5193b5dbe87bf26cbb281591696ebf79043f8d5ff0f31dfd9b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_moving_neighbors.py": "58cfe0ba8c993477c2af3199f4b8b496f0da034b254a84e41a048f4c33fc7668",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_initiation_controls.py": "f097f456b0259fde80aec02d9c41bd9af79c84da4462c98a07790d1f2468d685",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/kinetics.py": "fe81dc564b6bf5086507f8e2326a2f43add215f8fa0ee1ed67ec76dfe837f8f2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity_robustness.py": "ba54be6325c4faad6dacae8fb41d57c7e583d709de053c65f5071dad7781fa5a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/native_mechanics.py": "39ad8daf28b79e1ecb3fd7b430d6f249bf14d5a8fb4e69aecb9bfd4f39071b79",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/parameter_robustness.py": "38ebbffe4e9a9f5490a098a4a62507c051f9a05391f7a91cf0fa27fa8d4679ea",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/continuation.py": "c500e4c05d6c3ce9d32a67b446a676149aad297e32a827256fc9d3769c4bb786",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response_exchange.py": "7e62bf8c2471b786e0cb04ee8ac785abd5d9b036a86b3f4de7b017b967903221",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/phase_carry_exchange_response.py": "8d8362846cb564b1a23e9f6f87e54fd1ce703b7f89c71201fd73086ea7954b3d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity.py": "80fcc4a88f4801fd68ac0c3d4f9da9a39c4b09f0e811209dc30ce86fdcabf590",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_zygote_pilot.py": "60780a11a67a5e4f49da3133824ca019d8f4e3a47e211107469fd753e95bb657",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/benchmark_gpu_backend.py": "c628f5b18d21232ff79b004b810010fff33d1549867e4cc8551f5555878227e9",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/network_assays.py": "29ff402cf44364f5c7bd8d2939320ec90c21a46628df19471e82fa6ad2d3c26c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_optimized_mature.cu": "17e2f5dc0503ba6659043f0fec13266fc391251e5c823dc6e8128863ff1dac41",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_withdrawal_map.py": "650b34171029c8ea004a9d72d06c13b3e3c3b7dd822977861c9c9992d702fce7",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/compensated_moving.py": "f2dd90cc3c9a93364011482367c86558c1a930e093839fab2f5dee65e27495d2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/checkpoint_io.py": "3f2ad705cfbffedb81f7018507f86967e7806c9cf39ce9084cca8f9ac41669b3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/transport.py": "ec6fbf0b38327a170f05c93cefa86060295538ecd84cb04eb1ab6d4fa144131e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_inheritance_assays.py": "e853da5f15d48fbe0ac4e55f84c3c7622e12491977a450841b1b53f4c4205ce2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_crossed_context.py": "716b9d0152c3be5e805182433049ee040ea9e1c86e071450ee198fc31fdc086a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fast_mechanics.py": "abb048cd98ec5fe315bb080c56b21a0e137750604ec8e21be2e5e8a37978213d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response_moving.py": "f88f1a820c49afb9334083e193bf2ee3d1a5b05c430567444d0adbeb411b6921",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/model.py": "0c0e5d8b43ec58bb99198b36d4f83a7fe1702640025cb1228ffa06c34c73039f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_survival_validation.py": "d86acec93a06f7ad4cbbc94c4e2d8d295dfe863074a6c55413edf0f0dd6d4019",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/qualify_repeated_development.py": "cfa07b8d2b24d7b1c94f403892310dac0846fafc4b726046f81b8adfe117c87f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_response_runner.py": "1ff752551042cd4d6ed2463929e15f51897577273fe9b09ed3f6785ffd156e38",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_clamped_neighbors.py": "f03a50652c45b5a9f752d80e75b74139a6fd86cb0a7b6ddb2f1172317a7428b5",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_spectrum.py": "6f1a7e271c9618152e980830df9a8775815459eeacd4fbcd2b4a6daec3dc51de",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_backend.py": "c96694455939db05026eae0c731c55f4a27cf4452f260b7fda5b7229e288d8b4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/neighbor_context.py": "a6b7a2f17133a16dca157016415a4fadee81c86746c0e0dfde0019fdbe690d55",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/cell_response.py": "7ad6d1f1617100c69793dbc59c2557a9a3e94854109ff83c16368d96c56d71ea",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_control_qualification.py": "a04d4e81f6e329b87971abe974292aad4048d056c1f65dcaff5ebfec9d982450",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/development_reference.py": "df59cdf08c3c1b37b2ba55f6e59a1197903ff067055155ade5e5f5861491514f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/parameter_robustness_moving.py": "2cd9a4946d7f093675a4b625892c905f5932860111a251f73aa9ad4fb2db700f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_endpoint_bistability.py": "074fda2b22f24e3e3a21012deee519f053f466cec05ddfdd0c09f83889a1d9c3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_zygote_mature_clock_fix.py": "cfa7bba938ee23ccbadd563d8c07f24c11445fd3d83adda1eee6d884d6c068a3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/polarity_conductance_controls.py": "e55de53bc80a99a5f71c936ed19aa2e5186d34071ee2e2b39f824443554f94df",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/frozen_network.py": "0eb9031765c729b370bd99db5209b1e3cc1972ed4cc10d1e12559f8a4c0992aa",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/gpu_precision_control.py": "8f40252be6ca3d88f79ada7ebdc138cf115af251aa7896054c6519c49dc03d2f",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/signaling.py": "fd7ed395c602eabf84cc145e52b6c364d12db4581d567ca07f69f3af7772fb31",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/moving_assays.py": "fa7c069d3c80d4dccbe1f399194236b4eae53dc07537577b4e4532b8a9183960",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/fresh_cell_response.py": "66b2cda3ca0ea89d8860ff6d512e265de216394638196d9bae95fb915802eee4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/feedback_long.py": "b6405a02033266bf8c33e308fcc29a2b5b78721eae13b212f1e0d23694b61a41",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/contact_exchange_gpu.py": "4b014e49f1118dbc4ec96bc09a7a6968b28604e772f2399c16b081c33646d60b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/contact_exchange.py": "b1c164f3ea5fd950bf9c5271ae9a9c00fc535002838b512f320cd9e4f3086182",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/projection_audit.py": "4161a52161128e1910d32bb62346375730412ad32ccce5908e518797349e5e3c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/resolution.py": "951b467623d332bd48b7025ea5f4445dbeda9b00437e50c587e7648c0501011a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-refinement/collect.py": "7a1e5360fd87ed080d4d41f33a892673980410c0ca9bc9dfa05ca6e3eb7619a7",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/geometry_recording.py": "1b006407359b6d859aa5c618ba1e16eed509f2973909bfb3168b474912bd4eaf",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/event_compartment_replay.py": "946ad46b7852f53ef8bc332dcfa2468432423f521b16893e1c08fc37bb82977d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/compartment_replay.py": "fb4adbbb826b398dfdbdad50811de05e416abb305ceb79d88d27c0237fa84bfc",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_event_compartment_replay.py": "1df9d7a10b34fa612128a6313757bcb546778c0009354271d58ad993b2295341",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/extracellular_geometry_refinement_config.json": "ff2df1d5fb3391b3a4708b2d1e1a75b856fdbd97d8204ef245d7897d034ed604",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/extracellular_geometry_refinement.md": "e6b796cdc6f8abb7f5bbb94042587ed6ad84938c2e0a1c940259807aa63f467e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-refinement/replay.py": "5d74eec5015802fd703a5dec2b7388540c154de8263ca9759a1e60334c2cd946",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-replay/run.py": "1131b53652f9fdeb0bbc1946e93f4b82451e6fa11a5942e672a75b2303a068f5",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-replay/review.py": "cbfefc6b2210959552cfd68cdbb77ff1a7e0476a08538858e391c4961c2079fe",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/extracellular_amount.py": "7e329007f2aaff3ca0b7b546f4d7b71da56ea9e19e686ed9296d0d36e2740e68",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/extracellular.py": "28e3556727d1b52f1ade4ce3a8cff382a4744edaab2fb66bade7359de9c29568",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/regulation.py": "d60eaf8aa94994c0ae2dd9e968179bdbf13f174b4d5cfcf273143d026263ddae",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/population_assays.py": "892b9ae897e1f45e77d962ab8afeb67565d2e1b563df2c426b47630139d14a5c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_dense_replay_workflow.py": "0d6cf385c2526b5d7c9dcc03f2f887ca94eae66e7821ab6c87c02bcc7886332a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-refinement/review.py": "ddad6ceaf03559d0bf1ca8ca70c23c5dd3a09f295a85aaac1626cf42d351829c",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-refinement/recover.py": "5c5aab661f895f037921a7cdb831a7d1b3f3455d504692ff47daf3c1f35854dd",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_event_graph_interpolation.py": "6142c28b8df6e45fd0e281dd7d3dc027c1ed7cb036a1bec7bdb41edf8e6a68a2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/extracellular_geometry_recovery.md": "5debf7a38e40440c83ee8bbe3a990929854c1c76b6bee882df13baa9107a3765",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-online-regulation/run.py": "467f9d7873c2bec2514f18b8da02e80b141933935160dcdfd17c6e0463cd1b60",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-online-regulation/review.py": "70e46ecffdeb66580adab083bf7e98f552db4173ea11afda13ff2c078734448b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-online-regulation/report.py": "9f3fb7b2c30d3f194c74d05b29b57626e9e88d1a42e26fa2f39a785f9d1deec1",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-online-regulation/pipeline.py": "f51bcc05fad73d40f838f85b6b06758bb3798dbecef37d70686f912510da3f12",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/regulatory_torch.py": "310cf6fb2b332446f1deb2e7e00a62612323200fd40a83479d872a67aabb99cd",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/regulatory_online_gpu.py": "c1fe7a8ab58c9f397c4a427647eed4e6974da9b6dd0c804199a60275b293af35",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_regulatory_torch.py": "ff1338f3adb6df43ac5f6119c0c63d7c2b1c0f9270005099b001d6130a8fc958",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_online_regulation_review.py": "0f91f15ae3d3fee432a60ab0cf0ebda87c73aa28fcd6c9908eb74fe090a162c2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/online_regulation.md": "dec77c9c725151a73075a92cded35ab6add98580e038b33fe570ef36e8262973",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/online_regulation_config.json": "84894353c85d4a90bb9c23b6aaca8ef517e01c194232485ad4103033474fb676",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/chemistry-recovery/protocol.json": "f431bbdef11a0f1724c85b47c4cb8a940184fb58d2327993938c5c939fa6d2eb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/chemistry-recovery/summary.json": "c6d160c78436c4f0856747ec6036b91f5d1cec5a74ecb990755d4bf144437301",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/geometry-protocol.json": "d43ef532321aef6e8700c23c45fea467af3dd2d419b1fd8d8344c2cd98c3e377",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/geometry-summary.json": "b118e9f3fd0a92df7405003fa4bf63d1cb9233d5404b54d6424603d6671c4c71",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-refinement/review-recovery.json": "0d7432a823307c6d164c20971c2f187e59ace5e11c9c9c38132711ef52dc6812",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/extracellular_geometry_refinement_assessment.json": "f7830cde9ef73132ff42d9ed4ca2eddce3330a40471466798c2b28e2ff57490b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-regulation/h1101_extended_fast/formation_fine.npz": "2051dd5816f3aa0d6472a74253dd9bf2919f470d3f0883843f6240c5e13eeb9b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/initial.npz": "4472ff3f559253115d78bf2c5e9cc23220388bc2693224be59b3f3b930c2292f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/split.npz": "bcf34a228a107db3f21a168e9d4758bdadc1a42bf29c40a6804c8c21faaf1c7f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/history.json": "f92fc743184b39b272639772d39c6cc270bd88eed886bb0ebd2f9eed4f91cb56",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/events.json": "38de5ce98a2350707e6bf8b4cee30da1df921f188543dda961314a86b6167c16",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/short-result.json": "89cc45a47a847200d9dcea1cc3687a8c3ec07fb68e163b5a2b682391b8696331",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/initial.npz": "3bf40ec9c85a410bc96f0afed92c3b92dd379938add0a38af645123e94576e73",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/split.npz": "4e75b62779b65ffad4c24d2a28313c0d17dde9f82b1e985c2d54ff972986f9e7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/history.json": "337c15cbf1af459b4a24c4fb3024272810f4f99b115becb8cab874282a295cc2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/events.json": "c163e31936793e8be6ffa6a4448d35679e292fcfa2fa17479bf637cf0783db37",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/short-result.json": "bd6954e6f618faf17af9eaebb67e5042e85225f3deec7d3ebe6eb5343f2bd9c5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/fine/history.json": "51c3beea3050574d8c896f1e9530258f7655ad1ec768eff332a03e8818683ca9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/fine/events.json": "38de5ce98a2350707e6bf8b4cee30da1df921f188543dda961314a86b6167c16",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/fine/event-graphs.json": "382d8260290887843faf3021139511f185241673a8b9997489f2f91e14d4cf9b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/refined/history.json": "0f3bc99e0c959a04ac65e7c59ae5ecd96998766aa8ca0cb4abe083e2a31ac6a1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/refined/events.json": "c163e31936793e8be6ffa6a4448d35679e292fcfa2fa17479bf637cf0783db37",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/refined/event-graphs.json": "fe6981283915fb3fb6455c39608389c05b16dde4227ac78daff37c9ff36192b9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/chemistry-recovery/fine_near_uniform_moving/Radau.npz": "3b0a1eafa56fe99202b025a0a8ccd1d8dddcf5f4b2a0e416722179d2ed263f4c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/chemistry-recovery/fine_patterned_moving/Radau.npz": "d4230827941031d7c3b917f7b5f2c9545e0348004f95764c313ff65a53cab828",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/chemistry-recovery/refined_near_uniform_moving/Radau.npz": "52a9d5208c041442d734e9beb0979ac091889f4122e46a3c6ae47f6decd19f1a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/chemistry-recovery/refined_patterned_moving/Radau.npz": "31d6c7b91c8037ec314ffcfbcd7bf7349c52c87986f33ac8fb5de54dd0e1733d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/history.json": "d959e69b2afa6d7b97f431695a0f96001e391a8f414b2f02e7952a7bb3b3af0e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/events.json": "49875207c8b3a20ce8b42c2c90a267c60ae3eb4eaa06f68e3b30138c97bb5359",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/mechanical-events.json": "38de5ce98a2350707e6bf8b4cee30da1df921f188543dda961314a86b6167c16",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/native-geometry.npz": "7cbc1f2eb7e27f448b8e4552ac40623140d9aa50e450340875a452238db86f99",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/prefix.json": "76c9e2e65b40b80444e4886024cb10e1d3a4116fb36a096c0385577cd05abe9f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/history.json": "a2633e113269c5ed361e8b9f616ab5c5932c971ce969165def1751c9dbabea44",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/events.json": "3b84f48e2b5be7a4534e1f3dbbce06e99d75b0c838a1f4549bb5ad8370341a7b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/mechanical-events.json": "c163e31936793e8be6ffa6a4448d35679e292fcfa2fa17479bf637cf0783db37",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/native-geometry.npz": "2fc259e487251dc43971118ad3584ec5a376f5bd60cf55243de2d9b808611551",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/prefix.json": "2e5825a4c7b354711953bbacf2004579c8cfa07531ba3acf18cde0d9e997ebcf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/independent-near_uniform.json": "08074001cc2940fd15347aaa76ccb99bb37a6230c56b0f24595df0e6493d09d5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/independent-patterned.json": "f7c72a67fae5780591ce05bdabda94663f528109d57784889086ef45fd2e6107",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/independent-near_uniform.json": "7a84e6be981966964900dfaf7c5d530644fe4dfe744614be476e39363e0c0991",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/independent-patterned.json": "2c5121582c4992f2520d4e9ddfa2887a704543011693164fe833d37ff34fc10a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/protocol.json": "0ba738f024ddf1e540ec3c3250464dd5d2ad77e2bcb2a90053bae4cbaf8b9025",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/summary.json": "d0f13c9053406d8b715d12b625dd335362e2f5531f1886c8b6bccc80d011e1e1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/preflight.json": "a18d4d66b302147be16d057960391a281c29feed9183b2c43f166724841a4440",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-online-regulation/review.json": "467f3b7f110333e53bdb935c4aee825193192f2dc537b11e040617da6b044150",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-online-regulation/diagnostics.json": "a6ee091c467c66176af4a739b8a9b4b96bc22af51d8b1180fc77482185579435",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-29-online-reference/run.py": "e9435ecf5766f0b85050f581788e6af6093c72774aa086983f3d4540761ba358",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/online_reference_check.md": "7ec8d99ff7e516fcb5a6faee273d2681d5e81ae867e0e5c721609138db428cb9",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_online_reference_knots.py": "6f8e4fde29c604d97dafcd97ebf32e95a7de127eac103c5a0d30a7e2e6bb3ef0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/protocol.json": "271f2cb9b93eea029be8171dbe329fd56aa819976546f2c88059bb31a0fe7e70",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_original/Radau.npz": "5f5a9f0ff3d6026056dcb492fb23fe14e3dc8753434d120ea4a559d7c941a138",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_original/Radau.json": "8809387ec206969ca46175aeaac23f7076e4b1e6a4065278a7d9d808a868840c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_original/BDF.npz": "99f017473b318a0e74e36f2e6d97928f68fde9d4b7c16a2cd0db4f21a6f44e81",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_original/BDF.json": "667c6973f58aa80119b1da99048da2da9cbeb67e9e7c105b4a4e94bbdf3bb240",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_tighter/Radau.npz": "a65e7fe00c205a1db3f842bd652776993cdb23fe7c269509dd98c86391dc2e85",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_tighter/Radau.json": "dcabc1add315e267f3aa7111ec763100e2d6a17d2f3fe5a781a27c5245ab0925",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_tighter/BDF.npz": "82f682917cbd73c36046e6197bc119e6e5ed121bde55d59811dbcbc8b8d076ce",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_tighter/BDF.json": "b947715fc36ea92c9aa8fd45c8c5b9c6e2cd64bf94ef54d3de7a07e7e4748099",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_original/Radau.npz": "881b54c192009df0652ac20259b210238139e9402e6793cc4b4293b72736f3a1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_original/Radau.json": "2bda34c91817c317f2c38382a3400b842a8f0c6ba1945e2484194a7c60ab6aa2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_original/BDF.npz": "fed0c5530e263f51185729c133a0676858ff83a00d3de5cb9f2ce2bc687d5926",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_original/BDF.json": "0d183ce581defc0c6ce14d064c3754086bcecec12a16ccd470c076230520bd6c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_tighter/Radau.npz": "9c566aad69b1294cfc5c9c83982ed6d5d98295fb897639c6518a5c3652c91751",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_tighter/Radau.json": "d95ddced09ef76cd236dfa99f8fffe79b6d2e52965bdf0b2355c8ff855e3c8ed",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_tighter/BDF.npz": "90e8e2fdb56936bdc107b0d534234c656afcfbb2ca7bed6e7f551a9d6d5c6218",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_tighter/BDF.json": "b2fe874850430bb505fad396a0b55d7317616957b4b629d82a2c6c53c92b318d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_original/Radau.npz": "e071b3100d65d0ece351c98f6fdcae94c2f93e3cab9fab766efdfcafcdce36e7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_original/Radau.json": "88f575e1c8cf0d8cbbc0aedf0d629cda19ff14bb1bd17ce7ff8f2153b8ada372",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_original/BDF.npz": "975308fc6e389bb7346f4bece9ab64176dde1dc3ebab10615d42177084f39218",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_original/BDF.json": "145bb28876cd53b22ebca73d998c1c4cb65f434de9d25406c1e40e4a5cda4f09",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_tighter/Radau.npz": "3c9334373a259c502a7629979e4a5ab90404587088e66a060a6c88d7828b7356",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_tighter/Radau.json": "c65e06205dff734fe3ac850085dd71c3bdcf83f2912ec3bf5f06b280f4f9430e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_tighter/BDF.npz": "743c6b79e5ec31015630b8f3c9905f3831f9f6d605e28cc1147388e740cfd7ea",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_tighter/BDF.json": "f247bcbcbdd5642ee59cc558fb4790702c3d76984b40dbe074c86e1674776c96",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_original/Radau.npz": "ad4cf2105e5c9756873e386cf5ac828cb55a0e8fb8081ee0b2aefb0760df48a9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_original/Radau.json": "e8fd295f7e7ab185cdfaa1a6ce96964ac5e30f358d4ca6f6e688f2afb529975c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_original/BDF.npz": "06a3c9f5f35fe1cb5bcd60e419374840e3e481936ae451dae1bc585a5b81c9c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_original/BDF.json": "0b856515eea395324d406cdf048220308af84d7c314543fd5dfdafcb64391a82",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_tighter/Radau.npz": "ecdb38fb79c47ec3fcf7baf518280549eb8e2033227142afd308f9075a7e2930",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_tighter/Radau.json": "75c0e1468935e7a3c75479d353ef01daf43ba7eb4ea25fdcacfdf7f118f130f9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_tighter/BDF.npz": "1f86af9555b887f9ad82a9e10c16a7c3d35108e76230262574d8c0c40c4fbe6b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_tighter/BDF.json": "ec4ef129425e7991b66f01d63d65661d1d119046babc36f9c6157563ee10ae4a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-29-amount-reference/recovery.py": "f571c00bd9f8e48a6cb7c2467d3da9ae933536436bd908d83a84b2818833164b",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/online_amount_reference.md": "41fba6b74df42d69d454a0228d76d3413edf46555051111fe46fa209129571f3",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_online_amount_reference.py": "bf21ae98ad8fd4b770bc17397641912f350f794b540886dc0c33350b23a7c740",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/assessment.json": "adc57c3311b017cad405728d612beffbf19decbe46626e07f8b55af2e4ac05b8",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/online_amount_reference_recovery.md": "086d6dc68319a42cc77fca0869aa4fd09c327148fed9384b97cebf0a820f27b5",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_online_amount_reference_recovery.py": "fb0aefbb081baf1dd4f5c0c09f970e076456b22b5c851a7a9c0af269fe665d26",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-29-amount-reference/run.py": "19574332c29d32ea7dd8b560ffd2dc86b46a88ad03c0620696e003ba5dfac524",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/coordinator.log": "77c18c139696d28ce1b7dde8657056b87410365cb00bda2e094bae41423e1607",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/failure.json": "0371fd282e202f1bebf43bdb73bd89041a30673d0cb939f1e5339c6701921048",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_original/BDF.json": "ca06a611cdf738f3ab3095f5443e103674533356bcc5ca35a854bc56004035ea",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_original/BDF.npz": "1f27a3f80c5f588c0fc2f75fa02da706ac309313c513848ef7c6761cdf19d902",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_original/Radau.json": "222a6738f02b90053196ab2a946a4d3e8d4f8f4f7a84a3a7a996030f81310bbf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_original/Radau.npz": "f60b42785d1217e6e74a19f89837cc56f7112ebc4eff348528431c5af30e5764",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_original/progress.json": "8643b6ec1f6c61a6a01830a0d2daa7685bb5bfb5597cd935c8691fc7d6d828cf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_original/result.json": "e6c84fcbd844b3c26cc2b66cde4217bd1ceb6aec8af15fed7490dd305f0e9285",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_tighter/BDF.json": "257aa6302ca6327053e7d6da96e9f71f43d590d8c97b0810a755c26928804f13",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_tighter/BDF.npz": "3483d38b0ff86129d7bed13ee10cc4996a75bfa6deebd68b49eb4689bc77aa73",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_tighter/Radau.json": "3d5e1875bf235f0c3c5c1360982991f505c619e605e88c657419a257aa031540",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_tighter/Radau.npz": "3f955ef0dfe17b8a04f79357e16914449d0b77a2993d25c1c6d570036efb41f3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_tighter/progress.json": "e37818033a4130d2773d4fb89239a0f0955da1e1516214a742e34b9f0301b859",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_near_uniform_tighter/result.json": "52a00a6bbea5ee1cb3c47163c767a503cb7a9d1c76e3410e525441df3b07c047",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_original/BDF.json": "8a7d2739f1fb9961b37ab354e8370b29b99b730404089c034499e601aa1127a1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_original/BDF.npz": "1c995b868124a451aa59aef17d9695559ed0ab5aa218a77654da4cb141e9298b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_original/Radau.json": "788a89aae1ee479e9af4a83eb7e5bc6093330535a8ecc2e68250109d654b5e75",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_original/Radau.npz": "1e3e8bbb7acf936581c7fd6b32b3994b447291bd8e6adc05628892f2679c4ea7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_original/progress.json": "4f51239a989292e6fe5d4d3238368f11e057650f622d63649249a87b778f3086",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_original/result.json": "f22b17275de644698b29d69e0ed7485ff7b977c0236dc21d6e87a48d8ed19b9e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_tighter/BDF.json": "3c76fc32021a10de20a4abbbecf8e0a81c0a585cfb08b8500fba297a31c41356",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_tighter/BDF.npz": "5c0614c222fce9a3e098eec7cf8e7bee8e3600edaebcec8f7e527b525ae83c51",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_tighter/Radau.json": "f42fbc908f297813ad5fbdea71953913b44d7b6196c6dd76c2bce310da66330f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_tighter/Radau.npz": "842a9cb8178e6a0b3a85b4b1e3dd320e3db38e4d1e3d80af86b74aec0976fa61",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_tighter/progress.json": "614e0c3aa5293e389c870af8b964a92bf3ad06168cac23300aa115fb0bbc18cc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/fine_patterned_tighter/result.json": "f0cfe0005f75a940c4688e409b1b052fc921fc4b3718824396bd2aa128c9e032",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/protocol.json": "8d7c6a18a21ee0dd4106b1b1b31a69dbc522506f73f35efbd9b0dee175f8064c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/refined_near_uniform_original/failure.json": "dae8496993860f1c1510306abea49fe61acee418a3f739891bc25b8224dfd195",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/refined_near_uniform_tighter/failure.json": "af4dc1922c99a7b5dcca6a5cfe37ed296e8c6912749531c56aaba8202dd27d0d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/refined_patterned_original/failure.json": "95e3d4c147271a45f82e404ec1da0e74d5baa21fddfcc8de27d298b4acb2eddc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/refined_patterned_tighter/failure.json": "f2ed73d127e405b2ac1e18d49c9713b7f1f4f77b3223a7f51d58dbcda082476e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/sources/online_amount_reference.md": "41fba6b74df42d69d454a0228d76d3413edf46555051111fe46fa209129571f3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/sources/run.py": "19574332c29d32ea7dd8b560ffd2dc86b46a88ad03c0620696e003ba5dfac524",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/sources/test_online_amount_reference.py": "bf21ae98ad8fd4b770bc17397641912f350f794b540886dc0c33350b23a7c740",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference/status.json": "bd344a74a66596704d69000abaef08b9ee5250096af536c8223d3eebb3dca2a2",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/regulatory_mechanics_config.json": "2640ddffcd4b874fefd02a755c830e40f3ab7d6917c3492a23597509417209e4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/regulatory_mechanics.md": "feb6fe4cb894ee61cf84ca566189ba04ab37098c99053303dd2a8d268c0e3d68",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-29-regulatory-mechanics/run.py": "e1325b26fdae7e29651589c0e2c31f461280ebb9aa7b9db2f66135d5aafbb107",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-29-regulatory-mechanics/audit.py": "fb5f41acfe288b8e2d73b3f6f0e26239f688183d5a224e75b71d76b53649f0e4",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/regulatory_feedback_gpu.py": "7e4ad5b17eca54d8699e14a9571ffffb9471e1f797f6d25f891d73226d3dc850",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_regulatory_feedback.py": "c59b33aa584039f85d11e0cf8d6df6ecdc210f541552d6ad82ebfb227b16b010",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/protocol.json": "cdc850c364f714b6fd714eb125bed7e4af3712e2a86c95c72f003530faeabf06",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/assessment.json": "a528f86ac011b9dbba692a704fd2fac2b96abcf7883032fbf936b801cf6f7554",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_fine/active.npz": "feb0bac885843f5cc9ac62efdfb83f42f8157a4d4e0b252efa9f1e31d062e04f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot/h1101_zero_noise_refined/active.npz": "2ff6a1b724911866ebe30c5d350244fed5b062e88969d0c501952e8a9e32b8d7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/protocol.json": "dd6c533ed4cb887f7b2f6e065dc1f208eefdfd2e4506754430178a2c1734c606",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/summary.json": "3284f71282c0468454c0358940b51249331c4644fa7c8baa5e4e866e1539a55c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/assessment.json": "fb65249bcf06272f6ab8801d6c586bf48868a1d7482e62e84733e96245a90fc4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/status.json": "96b6ae21bed7a3d1e4949b8aba56accb58a0329ec947d51d1bbe9a6c00305b6c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/preflight.json": "edcc404fdddb3fd2bd6173af22fb60782ab046f015b93e057ead01075ef2c309",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/control_both.json": "6d13c70418ffa9ab903e604219f248561b101adcf25bdc7e641be26b52206ef6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/control_both_reference.json": "ff5949ae09d50da14308079379b5a86cf0f28544751f78515865c6aab67f1e10",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/result.json": "2d2c71e478cedb24394033c0d27e9addffda871f9858d580c443f829e86e93cc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/history.json": "f694abf06c5107128c3238c86ed160fee3f50348ba8b974ddfb5f2798371f244",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/events.json": "49875207c8b3a20ce8b42c2c90a267c60ae3eb4eaa06f68e3b30138c97bb5359",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/mechanical-events.json": "38de5ce98a2350707e6bf8b4cee30da1df921f188543dda961314a86b6167c16",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/native-geometry.npz": "7cbc1f2eb7e27f448b8e4552ac40623140d9aa50e450340875a452238db86f99",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/endpoint-fields.npz": "b0fdb41427220b2b6f0acf54522e0dde49ecbdd0883d0aa6ac968d180a216d26",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/result.json": "79dfcdf42651181024c5a05c6fb1a680a01100a020df1dc6cbc8d073c257b9e2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/history.json": "68dc1cd469850fec08eed6ae9f9c1954179da9c89903b515393971235e54bf03",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/events.json": "3b84f48e2b5be7a4534e1f3dbbce06e99d75b0c838a1f4549bb5ad8370341a7b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/mechanical-events.json": "c163e31936793e8be6ffa6a4448d35679e292fcfa2fa17479bf637cf0783db37",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/native-geometry.npz": "2fc259e487251dc43971118ad3584ec5a376f5bd60cf55243de2d9b808611551",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/endpoint-fields.npz": "347d968ffd171b83034025ec3615161139ffbab934074afffa5b103611fd96e5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/near_uniform_original/Radau.npz": "67c717c3b6f6465e2d48477149cbb6487c02ad378fd9445dce8b3e1f924ffabf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/near_uniform_original/Radau.json": "4d1c956c15af0b46e2bcf14750cfa177e451e364b518807d3e131d72150b6c7e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/near_uniform_original/BDF.npz": "f8a927a6e40eb889da4044db4646a03720cffb947f7d697e0eba0b21fffbdec2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/near_uniform_original/BDF.json": "9a9fdbed19db87a9a950730aaee9689b2ec6e81bd06798c78a76b33f946990f7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/near_uniform_tighter/Radau.npz": "5eba6641bd5efdcac86613c71be68f7c444e95026fa5b5d0d84bf5050b32dcf2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/near_uniform_tighter/Radau.json": "e9eb0f1d8cf74f06f491af51927de1b3aac0cb565a4ecc0de01c21e40b5a6b52",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/near_uniform_tighter/BDF.npz": "87a37449912ca731fc33653b036f657639cfb1245ffa92914f853c41db92aca1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/near_uniform_tighter/BDF.json": "380ee9e64c6aefaec6b6ef7c69159da50cdb630cdeec4e992f175971b1d0947e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/patterned_original/Radau.npz": "8001cab2d758ad572179ed4ff7ed5351e91286979369cdf2379c1f00c28d54e4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/patterned_original/Radau.json": "e084086d61567666cbaaf9eead736de2a97a60a456ac861a2bdf8b48caee1a27",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/patterned_original/BDF.npz": "a688f2f01fb04678d39a5299ff954f3231e15eac5c8141b301a9f8cec53e2dab",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/patterned_original/BDF.json": "5d96a2a3332ae9e541f2f86081ef87e4a3f380b791ec5a6c990bc876061ab7c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/patterned_tighter/Radau.npz": "7a304e340e2a0482d3da7196ea9e4cf5ba620207b724285ae14804411e5fe960",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/patterned_tighter/Radau.json": "5932c3e85889fa5ac54d2b62027bd091aade050ffab0b1a3d2946e2b4f90ea26",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/patterned_tighter/BDF.npz": "ae97edcd851a04530721b6bd1695532e76514308d3c940fb11c199b45bd85c70",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_fine/reference/patterned_tighter/BDF.json": "928b7f18a0734faae97a576f1166d5f2c20bff81500ebde42b84f260b90f9368",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/near_uniform_original/Radau.npz": "197887ebbe969ab519d55ca905129dd44c26eddde97cc239c306c766369d316f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/near_uniform_original/Radau.json": "2d732599d0199ce80eb2936f92003a1f151838147ad32a2d7a95fd8fd7ee992f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/near_uniform_original/BDF.npz": "ec92366907814584a753d87381429eb20aad68cf9d4cd06471eb5c1a23bb4214",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/near_uniform_original/BDF.json": "d72ec0f1fcbbd6ccefb42e478d920b47c97f267b655aa99ca4cec746434dff51",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/near_uniform_tighter/Radau.npz": "7e45cea9e9e5f38fa384ce5cd6638c58aab2da7a66de6852f346b0b13bb7846c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/near_uniform_tighter/Radau.json": "12518edbe85fcd8fa9fa36612f6c19e3953dc287ae6fabbb549baf1684ba3506",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/near_uniform_tighter/BDF.npz": "9da375926f3a22bf1aa0e9ef8b2656b5d0cf3e0a3d5b056678faccbe14539e6b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/near_uniform_tighter/BDF.json": "2769540e9463a3a29b438e2978933ea35f7b2bbc65b74861b55e77a8b42f5f79",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/patterned_original/Radau.npz": "387e528ec6198cbabd01e91cca58f015833c153e46b3e2ccd03173d2a9ef78ec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/patterned_original/Radau.json": "b0b15740e2e759a0d0dc3917cd18a7d1694085bf0bc883f27a8e2cce2a7dff2a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/patterned_original/BDF.npz": "3357ed00811ab5b4f27c3e90ea6c928fc8962bb5d4984c3f770077ead14af897",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/patterned_original/BDF.json": "aab2afc59252f4bf0409f44b990356c8b1ac0e663cc85dcacee078e54a010679",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/patterned_tighter/Radau.npz": "85d994956cfa5e961e3a480139a5724eadbee7389a7d678f794dcbf783c30466",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/patterned_tighter/Radau.json": "0552082cc5af714e7ec9a4272a8324641e2e0d1589b14b0f64628e1fe17593de",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/patterned_tighter/BDF.npz": "bfc7e3e9ef3ad660e494cfae557c8dcad54d646f5f504ab74ee5aeea2971d27a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/control_both_refined/reference/patterned_tighter/BDF.json": "e8c846bdcb867fb4fc6f6fc129eaf67b71490141e473d1dccdd5e68e65b33788",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/polarity_both.json": "27c557039b2469f5c64fd93f72b2c21689ea0345605a19db0e33f3eb5135b006",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/polarity_both_reference.json": "9fbcd1b9f23ff7802f719c81b3dc23a48fad8f68c32d76a481ed0d8fd8886fb9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/result.json": "35f07c90adc6a063c48cc229a7384e0c7f7051931b448451c13a73cb1abb7d54",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/history.json": "e55af44b0bf0abedc29b462eee5e7825262c378ce62cacbc079d8cd18efccc55",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/events.json": "f442a76089741db0c99721d473fa31f847e89d1c085095946b05901ca98964b5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/mechanical-events.json": "b5cd71f6a1681c5567b4e7088ff0e20266da99a6ed757f8fb5dad0879264b68e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/native-geometry.npz": "55bdc6558da7b4c62eb1750dd71061d02b66dcf3471cd4f44f14124cf2d426f1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/endpoint-fields.npz": "b456648f213858c69c9f1aee7719410916f14383b2d5a462bbbf096f1da83c45",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/result.json": "0c6a0e3825928e34120633ccf416c2226d51a6abdda74a6fedd2cb71e3f5c0bd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/history.json": "2b500c1636fba540b2cb3b5adfd9f3ea8134e860adb9e1de4f0d6dc4c60941c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/events.json": "eba39fe006bd13e40717b354c3ac48125fe0ac16894941a2cdb043c9791e1e76",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/mechanical-events.json": "e666ede97a729da32b0d7f743b28c78e5c400cc10fc3eacbdc23968ac3b4d128",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/native-geometry.npz": "f557057c9c8725aca8a92ece42e28ec4f57ed718575ddd1a2bd2616724628b88",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/endpoint-fields.npz": "45cbf310bc3fa0e95f11b54256d3378ff34842cd5533c2219314d6b2fd891274",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/near_uniform_original/Radau.npz": "9e82f3c02ef036e6645ffa852ff61f15adce2e4ce4b9100ac9f788b99d79e816",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/near_uniform_original/Radau.json": "af797b5e5815fd3a91572333e81cad7459e8ede36afb8807d9908d117f31447c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/near_uniform_original/BDF.npz": "ca32718eb8355f41cb8ea881667984f8ba7e09c80e960a10f8c8275cf13e2176",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/near_uniform_original/BDF.json": "aed5bbddd97b1ba04d09f8812ba94e68483b4b378cc52994e9c9aced4eba0b21",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/near_uniform_tighter/Radau.npz": "8462f38f03182655a4f005f67e4889ebe01f1834e70364c49c9c93d99f1c2404",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/near_uniform_tighter/Radau.json": "94ba115a43402f1a716f8d72b7909da609f1d00db56e351a4561e882a3c5d8fb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/near_uniform_tighter/BDF.npz": "7aa8c32854f8514d79d835d00b891bf027d347208e061706e0222dcc1123bc7a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/near_uniform_tighter/BDF.json": "42df875f7b6bba7a0c29527568a80150a85c8ff2635c305e4960bd92b5845c1f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/patterned_original/Radau.npz": "755ef2b6823c51d8d8bf1581c6df658a4861ce7be37f8ea5b772a19f940ae2a4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/patterned_original/Radau.json": "b7b1e69aa8e059d6de7aa7739de893f2e430021dba59b88b47aaa96e8668a298",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/patterned_original/BDF.npz": "2e9f47741e9ca126f401ea86acfcc365cbe307f1e56f7f61681352097feb4549",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/patterned_original/BDF.json": "d349606aff77a467b39c96dffb7638932b1dda91100b20131f32aeec1e13fbe5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/patterned_tighter/Radau.npz": "dfecb11be124336f58621a71d72cb6ab3868ecac67e8f1a2f637d4b349175108",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/patterned_tighter/Radau.json": "df0c656bf86a229435cf3e7e63c1953a283b4acdb1e86eac44602f3d1e0ef828",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/patterned_tighter/BDF.npz": "c04eeb6f7bf4b8d433152e28406266b54fdd7e94dbd4573701a32403289880a7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_fine/reference/patterned_tighter/BDF.json": "8132e1610ac26cd4010dd185ecd73a302413f70b9f5180bd1e72f040efeed2c1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/near_uniform_original/Radau.npz": "b76c4576926e4d0ea79406749658aa153d4db4372f9f5daf89d2b520139ab985",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/near_uniform_original/Radau.json": "0c6aa6d8608e5b3bdbad0f59ddbacb980955a1afa85e40c3315df0eae43a70b9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/near_uniform_original/BDF.npz": "03dc8251f52c88cd87b30c583ea205692aa8fde851273e6b07c7772b32f8119d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/near_uniform_original/BDF.json": "27136c0e43ed2bef68a3af54db47a8237d6581b70a78a686a4cec81b76df44ca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/near_uniform_tighter/Radau.npz": "d88da23082d8388e4ef7afea6af4c7601bd6d72cbd8baa53efe1ea2030a747eb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/near_uniform_tighter/Radau.json": "7acd9f6f355e50c3962e073f94b9f821c3e696646c30ea950bd3c76629d97e59",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/near_uniform_tighter/BDF.npz": "fbd2673b2f39f3768c2af9183b2e15323479465f63b254b7b894104c25244f0b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/near_uniform_tighter/BDF.json": "a5c4f8cbb66909698515d36f7d263052fdef81438be92c604d9b39d748f0ac4b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/patterned_original/Radau.npz": "be1dc6479c4b44353732b14784be7f95894f70e5da7d9ea41e61c660b4063173",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/patterned_original/Radau.json": "5252143341a647680c9a43a70303ae4bf02f37cc3cf8471aae497af6ef3c47d1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/patterned_original/BDF.npz": "60cae1cd6d6dd8c73c8fd08371abbd1912e2b96c5e261b446447d5f5caf1a395",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/patterned_original/BDF.json": "de65dc63fbc876271ce830c76cf32915e3e10d8af2e3f4bc2cd5df7c557dd145",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/patterned_tighter/Radau.npz": "b0e2297254a524ca90e88818f1304d9023505688a84e565943303b91c02b8fd7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/patterned_tighter/Radau.json": "268a03b91174ae213fd0f32bfdd56301c8fc6d04462eecf9f37590276d80151a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/patterned_tighter/BDF.npz": "3187b722ec2181e734a455382995d988299a72d7780a1ee7107a90cff2d9156c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/polarity_both_refined/reference/patterned_tighter/BDF.json": "f7aae4d4f410c9662cc6b37605455d556ac41107858d82dfeb228318b4e02f2b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/material_near_uniform.json": "5f9134b454545690a574edf9db1cd2a0062896254cfac84c69093688c985fc28",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/material_near_uniform_reference.json": "b0b02cb569bdb6ab928e1adc5b310fc025c4688b2c270c807503af0ed7695e01",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/result.json": "761399d084aee024bc4d8d8d1bd5fc9547a8e3be01242586c9995b9f4f201b0e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/history.json": "f600ef549a60d5ccf57068a2cdfd3d43b2eef33c95a6c0eec7ffbf3a346c357d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/events.json": "9866dba2e8427894a0f4b5f6d2c007696402dc2b8b9e3315a12ec44ccc4c9c3c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/mechanical-events.json": "ca3f672d06b287b2c81a031b987f83e6d6d8aa154aa16e162ff2d45919a8a82e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/native-geometry.npz": "9b01bd1235288ac5b80faeb6e6397c79912a74cf0489e4fc10330130d8e19cb7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/endpoint-fields.npz": "849b79524579e52d871e7ca94a82f891695a407cdb583d6907df3be7594a3219",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/result.json": "3c79a49b07ff7039b4438c31ab08c0f2b9accf0db93866bb6c75ce81c893279c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/history.json": "c8d129ac4dd02102caee7a69d77d237d49cbbe7a95ad7b217fb1166a0862d320",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/events.json": "8ebadf81805266e12bfa31c5527c392fdf6896a500cb0d34dcf0424a745e7e31",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/mechanical-events.json": "87f73daef5737e4f803698d92982c17f6cf9d307f5459e793f062c120a9b0382",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/native-geometry.npz": "34056033504f93f7b3dd8ae007247feb56d82731d6f9d39962ec8cd6f5269e86",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/endpoint-fields.npz": "ed035804c2870b1ac202f38a29a2127c382fb54b74fd600dcaa6dc5a8dd9a0fa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/reference/near_uniform_original/Radau.npz": "0676e3f8804aba1b347bb7e93d28cb32c8994c3e5d292b582044630ec94219eb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/reference/near_uniform_original/Radau.json": "8787b24c77ae66acf1a947c152014995aef002ba4ba77778560d861b5e686256",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/reference/near_uniform_original/BDF.npz": "4490f8b3da87176d3b6fa5b0e971d1649bbdbd41bcf3a68a1f896c42724b210a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/reference/near_uniform_original/BDF.json": "fe0ebbeff521681298c15872411f87e162320518809bcdb8755cb1c0e31e3843",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/reference/near_uniform_tighter/Radau.npz": "f830291fb8a99c901f56018c01b457b4d166153ebbeaad90b0dbe04f1bb341ca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/reference/near_uniform_tighter/Radau.json": "f7123696a31f8f808b7d85ead8107ef0985bd70ab77f0b7cd80552d36fbd97d2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/reference/near_uniform_tighter/BDF.npz": "f3e7d3e7de1dba966c03b7b95f229c15660c809f7e55980ebd757351dffe33c2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_fine/reference/near_uniform_tighter/BDF.json": "4109c0453642e1bbf4b0f56d6a5be7904ab87bb3ca5d9791a87a61dfae602800",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/reference/near_uniform_original/Radau.npz": "62b044cb5571c110de20abd72c44e0fb89ed026941ef89ad55a2d7cf9ea195ec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/reference/near_uniform_original/Radau.json": "ef5918fa8cfca71de5d36454af342be9366a7bb4135ce11147101003d0b1b39c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/reference/near_uniform_original/BDF.npz": "9be78e99d4858a4ac92dd574b2c9b3dd4f0f4deb21172426dc7cd250a47ebeb3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/reference/near_uniform_original/BDF.json": "88544ce1924d49fb3f91b9d43b2dc613ade04daa26bd157a783c0742d2451382",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/reference/near_uniform_tighter/Radau.npz": "0c1c9558a423b4db513dbea21ada9bb04449ba41533366f04c02b9792259d56e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/reference/near_uniform_tighter/Radau.json": "c92115c54bc1142473bf932fa76dd98ac72914e3a0dbf2d876702e9fedfa827e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/reference/near_uniform_tighter/BDF.npz": "cab5116ce3489076520545f7c1e1db199275b85ad2bbb0e98e3ffa0b3221fe13",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_near_uniform_refined/reference/near_uniform_tighter/BDF.json": "f738310ad0210dd2d8582c84e7c9a9d2aeb2ace7b3027bb0a3a5a034b06cf6a4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/material_patterned.json": "d18e11910a9ac6c606b638546078bc539a7f6d2cd1be7f8b73e3ace7a4ba018b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/material_patterned_reference.json": "814b3fbb282db73d2a3fbd752eddf3d396c60962744981e877354613d5ebfb36",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/result.json": "ca4a0450aa8a2f146887347a5cbd604bde46f426615d179ce653588f73e0810f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/history.json": "bc339156513c0d6f485d75a3d1ebfe79edaf35081a27807a9691f25e8a120b36",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/events.json": "34434a1e4f78c200a5d72cba0f8d9f12e80c81875cf56484aea7b40c919daed9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/mechanical-events.json": "e1297c485029ace0f8034062422a9d4d53c14f4d4bcb3343d01fab3fad785829",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/native-geometry.npz": "368683942e636044beca3a5632a39a58653a3b3ba40f57b7e285967c9b348185",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/endpoint-fields.npz": "d1f4180d36f59547266e1bee6d2ae8dd4a724d5d082fc0ecb06e082403e42808",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/result.json": "29396b62e9a525f5008470b85e4c071f09578d469462e95e8226a11740bb3dea",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/history.json": "d9b91454e2855ec0603b48921a395d0e577e9ddeb0a6832647c0ad43c357df99",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/events.json": "f05ea3a34d8100734dc6facf25030d9fccf299d4d9083a4dcc5ffbf7de54ba27",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/mechanical-events.json": "cbef8704d6e949fffa9cbd50b1fabfcbb73b7a6d16105a13bbc04d5f77df829f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/native-geometry.npz": "634b839b6d922cfe111c8a77f63027214d813f1c7cc7c9c91b9003a8cf92abe0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/endpoint-fields.npz": "0b2482d73011b60c0f35efd1901fe1d82318e229732a132eafd141df2680674e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/reference/patterned_original/Radau.npz": "c2426d4307f7a6764bcb6188f7b1a19b5383b25c560985ca5c63f6ec9a725930",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/reference/patterned_original/Radau.json": "8a07d9d58821448eaf04a66244616e421160f0d15899046f7d252de73e512994",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/reference/patterned_original/BDF.npz": "6e2ea12500405828926d8822af800557b109c0a769af488a1ea1e43f303e1406",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/reference/patterned_original/BDF.json": "8f256dcc5b14c51206f19f47b59f549319f6f8b9d9cef8b3ea774c5e197e6e15",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/reference/patterned_tighter/Radau.npz": "b24a16f17dda6b519369baa494008d641d35d81bb74b6609a2aa3f6843832cdf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/reference/patterned_tighter/Radau.json": "caa65d3f78cea2712a2feff58dac29e34e6a59c6e66adbae0d5c9e1835484345",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/reference/patterned_tighter/BDF.npz": "dd612e6669df2d311f2c1e2eacaf28ccaa4e0e82f5a7d09601902f1291ed0ef8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_fine/reference/patterned_tighter/BDF.json": "ebb70c8d35507b652348baf65ce0e16f9a3ca070be4ae144940dafe1e80b31b4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/reference/patterned_original/Radau.npz": "c1d9ad45d2a43d95da50f1a9d6c7ae5b9234e3e4fc2f0a9c4cfcaab4ca752f4e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/reference/patterned_original/Radau.json": "0b6b4aec7b8a46d45e8dbac1d541cc9173aac941b0856c5663ae8de022af12b3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/reference/patterned_original/BDF.npz": "5c3e53d3eb1c9e911e5043d193edc24e9d0609fe00da9f09da12a7581626ac4b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/reference/patterned_original/BDF.json": "4f9f4d5eb76b9fa1c669480766eca3e371fa571d5f6f573e67d364f651017337",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/reference/patterned_tighter/Radau.npz": "39cc46bda517190ffcbb49b8fa60555fd5130770a4c3661f32869fb2fe45f7bc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/reference/patterned_tighter/Radau.json": "3aa5fc84e72ef74f0812fdf33f3d55be287d41f4bbb22af321f66f46cb4a1b43",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/reference/patterned_tighter/BDF.npz": "99ba5bacbcf2ad15598aca231d539b7f3961d5be0495e35904bb02c174d48560",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/material_patterned_refined/reference/patterned_tighter/BDF.json": "9484557ae8a23b8d5bffc63a4632248b81203086cb48c5fd0ef8e0bb0d453161",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/combined_near_uniform.json": "e3bac5bbda408505ad90b645a0dcf6350d03ba9dbedc0cb3020783aff6faf6aa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/combined_near_uniform_reference.json": "dabb5678055c4103dc761193144def54fab1d5ef2a96cf0eb09769b77d4dca83",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/result.json": "241f8ce3da497ceeee99aa5e433fb81360e33b32acc9e6b4ce23043c308dbd0c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/history.json": "a542a5f7bf47b8c65da84b9f355a6e7ffd37d94d9845d148338622218997af0b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/events.json": "3402db82dfa1b0ef3586effdd3425dabeb71d02bd8006484f989336d7e910f7a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/mechanical-events.json": "0065efd79e2f5be8135c646f9d26baa21c515a18cafc1871de787fbf3c8465f6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/native-geometry.npz": "be6d98460fd9da68f58c0933bc43b5481f1c422a5a86e27f51dcf5459cd0c3f7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/endpoint-fields.npz": "8fce00bcd898bc1a7ea7ec30c6fc3c26d9fec4f0af06bfa0ca3007bea4725c57",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/result.json": "edc498aaae57035851cfc1eaeb51e25e00f5fb424991d0509f622acf141efbc3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/history.json": "74066d5989b2b7fdf33e5a6930e730a01535352d8bb6bd2e5b4449baa9bd17ee",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/events.json": "b8258a04540825f510200f0ed4217ab655acd1269e6003acaae095a9df2ca39b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/mechanical-events.json": "8485e89f088d2b895370bc485fc0cb57c68e62ecca56ae65e2aa29da3a7b0f83",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/native-geometry.npz": "c19d389996af60b3bb2460b21b2c99402d2ad4be96121ffec75e39c0e98d2abb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/endpoint-fields.npz": "b33335e08150bb06ae35528661fb1ad11723e05f85f8f7043cec4c828e579d07",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/reference/near_uniform_original/Radau.npz": "5cf82514bc46377d8c17f90d310fc3b6e8417c25ca8f65c2efc90a06983a4318",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/reference/near_uniform_original/Radau.json": "0272d3b7865f029708ea78b6d982e86bfa6f7ca1d9a8f3913a33c75a44f76005",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/reference/near_uniform_original/BDF.npz": "4a61f77618ab4efae21d3c482ac088fc350ba1d7b5d90441336b58b8b2fa8e70",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/reference/near_uniform_original/BDF.json": "5cbf5b0119786295505cf591315f8a86076a676f08c8e164ca80a9f386ad6bfb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/reference/near_uniform_tighter/Radau.npz": "c9d8690574c519949b04971925a28364e71860633a154158d7729a990d7495fb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/reference/near_uniform_tighter/Radau.json": "b8da07a7e166bb5a55a5fe77909c44a6bc4d4d1930404ada01b0e344b209cd57",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/reference/near_uniform_tighter/BDF.npz": "d48491bb097d4794dce7481fc6fecdf7024a008d90b2881595765adaed8d0865",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_fine/reference/near_uniform_tighter/BDF.json": "279693a9400fbf1fc92c6d159f0534ba75f2027b01df01ff1e5beede6f21f826",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/reference/near_uniform_original/Radau.npz": "29dcfbe212ba31f7f08708aeae90c36195dba7cfc7458b9405610002e19e6a4c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/reference/near_uniform_original/Radau.json": "6a1cec545692aff791fbc08b5aa3c8cc45db4d56778fd519390129fd7f3bcf99",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/reference/near_uniform_original/BDF.npz": "dbada30459d251a732ec9eb655721d4c7dfc3387eecb9b536035200126d15c7b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/reference/near_uniform_original/BDF.json": "29e0e51100338e4aebfcc4fa575c028530606c002c19947b52d29b66bcef820c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/reference/near_uniform_tighter/Radau.npz": "6fafe39a7657b53a826aefa4dbddd5df03bf2fe2cab04cfbd9f8ba9055350894",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/reference/near_uniform_tighter/Radau.json": "65b99bc55ca568265726063bb751d63f3ca40b1ac763b3ebfce83ae5e1c1d064",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/reference/near_uniform_tighter/BDF.npz": "b6730c80060574164fea1be0664e8b7b395eddde86d3fbb10ee6aebdedbc986a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_near_uniform_refined/reference/near_uniform_tighter/BDF.json": "843a0742d5c1aa84d4a631e3fd7aadbfac66f294c85fb93014f58ccd3b83bdbd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/combined_patterned.json": "471e6bd1655c9431f6724614d56de306468f8726a470666bda2b1c9dd3c680a0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/pairs/combined_patterned_reference.json": "ca814f1bfcefbf7805cdbca82d246dc8f0a7eb3fc4a3ce7fbc2a72c03d5cc1cb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/result.json": "b417ed23bfd1b84e817c584c5d88906c00e3eaedaa2bd8e4d9ca6b8f6081fc22",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/history.json": "1318cc05e501fe4599ad6e940cc8448d56860846fc9fc22e9edf5a9b9ed929b7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/events.json": "313472f0d0171de1419bc2efe17b193d6377e60b85ba1cce396cac49cf1a3818",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/mechanical-events.json": "9e2b249c91c58a2574e28775739cb8ae7d3f472d321b7a5183143d04fc70b08d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/native-geometry.npz": "c69d34611aa3ff06ced8a5b9d96f7611d1fd49894b31201b296a3db9255e9223",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/endpoint-fields.npz": "99395091f346d8f577fe1aa5cd082c640b0add50d4e552c29c3a9ad74f99c6d0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/result.json": "1bf1eefa55aebce062c4e4d6db4ee62482996dc2a5ef250d79ebe1e416f8c3bd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/history.json": "7e476635f968cc71caca8f7e9826d4028825efe56b2687ce7f516f1e158291eb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/events.json": "09199e551af52914bd6b4a6334c2d7ec52a8245ad8a8ebca1c8cd47e9264b23a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/mechanical-events.json": "8695a14adb3975806c2e201b1ab1cbb16da42eb8a42965dbe61c153beeb85b05",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/native-geometry.npz": "061354406d88367e2a7a3377909fa82c472df5137cd6cf172ec0e15197ec82b4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/endpoint-fields.npz": "439c2a9dd43053841de86a5416f47d1c77a689ca43ee9a1c688a5295af286470",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/reference/patterned_original/Radau.npz": "4126cc6629d3a98de58f5d40ed358c6f7674f70bdf661a6cfb77855daaebd47a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/reference/patterned_original/Radau.json": "c5bffbb897742d5a41a1891ba047f9f9574e2feb257949c0c1ef7d58334ec95c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/reference/patterned_original/BDF.npz": "91d7d279d2714c612583c47c1a5ef72dee87d76df5ae73eae110c93c77c80876",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/reference/patterned_original/BDF.json": "2386e5c37aa2b9007e3281932f4eb9c22a29dbb1af4b566dec99e25fbbd12618",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/reference/patterned_tighter/Radau.npz": "20a0af3c972b3799507d71843c98e5b08a16fd4bec5d3370bc0cd52d9f1617e6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/reference/patterned_tighter/Radau.json": "722aa6a2e8638c71cb252d2b2eea704e704e0f9c9815a49be3b0e103c1496cbc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/reference/patterned_tighter/BDF.npz": "adddea6f164685ce0f48244e525c8d66063365ecf1971c573d1a68f1632641e8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_fine/reference/patterned_tighter/BDF.json": "8ad56e6814276b0364f9a76f09e4b5be60253e9e11b0eecde2251922362aa6f2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/reference/patterned_original/Radau.npz": "c518d45162c45c03351aedae7a09cfc417558f43dbfa3b3a66c6442ec6bfa86f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/reference/patterned_original/Radau.json": "6caf9d94d471a522b589b1a404b5dbc61366114d03496202ff6d89d7a058bc19",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/reference/patterned_original/BDF.npz": "bfe835333f7e126e21d1027a12b5eedb8973762e74fff3aaaaa8ba592011c459",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/reference/patterned_original/BDF.json": "3669a7a3af74e6a6b0a96162c3d09620a81e101a18568b197aa543d4a1c87ab0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/reference/patterned_tighter/Radau.npz": "05d5784099d5618e1f99123112d92f57c32eaf509698b8443b8572c8339ae015",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/reference/patterned_tighter/Radau.json": "cbc1a8a018f85c439e534ef0eff7dfc0dbbb15ab1c819e9b52c4631ab101bf78",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/reference/patterned_tighter/BDF.npz": "5b740f854064a87a608f68587025030501a23475857ec8608f8787c3b2fd2d85",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/regulatory-mechanics/combined_patterned_refined/reference/patterned_tighter/BDF.json": "d93d259346129eeef85f3fc5158e09a93b1e93045d1cb1ba1db5f85d969c5221"
+  },
+  "maxima": {
+    "solver_log": 8.416969560672826e-07,
+    "tolerance_log": 7.852547863098359e-07,
+    "online_reference_log": 9.185569623665998e-06,
+    "continuous_budget": 1.3282232601332388e-14,
+    "online_budget": 3.5387426639363307e-16,
+    "event_budget": 6.102454692062127e-16,
+    "birth_log": 3.5021145921869915e-09,
+    "volume_adjustment": 3.5021143762747897e-09,
+    "full_half_log": 2.6166096972671778e-05
+  },
+  "pair_max": {
+    "chemical_log_max": 0.007179951353546481,
+    "polarity_abs_max": 0.00028187664228650905,
+    "relative_volume_max": 5.758360356700187e-05,
+    "relative_transport_max": 0.004519652628323439,
+    "whole_amount_relative_max": 0.00030926894195437704,
+    "ancestor_chemical_log_max": 0.005170979368097295,
+    "unmatched_observations_max": 0.0,
+    "cell_count_difference_max": 0.0,
+    "event_time_max": 0.0018749999999840838,
+    "effective_phase_max": 0.0007305873975494981,
+    "axis_ratio": 2.8769342730994296e-05,
+    "moran": 0.0016115058978636299
+  },
+  "organization_recomputation_error": 0.0,
+  "reference_labels_equal": true,
+  "all_branch_clock_labels_equal": true,
+  "outcomes": [
+    {
+      "branch": "control",
+      "preparation": "near_uniform",
+      "clock": "fine",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 2.92760973467298,
+        "moran": 0.15873858940703642,
+        "fixed_moran": 0.24701055767920377,
+        "ancestor_moran": -0.17853752741904044,
+        "ancestor_fixed_moran": -0.06700515599842691,
+        "axis_ratio": 1.3662196097867143,
+        "conductance_sum": 9.326611219437305
+      },
+      "division_first": 1.2018749999999727,
+      "division_last": 3.4518749999999727,
+      "axis_ratio_change": -0.06501756387729873
+    },
+    {
+      "branch": "control",
+      "preparation": "patterned",
+      "clock": "fine",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 3.1746235982352213,
+        "moran": 0.11063535139656734,
+        "fixed_moran": 0.11395148817050299,
+        "ancestor_moran": -0.2589400519922906,
+        "ancestor_fixed_moran": -0.2561981330828876,
+        "axis_ratio": 1.3662196097867143,
+        "conductance_sum": 9.326611219437305
+      },
+      "division_first": 1.2018749999999727,
+      "division_last": 3.4518749999999727,
+      "axis_ratio_change": -0.06501756387729873
+    },
+    {
+      "branch": "control",
+      "preparation": "near_uniform",
+      "clock": "refined",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 2.9277492196911217,
+        "moran": 0.15889964826066974,
+        "fixed_moran": 0.2471135096553559,
+        "ancestor_moran": -0.17848418357838589,
+        "ancestor_fixed_moran": -0.06699492244714327,
+        "axis_ratio": 1.3662324351568493,
+        "conductance_sum": 9.327554978280343
+      },
+      "division_first": 1.200937500000009,
+      "division_last": 3.450937500000009,
+      "axis_ratio_change": -0.0650047385071637
+    },
+    {
+      "branch": "control",
+      "preparation": "patterned",
+      "clock": "refined",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 3.174630870277971,
+        "moran": 0.1107484842042301,
+        "fixed_moran": 0.11406235679812965,
+        "ancestor_moran": -0.25894996085915295,
+        "ancestor_fixed_moran": -0.2562097764407893,
+        "axis_ratio": 1.3662324351568493,
+        "conductance_sum": 9.327554978280343
+      },
+      "division_first": 1.200937500000009,
+      "division_last": 3.450937500000009,
+      "axis_ratio_change": -0.0650047385071637
+    },
+    {
+      "branch": "polarity",
+      "preparation": "near_uniform",
+      "clock": "fine",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 2.9199856630580676,
+        "moran": 0.16121647348642035,
+        "fixed_moran": 0.24794599092325786,
+        "ancestor_moran": -0.18269596695489412,
+        "ancestor_fixed_moran": -0.0705589857755128,
+        "axis_ratio": 1.3610245054827892,
+        "conductance_sum": 8.676184777067057
+      },
+      "division_first": 1.2018749999999727,
+      "division_last": 3.4518749999999727,
+      "axis_ratio_change": -0.07021266818122385
+    },
+    {
+      "branch": "polarity",
+      "preparation": "patterned",
+      "clock": "fine",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 3.1681306228687918,
+        "moran": 0.11423560181383498,
+        "fixed_moran": 0.11759270956032548,
+        "ancestor_moran": -0.2628038436575292,
+        "ancestor_fixed_moran": -0.2599699677683478,
+        "axis_ratio": 1.3610245054827892,
+        "conductance_sum": 8.676184777067057
+      },
+      "division_first": 1.2018749999999727,
+      "division_last": 3.4518749999999727,
+      "axis_ratio_change": -0.07021266818122385
+    },
+    {
+      "branch": "polarity",
+      "preparation": "near_uniform",
+      "clock": "refined",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 2.92013653236254,
+        "moran": 0.16138800099292763,
+        "fixed_moran": 0.24804902292868233,
+        "ancestor_moran": -0.18263994539471146,
+        "ancestor_fixed_moran": -0.07055169321616087,
+        "axis_ratio": 1.3610388150676047,
+        "conductance_sum": 8.677046955845586
+      },
+      "division_first": 1.200937500000009,
+      "division_last": 3.450937500000009,
+      "axis_ratio_change": -0.07019835859640833
+    },
+    {
+      "branch": "polarity",
+      "preparation": "patterned",
+      "clock": "refined",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 3.168137036715209,
+        "moran": 0.11435169963501005,
+        "fixed_moran": 0.11770661292965752,
+        "ancestor_moran": -0.26281647296610033,
+        "ancestor_fixed_moran": -0.2599841861572058,
+        "axis_ratio": 1.3610388150676047,
+        "conductance_sum": 8.677046955845586
+      },
+      "division_first": 1.200937500000009,
+      "division_last": 3.450937500000009,
+      "axis_ratio_change": -0.07019835859640833
+    },
+    {
+      "branch": "material",
+      "preparation": "near_uniform",
+      "clock": "fine",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 2.9243162596485517,
+        "moran": 0.22340923446500863,
+        "fixed_moran": 0.29787407016881146,
+        "ancestor_moran": -0.11210650420979588,
+        "ancestor_fixed_moran": -0.018811374993796155,
+        "axis_ratio": 1.36667715317855,
+        "conductance_sum": 9.510922700037597
+      },
+      "division_first": 1.2018749999999727,
+      "division_last": 3.4518749999999727,
+      "axis_ratio_change": -0.06456002048546305
+    },
+    {
+      "branch": "material",
+      "preparation": "near_uniform",
+      "clock": "refined",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 2.9244531382644747,
+        "moran": 0.2235788376547166,
+        "fixed_moran": 0.2979803099597161,
+        "ancestor_moran": -0.11203827370806212,
+        "ancestor_fixed_moran": -0.018795407310035595,
+        "axis_ratio": 1.3666899938604915,
+        "conductance_sum": 9.5119818791913
+      },
+      "division_first": 1.200937500000009,
+      "division_last": 3.450937500000009,
+      "axis_ratio_change": -0.06454717980352154
+    },
+    {
+      "branch": "material",
+      "preparation": "patterned",
+      "clock": "fine",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 3.1674437272569134,
+        "moran": 0.189647404493327,
+        "fixed_moran": 0.19217516897952727,
+        "ancestor_moran": -0.1761990145027895,
+        "ancestor_fixed_moran": -0.1744693832180028,
+        "axis_ratio": 1.362169751914214,
+        "conductance_sum": 9.242516480378015
+      },
+      "division_first": 1.2018749999999727,
+      "division_last": 3.4518749999999727,
+      "axis_ratio_change": -0.06906742174979907
+    },
+    {
+      "branch": "material",
+      "preparation": "patterned",
+      "clock": "refined",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 3.1674468084142977,
+        "moran": 0.1897472019893097,
+        "fixed_moran": 0.19227335785126615,
+        "ancestor_moran": -0.1761969387167841,
+        "ancestor_fixed_moran": -0.17446885222630118,
+        "axis_ratio": 1.3621823450849126,
+        "conductance_sum": 9.243239625297695
+      },
+      "division_first": 1.200937500000009,
+      "division_last": 3.450937500000009,
+      "axis_ratio_change": -0.06905482857910039
+    },
+    {
+      "branch": "combined",
+      "preparation": "near_uniform",
+      "clock": "fine",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 2.916367627129322,
+        "moran": 0.22578324066069821,
+        "fixed_moran": 0.2986092686016094,
+        "ancestor_moran": -0.11607393058501654,
+        "ancestor_fixed_moran": -0.022013137444400477,
+        "axis_ratio": 1.361485981902143,
+        "conductance_sum": 8.860814580359076
+      },
+      "division_first": 1.2018749999999727,
+      "division_last": 3.4518749999999727,
+      "axis_ratio_change": -0.06975119176187006
+    },
+    {
+      "branch": "combined",
+      "preparation": "near_uniform",
+      "clock": "refined",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_maternal": 0
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 2.9165067222983385,
+        "moran": 0.22595988475466292,
+        "fixed_moran": 0.2987166165634461,
+        "ancestor_moran": -0.1160058023954659,
+        "ancestor_fixed_moran": -0.021998891003272864,
+        "axis_ratio": 1.3615001786438352,
+        "conductance_sum": 8.861786697434049
+      },
+      "division_first": 1.200937500000009,
+      "division_last": 3.450937500000009,
+      "axis_ratio_change": -0.06973699502017783
+    },
+    {
+      "branch": "combined",
+      "preparation": "patterned",
+      "clock": "fine",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 3.160799879873163,
+        "moran": 0.19236325182898306,
+        "fixed_moran": 0.1949328328753316,
+        "ancestor_moran": -0.18089759741188713,
+        "ancestor_fixed_moran": -0.17908123572805978,
+        "axis_ratio": 1.356948164081794,
+        "conductance_sum": 8.60886351192789
+      },
+      "division_first": 1.2018749999999727,
+      "division_last": 3.4518749999999727,
+      "axis_ratio_change": -0.07428900958221907
+    },
+    {
+      "branch": "combined",
+      "preparation": "patterned",
+      "clock": "refined",
+      "counts": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_maternal": 32
+        }
+      },
+      "all_sisters_same_profile": true,
+      "endpoint": {
+        "log_N_sd": 3.1608016298517274,
+        "moran": 0.1924677740580373,
+        "fixed_moran": 0.19503577789872428,
+        "ancestor_moran": -0.18089556296126796,
+        "ancestor_fixed_moran": -0.1790806851902054,
+        "axis_ratio": 1.3569614672238721,
+        "conductance_sum": 8.609495023529433
+      },
+      "division_first": 1.200937500000009,
+      "division_last": 3.450937500000009,
+      "axis_ratio_change": -0.07427570644014092
+    }
+  ],
+  "effects": [
+    {
+      "preparation": "near_uniform",
+      "comparison": "material minus control",
+      "fine": {
+        "log_N_sd": -0.0032934750244284494,
+        "moran": 0.06467064505797221,
+        "fixed_moran": 0.05086351248960769,
+        "ancestor_moran": 0.06643102320924456,
+        "ancestor_fixed_moran": 0.04819378100463075,
+        "axis_ratio": 0.0004575433918356797,
+        "conductance_sum": 0.18431148060029123
+      },
+      "refined": {
+        "log_N_sd": -0.0032960814266469463,
+        "moran": 0.06467918939404685,
+        "fixed_moran": 0.050866800304360194,
+        "ancestor_moran": 0.06644590987032377,
+        "ancestor_fixed_moran": 0.04819951513710767,
+        "axis_ratio": 0.0004575587036421691,
+        "conductance_sum": 0.1844269009109567
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 2.6064022184968394e-06,
+        "moran": 8.544336074639558e-06,
+        "fixed_moran": 3.2878147525061685e-06,
+        "ancestor_moran": 1.4886661079210883e-05,
+        "ancestor_fixed_moran": 5.734132476918619e-06,
+        "axis_ratio": 1.531180648939312e-08,
+        "conductance_sum": 0.00011542031066547054
+      },
+      "relative_percent": {
+        "axis_ratio": 0.03349054610825715,
+        "conductance_sum": 1.9772266294908316,
+        "log_N_sd": -0.11258072940395775
+      }
+    },
+    {
+      "preparation": "near_uniform",
+      "comparison": "combined minus polarity",
+      "fine": {
+        "log_N_sd": -0.0036180359287456554,
+        "moran": 0.06456676717427787,
+        "fixed_moran": 0.05066327767835155,
+        "ancestor_moran": 0.06662203636987758,
+        "ancestor_fixed_moran": 0.04854584833111232,
+        "axis_ratio": 0.00046147641935379013,
+        "conductance_sum": 0.18462980329201883
+      },
+      "refined": {
+        "log_N_sd": -0.0036298100642015996,
+        "moran": 0.06457188376173528,
+        "fixed_moran": 0.05066759363476378,
+        "ancestor_moran": 0.06663414299924555,
+        "ancestor_fixed_moran": 0.048552802212888005,
+        "axis_ratio": 0.00046136357623050017,
+        "conductance_sum": 0.18473974158846218
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 1.177413545594419e-05,
+        "moran": 5.1165874574155e-06,
+        "fixed_moran": 4.315956412231925e-06,
+        "ancestor_moran": 1.2106629367972244e-05,
+        "ancestor_fixed_moran": 6.953881775684234e-06,
+        "axis_ratio": 1.1284312328996293e-07,
+        "conductance_sum": 0.00010993829644334596
+      },
+      "relative_percent": {
+        "axis_ratio": 0.033897899980727855,
+        "conductance_sum": 2.1290623702803173,
+        "log_N_sd": -0.12430275173691613
+      }
+    },
+    {
+      "preparation": "near_uniform",
+      "comparison": "polarity minus control",
+      "fine": {
+        "log_N_sd": -0.00762407161491252,
+        "moran": 0.0024778840793839296,
+        "fixed_moran": 0.0009354332440540958,
+        "ancestor_moran": -0.004158439535853681,
+        "ancestor_fixed_moran": -0.00355382977708589,
+        "axis_ratio": -0.005195104303925113,
+        "conductance_sum": -0.6504264423702484
+      },
+      "refined": {
+        "log_N_sd": -0.007612687328581558,
+        "moran": 0.0024883527322578924,
+        "fixed_moran": 0.0009355132733264437,
+        "ancestor_moran": -0.0041557618163255705,
+        "ancestor_fixed_moran": -0.0035567707690176004,
+        "axis_ratio": -0.005193620089244622,
+        "conductance_sum": -0.6505080224347566
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 1.1384286330962112e-05,
+        "moran": 1.0468652873962814e-05,
+        "fixed_moran": 8.002927234795898e-08,
+        "ancestor_moran": 2.677719528110245e-06,
+        "ancestor_fixed_moran": 2.9409919317102684e-06,
+        "axis_ratio": 1.4842146804916467e-06,
+        "conductance_sum": 8.15800645082021e-05
+      },
+      "relative_percent": {
+        "axis_ratio": -0.3801417647245633,
+        "conductance_sum": -6.974046510039293,
+        "log_N_sd": -0.2600184222535528
+      }
+    },
+    {
+      "preparation": "near_uniform",
+      "comparison": "combined minus material",
+      "fine": {
+        "log_N_sd": -0.007948632519229726,
+        "moran": 0.0023740061956895875,
+        "fixed_moran": 0.0007351984327979566,
+        "ancestor_moran": -0.003967426375220656,
+        "ancestor_fixed_moran": -0.0032017624506043216,
+        "axis_ratio": -0.005191171276407003,
+        "conductance_sum": -0.6501081196785208
+      },
+      "refined": {
+        "log_N_sd": -0.007946415966136211,
+        "moran": 0.0023810470999463262,
+        "fixed_moran": 0.0007363066037300303,
+        "ancestor_moran": -0.003967528687403785,
+        "ancestor_fixed_moran": -0.0032034836932372697,
+        "axis_ratio": -0.0051898152166562905,
+        "conductance_sum": -0.6501951817572511
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 2.2165530935147615e-06,
+        "moran": 7.040904256738756e-06,
+        "fixed_moran": 1.1081709320737154e-06,
+        "ancestor_moran": 1.0231218312839463e-07,
+        "ancestor_fixed_moran": 1.7212426329481223e-06,
+        "axis_ratio": 1.3560597507122907e-06,
+        "conductance_sum": 8.706207873032668e-05
+      },
+      "relative_percent": {
+        "axis_ratio": -0.37973609523521945,
+        "conductance_sum": -6.835538482044818,
+        "log_N_sd": -0.27172314242833223
+      }
+    },
+    {
+      "preparation": "near_uniform",
+      "comparison": "combined minus control",
+      "fine": {
+        "log_N_sd": -0.011242107543658175,
+        "moran": 0.0670446512536618,
+        "fixed_moran": 0.051598710922405644,
+        "ancestor_moran": 0.0624635968340239,
+        "ancestor_fixed_moran": 0.04499201855402643,
+        "axis_ratio": -0.004733627884571323,
+        "conductance_sum": -0.46579663907822955
+      },
+      "refined": {
+        "log_N_sd": -0.011242497392783157,
+        "moran": 0.06706023649399317,
+        "fixed_moran": 0.051603106908090224,
+        "ancestor_moran": 0.062478381182919984,
+        "ancestor_fixed_moran": 0.044996031443870405,
+        "axis_ratio": -0.004732256513014121,
+        "conductance_sum": -0.4657682808462944
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 3.898491249820779e-07,
+        "moran": 1.5585240331378314e-05,
+        "fixed_moran": 4.395985684579884e-06,
+        "ancestor_moran": 1.4784348896082489e-05,
+        "ancestor_fixed_moran": 4.012889843973966e-06,
+        "axis_ratio": 1.3713715572016838e-06,
+        "conductance_sum": 2.8358231935143863e-05
+      },
+      "relative_percent": {
+        "axis_ratio": -0.3463727248190267,
+        "conductance_sum": -4.993465939690069,
+        "log_N_sd": -0.3839979639365848
+      }
+    },
+    {
+      "preparation": "patterned",
+      "comparison": "material minus control",
+      "fine": {
+        "log_N_sd": -0.007179870978307967,
+        "moran": 0.07901205309675967,
+        "fixed_moran": 0.07822368080902428,
+        "ancestor_moran": 0.0827410374895011,
+        "ancestor_fixed_moran": 0.08172874986488479,
+        "axis_ratio": -0.00404985787250034,
+        "conductance_sum": -0.08409473905929055
+      },
+      "refined": {
+        "log_N_sd": -0.007184061863673374,
+        "moran": 0.0789987177850796,
+        "fixed_moran": 0.0782110010531365,
+        "ancestor_moran": 0.08275302214236885,
+        "ancestor_fixed_moran": 0.08174092421448811,
+        "axis_ratio": -0.004050090071936685,
+        "conductance_sum": -0.0843153529826477
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 4.1908853654071265e-06,
+        "moran": 1.3335311680073847e-05,
+        "fixed_moran": 1.2679755887784472e-05,
+        "ancestor_moran": 1.1984652867752521e-05,
+        "ancestor_fixed_moran": 1.2174349603322199e-05,
+        "axis_ratio": 2.3219943634522622e-07,
+        "conductance_sum": 0.00022061392335714913
+      },
+      "relative_percent": {
+        "axis_ratio": -0.2964422427485201,
+        "conductance_sum": -0.9039384187922775,
+        "log_N_sd": -0.22629597446850055
+      }
+    },
+    {
+      "preparation": "patterned",
+      "comparison": "combined minus polarity",
+      "fine": {
+        "log_N_sd": -0.007330742995628636,
+        "moran": 0.07812765001514808,
+        "fixed_moran": 0.07734012331500613,
+        "ancestor_moran": 0.08190624624564205,
+        "ancestor_fixed_moran": 0.08088873204028801,
+        "axis_ratio": -0.00407634140099522,
+        "conductance_sum": -0.06732126513916725
+      },
+      "refined": {
+        "log_N_sd": -0.007335406863481442,
+        "moran": 0.07811607442302726,
+        "fixed_moran": 0.07732916496906676,
+        "ancestor_moran": 0.08192091000483237,
+        "ancestor_fixed_moran": 0.08090350096700041,
+        "axis_ratio": -0.004077347843732593,
+        "conductance_sum": -0.06755193231615308
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 4.663867852805481e-06,
+        "moran": 1.1575592120824374e-05,
+        "fixed_moran": 1.0958345939365843e-05,
+        "ancestor_moran": 1.4663759190319814e-05,
+        "ancestor_fixed_moran": 1.47689267123996e-05,
+        "axis_ratio": 1.0064427373723817e-06,
+        "conductance_sum": 0.0002306671769858326
+      },
+      "relative_percent": {
+        "axis_ratio": -0.29957616186942215,
+        "conductance_sum": -0.7785129279569525,
+        "log_N_sd": -0.23153691833630233
+      }
+    },
+    {
+      "preparation": "patterned",
+      "comparison": "polarity minus control",
+      "fine": {
+        "log_N_sd": -0.006492975366429565,
+        "moran": 0.0036002504172676364,
+        "fixed_moran": 0.0036412213898224938,
+        "ancestor_moran": -0.0038637916652385917,
+        "ancestor_fixed_moran": -0.003771834685460218,
+        "axis_ratio": -0.005195104303925113,
+        "conductance_sum": -0.6504264423702484
+      },
+      "refined": {
+        "log_N_sd": -0.00649383356276223,
+        "moran": 0.0036032154307799463,
+        "fixed_moran": 0.0036442561315278704,
+        "ancestor_moran": -0.003866512106947384,
+        "ancestor_fixed_moran": -0.003774409716416516,
+        "axis_ratio": -0.005193620089244622,
+        "conductance_sum": -0.6505080224347566
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 8.581963326648179e-07,
+        "moran": 2.965013512309933e-06,
+        "fixed_moran": 3.0347417053766534e-06,
+        "ancestor_moran": 2.720441708792265e-06,
+        "ancestor_fixed_moran": 2.5750309562977414e-06,
+        "axis_ratio": 1.4842146804916467e-06,
+        "conductance_sum": 8.15800645082021e-05
+      },
+      "relative_percent": {
+        "axis_ratio": -0.3801417647245633,
+        "conductance_sum": -6.974046510039293,
+        "log_N_sd": -0.20455397267001404
+      }
+    },
+    {
+      "preparation": "patterned",
+      "comparison": "combined minus material",
+      "fine": {
+        "log_N_sd": -0.006643847383750234,
+        "moran": 0.002715847335656052,
+        "fixed_moran": 0.002757663895804341,
+        "ancestor_moran": -0.004698582909097637,
+        "ancestor_fixed_moran": -0.004611852510056996,
+        "axis_ratio": -0.005221587832419994,
+        "conductance_sum": -0.6336529684501251
+      },
+      "refined": {
+        "log_N_sd": -0.0066451785625702975,
+        "moran": 0.0027205720687276114,
+        "fixed_moran": 0.002762420047458136,
+        "ancestor_moran": -0.004698624244483862,
+        "ancestor_fixed_moran": -0.004611832963904217,
+        "axis_ratio": -0.005220877861040529,
+        "conductance_sum": -0.633744601768262
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 1.3311788200631725e-06,
+        "moran": 4.724733071559406e-06,
+        "fixed_moran": 4.756151653795282e-06,
+        "ancestor_moran": 4.1335386224972126e-08,
+        "ancestor_fixed_moran": 1.954615277965921e-08,
+        "axis_ratio": 7.099713794644913e-07,
+        "conductance_sum": 9.163331813688558e-05
+      },
+      "relative_percent": {
+        "axis_ratio": -0.3832730529711191,
+        "conductance_sum": -6.856303930861806,
+        "log_N_sd": -0.20979605860838554
+      }
+    },
+    {
+      "preparation": "patterned",
+      "comparison": "combined minus control",
+      "fine": {
+        "log_N_sd": -0.013823718362058202,
+        "moran": 0.08172790043241572,
+        "fixed_moran": 0.08098134470482862,
+        "ancestor_moran": 0.07804245458040346,
+        "ancestor_fixed_moran": 0.0771168973548278,
+        "axis_ratio": -0.009271445704920334,
+        "conductance_sum": -0.7177477075094156
+      },
+      "refined": {
+        "log_N_sd": -0.013829240426243672,
+        "moran": 0.0817192898538072,
+        "fixed_moran": 0.08097342110059463,
+        "ancestor_moran": 0.07805439789788499,
+        "ancestor_fixed_moran": 0.0771290912505839,
+        "axis_ratio": -0.009270967932977214,
+        "conductance_sum": -0.7180599547509097
+      },
+      "clock_discrepancy": {
+        "log_N_sd": 5.522064185470299e-06,
+        "moran": 8.610578608514441e-06,
+        "fixed_moran": 7.92360423398919e-06,
+        "ancestor_moran": 1.1943317481527549e-05,
+        "ancestor_fixed_moran": 1.2193895756101858e-05,
+        "axis_ratio": 4.777719431192651e-07,
+        "conductance_sum": 0.0003122472414940347
+      },
+      "relative_percent": {
+        "axis_ratio": -0.6785791124855609,
+        "conductance_sum": -7.698265584313859,
+        "log_N_sd": -0.43561727304166176
+      }
+    }
+  ],
+  "runtime_seconds": 12675.347899194108,
+  "completed_utc": "2026-10-29T17:23:24.407481+00:00",
+  "reviewed_utc": "2026-10-29T18:06:10.931089+00:00",
+  "review_source_sha256": "019e1a5f20f778d4a55abe75170f324eb13fa5160da276c0e67fdac397bc50cd"
+}

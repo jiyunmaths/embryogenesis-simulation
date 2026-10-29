@@ -1,0 +1,99 @@
+{
+  "kind": "instantaneous_mechanics",
+  "histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "sources": [
+    {
+      "key": "h1101_off_coarse",
+      "history": 1101,
+      "clock": "coarse",
+      "path": "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/h1101_off_coarse/gpu-e180.npz",
+      "sha256": "62d7625310b25114b5cfc23ff5ccef4260176f459895de8a2d187cc3af5cf529"
+    },
+    {
+      "key": "h1101_off_fine",
+      "history": 1101,
+      "clock": "fine",
+      "path": "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/h1101_off_fine/gpu-e180.npz",
+      "sha256": "4af6268dea99a418345b8609f736a20a62550ea71401d6ea7065acfaa596de7e"
+    },
+    {
+      "key": "h1102_off_coarse",
+      "history": 1102,
+      "clock": "coarse",
+      "path": "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/h1102_off_coarse/gpu-e180.npz",
+      "sha256": "c0a87a233f21b121ba2644233baf4ca392bcad8ab9ce9514dae8b164e2082cce"
+    },
+    {
+      "key": "h1102_off_fine",
+      "history": 1102,
+      "clock": "fine",
+      "path": "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/h1102_off_fine/gpu-e180.npz",
+      "sha256": "258a975cf1788390113b9f521799a1b7db65f2ab6590b3d19fe6bf36b66d0713"
+    },
+    {
+      "key": "h1103_off_coarse",
+      "history": 1103,
+      "clock": "coarse",
+      "path": "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/h1103_off_coarse/gpu-e180.npz",
+      "sha256": "5154df5bd0d51e7b728fb2e5d0e232cfc750e50bb9b429ccaa56f5fb36e988bd"
+    },
+    {
+      "key": "h1103_off_fine",
+      "history": 1103,
+      "clock": "fine",
+      "path": "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-zygote-maintenance/h1103_off_fine/gpu-e180.npz",
+      "sha256": "75509e000af27fb9a7aa0fd428340d34fbdf9ed296c6acc1a62542d4b9afa4ac"
+    }
+  ],
+  "c_gamma": [
+    0,
+    0.25,
+    0.6,
+    0.9
+  ],
+  "c_A": [
+    0,
+    0.35,
+    0.65,
+    0.9
+  ],
+  "chi": [
+    0,
+    0.35,
+    0.7
+  ],
+  "validation_points": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0.6,
+      0.65,
+      0.35
+    ],
+    [
+      0.9,
+      0.9,
+      0.7
+    ]
+  ],
+  "finite_difference_steps": [
+    0.0001,
+    5e-05
+  ],
+  "limits": {
+    "force_identity": 2e-12,
+    "derivative_absolute": 1e-06,
+    "derivative_relative": 0.001,
+    "source_clock_rate": 5e-05
+  },
+  "permutations": 9999,
+  "permutation_seed": 87240,
+  "design": "docs/mechanics_shape_screen.md"
+}

@@ -1,0 +1,241 @@
+{
+  "timestamp": "2026-10-16T13:35:09.285504-04:00",
+  "status": {
+    "state": "running",
+    "completed": 10,
+    "total": 36,
+    "current": "h1101_high_p110_fine",
+    "seconds": 11323.216337266029
+  },
+  "progress": {
+    "elapsed": 22.05,
+    "horizon": 24.0,
+    "seconds": 749.8756476789713,
+    "audit": {
+      "max_volume_error": 0.010513639982921652,
+      "min_radius": 8.513405485533887,
+      "max_clipping": 0.0,
+      "dilution_amount_error": 3.3306690738754696e-16
+    }
+  },
+  "completed_paths": 10,
+  "all_results_passed": true,
+  "completed_timestep_pairs": 5,
+  "all_pairs_passed": true,
+  "max_timestep_errors": {
+    "chemical_log_max": 9.414032474373312e-07,
+    "polarity_abs_max": 9.695091877925943e-08,
+    "relative_volume_max": 1.722135989368212e-09,
+    "relative_transport_max": 5.672918045669693e-08,
+    "unmatched_observations_max": 0
+  },
+  "physical_audit": {
+    "max_volume_error": 0.010514334623954458,
+    "min_radius": 8.513403488102444,
+    "max_clipping": 0.0,
+    "dilution_amount_error": 4.440892098500626e-16
+  },
+  "max_frozen_solver_log_error": 1.66566760383125e-11,
+  "responses": [
+    {
+      "history": 1101,
+      "factor": 0.9,
+      "arm": "moving",
+      "window": 6.0,
+      "waveform_timestep_max": 1.783767807017611e-06,
+      "rms_timestep_uncertainty": 8.049249827582728e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.551883131524035,
+        "refined": 0.5518836974514005
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0006961846428065259,
+        "high": 0.07591666463277658
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002235527731120831
+        ],
+        "high": [
+          1.185586427319457,
+          1.5411649923782038
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1701629132658735,
+          0.004679734984813782
+        ],
+        "high": [
+          1.9704435600143457,
+          2.877782618125124
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -0.006707803899125783,
+          -1.5487669632334387e-05
+        ],
+        "high": [
+          -0.006812736621565665,
+          -0.016625857605107833
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 0.9,
+      "arm": "moving",
+      "window": 24.0,
+      "waveform_timestep_max": 1.783767807017611e-06,
+      "rms_timestep_uncertainty": 4.109547563810968e-07,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2759488347547594,
+        "refined": 0.2759491177907153
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0006961846428065259,
+        "high": 0.07591666463277658
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002235527731120831
+        ],
+        "high": [
+          1.185586427319457,
+          1.5411649923782038
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.17846445455856,
+          0.005113310871487324
+        ],
+        "high": [
+          1.979611669590095,
+          2.8978177149354414
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          3.4411770677152446e-05,
+          2.5582273915429398e-05
+        ],
+        "high": [
+          9.122347421785799e-05,
+          7.984989312104931e-05
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 0.9,
+      "arm": "frozen",
+      "window": 6.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.5518789893882167,
+        "refined": 0.5518789893882167
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0006959414245112334,
+        "high": 0.07595081041410333
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002235808694499655
+        ],
+        "high": [
+          1.1855914892554165,
+          1.5408892080059977
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1691372418084554,
+          0.004762576918766436
+        ],
+        "high": [
+          1.9743070852847358,
+          2.878752538007831
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -0.006684684607821658,
+          -4.1116656617738023e-05
+        ],
+        "high": [
+          -0.0071124244757647115,
+          -0.017095922479404408
+        ]
+      }
+    },
+    {
+      "history": 1101,
+      "factor": 0.9,
+      "arm": "frozen",
+      "window": 24.0,
+      "waveform_timestep_max": 0.0,
+      "rms_timestep_uncertainty": 0.0,
+      "threshold": 0.01,
+      "distances": {
+        "fine": 0.2759468796963523,
+        "refined": 0.2759468796963523
+      },
+      "resolved_difference": true,
+      "other_cells_peak_normalized_log_rms": {
+        "low": 0.0006959414245112334,
+        "high": 0.07595081041410333
+      },
+      "peak_absolute_gain": {
+        "low": [
+          1.0,
+          0.002235808694499655
+        ],
+        "high": [
+          1.1855914892554165,
+          1.5408892080059977
+        ]
+      },
+      "target_absolute_log_area_normalized": {
+        "low": [
+          1.1772581816663423,
+          0.004814667842631568
+        ],
+        "high": [
+          1.98240866672459,
+          2.8981251081426302
+        ]
+      },
+      "target_endpoint_waveform": {
+        "low": [
+          -2.4475355855713887e-09,
+          -1.1653280503306957e-11
+        ],
+        "high": [
+          -5.342350624368125e-08,
+          -3.2702735273505e-08
+        ]
+      }
+    }
+  ],
+  "mean_path_seconds": {
+    "fine": 841.8422982024262,
+    "refined": 1417.888652890199
+  },
+  "remaining_hours": 7.951840754590321,
+  "central_completion": "2026-10-16T21:32:15.912221-04:00",
+  "failure_files": [],
+  "interpretation": "Interim: history 1101 negative pulse only has completed low/high comparisons. Behavior differs in moving and frozen tissue; does not isolate intrinsic identity, equal-amount response or unique mechanics causation. All other history/pulse results pending."
+}

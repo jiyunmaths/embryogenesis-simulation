@@ -1,0 +1,606 @@
+{
+  "scoped_maintenance_timestep_accepted": true,
+  "maintenance_240_qualified": true,
+  "reviewed_utc": "2026-10-14T11:45:25.012782+00:00",
+  "protocol_sha256": "78f7a98bdb2a3d0ecdaa825f94898d9111b664ba197654014d2ecc02ed656bfd",
+  "independent_review": {
+    "path": "archive/study-reviews/2026-10-14-fresh-zygote-maintenance/independent_review.json",
+    "sha256": "b4973c2df88fee958c67f1694131755e3ded637e780ff9a9836d816759c053d5"
+  },
+  "independent_histories": 3,
+  "new_independent_histories": 0,
+  "numerical_paths": 24,
+  "time_pairs": 12,
+  "physical_window": [
+    78,
+    258
+  ],
+  "total_elapsed_since_t18": 240,
+  "thresholds": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "all_contexts_continuous_retention": true,
+  "all_contexts_late_persistence": true,
+  "physical_extrema": {
+    "max_volume_error": 0.012038671905686416,
+    "min_radius": 8.509879157485688,
+    "max_clipping": 0.0,
+    "dilution_amount_error": 4.440892098500626e-16
+  },
+  "maxima": {
+    "field": 8.370718352363355e-06,
+    "dense_spectrum": 0.000996867678402088,
+    "chemical_log": 0.00010461751003107418,
+    "growth": 2.843597581403401e-06
+  },
+  "results": [
+    {
+      "history": 1101,
+      "branch": "off",
+      "clocks": [
+        {
+          "case": "h1101_off_coarse",
+          "minimum_contrast": 1.4084335522397968,
+          "final_contrast": 1.6023388617434513,
+          "late_min_contrast": 1.5883070547936573,
+          "conductance_decline_percent": 28.088939147307336,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 1,
+          "endpoint_lambda_max": 4.397184606888597,
+          "endpoint_uniform_growth": 0.008499995162384977,
+          "axis_change_percent": 1.6304255609310037
+        },
+        {
+          "case": "h1101_off_fine",
+          "minimum_contrast": 1.4084309155392294,
+          "final_contrast": 1.6023378728032065,
+          "late_min_contrast": 1.5883059948192642,
+          "conductance_decline_percent": 28.089176216715337,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 1,
+          "endpoint_lambda_max": 4.39719956874765,
+          "endpoint_uniform_growth": 0.008501729471503516,
+          "axis_change_percent": 1.6304557103411055
+        }
+      ],
+      "fine": {
+        "case": "h1101_off_fine",
+        "minimum_contrast": 1.4084309155392294,
+        "final_contrast": 1.6023378728032065,
+        "late_min_contrast": 1.5883059948192642,
+        "conductance_decline_percent": 28.089176216715337,
+        "first_zero_mode_time": null,
+        "zero_modes_through_end": false,
+        "endpoint_modes": 1,
+        "endpoint_lambda_max": 4.39719956874765,
+        "endpoint_uniform_growth": 0.008501729471503516,
+        "axis_change_percent": 1.6304557103411055
+      }
+    },
+    {
+      "history": 1101,
+      "branch": "tension_adhesion",
+      "clocks": [
+        {
+          "case": "h1101_tension_adhesion_coarse",
+          "minimum_contrast": 1.3614611519924722,
+          "final_contrast": 1.6346028134779296,
+          "late_min_contrast": 1.6194360179585696,
+          "conductance_decline_percent": 28.247039555024354,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 1,
+          "endpoint_lambda_max": 4.349072131862867,
+          "endpoint_uniform_growth": 0.0028628805315769057,
+          "axis_change_percent": 1.8073356523781614
+        },
+        {
+          "case": "h1101_tension_adhesion_fine",
+          "minimum_contrast": 1.3614604268636379,
+          "final_contrast": 1.6346017804438548,
+          "late_min_contrast": 1.6194349124309437,
+          "conductance_decline_percent": 28.247282141002927,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 1,
+          "endpoint_lambda_max": 4.349087115316076,
+          "endpoint_uniform_growth": 0.002864654998437466,
+          "axis_change_percent": 1.8073638944920978
+        }
+      ],
+      "fine": {
+        "case": "h1101_tension_adhesion_fine",
+        "minimum_contrast": 1.3614604268636379,
+        "final_contrast": 1.6346017804438548,
+        "late_min_contrast": 1.6194349124309437,
+        "conductance_decline_percent": 28.247282141002927,
+        "first_zero_mode_time": null,
+        "zero_modes_through_end": false,
+        "endpoint_modes": 1,
+        "endpoint_lambda_max": 4.349087115316076,
+        "endpoint_uniform_growth": 0.002864654998437466,
+        "axis_change_percent": 1.8073638944920978
+      }
+    },
+    {
+      "history": 1101,
+      "branch": "polarity",
+      "clocks": [
+        {
+          "case": "h1101_polarity_coarse",
+          "minimum_contrast": 1.436359701724708,
+          "final_contrast": 1.720886282815199,
+          "late_min_contrast": 1.697279791912539,
+          "conductance_decline_percent": 38.83542185459922,
+          "first_zero_mode_time": 133.95,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.242532432668024,
+          "endpoint_uniform_growth": -0.17265856043836836,
+          "axis_change_percent": 1.4225191155153638
+        },
+        {
+          "case": "h1101_polarity_fine",
+          "minimum_contrast": 1.436361116843866,
+          "final_contrast": 1.7208862440660277,
+          "late_min_contrast": 1.6972797985189099,
+          "conductance_decline_percent": 38.83548064560502,
+          "first_zero_mode_time": 133.95,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.242540100193321,
+          "endpoint_uniform_growth": -0.1726569151397146,
+          "axis_change_percent": 1.4225579516602194
+        }
+      ],
+      "fine": {
+        "case": "h1101_polarity_fine",
+        "minimum_contrast": 1.436361116843866,
+        "final_contrast": 1.7208862440660277,
+        "late_min_contrast": 1.6972797985189099,
+        "conductance_decline_percent": 38.83548064560502,
+        "first_zero_mode_time": 133.95,
+        "zero_modes_through_end": true,
+        "endpoint_modes": 0,
+        "endpoint_lambda_max": 3.242540100193321,
+        "endpoint_uniform_growth": -0.1726569151397146,
+        "axis_change_percent": 1.4225579516602194
+      }
+    },
+    {
+      "history": 1101,
+      "branch": "full",
+      "clocks": [
+        {
+          "case": "h1101_full_coarse",
+          "minimum_contrast": 1.4547734204765304,
+          "final_contrast": 1.756824201615772,
+          "late_min_contrast": 1.7316454924007065,
+          "conductance_decline_percent": 38.98329169717631,
+          "first_zero_mode_time": 125.1,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.135057397980696,
+          "endpoint_uniform_growth": -0.19658576264890026,
+          "axis_change_percent": 1.472742865134835
+        },
+        {
+          "case": "h1101_full_fine",
+          "minimum_contrast": 1.454774625608696,
+          "final_contrast": 1.7568241012321266,
+          "late_min_contrast": 1.7316454221894004,
+          "conductance_decline_percent": 38.98337677285355,
+          "first_zero_mode_time": 125.1,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.135064383015643,
+          "endpoint_uniform_growth": -0.1965841487823221,
+          "axis_change_percent": 1.4727820590225038
+        }
+      ],
+      "fine": {
+        "case": "h1101_full_fine",
+        "minimum_contrast": 1.454774625608696,
+        "final_contrast": 1.7568241012321266,
+        "late_min_contrast": 1.7316454221894004,
+        "conductance_decline_percent": 38.98337677285355,
+        "first_zero_mode_time": 125.1,
+        "zero_modes_through_end": true,
+        "endpoint_modes": 0,
+        "endpoint_lambda_max": 3.135064383015643,
+        "endpoint_uniform_growth": -0.1965841487823221,
+        "axis_change_percent": 1.4727820590225038
+      }
+    },
+    {
+      "history": 1102,
+      "branch": "off",
+      "clocks": [
+        {
+          "case": "h1102_off_coarse",
+          "minimum_contrast": 1.418763710219601,
+          "final_contrast": 1.6149530941478585,
+          "late_min_contrast": 1.6010687228239378,
+          "conductance_decline_percent": 28.520685148565928,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 1,
+          "endpoint_lambda_max": 4.419640785099965,
+          "endpoint_uniform_growth": 0.011090131486660049,
+          "axis_change_percent": 1.6768280660723667
+        },
+        {
+          "case": "h1102_off_fine",
+          "minimum_contrast": 1.4187627404375045,
+          "final_contrast": 1.6149522845486661,
+          "late_min_contrast": 1.6010678598502437,
+          "conductance_decline_percent": 28.520911266821503,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 1,
+          "endpoint_lambda_max": 4.419655412571845,
+          "endpoint_uniform_growth": 0.01109181028800954,
+          "axis_change_percent": 1.6768550485769307
+        }
+      ],
+      "fine": {
+        "case": "h1102_off_fine",
+        "minimum_contrast": 1.4187627404375045,
+        "final_contrast": 1.6149522845486661,
+        "late_min_contrast": 1.6010678598502437,
+        "conductance_decline_percent": 28.520911266821503,
+        "first_zero_mode_time": null,
+        "zero_modes_through_end": false,
+        "endpoint_modes": 1,
+        "endpoint_lambda_max": 4.419655412571845,
+        "endpoint_uniform_growth": 0.01109181028800954,
+        "axis_change_percent": 1.6768550485769307
+      }
+    },
+    {
+      "history": 1102,
+      "branch": "tension_adhesion",
+      "clocks": [
+        {
+          "case": "h1102_tension_adhesion_coarse",
+          "minimum_contrast": 1.4364453808705941,
+          "final_contrast": 1.644245878969015,
+          "late_min_contrast": 1.6293354528704282,
+          "conductance_decline_percent": 28.435723641647215,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 1,
+          "endpoint_lambda_max": 4.327142817078797,
+          "endpoint_uniform_growth": 0.0002529829483091106,
+          "axis_change_percent": 2.020253276247197
+        },
+        {
+          "case": "h1102_tension_adhesion_fine",
+          "minimum_contrast": 1.4364444235884526,
+          "final_contrast": 1.644245032735393,
+          "late_min_contrast": 1.62933455206313,
+          "conductance_decline_percent": 28.43594638279474,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 1,
+          "endpoint_lambda_max": 4.3271585277346105,
+          "endpoint_uniform_growth": 0.00025486197308488556,
+          "axis_change_percent": 2.0202805338262575
+        }
+      ],
+      "fine": {
+        "case": "h1102_tension_adhesion_fine",
+        "minimum_contrast": 1.4364444235884526,
+        "final_contrast": 1.644245032735393,
+        "late_min_contrast": 1.62933455206313,
+        "conductance_decline_percent": 28.43594638279474,
+        "first_zero_mode_time": null,
+        "zero_modes_through_end": false,
+        "endpoint_modes": 1,
+        "endpoint_lambda_max": 4.3271585277346105,
+        "endpoint_uniform_growth": 0.00025486197308488556,
+        "axis_change_percent": 2.0202805338262575
+      }
+    },
+    {
+      "history": 1102,
+      "branch": "polarity",
+      "clocks": [
+        {
+          "case": "h1102_polarity_coarse",
+          "minimum_contrast": 1.5013668243788993,
+          "final_contrast": 1.7707910970732428,
+          "late_min_contrast": 1.748193032895566,
+          "conductance_decline_percent": 37.71626435746926,
+          "first_zero_mode_time": 143.85,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.356122514055328,
+          "endpoint_uniform_growth": -0.14916910311703058,
+          "axis_change_percent": 0.8677514490406546
+        },
+        {
+          "case": "h1102_polarity_fine",
+          "minimum_contrast": 1.5013695630139159,
+          "final_contrast": 1.7707911584265146,
+          "late_min_contrast": 1.7481931514644966,
+          "conductance_decline_percent": 37.7162908912969,
+          "first_zero_mode_time": 143.85,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.3561300612846603,
+          "endpoint_uniform_growth": -0.14916759869333163,
+          "axis_change_percent": 0.8677835487217012
+        }
+      ],
+      "fine": {
+        "case": "h1102_polarity_fine",
+        "minimum_contrast": 1.5013695630139159,
+        "final_contrast": 1.7707911584265146,
+        "late_min_contrast": 1.7481931514644966,
+        "conductance_decline_percent": 37.7162908912969,
+        "first_zero_mode_time": 143.85,
+        "zero_modes_through_end": true,
+        "endpoint_modes": 0,
+        "endpoint_lambda_max": 3.3561300612846603,
+        "endpoint_uniform_growth": -0.14916759869333163,
+        "axis_change_percent": 0.8677835487217012
+      }
+    },
+    {
+      "history": 1102,
+      "branch": "full",
+      "clocks": [
+        {
+          "case": "h1102_full_coarse",
+          "minimum_contrast": 1.519165995282385,
+          "final_contrast": 1.8073077730097848,
+          "late_min_contrast": 1.7825316700469531,
+          "conductance_decline_percent": 37.59521640515992,
+          "first_zero_mode_time": 133.65,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.2418659419795914,
+          "endpoint_uniform_growth": -0.17280160830986535,
+          "axis_change_percent": 1.0227505050365293
+        },
+        {
+          "case": "h1102_full_fine",
+          "minimum_contrast": 1.5191674066783294,
+          "final_contrast": 1.8073077693162893,
+          "late_min_contrast": 1.7825317160430574,
+          "conductance_decline_percent": 37.59527785259517,
+          "first_zero_mode_time": 133.65,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.241872137016382,
+          "endpoint_uniform_growth": -0.1728002783853677,
+          "axis_change_percent": 1.0227841718325248
+        }
+      ],
+      "fine": {
+        "case": "h1102_full_fine",
+        "minimum_contrast": 1.5191674066783294,
+        "final_contrast": 1.8073077693162893,
+        "late_min_contrast": 1.7825317160430574,
+        "conductance_decline_percent": 37.59527785259517,
+        "first_zero_mode_time": 133.65,
+        "zero_modes_through_end": true,
+        "endpoint_modes": 0,
+        "endpoint_lambda_max": 3.241872137016382,
+        "endpoint_uniform_growth": -0.1728002783853677,
+        "axis_change_percent": 1.0227841718325248
+      }
+    },
+    {
+      "history": 1103,
+      "branch": "off",
+      "clocks": [
+        {
+          "case": "h1103_off_coarse",
+          "minimum_contrast": 1.4032449239316576,
+          "final_contrast": 1.6276690362852575,
+          "late_min_contrast": 1.6122681328388697,
+          "conductance_decline_percent": 32.08286251189803,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 2,
+          "endpoint_lambda_max": 4.999629859732426,
+          "endpoint_uniform_growth": 0.07011697292703811,
+          "axis_change_percent": 0.3565893625565808
+        },
+        {
+          "case": "h1103_off_fine",
+          "minimum_contrast": 1.4032442894291135,
+          "final_contrast": 1.627668296803305,
+          "late_min_contrast": 1.6122673387984432,
+          "conductance_decline_percent": 32.08303123679572,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 2,
+          "endpoint_lambda_max": 4.999644120851553,
+          "endpoint_uniform_growth": 0.07011825978176578,
+          "axis_change_percent": 0.35659505076615083
+        }
+      ],
+      "fine": {
+        "case": "h1103_off_fine",
+        "minimum_contrast": 1.4032442894291135,
+        "final_contrast": 1.627668296803305,
+        "late_min_contrast": 1.6122673387984432,
+        "conductance_decline_percent": 32.08303123679572,
+        "first_zero_mode_time": null,
+        "zero_modes_through_end": false,
+        "endpoint_modes": 2,
+        "endpoint_lambda_max": 4.999644120851553,
+        "endpoint_uniform_growth": 0.07011825978176578,
+        "axis_change_percent": 0.35659505076615083
+      }
+    },
+    {
+      "history": 1103,
+      "branch": "tension_adhesion",
+      "clocks": [
+        {
+          "case": "h1103_tension_adhesion_coarse",
+          "minimum_contrast": 1.4218758631039108,
+          "final_contrast": 1.6576227710367988,
+          "late_min_contrast": 1.641169545083765,
+          "conductance_decline_percent": 32.149885974934975,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 2,
+          "endpoint_lambda_max": 4.92298807957408,
+          "endpoint_uniform_growth": 0.06309574558715347,
+          "axis_change_percent": 0.44676221695698626
+        },
+        {
+          "case": "h1103_tension_adhesion_fine",
+          "minimum_contrast": 1.4218752592165282,
+          "final_contrast": 1.6576220354309716,
+          "late_min_contrast": 1.6411687592803812,
+          "conductance_decline_percent": 32.150043295243826,
+          "first_zero_mode_time": null,
+          "zero_modes_through_end": false,
+          "endpoint_modes": 2,
+          "endpoint_lambda_max": 4.9230016140937245,
+          "endpoint_uniform_growth": 0.06309700438454957,
+          "axis_change_percent": 0.4467670677601454
+        }
+      ],
+      "fine": {
+        "case": "h1103_tension_adhesion_fine",
+        "minimum_contrast": 1.4218752592165282,
+        "final_contrast": 1.6576220354309716,
+        "late_min_contrast": 1.6411687592803812,
+        "conductance_decline_percent": 32.150043295243826,
+        "first_zero_mode_time": null,
+        "zero_modes_through_end": false,
+        "endpoint_modes": 2,
+        "endpoint_lambda_max": 4.9230016140937245,
+        "endpoint_uniform_growth": 0.06309700438454957,
+        "axis_change_percent": 0.4467670677601454
+      }
+    },
+    {
+      "history": 1103,
+      "branch": "polarity",
+      "clocks": [
+        {
+          "case": "h1103_polarity_coarse",
+          "minimum_contrast": 1.3605129357663033,
+          "final_contrast": 1.6345829762131434,
+          "late_min_contrast": 1.6103954633139848,
+          "conductance_decline_percent": 41.678692689197916,
+          "first_zero_mode_time": 184.5,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.670057512995406,
+          "endpoint_uniform_growth": -0.09215111039137724,
+          "axis_change_percent": -0.21585199618635587
+        },
+        {
+          "case": "h1103_polarity_fine",
+          "minimum_contrast": 1.3605132048770725,
+          "final_contrast": 1.6345829825935205,
+          "late_min_contrast": 1.6103954411070969,
+          "conductance_decline_percent": 41.67884849411671,
+          "first_zero_mode_time": 184.5,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.670065780600835,
+          "endpoint_uniform_growth": -0.09214974047934144,
+          "axis_change_percent": -0.21582119046691384
+        }
+      ],
+      "fine": {
+        "case": "h1103_polarity_fine",
+        "minimum_contrast": 1.3605132048770725,
+        "final_contrast": 1.6345829825935205,
+        "late_min_contrast": 1.6103954411070969,
+        "conductance_decline_percent": 41.67884849411671,
+        "first_zero_mode_time": 184.5,
+        "zero_modes_through_end": true,
+        "endpoint_modes": 0,
+        "endpoint_lambda_max": 3.670065780600835,
+        "endpoint_uniform_growth": -0.09214974047934144,
+        "axis_change_percent": -0.21582119046691384
+      }
+    },
+    {
+      "history": 1103,
+      "branch": "full",
+      "clocks": [
+        {
+          "case": "h1103_full_coarse",
+          "minimum_contrast": 1.3762330690015667,
+          "final_contrast": 1.6676905604516168,
+          "late_min_contrast": 1.6418541055118432,
+          "conductance_decline_percent": 43.5956971844945,
+          "first_zero_mode_time": 165.9,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.4386302058860494,
+          "endpoint_uniform_growth": -0.13313771716054257,
+          "axis_change_percent": -0.4334285779324487
+        },
+        {
+          "case": "h1103_full_fine",
+          "minimum_contrast": 1.376234076911926,
+          "final_contrast": 1.6676909366133978,
+          "late_min_contrast": 1.6418544670275108,
+          "conductance_decline_percent": 43.59582225527016,
+          "first_zero_mode_time": 165.9,
+          "zero_modes_through_end": true,
+          "endpoint_modes": 0,
+          "endpoint_lambda_max": 3.438636040365603,
+          "endpoint_uniform_growth": -0.13313661201772042,
+          "axis_change_percent": -0.433394979697177
+        }
+      ],
+      "fine": {
+        "case": "h1103_full_fine",
+        "minimum_contrast": 1.376234076911926,
+        "final_contrast": 1.6676909366133978,
+        "late_min_contrast": 1.6418544670275108,
+        "conductance_decline_percent": 43.59582225527016,
+        "first_zero_mode_time": 165.9,
+        "zero_modes_through_end": true,
+        "endpoint_modes": 0,
+        "endpoint_lambda_max": 3.438636040365603,
+        "endpoint_uniform_growth": -0.13313661201772042,
+        "axis_change_percent": -0.433394979697177
+      }
+    }
+  ],
+  "uniform_instability_band": [
+    4.325028624825873,
+    42.038607738810484
+  ],
+  "topology_mismatches": [
+    {
+      "history": 1101,
+      "branch": "off",
+      "times": [
+        121.17
+      ]
+    },
+    {
+      "history": 1102,
+      "branch": "polarity",
+      "times": [
+        237.375
+      ]
+    }
+  ],
+  "execution_seconds": 98411.97368479206,
+  "completed_local": "2026-10-14T02:06:55.775076-04:00",
+  "biological_identity_qualified": false,
+  "frozen_endpoint_bistability_tested": false,
+  "general_developmental_convergence_accepted": false,
+  "downstream_assays_started": false
+}

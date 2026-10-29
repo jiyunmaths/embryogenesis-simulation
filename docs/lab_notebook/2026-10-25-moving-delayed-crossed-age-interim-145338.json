@@ -1,0 +1,240 @@
+{
+  "observed_at": "2026-10-25T14:53:38.273426-04:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-delayed-crossed-age-response",
+  "protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e",
+  "status": {
+    "protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e",
+    "total": 144,
+    "attempt": "20261025T123534525553Z",
+    "state": "running",
+    "completed": 56,
+    "current": "h1101_env78_state18_low_immediate_minus_fine",
+    "stage": "immediate",
+    "seconds": 22649.784901609062
+  },
+  "completed": 56,
+  "total": 144,
+  "paired_comparisons": 28,
+  "all_recorded_checks_pass": true,
+  "completed_by_stage": {
+    "wait": 24,
+    "delayed": 24,
+    "immediate": 8
+  },
+  "current_progress": null,
+  "interim_delayed_comparisons": [
+    {
+      "history": 1101,
+      "environment_age": 18,
+      "state_age": 78,
+      "sign": -1,
+      "distances": {
+        "fine": 0.4184264998611898,
+        "refined": 0.41842731750482065
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "waveform_clock_max": 1.7148761534399592e-05,
+      "scope": "Interim saved-array reconstruction; independent final audit pending."
+    },
+    {
+      "history": 1101,
+      "environment_age": 18,
+      "state_age": 78,
+      "sign": 1,
+      "distances": {
+        "fine": 0.41839285230999945,
+        "refined": 0.418394165665889
+      },
+      "threshold": 0.01,
+      "resolved": true,
+      "waveform_clock_max": 1.8805739838860525e-05,
+      "scope": "Interim saved-array reconstruction; independent final audit pending."
+    },
+    {
+      "history": 1101,
+      "environment_age": 78,
+      "state_age": 18,
+      "sign": -1,
+      "distances": {
+        "fine": 6.028529962613093e-06,
+        "refined": 3.3367384054101453e-06
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "waveform_clock_max": 1.205761229532143e-05,
+      "scope": "Interim saved-array reconstruction; independent final audit pending."
+    },
+    {
+      "history": 1101,
+      "environment_age": 78,
+      "state_age": 18,
+      "sign": 1,
+      "distances": {
+        "fine": 6.760205065694929e-06,
+        "refined": 3.0546878621692986e-06
+      },
+      "threshold": 0.01,
+      "resolved": false,
+      "waveform_clock_max": 1.6285402844103125e-05,
+      "scope": "Interim saved-array reconstruction; independent final audit pending."
+    }
+  ],
+  "unpulsed_wait_endpoints": [
+    {
+      "history": 1101,
+      "environment_age": 18,
+      "state_age": 78,
+      "target_log_rms": 1.8149793730284887,
+      "neighbor_log_rms": 1.089524540060475,
+      "target_low": [
+        0.13296346498854986,
+        0.6976924791572356
+      ],
+      "target_high": [
+        1.559014626561679,
+        1.443066718639543
+      ],
+      "scope": "Descriptive unpulsed endpoint, not a response or identity classification."
+    },
+    {
+      "history": 1101,
+      "environment_age": 78,
+      "state_age": 18,
+      "target_log_rms": 3.93058122784787e-08,
+      "neighbor_log_rms": 4.862939401468777e-08,
+      "target_low": [
+        1.4449666777932335,
+        1.3704985677546069
+      ],
+      "target_high": [
+        1.4449667399238837,
+        1.37049861603561
+      ],
+      "scope": "Descriptive unpulsed endpoint, not a response or identity classification."
+    },
+    {
+      "history": 1102,
+      "environment_age": 18,
+      "state_age": 78,
+      "target_log_rms": 1.786883447779533,
+      "neighbor_log_rms": 1.0693043472739556,
+      "target_low": [
+        0.13938741969083351,
+        0.7202506848289627
+      ],
+      "target_high": [
+        1.5779757881889407,
+        1.4579806889636269
+      ],
+      "scope": "Descriptive unpulsed endpoint, not a response or identity classification."
+    },
+    {
+      "history": 1102,
+      "environment_age": 78,
+      "state_age": 18,
+      "target_log_rms": 4.826971529579346e-07,
+      "neighbor_log_rms": 6.141753092085646e-07,
+      "target_low": [
+        1.4537420715279896,
+        1.3769237700458465
+      ],
+      "target_high": [
+        1.4537412991929322,
+        1.3769231798271615
+      ],
+      "scope": "Descriptive unpulsed endpoint, not a response or identity classification."
+    },
+    {
+      "history": 1103,
+      "environment_age": 18,
+      "state_age": 78,
+      "target_log_rms": 1.6606391766348805,
+      "neighbor_log_rms": 1.2343118014517989,
+      "target_low": [
+        0.16496735222701836,
+        0.7900107246881741
+      ],
+      "target_high": [
+        1.5918967166565672,
+        1.459145599289388
+      ],
+      "scope": "Descriptive unpulsed endpoint, not a response or identity classification."
+    },
+    {
+      "history": 1103,
+      "environment_age": 78,
+      "state_age": 18,
+      "target_log_rms": 2.0528604900783963e-07,
+      "neighbor_log_rms": 2.4318710000895463e-07,
+      "target_low": [
+        1.431311650562417,
+        1.349089417073799
+      ],
+      "target_high": [
+        1.4313113204624892,
+        1.3490891791760045
+      ],
+      "scope": "Descriptive unpulsed endpoint, not a response or identity classification."
+    }
+  ],
+  "max_timestep_errors": {
+    "chemical_log_max": 0.0003229526958838944,
+    "polarity_abs_max": 6.422873183545286e-06,
+    "relative_volume_max": 1.365494628480235e-08,
+    "relative_transport_max": 5.584374891063863e-06,
+    "unmatched_observations_max": 0
+  },
+  "max_frozen_solver_log_error": 6.783595906992576e-11,
+  "physical_extrema": {
+    "max_volume_error": 0.01129758844080686,
+    "min_radius": 8.51121859413628,
+    "max_clipping": 0.0,
+    "dilution_amount_error": 4.440892098500626e-16
+  },
+  "stage_timing": {
+    "wait_fine": {
+      "count": 12,
+      "mean_seconds": 435.58268669614336,
+      "recent_mean_seconds": 442.9795020923717
+    },
+    "wait_refined": {
+      "count": 12,
+      "mean_seconds": 759.9884045085055,
+      "recent_mean_seconds": 762.1588707864285
+    },
+    "delayed_fine": {
+      "count": 12,
+      "mean_seconds": 191.40309617782864,
+      "recent_mean_seconds": 191.48361098237802
+    },
+    "delayed_refined": {
+      "count": 12,
+      "mean_seconds": 300.5403334558844,
+      "recent_mean_seconds": 300.5888043267652
+    },
+    "immediate_fine": {
+      "count": 4,
+      "mean_seconds": 194.20550617249683,
+      "recent_mean_seconds": 194.20550617249683
+    },
+    "immediate_refined": {
+      "count": 4,
+      "mean_seconds": 303.65478437722777,
+      "recent_mean_seconds": 303.65478437722777
+    }
+  },
+  "remaining_hours": 6.128846700612113,
+  "remaining_range_hours": [
+    5.5,
+    7.0
+  ],
+  "estimated_completion": "2026-10-25T21:01:22.121548-04:00",
+  "completion_range": [
+    "2026-10-25T20:23:38.273426-04:00",
+    "2026-10-25T21:53:38.273426-04:00"
+  ],
+  "eta_basis": "Remaining registered paths by stage and clock times observed completed-path means, minus current progress; five-minute assessment allowance. Final independent audit excluded.",
+  "source_sha256": "a14f64aa69278554db1e46c5761f90d89ecbd0a62c6b8e2e8e48f58cd9df8627",
+  "scope": "Interim metadata/check reports and independent saved-array response reconstruction. No complete checkpoint rehash, BDF audit, or scientific acceptance."
+}

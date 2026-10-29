@@ -84,8 +84,8 @@ txt(45, 83, 'Methods overview | Activator-inhibitor feedback, conservative commu
 ax.plot([45, 1655], [119, 119], color=BORDER, lw=1)
 
 # A. Biological representation and supplied developmental rules.
-section('A', 136, 'Founder, cleavage and continuous cell attributes')
-b = box(45, 171, 1610, 170, 'One zygote develops into individually deformable cells', TEAL)
+section('A', 136, 'Developmental trajectory and continuous cell attributes')
+b = box(45, 171, 1610, 170, 'Uniform zygote: a = b = 1, p = 0; the sixteen-cell cap is prescribed', TEAL)
 centers = [109, 283, 451, 620, 789]
 for n, cx in zip([1, 2, 4, 8, 16], centers):
     radius = 29/n**(1/3)
@@ -98,20 +98,22 @@ for n, cx in zip([1, 2, 4, 8, 16], centers):
     elif n == 8:
         points = [(cx+dx+layer*10, 251+dy-layer*10) for layer in (-.5, .5) for dx in (-18, 18) for dy in (-18, 18)]
     else:
-        points = [(cx+dx, 239+dy) for dx in (-33, -11, 11, 33) for dy in (-33, -11, 11, 33)]
+        radius = 8.5
+        points = [(cx+dx, 247+dy) for dx in (-27, -9, 9, 27) for dy in (-27, -9, 9, 27)]
     for x, y in sorted(points, key=lambda p:p[1]):
         sphere(x, y, radius)
     txt(cx, 290, f'{n} cell'+('s' if n>1 else ''), 12.8, ha='center')
 for x0, x1 in zip(centers[:-1], centers[1:]):
     arrow((x0+58, 251), (x1-58, 251), color=TEAL)
-lines(930, 215, [r'Cell state: $\phi_i(\mathbf{x},t),\ a_i,\ b_i,\ \mathbf{p}_i$',
-                r'Founder chemistry: $a=b=1$; polarity: $\mathbf{p}=0$',
-                'Shape attributes: axis ratio and asphericity',
-                'Context: position, lineage, volumes and contacts'], gap=24, parent=b)
+lines(930, 211, [r'Cell state: $\phi_i(\mathbf{x},t),\ a_i,\ b_i,\ \mathbf{p}_i$',
+                't = 0-18: cleavage; inherited perturbations',
+                't = 18-78: chemical formation',
+                't = 78-258: chemical maintenance',
+                'Post-cleavage assays: no further division'], gap=20, parent=b)
 txt(74, 316, 'Cleavage: longest-axis spindle; gradual ring constriction; neck/overlap-gated abscission; amount-balanced inheritance.', 12.7, parent=b)
 
 # B. Actual dependency graph: primary loop and the two polarity inputs.
-section('B', 365, 'Coupled model: geometry changes communication, and activity changes mechanics')
+section('B', 365, 'Coupled model: geometry, chemical communication and mechanical feedback')
 X = [45, 595, 1145]
 top, bottom, cw, ch = 401, 655, 510, 185
 g = box(X[0], top, cw, ch, 'Cell geometry and contact extraction', TEAL)
@@ -138,20 +140,20 @@ txt(1180, 511, 'self-activates', 11.2)
 arrow((1214, 541), (1220, 565), color=BLUE, rad=.95, scale=11)
 
 pol = box(X[0], bottom, cw, ch, 'Apical-basal polarity', PURPLE)
-lines(74, 701, [r'$\dot{\mathbf{p}}_i=\alpha\frac{2a_i}{1+a_i}\mathbf{q}_i+\eta(\Delta_{\rm rw}\mathbf{p})_i$',
+lines(74, 701, [r'$\dot{\mathbf{p}}_i=\alpha\frac{2a_i}{1+a_i}\mathbf{u}_i+\eta(\Delta_{\rm orient}\mathbf{p})_i$',
                 r'$\qquad-(\mu+\|\mathbf{p}_i\|^2)\mathbf{p}_i$',
                 'Exposure cue points toward free cortex.',
-                r'$\Delta_{\rm rw}$ averages orientation only.'], size=13.1, gap=28, parent=pol)
+                r'$\Delta_{\rm orient}$ averages orientation only.'], size=13.1, gap=28, parent=pol)
 mech = box(X[1], bottom, cw, ch, 'Shape mechanics and volume dilution', ORANGE)
 lines(624, 701, [r'$E=E_{\rm interface}+E_{\rm volume}+E_{\rm overlap}-E_{\rm adhesion}$',
-                 r'$\partial_t\phi_i=-\delta E/\delta\phi_i$',
+                 r'$\partial_t\phi_i=-\delta E/\delta\phi_i+F_{\rm furrow,i}$',
                  'Overdamped force; coefficients frozen per step.',
                  r'After motion: $c_i\leftarrow c_i V_i^{\rm old}/V_i^{\rm new}$'], size=13.1, gap=28, parent=mech)
 mat = box(X[2], bottom, cw, ch, 'Continuous material response', ORANGE)
 lines(1174, 701, [r'$r_i=\tanh(a_i-1),\quad \gamma_i^0=\gamma_0(1+c_\gamma r_i)$',
                  r'$A_{ij}=A_0(1+c_A r_i r_j)$',
                  r'$\gamma_i(\mathbf{x})=\gamma_i^0[1-\chi\mathbf{p}_i\!\cdot\!\widehat{\mathbf{r}}_i(\mathbf{x})]$',
-                 'Activity and polarity alter tension / adhesion.'], size=13.1, gap=28, parent=mat)
+                 'Controls switch activity / polarity routes on or off.'], size=13.1, gap=28, parent=mat)
 arrow((555, 491), (595, 491), TEAL)
 arrow((1105, 491), (1145, 491), TEAL)
 arrow((1460, 586), (1460, 655), BLUE)
@@ -171,60 +173,60 @@ txt(45, 901, r'Frozen-mode screen: $S=M^{-1/2}KM^{-1/2}\ \longrightarrow\ \lambd
 section('C', 942, 'Experiments distinguish formation, persistence and context-sensitive behavior')
 items = [
     ('Formation versus maintenance', BLUE, [
-        'Near-uniform chemistry versus developed patterns',
-        'Feedback / tension / adhesion / polarity controls',
-        'Frozen spectra and endpoint coexistence assays']),
-    ('Exchange and network allocation', TEAL, [
-        'Conservatively exchange chemistry; retain geometry',
-        'Vary surrounding allocation and initial dosage',
-        'Match recipient chemistry + initial species amounts']),
-    ('Perturbation-response behavior', BLUE, [
-        'Pulse one cell; subtract its own continuing control',
-        'Signed responses, response area and recovery',
-        'Fractional and common removed-amount challenges']),
-    ('Environmental dependence', PURPLE, [
-        'Isolate cells or clamp a shared chemical reservoir',
-        'Then allow a finite shared reservoir to evolve',
-        'Separate frozen assays; no live extracellular field']),
+        'Native development vs uniform-state restart',
+        'Frozen spectra and endpoint bistability',
+        'Off / tension-adhesion / polarity / full']),
+    ('Cell persistence and state transfer', TEAL, [
+        'Track cell IDs and relative chemical roles',
+        'Copy / swap states across recipient contexts',
+        'Chemical transfer is not physical cell motion']),
+    ('Environment and chemical support', PURPLE, [
+        'Isolated / clamped / finite evolving neighbors',
+        'Shared reservoirs are separate assay variants',
+        'Abrupt vs gradual coupling withdrawal']),
+    ('Behavior and developmental age', BLUE, [
+        'Matched activator amounts; own control',
+        'Immediate vs transfer-wait-challenge',
+        'Cross donor age with recipient age']),
     ('Robustness and mechanism controls', ORANGE, [
-        'Diffusivity ratios and polarity-tension contrasts',
-        'Frozen screens, then selected moving continuations',
-        'Preserve conductances or remove dilution']),
+        'Diffusivity ratios and polarity-tension contrast',
+        'Preserve conductances or remove dilution',
+        'Frozen screens, then moving confirmation']),
     ('Three separate measured outcomes', TEAL, [
-        'Cell attributes: differences, persistence and recovery',
-        'Signaling: modes and chemical response profiles',
-        'Geometry: axis ratio, asphericity and axis persistence']),
+        'Chemistry: dispersion, persistence, pulse response',
+        'Signaling: supported modes and pattern onset',
+        'Shape: axis ratio, asphericity, axis persistence']),
 ]
 for index, (title, color, body) in enumerate(items):
     x, y = X[index%3], 978+(index//3)*154
     bounds = box(x, y, cw, 137, title, color)
     lines(x+29, y+51, body, size=12.45, gap=25, parent=bounds)
 
-# D. Current prospective protocol, explicitly pending.
-section('D', 1294, 'Current moving confirmation: match once, let the tissue evolve, then challenge', 'ONGOING')
+# D. Registered design; this panel makes no outcome or completion claim.
+section('D', 1294, 'Moving crossed-age test: transfer, wait, then challenge', 'PROTOCOL | 25 OCT 2026')
 timeline = [
-    (45, 415, 't = 510 | Initial matching', TEAL, [
-        'Identical recipient activator / inhibitor',
-        'Equal initial surrounding species amounts',
-        'Shared initial sham geometry and polarity',
-        '6 recipients x 2 chemical allocations']),
-    (505, 500, 't = 510-570 | Free reorganization', ORANGE, [
-        'Chemistry, transport, polarity and mechanics evolve',
-        'Volumes and amounts may diverge after matching',
-        '12 backgrounds x two timesteps = 24 paths',
-        'Use each actual fine endpoint for the next stage']),
-    (1050, 605, 't = 570-630 | Delayed response', BLUE, [
-        'Own unpulsed control, -10% pulse, common-amount pulse',
-        'Same actual fine start at both timesteps; no rematching',
-        '12 backgrounds x three arms x two timesteps = 72 paths',
-        'Compare signed two-species response waveforms']),
+    (45, 510, 'Transfer | sampled ages 18 and 78', TEAL, [
+        'Late donor into early tissue, and reverse',
+        'Low/high states copied to same high recipient',
+        'Only target chemistry + correction transferred',
+        'Geometry and neighbors start from recipient']),
+    (595, 510, 'Wait | 24 units of coevolution', ORANGE, [
+        '24 accepted six-unit prefixes reused',
+        '24 new 18-unit moving continuations',
+        "Keep each timestep's own full endpoint",
+        "No pulse; all 16 cells' chemicals evolve"]),
+    (1145, 510, 'Challenge | matched dose, six units', BLUE, [
+        'Own control, negative and positive pulses',
+        'One safe common activator amount per history',
+        '72 delayed paths + 48 immediate pulse paths',
+        'Response = amount change / absolute dose']),
 ]
 for x, w, title, color, body in timeline:
     bounds = box(x, 1331, w, 157, title, color)
     lines(x+29, 1380, body, size=12.25, gap=25, parent=bounds)
-arrow((465, 1410), (500, 1410))
-arrow((1010, 1410), (1045, 1410))
-txt(45, 1498, r'96 new continuations; $\Delta t=0.00375,\ 0.001875$; three existing histories (7, 8, 9). Recipients, doses and timesteps are nested tests.', 12.45)
+arrow((555, 1410), (590, 1410))
+arrow((1105, 1410), (1140, 1410))
+txt(45, 1498, r'3 existing histories (1101-1103); 144 new GPU paths; $\Delta t=0.001875,\ 0.0009375$. Paths and clocks are not independent replication.', 12.45)
 
 # E. Computational and evidential gates.
 section('E', 1540, 'Numerical validation and evidence handling')
@@ -239,7 +241,7 @@ checks = [
         'First-order full-system splitting']),
     ('Independent comparisons', PURPLE, [
         'Actual-start native CPU / GPU checks',
-        'DOP853 and Radau frozen references',
+        'DOP853 / Radau; independent BDF audit',
         'Timestep, response and restart gates']),
     ('Reproducibility and quality', ORANGE, [
         'Pinned protocols, sources and inputs',
@@ -250,7 +252,7 @@ for index, (title, color, body) in enumerate(checks):
     x = 45+410*index
     bounds = box(x, 1578, 380, 132, title, color)
     lines(x+29, 1628, body, size=11.7, gap=24, parent=bounds)
-txt(45, 1723, 'CPU: development / cleavage and native references. GPU: resident float64 PyTorch chemistry + custom CUDA mechanics / geometry / polarity.', 12.2)
+txt(45, 1723, 'Compute: qualified developmental GPU / CPU reference; optimized post-cleavage GPU; frozen CPU ODEs. PyTorch arrays + custom CUDA physics.', 12.2)
 ax.plot([45, 1655], [1756, 1756], color=BORDER, lw=.9)
 lines(45, 1768, [
     'Scope: dimensionless, well-mixed regulators; permissive nutrients / energy; no biomass growth between divisions; no cavity mechanics.',
@@ -280,12 +282,16 @@ fig.savefig(PDFS/(stem+'.pdf'), metadata={'Title': 'Methods for chemical organiz
 preview = ROOT/'tmp/pdfs/study-methods-overview-preview.png'
 preview.parent.mkdir(parents=True, exist_ok=True)
 fig.savefig(preview, dpi=100)
-sources = ['README.md','docs/model.md','docs/attribute_development.md','docs/live_transport.md',
-           'docs/graph_signaling.md','docs/cytokinesis.md','docs/compensated_chemistry.md',
-           'docs/moving_recipient_amount_response.md','docs/phase_carry_polarity_assessment.md',
-           'docs/attribute_common_environment.md','docs/attribute_finite_reservoir.md']
+sources = ['README.md', 'docs/model.md', 'docs/attribute_development.md', 'docs/live_transport.md',
+           'docs/graph_signaling.md', 'docs/cytokinesis.md', 'docs/compensated_chemistry.md',
+           'docs/fresh_zygote_formation_assessment.md', 'docs/fresh_zygote_maintenance_assessment.md',
+           'docs/fresh_cell_persistence_assessment.md', 'docs/fresh_cell_exchange_assessment.md',
+           'docs/fresh_crossed_context_assessment.md', 'docs/fresh_finite_neighbors_assessment.md',
+           'docs/native_development_response_assessment.md', 'docs/delayed_crossed_age_response_assessment.md',
+           'docs/moving_delayed_crossed_age_response.md', 'docs/backends.md',
+           'docs/checkpoint_io_assessment.md', 'docs/study_methods_diagram.md']
 sha = lambda file: hashlib.sha256(Path(file).read_bytes()).hexdigest()
-record = dict(schematic=True, observed_results_inferred=False, gpu_used=False,
+record = dict(method_snapshot_date='2026-10-25', schematic=True, observed_results_inferred=False, gpu_used=False,
               source_sha256={name:sha(ROOT/name) for name in sources},
               generator_sha256=sha(__file__), text_inside_panels=True,
               outputs={str(file.relative_to(ROOT)):sha(file) for file in

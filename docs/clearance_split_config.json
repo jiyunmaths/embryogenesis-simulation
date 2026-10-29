@@ -1,0 +1,19 @@
+{
+  "kind": "network_regulation", "model": "extracellular", "assay": "retained_space_removal",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/clearance-split",
+  "parent": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-regulation",
+  "assessment": "docs/extracellular_regulation_assessment.json",
+  "retained_reference": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/retained-extracellular-space",
+  "retained_assessment": "docs/retained_space_assessment.json",
+  "additional_references": [{"root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-mechanism", "assessment": "docs/extracellular_mechanism_assessment.json"}],
+  "design": "docs/clearance_split.md", "workers": 3,
+  "selection": {"histories": [1101, 1102, 1103], "mode": "extended", "overrides": {"tau_g": 0.1, "tau_f": 0.1}, "stages": ["mature"]},
+  "clearance_fractions": {"bulk_000": 0.0, "bulk_025": 0.25, "bulk_050": 0.5, "bulk_075": 0.75, "bulk_100": 1.0},
+  "arms": ["bulk_025", "bulk_050", "bulk_075"],
+  "arm_replays": [
+    {"arm": "bulk_000", "reference_arm": "no_vacant_decay", "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-mechanism"},
+    {"arm": "bulk_100", "reference_arm": "retained", "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/retained-extracellular-space"}
+  ],
+  "continuous_limits": {"effect_guard": 0.0001, "late_drift": 0.001, "endpoint_difference": 0.001},
+  "extra_source_files": ["tests/test_extracellular_mechanism.py", "tests/test_clearance_split.py", "docs/extracellular_clearance.md"]
+}

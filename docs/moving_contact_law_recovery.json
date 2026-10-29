@@ -1,0 +1,31 @@
+{
+  "launched_utc": "2026-10-26T15:42:35.479778+00:00",
+  "pid": 1526772,
+  "command": [
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "archive/study-reviews/2026-10-26-moving-contact-law/reporting_recovery.py",
+    "run"
+  ],
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law-reporting-recovery",
+  "protocol_sha256": "e37a3857e117a6cbbd1db0352f5677d984f3019e0213736b1f1408a5e200fd5c",
+  "recovery_source_sha256": "4d66c21791650278bb715c1f5d4cc043078493e2feae0b236bb203ff8f9e06b7",
+  "initial_tests_passed": 45,
+  "reporting_regression_tests_passed": 2,
+  "actual_start_prefixes_passed": 8,
+  "startup_audit": "archive/study-reviews/2026-10-26-moving-contact-law/startup_review.json",
+  "full_paths": 8,
+  "independent_histories": 1,
+  "history": 1103,
+  "duration": 240.0,
+  "timesteps": [
+    0.001875,
+    0.0009375
+  ],
+  "scope": "Reporting-only recovery; eight passed CPU/GPU prefixes reused after exact source/carry audit. All full-window numerical/scientific checks remain unchanged.",
+  "running_verification": "archive/study-reviews/2026-10-26-moving-contact-law/running_verification.json",
+  "initial_estimate_hours": [
+    14,
+    18
+  ],
+  "estimate_basis": "First fine-clock moving observations: about 19 seconds per model-time unit. Total prescribed steps 1,536,000; refined paths take about twice the fine-clock step count. Early estimate excludes final review."
+}

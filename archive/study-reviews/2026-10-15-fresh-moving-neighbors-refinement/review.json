@@ -1,0 +1,115 @@
+{
+  "passed": true,
+  "scope": "Two same-initial-state six-unit abrupt-low refinement cases only",
+  "reports": [
+    {
+      "history": 1101,
+      "passed": true,
+      "errors": {
+        "chemical_log_max": 0.0018956950852882127,
+        "polarity_abs_max": 6.6004317999636755e-06,
+        "relative_volume_max": 2.83103673837104e-09,
+        "relative_transport_max": 7.179331528708552e-08,
+        "unmatched_observations_max": 0.0
+      },
+      "original_error": 0.007192814763694937,
+      "improvement_factor": 3.7942888703545776,
+      "peak_elapsed": 3.3,
+      "endpoint_log_error": 0.00023421085628406955,
+      "target_endpoint": [
+        0.7858397022828401,
+        1.047875123492687
+      ],
+      "bdf_log_error": 5.816274778208396e-09,
+      "conservation_residual": 6.938893903907228e-17,
+      "identical_prepared_array_fields": [
+        "phi",
+        "target",
+        "fate",
+        "activator",
+        "inhibitor",
+        "polarity",
+        "ids",
+        "parents",
+        "due",
+        "attribute_mode",
+        "attribute_schema",
+        "phase_carry",
+        "rounding",
+        "precision_arm",
+        "chemical_correction",
+        "chemical_method",
+        "development_schema",
+        "event_audits",
+        "withdrawal"
+      ]
+    },
+    {
+      "history": 1102,
+      "passed": true,
+      "errors": {
+        "chemical_log_max": 0.001899535329639908,
+        "polarity_abs_max": 5.947676042543197e-06,
+        "relative_volume_max": 1.913210034842905e-09,
+        "relative_transport_max": 5.568835853336046e-08,
+        "unmatched_observations_max": 0.0
+      },
+      "original_error": 0.006994258606915799,
+      "improvement_factor": 3.6820892445531346,
+      "peak_elapsed": 3.15,
+      "endpoint_log_error": 0.000222628759286357,
+      "target_endpoint": [
+        0.7842973929044664,
+        1.039071992411412
+      ],
+      "bdf_log_error": 4.981340660875498e-09,
+      "conservation_residual": 5.551115123125783e-17,
+      "identical_prepared_array_fields": [
+        "phi",
+        "target",
+        "fate",
+        "activator",
+        "inhibitor",
+        "polarity",
+        "ids",
+        "parents",
+        "due",
+        "attribute_mode",
+        "attribute_schema",
+        "phase_carry",
+        "rounding",
+        "precision_arm",
+        "chemical_correction",
+        "chemical_method",
+        "development_schema",
+        "event_audits",
+        "withdrawal"
+      ]
+    }
+  ],
+  "protocol_sha256": "6acfa187c157c933b670aa13b420a3932d036abb58e6f546b9423a434fc489fc",
+  "evidence_sha256": {
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1101_abrupt_low_refined/restart.npz": "ed70f918a87b5dcbb06f12d94f61edb33795e6eef44ac47c9c634ca3e802f8b1",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1101_abrupt_low_refined/final.npz": "8ab8111caa61ea8f3e749b34a13e49cfdcebbcef19232de7cb74aa2ce2bccec8",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1101_abrupt_low_refined/chemistry.npz": "9e8053a5b9da9ea14287eb3363180612371a0f2dee870fa14504348989f06381",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1101_abrupt_low_refined/prepared.npz": "6eb5efc73e9ac61d746dea3394518a350b342aff0c09340584b2a439bb0fc31f",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1101_abrupt_low_refined/history.json": "1dd1fd128e0f57600eeb129bc279af81e3a8addd6c8509e0a41403478e8bcb7a",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1101_abrupt_low_refined/prefix.json": "b87b86878e1173d7dc9104d631dae3f0790ec11b10e42001837cc8f6e33c8843",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1101_abrupt_low_refined/result.json": "9bd9834c31e0830590ac1bb5fd34c08b52e5941c43ef7c0fa339c2697674e71f",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1101_abrupt_low_refined-comparison.json": "36e76109fd4b178fc6b19e68a3fe4abb8a41dac377d760521aae2c268635263d",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1102_abrupt_low_refined/restart.npz": "ec60f2c737b1f6b672133946059af46fa492e1ec5055957b15adb392753c034d",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1102_abrupt_low_refined/final.npz": "8f894695cdf2401602fb5eaa4ae5bcd744ffe9f7e4206e56f3768b296cbaba16",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1102_abrupt_low_refined/chemistry.npz": "5818b957e38bc2044be792eb12fec08df75cb1213c4d717ef83d1f93bd026591",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1102_abrupt_low_refined/prepared.npz": "c566cb37cb1f5ab0e64d574f4d6d4b6d39528fe9002d0b75a468278961409de1",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1102_abrupt_low_refined/history.json": "072f2499ab325a357208c459f96739d324736163188f592a21f1340b75868fde",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1102_abrupt_low_refined/prefix.json": "d1b23dee291aabb3ee3eede2e1e6239bf7285637af36afa6e7c426bb8db28ae8",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1102_abrupt_low_refined/result.json": "674d3d153632984a858809c9e603462c71bc49b099b3fd2bd19db98885430446",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/h1102_abrupt_low_refined-comparison.json": "50121ab676c7d98f55d830839b873de99185c1b113dc30f09766aa1b17bed80f",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/protocol.json": "6acfa187c157c933b670aa13b420a3932d036abb58e6f546b9423a434fc489fc",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/status.json": "79367ee16f9c11c8aa4217f1b1664acaf2b67a01fca238f0dd86adf2e92dd982",
+    "/mnt/data/Documents/Python/embryogenesis-simulation/output/studies/fresh-moving-neighbors-refinement/comparisons.json": "281d29ffa7ccf9a6f6a0b6389c062ed4758c538dd319ca53cb0d141a5c27ae5a"
+  },
+  "review_source_sha256": "f84cb8c2546f619dc9ae1925e37c8ba1b20913dd75e1fa59d7212b7b2decae89",
+  "seconds": 10.038840670953505,
+  "limitation": "Exact GPU replay and every-step physical gates are recorded execution checks, not rerun by this saved-data audit."
+}

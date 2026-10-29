@@ -1,0 +1,1138 @@
+{
+  "passed": false,
+  "cases": [
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "results": [
+        {
+          "method": "Radau",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.852240465714725e-05,
+            "two": 4.773976323477023e-06
+          },
+          "old_reference_log": 2.2280139113535612e-05,
+          "budget_error": 3.4229676597950446e-15,
+          "event_error": 2.0293232954525053e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "stats": {
+            "nfev": 75292,
+            "njev": 7061,
+            "nlu": 15712,
+            "intervals": 6400
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_original/Radau.npz",
+          "native_sha256": "5f5a9f0ff3d6026056dcb492fb23fe14e3dc8753434d120ea4a559d7c941a138",
+          "samples_sha256": "8809387ec206969ca46175aeaac23f7076e4b1e6a4065278a7d9d808a868840c"
+        },
+        {
+          "method": "BDF",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.8586506997569847e-05,
+            "two": 1.695050367604517e-05
+          },
+          "old_reference_log": 5.3877932566706e-05,
+          "budget_error": 4.07602598159865e-12,
+          "event_error": 3.916851861005892e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "stats": {
+            "nfev": 148170,
+            "njev": 6400,
+            "nlu": 32562,
+            "intervals": 6400
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_original/BDF.npz",
+          "native_sha256": "99f017473b318a0e74e36f2e6d97928f68fde9d4b7c16a2cd0db4f21a6f44e81",
+          "samples_sha256": "667c6973f58aa80119b1da99048da2da9cbeb67e9e7c105b4a4e94bbdf3bb240"
+        }
+      ],
+      "seconds": 59.924560530111194,
+      "completed_utc": "2026-10-29T11:10:23.752108+00:00",
+      "solver_log_all_native": 1.6159607474670405e-05,
+      "passed": false
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "results": [
+        {
+          "method": "Radau",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.8522400016500965e-05,
+            "two": 4.773971682544891e-06
+          },
+          "old_reference_log": 2.2280759421172503e-05,
+          "budget_error": 4.421296220866278e-15,
+          "event_error": 3.917465148920197e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "stats": {
+            "nfev": 129449,
+            "njev": 7657,
+            "nlu": 27364,
+            "intervals": 6400
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_tighter/Radau.npz",
+          "native_sha256": "a65e7fe00c205a1db3f842bd652776993cdb23fe7c269509dd98c86391dc2e85",
+          "samples_sha256": "dcabc1add315e267f3aa7111ec763100e2d6a17d2f3fe5a781a27c5245ab0925"
+        },
+        {
+          "method": "BDF",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.8527483228998368e-05,
+            "two": 4.779054895207283e-06
+          },
+          "old_reference_log": 3.949593195822903e-05,
+          "budget_error": 4.2057471155239816e-13,
+          "event_error": 3.9981897700558137e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "stats": {
+            "nfev": 183032,
+            "njev": 6400,
+            "nlu": 39010,
+            "intervals": 6400
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_near_uniform_tighter/BDF.npz",
+          "native_sha256": "82f682917cbd73c36046e6197bc119e6e5ed121bde55d59811dbcbc8b8d076ce",
+          "samples_sha256": "b947715fc36ea92c9aa8fd45c8c5b9c6e2cd64bf94ef54d3de7a07e7e4748099"
+        }
+      ],
+      "seconds": 70.45320624811575,
+      "completed_utc": "2026-10-29T11:10:34.280908+00:00",
+      "solver_log_all_native": 1.765785320207486e-06,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "original",
+      "results": [
+        {
+          "method": "Radau",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.7455468545370222e-05,
+            "two": 6.877345178769786e-06
+          },
+          "old_reference_log": 2.4810814716402774e-07,
+          "budget_error": 4.633226182839961e-15,
+          "event_error": 3.4378766714075623e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "stats": {
+            "nfev": 82027,
+            "njev": 7158,
+            "nlu": 16114,
+            "intervals": 6400
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_original/Radau.npz",
+          "native_sha256": "881b54c192009df0652ac20259b210238139e9402e6793cc4b4293b72736f3a1",
+          "samples_sha256": "2bda34c91817c317f2c38382a3400b842a8f0c6ba1945e2484194a7c60ab6aa2"
+        },
+        {
+          "method": "BDF",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.7465489284056226e-05,
+            "two": 6.8798628031026975e-06
+          },
+          "old_reference_log": 1.1981161668516865e-06,
+          "budget_error": 2.2946792853814374e-12,
+          "event_error": 2.1550676853907384e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "stats": {
+            "nfev": 107240,
+            "njev": 6400,
+            "nlu": 25586,
+            "intervals": 6400
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_original/BDF.npz",
+          "native_sha256": "fed0c5530e263f51185729c133a0676858ff83a00d3de5cb9f2ce2bc687d5926",
+          "samples_sha256": "0d183ce581defc0c6ce14d064c3754086bcecec12a16ccd470c076230520bd6c"
+        }
+      ],
+      "seconds": 43.03601917694323,
+      "completed_utc": "2026-10-29T11:10:06.863643+00:00",
+      "solver_log_all_native": 9.494994213338365e-07,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "results": [
+        {
+          "method": "Radau",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.745547786841635e-05,
+            "two": 6.877345863550638e-06
+          },
+          "old_reference_log": 2.481078742711406e-07,
+          "budget_error": 5.588050372420217e-15,
+          "event_error": 3.4463268455075555e-16,
+          "birth_log": 1.90340942825924e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "stats": {
+            "nfev": 112076,
+            "njev": 7969,
+            "nlu": 19274,
+            "intervals": 6400
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_tighter/Radau.npz",
+          "native_sha256": "9c566aad69b1294cfc5c9c83982ed6d5d98295fb897639c6518a5c3652c91751",
+          "samples_sha256": "d95ddced09ef76cd236dfa99f8fffe79b6d2e52965bdf0b2355c8ff855e3c8ed"
+        },
+        {
+          "method": "BDF",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.7456306741572708e-05,
+            "two": 6.875825738653013e-06
+          },
+          "old_reference_log": 5.553450591669875e-07,
+          "budget_error": 1.7182571296440707e-13,
+          "event_error": 4.2754044168851216e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "stats": {
+            "nfev": 145118,
+            "njev": 6400,
+            "nlu": 31758,
+            "intervals": 6400
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/fine_patterned_tighter/BDF.npz",
+          "native_sha256": "90e8e2fdb56936bdc107b0d534234c656afcfbb2ca7bed6e7f551a9d6d5c6218",
+          "samples_sha256": "b2fe874850430bb505fad396a0b55d7317616957b4b629d82a2c6c53c92b318d"
+        }
+      ],
+      "seconds": 57.813232908025384,
+      "completed_utc": "2026-10-29T11:10:21.640634+00:00",
+      "solver_log_all_native": 9.382884587616766e-08,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "results": [
+        {
+          "method": "Radau",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.4317785725170014e-06,
+            "two": 4.0572382846111904e-07
+          },
+          "old_reference_log": 5.882277306199969e-06,
+          "budget_error": 3.567418786393786e-15,
+          "event_error": 2.0123610860434911e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "stats": {
+            "nfev": 124057,
+            "njev": 13231,
+            "nlu": 27264,
+            "intervals": 12800
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_original/Radau.npz",
+          "native_sha256": "e071b3100d65d0ece351c98f6fdcae94c2f93e3cab9fab766efdfcafcdce36e7",
+          "samples_sha256": "88f575e1c8cf0d8cbbc0aedf0d629cda19ff14bb1bd17ce7ff8f2153b8ada372"
+        },
+        {
+          "method": "BDF",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 3.337186527375748e-05,
+            "two": 3.278610716606578e-05
+          },
+          "old_reference_log": 9.52366326989375e-05,
+          "budget_error": 1.040639370924478e-11,
+          "event_error": 3.977349745387474e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "stats": {
+            "nfev": 238369,
+            "njev": 12800,
+            "nlu": 54515,
+            "intervals": 12800
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_original/BDF.npz",
+          "native_sha256": "975308fc6e389bb7346f4bece9ab64176dde1dc3ebab10615d42177084f39218",
+          "samples_sha256": "145bb28876cd53b22ebca73d998c1c4cb65f434de9d25406c1e40e4a5cda4f09"
+        }
+      ],
+      "seconds": 82.41006374591962,
+      "completed_utc": "2026-10-29T11:10:46.237536+00:00",
+      "solver_log_all_native": 3.2592154683451495e-05,
+      "passed": false
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "results": [
+        {
+          "method": "Radau",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 1.4318055539727338e-06,
+            "two": 4.0575078490913875e-07
+          },
+          "old_reference_log": 5.882275292576625e-06,
+          "budget_error": 3.89329250539335e-15,
+          "event_error": 3.9187929305337596e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "stats": {
+            "nfev": 146015,
+            "njev": 14061,
+            "nlu": 30796,
+            "intervals": 12800
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_tighter/Radau.npz",
+          "native_sha256": "3c9334373a259c502a7629979e4a5ab90404587088e66a060a6c88d7828b7356",
+          "samples_sha256": "c65e06205dff734fe3ac850085dd71c3bdcf83f2912ec3bf5f06b280f4f9430e"
+        },
+        {
+          "method": "BDF",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 4.119333360500556e-06,
+            "two": 3.533575252767092e-06
+          },
+          "old_reference_log": 8.837275103403498e-05,
+          "budget_error": 1.06997524517808e-12,
+          "event_error": 4.0247223099504953e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "stats": {
+            "nfev": 315522,
+            "njev": 12800,
+            "nlu": 66032,
+            "intervals": 12800
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_near_uniform_tighter/BDF.npz",
+          "native_sha256": "743c6b79e5ec31015630b8f3c9905f3831f9f6d605e28cc1147388e740cfd7ea",
+          "samples_sha256": "f247bcbcbdd5642ee59cc558fb4790702c3d76984b40dbe074c86e1674776c96"
+        }
+      ],
+      "seconds": 103.12171535100788,
+      "completed_utc": "2026-10-29T11:11:06.949485+00:00",
+      "solver_log_all_native": 3.315334167640991e-06,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "original",
+      "results": [
+        {
+          "method": "Radau",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 6.874400121060414e-06,
+            "two": 1.6375208833025128e-06
+          },
+          "old_reference_log": 9.854483343398484e-08,
+          "budget_error": 7.03986375138718e-15,
+          "event_error": 4.28616531147223e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "stats": {
+            "nfev": 128201,
+            "njev": 13330,
+            "nlu": 27692,
+            "intervals": 12800
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_original/Radau.npz",
+          "native_sha256": "ad4cf2105e5c9756873e386cf5ac828cb55a0e8fb8081ee0b2aefb0760df48a9",
+          "samples_sha256": "e8fd295f7e7ab185cdfaa1a6ce96964ac5e30f358d4ca6f6e688f2afb529975c"
+        },
+        {
+          "method": "BDF",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 6.857750887031261e-06,
+            "two": 1.6383677966758585e-06
+          },
+          "old_reference_log": 1.9015268954818116e-06,
+          "budget_error": 5.7931637458735256e-12,
+          "event_error": 3.42179251953698e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "stats": {
+            "nfev": 188202,
+            "njev": 12800,
+            "nlu": 45180,
+            "intervals": 12800
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_original/BDF.npz",
+          "native_sha256": "06a3c9f5f35fe1cb5bcd60e419374840e3e481936ae451dae1bc585a5b81c9c3",
+          "samples_sha256": "0b856515eea395324d406cdf048220308af84d7c314543fd5dfdafcb64391a82"
+        }
+      ],
+      "seconds": 72.56978221307509,
+      "completed_utc": "2026-10-29T11:10:36.397606+00:00",
+      "solver_log_all_native": 1.6358600681607328e-06,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "results": [
+        {
+          "method": "Radau",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 6.874408872222225e-06,
+            "two": 1.6375296342881076e-06
+          },
+          "old_reference_log": 9.854455387985478e-08,
+          "budget_error": 6.645688957974072e-15,
+          "event_error": 2.1550633227981218e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "stats": {
+            "nfev": 156841,
+            "njev": 14246,
+            "nlu": 31442,
+            "intervals": 12800
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_tighter/Radau.npz",
+          "native_sha256": "ecdb38fb79c47ec3fcf7baf518280549eb8e2033227142afd308f9075a7e2930",
+          "samples_sha256": "75c0e1468935e7a3c75479d353ef01daf43ba7eb4ea25fdcacfdf7f118f130f9"
+        },
+        {
+          "method": "BDF",
+          "checks": {
+            "native_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true
+          },
+          "passed": true,
+          "online_log": {
+            "one": 6.872207513824981e-06,
+            "two": 1.6353282761309304e-06
+          },
+          "old_reference_log": 7.729443220311852e-07,
+          "budget_error": 2.951768805869662e-13,
+          "event_error": 3.425660550611861e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "stats": {
+            "nfev": 241555,
+            "njev": 12800,
+            "nlu": 57995,
+            "intervals": 12800
+          },
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/native-knot-reference/refined_patterned_tighter/BDF.npz",
+          "native_sha256": "1f86af9555b887f9ad82a9e10c16a7c3d35108e76230262574d8c0c40c4fbe6b",
+          "samples_sha256": "ec4ef129425e7991b66f01d63d65661d1d119046babc36f9c6157563ee10ae4a"
+        }
+      ],
+      "seconds": 87.83639711909927,
+      "completed_utc": "2026-10-29T11:10:51.664337+00:00",
+      "solver_log_all_native": 1.931685955689249e-07,
+      "passed": true
+    }
+  ],
+  "refinement": [
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "method": "Radau",
+      "max_log": 6.658453786116213e-10,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "method": "BDF",
+      "max_log": 1.4393978626118833e-05,
+      "passed": false
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "method": "Radau",
+      "max_log": 6.463201083349537e-10,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "method": "BDF",
+      "max_log": 8.559544207199394e-07,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "method": "Radau",
+      "max_log": 3.300144601491878e-10,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "method": "BDF",
+      "max_log": 2.9276821996892352e-05,
+      "passed": false
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "method": "Radau",
+      "max_log": 3.3277602889972525e-10,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "method": "BDF",
+      "max_log": 1.4445440719490515e-06,
+      "passed": true
+    }
+  ],
+  "profiles": [
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "original",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "original",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "retained_resolved": 0,
+          "resolved_maternal": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "original",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "original",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "retained_resolved": 32,
+          "resolved_maternal": 32,
+          "online_labels_equal": true
+        }
+      }
+    }
+  ],
+  "original_nonreference_checks_passed": true,
+  "original_failed_audit_unchanged": true,
+  "new_histories": 0,
+  "independent_histories": [
+    1101
+  ],
+  "assessed_utc": "2026-10-29T11:11:12.213166+00:00",
+  "protocol_sha256": "271f2cb9b93eea029be8171dbe329fd56aa819976546f2c88059bb31a0fe7e70",
+  "source_sha256": "e9435ecf5766f0b85050f581788e6af6093c72774aa086983f3d4540761ba358"
+}

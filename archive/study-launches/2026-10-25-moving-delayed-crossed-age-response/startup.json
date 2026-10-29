@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-10-25T08:37:14.138148-04:00",
+  "case": "h1101_high_env18_state78_low_wait_fine",
+  "passed": true,
+  "protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e",
+  "prefix": {
+    "passed": true,
+    "steps": 8,
+    "errors": {
+      "phase_abs_max": 1.862645149230957e-09,
+      "effective_phase_abs_max": 1.4144253476788826e-11,
+      "chemical_log_max": 1.4770030866975434e-08,
+      "polarity_abs_max": 1.6540994268732234e-10,
+      "relative_volume_max": 8.804068585277491e-14,
+      "relative_transport_max": 6.140249018822305e-07
+    },
+    "exact_restore": true
+  },
+  "prefix_sha256": "7b3e9d9297b30e8b61c16c50f121cd92c7b6f5bafd13637afa8cd12ea5245a98",
+  "junction_absolute_errors": {
+    "volumes": 0.0,
+    "delta": 0.0,
+    "polarity": 0.0,
+    "centers": 0.0
+  },
+  "continuation_elapsed_observed": 2.1,
+  "full_wait_elapsed_observed": 8.1,
+  "scope": "First actual-start CPU/GPU and exact restore check, unchanged accepted-prefix junction, and initial forward progress. Not full-window timestep acceptance."
+}

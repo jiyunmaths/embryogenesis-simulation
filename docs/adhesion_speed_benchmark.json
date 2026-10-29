@@ -1,0 +1,50 @@
+{
+  "benchmarks": [
+    {
+      "candidate": "PyTorch sum/subtract",
+      "report": "archive/benchmarks/2026-10-15-adhesion/report.json",
+      "report_sha256": "fa36683a2d78c63f830fcb301a87f0925477db24cbfa4827ec9f35641670d30b",
+      "step_speedup": 1.0135187819503901,
+      "individual_trial_speedup_range": [
+        0.9998883448932752,
+        1.0158054842288147
+      ],
+      "end_errors": {
+        "phase_abs": 0.0,
+        "effective_phase_abs": 1.1102230246251565e-16,
+        "chemical_log": 0.0,
+        "chemical_correction_abs": 0.0,
+        "polarity_abs": 0.0,
+        "volume_relative": 0.0,
+        "transport_relative": 0.0
+      }
+    },
+    {
+      "candidate": "Fused CUDA sum/subtract",
+      "report": "archive/benchmarks/2026-10-15-adhesion-fused/report.json",
+      "report_sha256": "f96f1a5a78fd14fcad11f5779fbe37f5e80c0ecf964009be093059be7a5ffc2c",
+      "step_speedup": 1.0711834377326204,
+      "individual_trial_speedup_range": [
+        1.0651606672400744,
+        1.0815078085393337
+      ],
+      "end_errors": {
+        "phase_abs": 0.0,
+        "effective_phase_abs": 1.1102230246251565e-16,
+        "chemical_log": 0.0,
+        "chemical_correction_abs": 0.0,
+        "polarity_abs": 0.0,
+        "volume_relative": 0.0,
+        "transport_relative": 0.0
+      }
+    }
+  ],
+  "components_ms": {
+    "contact_transport": 3.130949748447165,
+    "geometry_refresh": 14.695703046163544,
+    "audit": 5.296371201984584,
+    "chemistry": 0.9688740479759872
+  },
+  "production_changed": false,
+  "scientifically_qualified": false
+}

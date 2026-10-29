@@ -1,0 +1,710 @@
+{
+  "scoped_moving_replay_acceptance": false,
+  "bookkeeping_and_reference_checks_passed": true,
+  "accepted_scope": "Amount transfer and independent integration on the declared offline reconstruction. Moving replay is not qualified: patterned-start coupling timestep and snapshot sampling screens fail.",
+  "independent_histories": [
+    1101
+  ],
+  "new_histories": 0,
+  "tests_passed": 95,
+  "jobs": 10,
+  "solver_paths": 56,
+  "protocol_sha256": "58a841583f633185577d4f8bebb2062388f6b9f809ef28193082d06f52da8b45",
+  "summary_sha256": "748b5d2c5afaf6c25dba5ea4503a604bf9150c436a9d39dbb3bc208f334d76f9",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-extracellular-geometry-replay/review.json",
+  "review_sha256": "59c2a217f7770c411addd8673d361235f97507024b56f7a2ba124e1f3978375d",
+  "review_source_sha256": "cbfefc6b2210959552cfd68cdbb77ff1a7e0476a08538858e391c4961c2079fe",
+  "maxima": {
+    "concentration_log": 2.1423134718082682e-08,
+    "budget_relative": 2.2495163849064427e-14,
+    "event_relative": 5.152853246070089e-16,
+    "birth_log": 4.440892098500627e-16,
+    "frozen_log": 2.4032575926423584e-10
+  },
+  "solver_log_max": 1.5710249821563037e-07,
+  "failures": [
+    {
+      "job": "fine_patterned_moving",
+      "check": "finest"
+    },
+    {
+      "job": "refined_patterned_moving",
+      "check": "finest"
+    },
+    {
+      "kind": "snapshot",
+      "start": "near_uniform",
+      "max_log": 0.08833814300295567,
+      "passed": false
+    },
+    {
+      "kind": "snapshot",
+      "start": "patterned",
+      "max_log": 0.03263654589322653,
+      "passed": false
+    }
+  ],
+  "comparisons": [
+    {
+      "kind": "source_clock",
+      "start": "near_uniform",
+      "arm": "moving",
+      "max_log": 0.007873150316703393,
+      "passed": true
+    },
+    {
+      "kind": "source_clock",
+      "start": "near_uniform",
+      "arm": "division_only",
+      "max_log": 3.418265670524237e-12,
+      "passed": true
+    },
+    {
+      "kind": "snapshot",
+      "start": "near_uniform",
+      "max_log": 0.08833814300295567,
+      "passed": false
+    },
+    {
+      "kind": "source_clock",
+      "start": "patterned",
+      "arm": "moving",
+      "max_log": 0.0019493333430887808,
+      "passed": true
+    },
+    {
+      "kind": "source_clock",
+      "start": "patterned",
+      "arm": "division_only",
+      "max_log": 1.887379141862768e-15,
+      "passed": true
+    },
+    {
+      "kind": "snapshot",
+      "start": "patterned",
+      "max_log": 0.03263654589322653,
+      "passed": false
+    }
+  ],
+  "contrasts": [
+    {
+      "start": "near_uniform",
+      "maximum_log_difference": 5.245319862298888,
+      "final_log_difference": 5.245319862298888,
+      "final_RMS_log": 0.9321474162771868
+    },
+    {
+      "start": "patterned",
+      "maximum_log_difference": 0.3526850362117701,
+      "final_log_difference": 0.3480435650454439,
+      "final_RMS_log": 0.09597859403691208
+    }
+  ],
+  "results": [
+    {
+      "key": "fine_patterned_division_only",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": true
+      },
+      "passed": true,
+      "solver_log": 1.332267629550187e-15,
+      "refinement_errors": [
+        1.9984014443252837e-15,
+        7.105427357601027e-15,
+        1.60982338570649e-14,
+        3.363975764614281e-14
+      ],
+      "refinement_ratios": [
+        0.2812499999999993,
+        0.4413793103448256,
+        0.4785478547854743
+      ],
+      "maxima": {
+        "concentration_log": 4.4408920985006364e-15,
+        "budget_relative": 3.2863808015697824e-16,
+        "event_relative": 4.313374802060342e-16,
+        "birth_log": 4.440892098500625e-16,
+        "frozen_log": 2.7755575615628953e-15
+      },
+      "final_N_log_sd": 3.070391509134385,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 1.7553304699249566
+    },
+    {
+      "key": "fine_near_uniform_division_only",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": true
+      },
+      "passed": true,
+      "solver_log": 1.5710249821563037e-07,
+      "refinement_errors": [
+        1.7119272667587135e-10,
+        1.713715836051691e-10,
+        1.714905995134293e-10,
+        1.7226675643007817e-10
+      ],
+      "refinement_ratios": [
+        0.9989563209632828,
+        0.9993059916485341,
+        0.9954944474910115
+      ],
+      "maxima": {
+        "concentration_log": 2.1423134718082682e-08,
+        "budget_relative": 3.298975848290811e-15,
+        "event_relative": 3.9954115427307554e-16,
+        "birth_log": 4.440892098500627e-16,
+        "frozen_log": 2.4026380881947665e-10
+      },
+      "final_N_log_sd": 2.916576436772101,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 14,
+          "intermediate": 2,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 2.6759196779457852
+    },
+    {
+      "key": "refined_near_uniform_division_only",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": true
+      },
+      "passed": true,
+      "solver_log": 1.5409955967432343e-07,
+      "refinement_errors": [
+        1.7123791275298133e-10,
+        1.7157542055252523e-10,
+        1.721082165821344e-10,
+        1.723912124311601e-10
+      ],
+      "refinement_ratios": [
+        0.9980328895685815,
+        0.9969042963770709,
+        0.9983584090799367
+      ],
+      "maxima": {
+        "concentration_log": 2.0653718504473937e-08,
+        "budget_relative": 1.7888338310090194e-15,
+        "event_relative": 4.023161625820813e-16,
+        "birth_log": 4.440892098500625e-16,
+        "frozen_log": 2.4032575926423584e-10
+      },
+      "final_N_log_sd": 2.9165764367720746,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 14,
+          "intermediate": 2,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 2.7036554879741743
+    },
+    {
+      "key": "refined_near_uniform_moving_sparse",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": true
+      },
+      "passed": true,
+      "solver_log": 6.300016417298693e-09,
+      "refinement_errors": [],
+      "refinement_ratios": [],
+      "maxima": {
+        "concentration_log": 1.1224123846272162e-09,
+        "budget_relative": 1.9006141965569582e-14,
+        "event_relative": 2.220446049250313e-16,
+        "birth_log": 4.440892098500625e-16,
+        "frozen_log": 0.0
+      },
+      "final_N_log_sd": 2.9323333210462814,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 23.936455560964532
+    },
+    {
+      "key": "fine_near_uniform_moving",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": true
+      },
+      "passed": true,
+      "solver_log": 1.0254188994978791e-08,
+      "refinement_errors": [
+        0.012750258378151668,
+        0.0037725792691357747,
+        0.0011207374710316756,
+        0.00032635888064981344
+      ],
+      "refinement_ratios": [
+        3.37971914399893,
+        3.3661578796531106,
+        3.4340645757828754
+      ],
+      "maxima": {
+        "concentration_log": 1.1623919597875054e-09,
+        "budget_relative": 2.1236458086989143e-14,
+        "event_relative": 3.3306690738754696e-16,
+        "birth_log": 4.440892098500627e-16,
+        "frozen_log": 0.0
+      },
+      "final_N_log_sd": 2.92965613519328,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 34.25112034298945
+    },
+    {
+      "key": "refined_patterned_division_only",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": true
+      },
+      "passed": true,
+      "solver_log": 1.332267629550187e-15,
+      "refinement_errors": [
+        2.6645352591003792e-15,
+        6.4392935428259284e-15,
+        1.6320278461989934e-14,
+        3.3750779948605327e-14
+      ],
+      "refinement_ratios": [
+        0.4137931034482751,
+        0.39455782312924975,
+        0.4835526315789432
+      ],
+      "maxima": {
+        "concentration_log": 4.996003610813217e-15,
+        "budget_relative": 5.042118490079669e-16,
+        "event_relative": 4.1579482755090615e-16,
+        "birth_log": 4.440892098500627e-16,
+        "frozen_log": 3.108624468950443e-15
+      },
+      "final_N_log_sd": 3.0703915091343856,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 1.524170276010409
+    },
+    {
+      "key": "refined_near_uniform_moving",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": true
+      },
+      "passed": true,
+      "solver_log": 1.0550523732589985e-08,
+      "refinement_errors": [
+        0.01325120787498537,
+        0.0039079588483083415,
+        0.0011595497462694683,
+        0.00033773630714916894
+      ],
+      "refinement_ratios": [
+        3.3908258478006976,
+        3.3702381988190866,
+        3.433299061203173
+      ],
+      "maxima": {
+        "concentration_log": 1.1627643285895316e-09,
+        "budget_relative": 2.2495163849064427e-14,
+        "event_relative": 4.024297744005898e-16,
+        "birth_log": 4.440892098500627e-16,
+        "frozen_log": 0.0
+      },
+      "final_N_log_sd": 2.9298213529590167,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "initially_resolved_descendants": 0,
+          "same_profile": 0,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 33.39575467200484
+    },
+    {
+      "key": "fine_patterned_moving",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": false
+      },
+      "passed": false,
+      "solver_log": 2.3347029892204932e-09,
+      "refinement_errors": [
+        0.019235488620865764,
+        0.00968067265258934,
+        0.003949760776758327,
+        0.001212660132123349
+      ],
+      "refinement_ratios": [
+        1.9869991798266982,
+        2.450951639793872,
+        3.2571045028439727
+      ],
+      "maxima": {
+        "concentration_log": 3.5377234468962375e-10,
+        "budget_relative": 1.4621350473827824e-14,
+        "event_relative": 4.288954638342926e-16,
+        "birth_log": 4.440892098500627e-16,
+        "frozen_log": 0.0
+      },
+      "final_N_log_sd": 3.1746324454420636,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 35.584793371963315
+    },
+    {
+      "key": "refined_patterned_moving_sparse",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": true
+      },
+      "passed": true,
+      "solver_log": 1.5798652398802813e-09,
+      "refinement_errors": [],
+      "refinement_ratios": [],
+      "maxima": {
+        "concentration_log": 3.9725045467445775e-10,
+        "budget_relative": 3.5703736372257385e-15,
+        "event_relative": 5.152853246070089e-16,
+        "birth_log": 4.440892098500627e-16,
+        "frozen_log": 0.0
+      },
+      "final_N_log_sd": 3.1746496244784357,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 24.46380892500747
+    },
+    {
+      "key": "refined_patterned_moving",
+      "checks": {
+        "solvers": true,
+        "event": true,
+        "independent_concentration": true,
+        "budget": true,
+        "frozen": true,
+        "finest": false
+      },
+      "passed": false,
+      "solver_log": 2.3511130847636225e-09,
+      "refinement_errors": [
+        0.019325183573222916,
+        0.00981112631753106,
+        0.004094496176045585,
+        0.0013207749764020697
+      ],
+      "refinement_ratios": [
+        1.9697212071045926,
+        2.3961742533623585,
+        3.100070980447725
+      ],
+      "maxima": {
+        "concentration_log": 3.5588199048026793e-10,
+        "budget_relative": 9.919494707831786e-15,
+        "event_relative": 4.119559195277019e-16,
+        "birth_log": 4.440892098500627e-16,
+        "frozen_log": 0.0
+      },
+      "final_N_log_sd": 3.1746426457975634,
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "initially_resolved_descendants": 32,
+          "same_profile": 32,
+          "switched": 0,
+          "unresolved_end": 0
+        }
+      },
+      "seconds": 32.76415172603447
+    }
+  ],
+  "simulation_seconds": 112.58255797007587,
+  "review_seconds": 69.6213372789789,
+  "output_bytes": 11958858
+}

@@ -1,0 +1,6071 @@
+{
+  "scoped_numerical_acceptance": false,
+  "partial_scoped_acceptance": true,
+  "all_study_gates_passed": false,
+  "accepted_scope": "All specified formation/autocrine/sham/challenge comparisons and 257/258 population pairs; excluded history1101 contact mature high-addition [26,29]. Stationarity and threshold caveats remain.",
+  "independent_histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "new_histories": 0,
+  "protocol_sha256": "df73d44f981134b7f08bc01552bc95a858c315d790e7b95970bcdc72efc1fe6f",
+  "summary_sha256": "cb7524df8b5cd0d896ccf73cdcb413ec3c18a2b90a1a578db00e35949a936b33",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-regulatory-comparator/review.json",
+  "review_sha256": "33f5601d05c6c5d0c084ab4033789b2e70f0d1b850c899f73f6f40e0d6375d69",
+  "tests_passed": 36,
+  "solver_integrations": 1104,
+  "population_paths": 516,
+  "qualified_population_pairs": [
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        17,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        17,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        17,
+        21
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        17,
+        21
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        17,
+        25
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        17,
+        25
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        21,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        21,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        22,
+        25
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        22,
+        25
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        17,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        17,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        20,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        20,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        20,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        20,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        26,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        18,
+        25
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        18,
+        25
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        18,
+        27
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        18,
+        27
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        25,
+        27
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        25,
+        27
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        27,
+        28
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        27,
+        28
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "17_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        24
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "18_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        24
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "19_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        27
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "20_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        27
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "21_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        24,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "22_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        24,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "23_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        28,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "24_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        28,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        22,
+        26
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        22,
+        26
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        18,
+        21
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        18,
+        21
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        18,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        18,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        21,
+        23
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        21,
+        23
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        23,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        23,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        21,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        21,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        23,
+        26
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        23,
+        26
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        26,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        26,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "17_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        26,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "case": "18_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        26,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        19,
+        20
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        19,
+        20
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        19,
+        24
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        19,
+        24
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        20,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        20,
+        22
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        25,
+        26
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        25,
+        26
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        18,
+        23
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        18,
+        23
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        18,
+        28
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        18,
+        28
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        28,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        28,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        28,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        28,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "17_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        28
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "18_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        28
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "19_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "20_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "21_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        24,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "22_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        24,
+        30
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "23_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        27,
+        29
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "case": "24_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        27,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        22,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        22,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        22,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        22,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        25,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        25,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        16,
+        19
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        16,
+        19
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        19,
+        21
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        19,
+        21
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        19,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        19,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        21,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        21,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "17_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "18_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "19_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        22,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "20_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        22,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "21_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        29,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "case": "22_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        29,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        15,
+        18
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        15,
+        18
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        15,
+        22
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        15,
+        22
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        23,
+        28
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        23,
+        28
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        23,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        23,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        17,
+        19
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        17,
+        19
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        19,
+        21
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        19,
+        21
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        21,
+        26
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        21,
+        26
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        24,
+        27
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        24,
+        27
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "17_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        16,
+        18
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "18_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        16,
+        18
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "19_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        26
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "20_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        26
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "21_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "22_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "23_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        22,
+        26
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "24_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        22,
+        26
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        23,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        23,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        19,
+        26
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        19,
+        26
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        19,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        19,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        26,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        26,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        23
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        23
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        23,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        23,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        26,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        26,
+        30
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        16,
+        17
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        16,
+        17
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        16,
+        18
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        16,
+        18
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        23,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        23,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        23,
+        28
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        23,
+        28
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        15,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        15,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        19,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        19,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        21,
+        27
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        21,
+        27
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        24,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        24,
+        29
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "17_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        16,
+        20
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "18_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        16,
+        20
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "19_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        24
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "20_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        24
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "21_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "22_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "23_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        22,
+        26
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "case": "24_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        22,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        19,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        19,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        15,
+        21
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        15,
+        21
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        15,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        15,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        19
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        19
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        25,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        25,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        17,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        17,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        19,
+        23
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        19,
+        23
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        19,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        19,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        22,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        22,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        15,
+        21
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        15,
+        21
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        18,
+        20
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        18,
+        20
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        20,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        20,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "17_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        17
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "18_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        17
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "19_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        23
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "20_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        23
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "21_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "22_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "23_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "24_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        18,
+        19
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        18,
+        19
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        16,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        16,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        21,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        21,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        21,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        25,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        25,
+        30
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        16,
+        18
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        16,
+        18
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        21
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        21
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "17_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        21
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "case": "18_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        19,
+        21
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "00_fine",
+      "operation": "sham",
+      "pair_class": "sham",
+      "selected": []
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "01_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        19,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "02_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        19,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "03_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        22,
+        24
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "04_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        22,
+        24
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "05_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        22,
+        29
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "06_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        22,
+        29
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "07_fine",
+      "operation": "remove",
+      "pair_class": "high",
+      "selected": [
+        23,
+        29
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        23,
+        29
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "09_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        15,
+        20
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "10_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        15,
+        20
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "11_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        16,
+        17
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "12_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        16,
+        17
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "13_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        17,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "14_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        17,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "15_fine",
+      "operation": "remove",
+      "pair_class": "low",
+      "selected": [
+        20,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "16_fine",
+      "operation": "add",
+      "pair_class": "low",
+      "selected": [
+        20,
+        25
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "17_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        19
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "18_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        19
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "19_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        24
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "20_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        24
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "21_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "22_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        15,
+        26
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "23_fine",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        21
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "case": "24_fine",
+      "operation": "add",
+      "pair_class": "mixed",
+      "selected": [
+        18,
+        21
+      ]
+    }
+  ],
+  "excluded_population_pairs": [
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "08_fine",
+      "operation": "add",
+      "pair_class": "high",
+      "selected": [
+        26,
+        29
+      ]
+    }
+  ],
+  "solver_log_max": 1.6536783494526602e-06,
+  "source_clock_log_max": 0.01378768009867491,
+  "unresolved_fine_cases": [
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "case": "06_fine"
+    }
+  ],
+  "threshold_classification_disagreements": 2,
+  "formation": [
+    {
+      "history": 1101,
+      "mode": "contact",
+      "uniform_growth": 1.5328566134768533,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 8.881784197001252e-15,
+        "growth": -0.5455210079133057,
+        "N_log_sd": 3.759974216388405
+      }
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "uniform_growth": 0.9902949557544258,
+      "N_high": 9,
+      "G_high": 7,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.7763568394002505e-14,
+        "growth": -0.4624694230629806,
+        "N_log_sd": 3.293841817865229
+      }
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "uniform_growth": 1.5372947316218197,
+      "N_high": 7,
+      "G_high": 9,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 8.881784197001252e-15,
+        "growth": -0.6036377565236339,
+        "N_log_sd": 3.503275387761727
+      }
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "uniform_growth": 0.9902949557544258,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 8.881784197001252e-15,
+        "growth": -0.6385121908548224,
+        "N_log_sd": 3.2096229250747563
+      }
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "uniform_growth": 1.8058001479481711,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 8.881784197001252e-15,
+        "growth": -0.9925750062590065,
+        "N_log_sd": 4.2579536758967755
+      }
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "uniform_growth": 0.9902949557544258,
+      "N_high": 8,
+      "G_high": 8,
+      "intermediate": 0,
+      "autocrine_intermediate": 16,
+      "formation_endpoint": {
+        "residual": 1.7763568394002505e-14,
+        "growth": -0.6385121908548222,
+        "N_log_sd": 3.209622925074756
+      }
+    }
+  ],
+  "counts": [
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        -7.7715611723761e-16
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        1
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "drifted": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "other_original_changes": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 3,
+        "restored": 1
+      },
+      "recovery_fractions": [
+        -7.7715611723761e-16,
+        -7.7715611723761e-16,
+        -7.7715611723761e-16,
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "drifted": 1
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 2,
+        "restored": 2
+      },
+      "recovery_fractions": [
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "drifted": 1
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "partially_improved": 4
+      },
+      "recovery_fractions": [
+        0.22222222222222268,
+        0.22222222222222268,
+        0.22222222222222268,
+        0.22222222222222268
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "restored": 1
+      },
+      "recovery_fractions": [
+        0.8571428571428578
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5625,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 3,
+      "classifications": {
+        "restored": 2,
+        "partially_improved": 1
+      },
+      "recovery_fractions": [
+        0.8888888888888886,
+        0.8888888888888886,
+        0.22222222222222215
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        1,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        2
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 3,
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.8571428571428568,
+        0.8571428571428568,
+        0.0,
+        0.8571428571428568
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "drifted": 1
+      },
+      "recovery_fractions": [
+        0.0,
+        -7.999999999999975,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 3,
+      "classifications": {
+        "unchanged": 3
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 3,
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.8571428571428577,
+        0.8571428571428577,
+        0.8571428571428577,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "drifted": 1,
+        "preserved": 3
+      },
+      "recovery_fractions": [
+        -8.000000000000032,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 2,
+        "unchanged": 2
+      },
+      "recovery_fractions": [
+        0.8888888888888886,
+        0.0,
+        0.0,
+        0.8888888888888886
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 1,
+        "restored": 3
+      },
+      "recovery_fractions": [
+        0.0,
+        0.8571428571428568,
+        0.8571428571428568,
+        0.8571428571428568
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "drifted": 1,
+        "preserved": 3
+      },
+      "recovery_fractions": [
+        -7.999999999999975,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 2,
+        "unresolved": 1,
+        "restored": 1
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.8888888888888893,
+        0.8888888888888893
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.4375,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "restored": 1
+      },
+      "recovery_fractions": [
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 3,
+      "classifications": {
+        "restored": 3
+      },
+      "recovery_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1,
+        1,
+        1
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "restored": 1
+      },
+      "recovery_fractions": [
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 3,
+      "classifications": {
+        "restored": 3
+      },
+      "recovery_fractions": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1,
+        1,
+        1
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 3,
+      "classifications": {
+        "unchanged": 2,
+        "restored": 1
+      },
+      "recovery_fractions": [
+        -7.7715611723761e-16,
+        1.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        5,
+        3,
+        0
+      ],
+      "other_original_changes": [
+        1,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "drifted": 2,
+        "preserved": 2
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 3,
+      "classifications": {
+        "unchanged": 3
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "unchanged": 1
+      },
+      "recovery_fractions": [
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 4
+      },
+      "recovery_fractions": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 1,
+      "classifications": {
+        "restored": 1
+      },
+      "recovery_fractions": [
+        1.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        1
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "early",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fractions": [
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0
+      ],
+      "other_original_changes": [
+        0
+      ],
+      "added_changes": [
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fractions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "stage": "mature",
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fractions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "sham_fraction": 0.5,
+      "progenitor_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "other_original_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "added_changes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "challenges": [
+    {
+      "history": 1101,
+      "mode": "contact",
+      "retained": 8,
+      "switched": 8,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1101,
+      "mode": "global",
+      "retained": 7,
+      "switched": 9,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1102,
+      "mode": "contact",
+      "retained": 9,
+      "switched": 7,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1102,
+      "mode": "global",
+      "retained": 8,
+      "switched": 8,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1103,
+      "mode": "contact",
+      "retained": 8,
+      "switched": 8,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    },
+    {
+      "history": 1103,
+      "mode": "global",
+      "retained": 8,
+      "switched": 8,
+      "intermediate": 0,
+      "final_labels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "settled": true
+    }
+  ],
+  "biological_identity_established": false,
+  "irreversible_commitment_established": false,
+  "live_model_changed": false
+}

@@ -1,0 +1,56 @@
+{
+  "scoped_development_response_timing_accepted": true,
+  "reviewed_at": "2026-10-23T16:18:09.836634-04:00",
+  "histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "paths": 144,
+  "timestep_pairs": 72,
+  "registered_classifications": 48,
+  "resolved_counts": {
+    "18": {
+      "6": 2,
+      "24": 12
+    },
+    "78": {
+      "6": 12,
+      "24": 12
+    }
+  },
+  "metrics": {
+    "18": {
+      "max_chemical_log_timestep_error": 7.444474304438979e-05,
+      "max_waveform_clock_error": 0.007105711426561356,
+      "max_bdf_log_error": 7.426586015584128e-10,
+      "max_bdf_normalized_wave_error": 1.1237721064816242e-07
+    },
+    "78": {
+      "max_chemical_log_timestep_error": 1.141604607983497e-05,
+      "max_waveform_clock_error": 5.8526786507751005e-06,
+      "max_bdf_log_error": 2.138747070623619e-09,
+      "max_bdf_normalized_wave_error": 3.3470315977980614e-08
+    }
+  },
+  "reviews": {
+    "18": {
+      "path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-23-development-response-timing/t18/review.json",
+      "sha256": "f9d922250ffd04719905a5682f11909eeb2d5086420b5c4dbb42bfb591927e9e",
+      "protocol_sha256": "75050ab44c89e25797518f423f943b13b667b22b7c66bb21347b2feb2d9ef5c9"
+    },
+    "78": {
+      "path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-23-development-response-timing/t78/review.json",
+      "sha256": "e6c86aff2024abde76ae7830762c3e2900423464834999d492790815cce198cb",
+      "protocol_sha256": "366c4d7e95f3fa9511c043cdf361e951e279c9da3c427708bf658ea21baad8ce"
+    }
+  },
+  "supplementary_sha256": {
+    "archive/study-reviews/2026-10-23-development-response-timing/diagnostics.py": "840b466109c67e5881965e9d54e3aca81484e6a46c91e9d31d5212fe9468c540",
+    "archive/study-reviews/2026-10-23-development-response-timing/diagnostics.json": "20286355d09418a3299cf9cf5ca54c7860a5eb430c6658eeb7ff19b31f8a6685",
+    "archive/study-reviews/2026-10-23-development-response-timing/developmental-response-timing.png": "c851bc78aa131f262b039949fed7f6380a43ad353d3fd973a1caa9a48b15a8ce",
+    "docs/native_development_response_assessment.json": "6f26478b248f6d97885fbc6fa7e519a17b7c56e98466258349ee2aa9515ad02d",
+    "docs/development_response_timing_relaunch.json": "0dde3a2a3e23f0eacd8f1954ba00bbf9294d8e7b287185613b7e52d99dbfdc86"
+  },
+  "scope": "Three existing histories, retrospectively selected extrema, polarity branch only. Native t18/t78 chemical states, matched recipient contexts, fixed doses also used at accepted t258. Independent saved-data hashes/arrays, BDF, timestep and response audit; no independent full mechanical rerun, exact onset, autonomy or causal polarity claim."
+}

@@ -1,0 +1,1155 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "results": [
+        {
+          "method": "Radau",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.8522988188220065e-05,
+            "two": 4.774559854356915e-06
+          },
+          "budget_error": 2.836204053231005e-15,
+          "event_error": 3.918790061596122e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "nfev": 49251,
+          "njev": 235,
+          "nlu": 7618,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/fine_near_uniform_original/Radau.npz",
+          "native_sha256": "3638cc195fd999aeb4831ab7a3c4f960adb85fdf287fa7faf002e8f02b0fa647",
+          "samples_sha256": "82ac8fa1830934c36464061c472aa771ff66795e0737c6e56ad7f2de7d1d88aa",
+          "concentration_reference_log": {
+            "original": 2.3031265262834083e-07,
+            "tighter": 2.3006922895875373e-07
+          }
+        },
+        {
+          "method": "BDF",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.8540848588345834e-05,
+            "two": 4.7924202544566465e-06
+          },
+          "budget_error": 4.458574421774039e-15,
+          "event_error": 2.220446049250313e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "nfev": 29695,
+          "njev": 482,
+          "nlu": 2669,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/fine_near_uniform_original/BDF.npz",
+          "native_sha256": "0b71af221da4a597d1349e67b24d88102fb6abd926e459ed0dfac71fb9830645",
+          "samples_sha256": "6334b2ac4ba55060d473146f26696b67921e9658e1e133e5c38d595bab3bea5f",
+          "concentration_reference_log": {
+            "original": 7.301368753946005e-08,
+            "tighter": 7.332224736122534e-08
+          }
+        }
+      ],
+      "seconds": 19.52067308500409,
+      "completed_utc": "2026-10-29T12:46:41.608608+00:00",
+      "solver_log": 1.805739414830033e-07,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "results": [
+        {
+          "method": "Radau",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.852269999609236e-05,
+            "two": 4.774271662263779e-06
+          },
+          "budget_error": 8.493169609643142e-15,
+          "event_error": 2.0293232954490947e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "nfev": 109947,
+          "njev": 213,
+          "nlu": 16670,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/fine_near_uniform_tighter/Radau.npz",
+          "native_sha256": "5eba6641bd5efdcac86613c71be68f7c444e95026fa5b5d0d84bf5050b32dcf2",
+          "samples_sha256": "e9eb0f1d8cf74f06f491af51927de1b3aac0cb565a4ecc0de01c21e40b5a6b52",
+          "concentration_reference_log": {
+            "original": 1.0549371542855936e-08,
+            "tighter": 1.030557744937605e-08
+          }
+        },
+        {
+          "method": "BDF",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.8522040063106407e-05,
+            "two": 4.7736117293085055e-06
+          },
+          "budget_error": 6.689291138562676e-15,
+          "event_error": 2.0293232957025819e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "nfev": 63121,
+          "njev": 1090,
+          "nlu": 5899,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/fine_near_uniform_tighter/BDF.npz",
+          "native_sha256": "d39f3012817b1eb95292ef445b974efe0b89fa94db4decf5574713e27f5f35e3",
+          "samples_sha256": "9f33c9cf71cd4b466a6435279037c77bbda65ca61397d27fc1e7af5d7cdb4657",
+          "concentration_reference_log": {
+            "original": 3.3435041628069654e-08,
+            "tighter": 3.3285417199116324e-08
+          }
+        }
+      ],
+      "seconds": 34.27089965296909,
+      "completed_utc": "2026-10-29T12:46:56.359177+00:00",
+      "solver_log": 3.3083575109527846e-08,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "original",
+      "results": [
+        {
+          "method": "Radau",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.7455551254875672e-05,
+            "two": 6.87744661426495e-06
+          },
+          "budget_error": 4.865626598045731e-15,
+          "event_error": 4.022235564999116e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "nfev": 65228,
+          "njev": 234,
+          "nlu": 10348,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/fine_patterned_original/Radau.npz",
+          "native_sha256": "8001cab2d758ad572179ed4ff7ed5351e91286979369cdf2379c1f00c28d54e4",
+          "samples_sha256": "e084086d61567666cbaaf9eead736de2a97a60a456ac861a2bdf8b48caee1a27",
+          "concentration_reference_log": {
+            "original": 6.178949687401863e-08,
+            "tighter": 6.178149627334195e-08
+          }
+        },
+        {
+          "method": "BDF",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.7460746797205244e-05,
+            "two": 6.867117813933822e-06
+          },
+          "budget_error": 5.181708945086723e-15,
+          "event_error": 2.155067690406118e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "nfev": 33458,
+          "njev": 466,
+          "nlu": 3058,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/fine_patterned_original/BDF.npz",
+          "native_sha256": "cb9634cee270d9d0c60d640f09e809a35365a60f147b8130587e0afc8071c9f8",
+          "samples_sha256": "8d73401942d67624b5ad61d284a1da4056159316ddc594e1a13b2153255f316f",
+          "concentration_reference_log": {
+            "original": 1.2171305444434653e-07,
+            "tighter": 1.2171310329415366e-07
+          }
+        }
+      ],
+      "seconds": 21.367413721978664,
+      "completed_utc": "2026-10-29T12:46:43.455604+00:00",
+      "solver_log": 1.2932655132088363e-07,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "results": [
+        {
+          "method": "Radau",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.7455508062846935e-05,
+            "two": 6.877481702844366e-06
+          },
+          "budget_error": 5.05911848380248e-15,
+          "event_error": 4.00178878157594e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "nfev": 141339,
+          "njev": 211,
+          "nlu": 22434,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/fine_patterned_tighter/Radau.npz",
+          "native_sha256": "7a304e340e2a0482d3da7196ea9e4cf5ba620207b724285ae14804411e5fe960",
+          "samples_sha256": "5932c3e85889fa5ac54d2b62027bd091aade050ffab0b1a3d2946e2b4f90ea26",
+          "concentration_reference_log": {
+            "original": 1.2748664043109258e-08,
+            "tighter": 1.2837628877469592e-08
+          }
+        },
+        {
+          "method": "BDF",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.7454697345516265e-05,
+            "two": 6.878018330337498e-06
+          },
+          "budget_error": 5.863004544608771e-15,
+          "event_error": 4.286223170178068e-16,
+          "birth_log": 1.9034092062146355e-09,
+          "volume_adjustment": 1.903409208026119e-09,
+          "nfev": 78436,
+          "njev": 1261,
+          "nlu": 7167,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/fine_patterned_tighter/BDF.npz",
+          "native_sha256": "00a46084ea792e98a2a6ea019040d4ed7cfe1ede1a0e42ca6069f5902f86a347",
+          "samples_sha256": "b74c3513a78c522ad88a5874bce008d7785cfd0c79f7b8b4f9d96b811eaa1475",
+          "concentration_reference_log": {
+            "original": 8.664932733755678e-09,
+            "tighter": 8.748438823959613e-09
+          }
+        }
+      ],
+      "seconds": 38.92999675590545,
+      "completed_utc": "2026-10-29T12:47:01.018466+00:00",
+      "solver_log": 1.209645332134351e-08,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "results": [
+        {
+          "method": "Radau",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.3675023720083343e-06,
+            "two": 3.4145377026702734e-07
+          },
+          "budget_error": 3.4820038596358566e-15,
+          "event_error": 3.9306341245706634e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "nfev": 56509,
+          "njev": 200,
+          "nlu": 7908,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/refined_near_uniform_original/Radau.npz",
+          "native_sha256": "2d7839b90697df113fe512e19b4ba6602de0550642c0e9a08d84b438472cc9fb",
+          "samples_sha256": "8ead854253f87d63387609f587f37d115a41db221f48126eb5cff51cde1409b3",
+          "concentration_reference_log": {
+            "original": 8.880826590568465e-08,
+            "tighter": 8.880625284947518e-08
+          }
+        },
+        {
+          "method": "BDF",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.72807275764532e-06,
+            "two": 7.020357426076761e-07
+          },
+          "budget_error": 4.305228955189837e-15,
+          "event_error": 2.0123610871225298e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "nfev": 25633,
+          "njev": 245,
+          "nlu": 2271,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/refined_near_uniform_original/BDF.npz",
+          "native_sha256": "2206a68a68b2d25d7f9b1928a2af8908323a1820fe8b830d87e5113f91036d9a",
+          "samples_sha256": "aefa211257bab1a9442138fb37cb5b2bfb283931f0551db5bd71a19924926172",
+          "concentration_reference_log": {
+            "original": 2.9642348061878025e-07,
+            "tighter": 2.963965112951167e-07
+          }
+        }
+      ],
+      "seconds": 20.81798524991609,
+      "completed_utc": "2026-10-29T12:46:42.906624+00:00",
+      "solver_log": 3.6071063358754083e-07,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "results": [
+        {
+          "method": "Radau",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.4341950582163246e-06,
+            "two": 4.081324958187359e-07
+          },
+          "budget_error": 4.555449197438594e-15,
+          "event_error": 3.938169045977102e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "nfev": 139960,
+          "njev": 190,
+          "nlu": 20112,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/refined_near_uniform_tighter/Radau.npz",
+          "native_sha256": "9b8b439f782f983bad58b6902d35ac277275a8f1d43ba9d6094c84dcdf151b52",
+          "samples_sha256": "5178412d2c2660f9aaf9119aecd1ee13c64e7895f9b06c3e2e49dedef146282e",
+          "concentration_reference_log": {
+            "original": 1.7394449285097477e-08,
+            "tighter": 1.7392436006699638e-08
+          }
+        },
+        {
+          "method": "BDF",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 1.465444662796172e-06,
+            "two": 4.3917068888323465e-07
+          },
+          "budget_error": 7.465111134681153e-15,
+          "event_error": 3.9610597645897027e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "nfev": 70513,
+          "njev": 606,
+          "nlu": 6589,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/refined_near_uniform_tighter/BDF.npz",
+          "native_sha256": "8f5519e31d8a1983c5a356cc93cf0fe14ff533b9dd59a40b3ff6107388131a22",
+          "samples_sha256": "749a051241f63f5a0252b97652129e32b6db41c3f181c9c83ff08aaf2e359859",
+          "concentration_reference_log": {
+            "original": 6.122896322002039e-08,
+            "tighter": 6.122775130049252e-08
+          }
+        }
+      ],
+      "seconds": 38.62250833702274,
+      "completed_utc": "2026-10-29T12:47:00.711243+00:00",
+      "solver_log": 5.034272760730218e-08,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "original",
+      "results": [
+        {
+          "method": "Radau",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 6.86852374475326e-06,
+            "two": 1.6316445068635095e-06
+          },
+          "budget_error": 5.08683822281712e-15,
+          "event_error": 4.115514773212145e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "nfev": 66328,
+          "njev": 185,
+          "nlu": 8568,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/refined_patterned_original/Radau.npz",
+          "native_sha256": "387e528ec6198cbabd01e91cca58f015833c153e46b3e2ccd03173d2a9ef78ec",
+          "samples_sha256": "b0b15740e2e759a0d0dc3917cd18a7d1694085bf0bc883f27a8e2cce2a7dff2a",
+          "concentration_reference_log": {
+            "original": 4.526206840146138e-08,
+            "tighter": 4.5300707491637774e-08
+          }
+        },
+        {
+          "method": "BDF",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 6.880076536439844e-06,
+            "two": 1.6431972986547933e-06
+          },
+          "budget_error": 4.895636623560365e-15,
+          "event_error": 4.2736259422300305e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "nfev": 27934,
+          "njev": 213,
+          "nlu": 2602,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/refined_patterned_original/BDF.npz",
+          "native_sha256": "1338361359757199fe29af7adf448f9f58a3254d2c3f232a9af0d4ebe84ef27a",
+          "samples_sha256": "40148ec733ca5d9c465949e51c83e2016c1dd0482f6cd8168691b7e05ebbcf39",
+          "concentration_reference_log": {
+            "original": 1.1481760216243981e-07,
+            "tighter": 1.1481776225658158e-07
+          }
+        }
+      ],
+      "seconds": 21.346697779139504,
+      "completed_utc": "2026-10-29T12:46:43.435256+00:00",
+      "solver_log": 1.1561048154297538e-07,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "results": [
+        {
+          "method": "Radau",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 6.875059795503425e-06,
+            "two": 1.63818055764746e-06
+          },
+          "budget_error": 6.701084794692634e-15,
+          "event_error": 4.297293231390864e-16,
+          "birth_log": 1.8106280902636125e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "nfev": 175903,
+          "njev": 175,
+          "nlu": 26714,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/refined_patterned_tighter/Radau.npz",
+          "native_sha256": "85d994956cfa5e961e3a480139a5724eadbee7389a7d678f794dcbf783c30466",
+          "samples_sha256": "0552082cc5af714e7ec9a4272a8324641e2e0d1589b14b0f64628e1fe17593de",
+          "concentration_reference_log": {
+            "original": 9.89849974861023e-09,
+            "tighter": 9.879657265667233e-09
+          }
+        },
+        {
+          "method": "BDF",
+          "passed": true,
+          "checks": {
+            "online_reference": true,
+            "budget": true,
+            "event": true,
+            "birth": true,
+            "volume_adjustment": true,
+            "concentration_reference": true
+          },
+          "online_log": {
+            "one": 6.8740587622454414e-06,
+            "two": 1.6371795244762341e-06
+          },
+          "budget_error": 4.991764773693256e-15,
+          "event_error": 5.132688823786363e-16,
+          "birth_log": 1.810627868219008e-09,
+          "volume_adjustment": 1.8106278698581946e-09,
+          "nfev": 76272,
+          "njev": 585,
+          "nlu": 7427,
+          "native_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/amount-reference-recovery/refined_patterned_tighter/BDF.npz",
+          "native_sha256": "83f716a44db0e201f587044c20cb335118da3ee3ed6d37e60ce1196dc6fd1e7a",
+          "samples_sha256": "b659a93fdaa7061f97b742b4fb0e88bc56168a0f724317fa7b8d6fc7f345efe0",
+          "concentration_reference_log": {
+            "original": 2.4560609466575422e-08,
+            "tighter": 2.456060968862002e-08
+          }
+        }
+      ],
+      "seconds": 45.92691772105172,
+      "completed_utc": "2026-10-29T12:47:08.015736+00:00",
+      "solver_log": 2.4018121558055077e-08,
+      "passed": true
+    }
+  ],
+  "refinement": [
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "method": "Radau",
+      "max_log": 2.1976593328358198e-07,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "method": "BDF",
+      "max_log": 7.663581297891389e-08,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "method": "Radau",
+      "max_log": 6.213420882104817e-08,
+      "passed": true
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "method": "BDF",
+      "max_log": 1.2014352368449504e-07,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "method": "Radau",
+      "max_log": 7.141762326295859e-08,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "method": "BDF",
+      "max_log": 2.650318941356687e-07,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "method": "Radau",
+      "max_log": 4.5181535713476764e-08,
+      "passed": true
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "method": "BDF",
+      "max_log": 1.1373327476968683e-07,
+      "passed": true
+    }
+  ],
+  "profiles": [
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "original",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "original",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "fine",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "original",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "tolerance": "tighter",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 16,
+          "G_high": 16,
+          "intermediate": 0,
+          "resolved_maternal": 0,
+          "retained_resolved": 0,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "original",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "original",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "method": "Radau",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        }
+      }
+    },
+    {
+      "clock": "refined",
+      "start": "patterned",
+      "tolerance": "tighter",
+      "method": "BDF",
+      "profiles": {
+        "0.15/0.85": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.2/0.8": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        },
+        "0.25/0.75": {
+          "N_high": 18,
+          "G_high": 14,
+          "intermediate": 0,
+          "resolved_maternal": 32,
+          "retained_resolved": 32,
+          "online_labels_equal": true
+        }
+      }
+    }
+  ],
+  "original_nonreference_checks_passed": true,
+  "concentration_radau_refinement_passed": true,
+  "historical_failed_audits_preserved": true,
+  "independent_histories": [
+    1101
+  ],
+  "new_histories": 0,
+  "assessed_utc": "2026-10-29T12:47:17.117889+00:00",
+  "protocol_sha256": "cdc850c364f714b6fd714eb125bed7e4af3712e2a86c95c72f003530faeabf06",
+  "source_sha256": "f571c00bd9f8e48a6cb7c2467d3da9ae933536436bd908d83a84b2818833164b"
+}

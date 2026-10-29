@@ -1,0 +1,589 @@
+{
+  "observed_at": "2026-10-22T19:19:09.998473-04:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/development-response-timing",
+  "completed": 101,
+  "total": 144,
+  "paired_comparisons": 50,
+  "all_recorded_checks_pass": true,
+  "current": "h1102_low_low_plus_refined",
+  "progress": {
+    "elapsed": 7.8,
+    "horizon": 24.0,
+    "seconds": 376.4927867720253,
+    "audit": {
+      "max_volume_error": 0.010588026129363826,
+      "min_radius": 8.518424127826249,
+      "max_clipping": 0.0,
+      "dilution_amount_error": 3.3306690738754696e-16
+    }
+  },
+  "stage_results": {
+    "t18": {
+      "status": {
+        "state": "completed_pending_review",
+        "completed": 72,
+        "total": 72,
+        "seconds": 59278.65012590302
+      },
+      "completed": 72,
+      "pairs": 36,
+      "response_records": [
+        {
+          "history": 1101,
+          "label": "minus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.001182853312626775,
+            "refined": 0.0011828613891995293
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.007105711426561356,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1101,
+          "label": "minus",
+          "window": 24.0,
+          "distances": {
+            "fine": 3.0940621869611804,
+            "refined": 3.0941317960072436
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.007105711426561356,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1101,
+          "label": "plus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.0012055367598043606,
+            "refined": 0.0012055450741616956
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.0012174016601989024,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1101,
+          "label": "plus",
+          "window": 24.0,
+          "distances": {
+            "fine": 1.4821493257268665,
+            "refined": 1.4818861242899795
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0012174016601989024,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1101,
+          "label": "minus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.0007594518149226187,
+            "refined": 0.0007594481549784835
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.0007707076131140411,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1101,
+          "label": "minus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.0336412775138925,
+            "refined": 0.033646639237283886
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0007707076131140411,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1101,
+          "label": "plus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.0007469345887701239,
+            "refined": 0.0007469317389619085
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.0003913034366860302,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1101,
+          "label": "plus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.027211462801665507,
+            "refined": 0.02718977501788413
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0003913034366860302,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1102,
+          "label": "minus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.01243254675457147,
+            "refined": 0.012432658423713295
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.003066117286067538,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1102,
+          "label": "minus",
+          "window": 24.0,
+          "distances": {
+            "fine": 21.25083424748552,
+            "refined": 21.24995683984079
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.003066117286067538,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1102,
+          "label": "plus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.012706848923246755,
+            "refined": 0.012706929070537947
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0006257242361229487,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1102,
+          "label": "plus",
+          "window": 24.0,
+          "distances": {
+            "fine": 8.889977446047624,
+            "refined": 8.889782063187276
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0006257242361229487,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1102,
+          "label": "minus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.008707887238757196,
+            "refined": 0.008707867753287928
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.0011470417661278987,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1102,
+          "label": "minus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.4748207024690344,
+            "refined": 0.47482467397935535
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0011470417661278987,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1102,
+          "label": "plus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.00856337150215565,
+            "refined": 0.008563351556256859
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.0011311565376246335,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1102,
+          "label": "plus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.47898607082532957,
+            "refined": 0.47894625681621433
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0011311565376246335,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1103,
+          "label": "minus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.005906710217433619,
+            "refined": 0.005906790586435993
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.0016064920090741452,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1103,
+          "label": "minus",
+          "window": 24.0,
+          "distances": {
+            "fine": 13.752304127997748,
+            "refined": 13.752316107751488
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0016064920090741452,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1103,
+          "label": "plus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.006120152845945353,
+            "refined": 0.006120220052984897
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.0004066260681625522,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1103,
+          "label": "plus",
+          "window": 24.0,
+          "distances": {
+            "fine": 10.782415426621595,
+            "refined": 10.782368100641298
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0004066260681625522,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1103,
+          "label": "minus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.004857896523146282,
+            "refined": 0.004857885087277738
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.0011427085338269194,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1103,
+          "label": "minus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.5219824131080006,
+            "refined": 0.5219340913711505
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0011427085338269194,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1103,
+          "label": "plus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.004760983424447058,
+            "refined": 0.004760970566632852
+          },
+          "threshold": 0.01,
+          "resolved": false,
+          "clock_waveform_max": 0.0007487807339536801,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1103,
+          "label": "plus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.9855973058185358,
+            "refined": 0.9855094358851151
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 0.0007487807339536801,
+          "recipient_context": "low"
+        }
+      ],
+      "seconds_by_level": {
+        "fine": [
+          939.8275367100141,
+          683.9358431040309,
+          722.3631362030283,
+          690.7444332069717,
+          633.4285678900196,
+          574.2813032150152,
+          556.8093108899775,
+          558.7107981379959,
+          556.5323942340328,
+          704.6114164509927,
+          730.8930052270298,
+          727.0966952129966,
+          557.6464890289935,
+          558.3475073840236,
+          557.7518678580527,
+          557.025995952019,
+          579.6414703300106,
+          558.0490766919684,
+          558.3335748749669,
+          560.2364698820165,
+          558.8955768609885,
+          559.197743553028,
+          556.6899771939497,
+          557.4351226610015,
+          557.4026825299952,
+          558.5291224960238,
+          560.4850672399625,
+          557.7528253360069,
+          558.4295933760004,
+          559.0056274380186,
+          558.5097729000263,
+          559.1531402039691,
+          557.8725759679801,
+          558.9009090539766,
+          558.7188296460081,
+          557.4260030559963
+        ],
+        "refined": [
+          1339.3417529970175,
+          1135.4798597259796,
+          1140.6076859799796,
+          1069.4382005439838,
+          1092.2200107409735,
+          1034.2965592410183,
+          1050.6710077560274,
+          992.188457893033,
+          991.3077938549686,
+          991.9730789299938,
+          1181.5007909649867,
+          1169.0316148709971,
+          1439.3337082280195,
+          992.3942780750222,
+          992.2863006549887,
+          991.0533805679879,
+          992.2146758420276,
+          992.5721788199735,
+          992.7654965060065,
+          999.3720191090251,
+          994.8536790669896,
+          993.2178255860345,
+          993.1595767000108,
+          991.4843385109561,
+          991.5277079750085,
+          992.7845152189839,
+          993.8153842530446,
+          993.1570773410494,
+          992.9188812979846,
+          992.8414391099941,
+          993.375753979024,
+          993.9272164010326,
+          995.1738498919876,
+          994.2256328400108,
+          994.8579625259736,
+          995.8286299100146
+        ]
+      }
+    },
+    "t78": {
+      "status": {
+        "state": "running",
+        "completed": 29,
+        "total": 72,
+        "current": "h1102_low_low_plus_refined",
+        "seconds": 23146.047024393047
+      },
+      "completed": 29,
+      "pairs": 14,
+      "response_records": [
+        {
+          "history": 1101,
+          "label": "minus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.4577186848476482,
+            "refined": 0.4577198777928943
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 3.81992020526134e-06,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1101,
+          "label": "minus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.2288610278031676,
+            "refined": 0.2288616246030154
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 3.81992020526134e-06,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1101,
+          "label": "plus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.45747176606730183,
+            "refined": 0.4574728078386494
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 3.61966742667974e-06,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1101,
+          "label": "plus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.22873758793874618,
+            "refined": 0.22873810850610773
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 3.61966742667974e-06,
+          "recipient_context": "high"
+        },
+        {
+          "history": 1101,
+          "label": "minus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.5294772217731581,
+            "refined": 0.5294778336330241
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 2.9010452249345065e-06,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1101,
+          "label": "minus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.2691142669388058,
+            "refined": 0.26911452020408144
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 2.9010452249345065e-06,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1101,
+          "label": "plus",
+          "window": 6.0,
+          "distances": {
+            "fine": 0.528616581867192,
+            "refined": 0.5286169804082108
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 2.6513483850632014e-06,
+          "recipient_context": "low"
+        },
+        {
+          "history": 1101,
+          "label": "plus",
+          "window": 24.0,
+          "distances": {
+            "fine": 0.2686398508362233,
+            "refined": 0.2686399711074084
+          },
+          "threshold": 0.01,
+          "resolved": true,
+          "clock_waveform_max": 2.6513483850632014e-06,
+          "recipient_context": "low"
+        }
+      ],
+      "seconds_by_level": {
+        "fine": [
+          558.2470991429873,
+          559.8083342520404,
+          557.909135007998,
+          559.029974072997,
+          571.569450257055,
+          559.004280100984,
+          557.9937083559926,
+          675.5788291729987,
+          556.5879101390019,
+          556.3029705900117,
+          664.6713507339591,
+          671.8293929389911,
+          560.9437892709975,
+          558.5252754560206,
+          557.5952172789839
+        ],
+        "refined": [
+          993.1702275120188,
+          994.9463130320073,
+          994.4645478709717,
+          1108.299428187951,
+          992.7038617199869,
+          994.1802277420065,
+          994.1032733910251,
+          995.6156660609995,
+          992.7651457599713,
+          1127.801943471015,
+          1111.7703928260016,
+          994.74823633302,
+          995.0559131089831,
+          994.5275744189858
+        ]
+      }
+    }
+  },
+  "mean_path_seconds_t78": {
+    "fine": 581.7064477847346,
+    "refined": 1020.296625102496
+  },
+  "remaining_hours": 9.523852324711754,
+  "estimated_completion": "2026-10-23T04:50:35.866842-04:00",
+  "conditional_range": [
+    "2026-10-23T03:24:52.986587-04:00",
+    "2026-10-23T06:16:18.747097-04:00"
+  ],
+  "maximum_recorded_chemical_log_timestep_error": 7.444474304438979e-05,
+  "maximum_recorded_response_clock_error": 0.007105711426561356,
+  "final_acceptance": false
+}

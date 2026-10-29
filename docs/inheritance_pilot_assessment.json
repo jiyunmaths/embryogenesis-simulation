@@ -1,0 +1,490 @@
+{
+  "accepted_bounded_inheritance_pilot": true,
+  "reviewed_utc": "2026-10-28T21:02:20.301848+00:00",
+  "study_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/inheritance-pilot",
+  "saved_data_audit": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-inheritance-pilot/review.json",
+  "audit_sha256": "5406aa10905fab33c898390f1a086218f02818dc2cc0f1408a8ee22e668c0144",
+  "audit_script_sha256": "ee508df7a1a162b9fbb0bca2947d842b5b3386d19e18c2e201fc066cde7c8aba",
+  "independent_histories": 1,
+  "new_histories": 0,
+  "paths": 6,
+  "simulation_completed_utc": "2026-10-28T20:47:47.498360+00:00",
+  "simulation_wall_seconds": 22411.019569,
+  "simulation_seconds_remaining": 0,
+  "metrics": {
+    "h1101_no_division_fine": {
+      "late_contrast": 1.628759989231488,
+      "thresholds": {
+        "0.05": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        },
+        "0.1": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        },
+        "0.2": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        }
+      }
+    },
+    "h1101_no_division_refined": {
+      "late_contrast": 1.628760144326466,
+      "thresholds": {
+        "0.05": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        },
+        "0.1": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        },
+        "0.2": {
+          "retained": 16,
+          "switched": 0,
+          "unresolved": 0,
+          "total": 16,
+          "family_counts": {
+            "0": 0,
+            "1": 16,
+            "2": 0
+          },
+          "confusion": {
+            "-1": {
+              "-1": 8,
+              "0": 0,
+              "1": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 8
+            }
+          }
+        }
+      }
+    },
+    "h1101_zero_noise_fine": {
+      "late_contrast": 1.3851909513636924,
+      "thresholds": {
+        "0.05": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.1": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.2": {
+          "retained": 15,
+          "switched": 8,
+          "unresolved": 9,
+          "total": 32,
+          "family_counts": {
+            "0": 3,
+            "1": 11,
+            "2": 2
+          },
+          "confusion": {
+            "-1": {
+              "-1": 9,
+              "0": 7,
+              "1": 0
+            },
+            "1": {
+              "-1": 8,
+              "0": 2,
+              "1": 6
+            }
+          }
+        }
+      },
+      "frozen": {
+        "retained": 19,
+        "changed_roles_vs_moving": 5,
+        "late_contrast": 1.3305823666691665,
+        "BDF_log_error": 3.411368929007175e-08
+      }
+    },
+    "h1101_zero_noise_refined": {
+      "late_contrast": 1.385154181216552,
+      "thresholds": {
+        "0.05": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.1": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.2": {
+          "retained": 15,
+          "switched": 8,
+          "unresolved": 9,
+          "total": 32,
+          "family_counts": {
+            "0": 3,
+            "1": 11,
+            "2": 2
+          },
+          "confusion": {
+            "-1": {
+              "-1": 9,
+              "0": 7,
+              "1": 0
+            },
+            "1": {
+              "-1": 8,
+              "0": 2,
+              "1": 6
+            }
+          }
+        }
+      },
+      "frozen": {
+        "retained": 19,
+        "changed_roles_vs_moving": 5,
+        "late_contrast": 1.3305353084301608,
+        "BDF_log_error": 3.3752183908886124e-08
+      }
+    },
+    "h1101_standard_noise_fine": {
+      "late_contrast": 1.3851909513634573,
+      "thresholds": {
+        "0.05": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.1": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.2": {
+          "retained": 15,
+          "switched": 8,
+          "unresolved": 9,
+          "total": 32,
+          "family_counts": {
+            "0": 3,
+            "1": 11,
+            "2": 2
+          },
+          "confusion": {
+            "-1": {
+              "-1": 9,
+              "0": 7,
+              "1": 0
+            },
+            "1": {
+              "-1": 8,
+              "0": 2,
+              "1": 6
+            }
+          }
+        }
+      },
+      "frozen": {
+        "retained": 19,
+        "changed_roles_vs_moving": 5,
+        "late_contrast": 1.3305823666688514,
+        "BDF_log_error": 1.891258944453078e-07
+      }
+    },
+    "h1101_standard_noise_refined": {
+      "late_contrast": 1.3851541812163173,
+      "thresholds": {
+        "0.05": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.1": {
+          "retained": 20,
+          "switched": 11,
+          "unresolved": 1,
+          "total": 32,
+          "family_counts": {
+            "0": 2,
+            "1": 8,
+            "2": 6
+          },
+          "confusion": {
+            "-1": {
+              "-1": 14,
+              "0": 1,
+              "1": 1
+            },
+            "1": {
+              "-1": 10,
+              "0": 0,
+              "1": 6
+            }
+          }
+        },
+        "0.2": {
+          "retained": 15,
+          "switched": 8,
+          "unresolved": 9,
+          "total": 32,
+          "family_counts": {
+            "0": 3,
+            "1": 11,
+            "2": 2
+          },
+          "confusion": {
+            "-1": {
+              "-1": 9,
+              "0": 7,
+              "1": 0
+            },
+            "1": {
+              "-1": 8,
+              "0": 2,
+              "1": 6
+            }
+          }
+        }
+      },
+      "frozen": {
+        "retained": 19,
+        "changed_roles_vs_moving": 5,
+        "late_contrast": 1.330535308429916,
+        "BDF_log_error": 1.7832486037816508e-07
+      }
+    }
+  },
+  "limits": [
+    "One existing history; imposed one-generation schedule; original zero-basal kinetics; feedback off",
+    "CPU/GPU and exact restart records verified, not independently rerun",
+    "Relative chemical roles, no autonomous fate or biological lineage identity",
+    "No new spatial convergence or repeated-development cohort"
+  ]
+}

@@ -1,0 +1,2644 @@
+{
+  "saved_data_audit_passed": true,
+  "reviewed_utc": "2026-10-28T21:11:07.220455+00:00",
+  "protocol_sha256": "f74bbcdb0ca65adf53d9c6c772744dfa1d89edbe0a0d1b83955d5d8513d2e617",
+  "summary_sha256": "7ff7e0535a8b05e2e1fc36191112d78948e4d7e65a6c8fcf9842ec2692524f22",
+  "review_source_sha256": "83386ed99d8fafe793cdcfc9c75be80cebc59ea8bc6097aea3cd45f04b1914f7",
+  "independent_histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "new_histories": 0,
+  "checked_intervention_trajectories": 300,
+  "checked_baseline_trajectories": 12,
+  "solver_log_max": 1.763090808304499e-06,
+  "source_clock_log_max": 0.00907987830622113,
+  "amount_accounting_absolute_max": 7.771561172376096e-16,
+  "connected_component_counts": [
+    1
+  ],
+  "threshold_classification_disagreements": 0,
+  "counts": [
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 2,
+        "unchanged": 2
+      },
+      "recovery_fraction": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "drifted": 1
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "restored": 1,
+        "unchanged": 3
+      },
+      "recovery_fraction": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1101,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 3,
+        "unresolved": 1
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1102,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.0,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "sham",
+      "pair_class": "sham",
+      "nested_cases": 1,
+      "classifications": {
+        "preserved": 1
+      },
+      "recovery_fraction": [
+        null
+      ],
+      "initial_fraction": [
+        0.5
+      ],
+      "final_fraction": [
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ],
+      "final_fraction": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855,
+        0.42857142857142855
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ],
+      "final_fraction": [
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714,
+        0.5714285714285714
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "remove",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "high",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "final_fraction": [
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556,
+        0.5555555555555556
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "low",
+      "nested_cases": 4,
+      "classifications": {
+        "unchanged": 4
+      },
+      "recovery_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ],
+      "final_fraction": [
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444,
+        0.4444444444444444
+      ]
+    },
+    {
+      "history": 1103,
+      "rho": 0.01,
+      "operation": "add",
+      "pair_class": "mixed",
+      "nested_cases": 4,
+      "classifications": {
+        "preserved": 4
+      },
+      "recovery_fraction": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "final_fraction": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "restored_cases": [
+    {
+      "case": "02_fine",
+      "history": 1101,
+      "rho": 0.0,
+      "clock": "fine",
+      "pair_class": "high",
+      "selected": [
+        17,
+        25
+      ],
+      "operation": "add",
+      "components": 1,
+      "amount_error": 3.076725150718086e-17,
+      "endpoints": {
+        "Radau": {
+          "parameter": 0.0,
+          "residual": 8.881784197001252e-16,
+          "growth": -0.37736282388435394,
+          "unstable_modes": 0,
+          "log_contrast": 1.565452114459568,
+          "uniform_distance": 1.4997316062254873
+        },
+        "BDF": {
+          "parameter": 0.0,
+          "residual": 6.1201044232461754e-15,
+          "growth": -0.3773628238843732,
+          "unstable_modes": 0,
+          "log_contrast": 1.5654521144595686,
+          "uniform_distance": 1.4997316062254875
+        }
+      },
+      "outcomes": {
+        "Radau": {
+          "0.05": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.565452114459568,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.1": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.565452114459568,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.2": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.565452114459568,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          }
+        },
+        "BDF": {
+          "0.05": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.5654521144595686,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.1": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.5654521144595686,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.2": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.5654521144595686,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          }
+        }
+      },
+      "numerically_passed": true,
+      "solver_log": 1.680245004080172e-07,
+      "evaluations": {
+        "Radau": 6646,
+        "BDF": 2014
+      },
+      "arrays_sha256": "ae38c8d338d4151a09960179ea663e04e673b40692c895469565ffa69cdd5440",
+      "clock_log_error": 0.0003085834881696736,
+      "clock_outcomes_agree": true,
+      "clock_passed": true
+    },
+    {
+      "case": "04_fine",
+      "history": 1101,
+      "rho": 0.0,
+      "clock": "fine",
+      "pair_class": "high",
+      "selected": [
+        20,
+        25
+      ],
+      "operation": "add",
+      "components": 1,
+      "amount_error": 1.2306900602872343e-16,
+      "endpoints": {
+        "Radau": {
+          "parameter": 0.0,
+          "residual": 8.881784197001252e-16,
+          "growth": -0.6956468016215616,
+          "unstable_modes": 0,
+          "log_contrast": 1.5393890226738405,
+          "uniform_distance": 1.461152152848422
+        },
+        "BDF": {
+          "parameter": 0.0,
+          "residual": 1.9984014443252818e-15,
+          "growth": -0.6956468016215609,
+          "unstable_modes": 0,
+          "log_contrast": 1.539389022673838,
+          "uniform_distance": 1.461152152848419
+        }
+      },
+      "outcomes": {
+        "Radau": {
+          "0.05": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.5393890226738403,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.1": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.5393890226738403,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.2": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.5393890226738403,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          }
+        },
+        "BDF": {
+          "0.05": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.5393890226737763,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.1": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.5393890226737763,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.2": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.5393890226737763,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          }
+        }
+      },
+      "numerically_passed": true,
+      "solver_log": 1.763090808304499e-06,
+      "evaluations": {
+        "Radau": 8524,
+        "BDF": 2506
+      },
+      "arrays_sha256": "9255e8171f3dfb27d655c0da68e211346ba5e663b51007d9f97459aecd7ba7a2",
+      "clock_log_error": 0.00907987830622113,
+      "clock_outcomes_agree": true,
+      "clock_passed": true
+    },
+    {
+      "case": "02_fine",
+      "history": 1101,
+      "rho": 0.01,
+      "clock": "fine",
+      "pair_class": "high",
+      "selected": [
+        17,
+        25
+      ],
+      "operation": "add",
+      "components": 1,
+      "amount_error": 1.8167319431437325e-16,
+      "endpoints": {
+        "Radau": {
+          "parameter": 0.01,
+          "residual": 1.5543122344752192e-15,
+          "growth": -0.4006798062543065,
+          "unstable_modes": 0,
+          "log_contrast": 1.4600776058380072,
+          "uniform_distance": 1.4013294852300318
+        },
+        "BDF": {
+          "parameter": 0.01,
+          "residual": 5.652422974122828e-14,
+          "growth": -0.4006798062544382,
+          "unstable_modes": 0,
+          "log_contrast": 1.4600776058380103,
+          "uniform_distance": 1.4013294852300335
+        }
+      },
+      "outcomes": {
+        "Radau": {
+          "0.05": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.4600776058380072,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.1": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.4600776058380072,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.2": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.4600776058380072,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          }
+        },
+        "BDF": {
+          "0.05": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.4600776058380025,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.1": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.4600776058380025,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.2": {
+            "classification": "restored",
+            "usable": true,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5555555555555556,
+            "final_fraction": 0.5,
+            "initial_error": 0.05555555555555558,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.05555555555555558,
+            "recovery_fraction": 1.0,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              1
+            ],
+            "late_min_contrast": 1.4600776058380025,
+            "low_to_high_original": 0,
+            "high_to_low_original": 1,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          }
+        }
+      },
+      "numerically_passed": true,
+      "solver_log": 5.786965570953659e-07,
+      "evaluations": {
+        "Radau": 7129,
+        "BDF": 2042
+      },
+      "arrays_sha256": "284b52d8f136105400a24d760c29fddc1830f5a47a7f3384f70a172ec676196c",
+      "clock_log_error": 0.001019301427975051,
+      "clock_outcomes_agree": true,
+      "clock_passed": true
+    }
+  ],
+  "unresolved_cases": [
+    {
+      "case": "24_fine",
+      "history": 1101,
+      "rho": 0.01,
+      "clock": "fine",
+      "pair_class": "mixed",
+      "selected": [
+        25,
+        26
+      ],
+      "operation": "add",
+      "components": 1,
+      "amount_error": 2.7250979147155987e-16,
+      "endpoints": {
+        "Radau": {
+          "parameter": 0.01,
+          "residual": 7.995579621217566e-06,
+          "growth": -0.016750281985258245,
+          "unstable_modes": 0,
+          "log_contrast": 1.4586652035326402,
+          "uniform_distance": 1.4059451328151933
+        },
+        "BDF": {
+          "parameter": 0.01,
+          "residual": 7.9955826200271e-06,
+          "growth": -0.01675028205865523,
+          "unstable_modes": 0,
+          "log_contrast": 1.4586652035332783,
+          "uniform_distance": 1.4059451328143375
+        }
+      },
+      "outcomes": {
+        "Radau": {
+          "0.05": {
+            "classification": "unresolved",
+            "usable": false,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5,
+            "final_fraction": 0.5,
+            "initial_error": 0.0,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.0,
+            "recovery_fraction": null,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1
+            ],
+            "late_min_contrast": 1.4586652035326402,
+            "low_to_high_original": 0,
+            "high_to_low_original": 0,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.1": {
+            "classification": "unresolved",
+            "usable": false,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5,
+            "final_fraction": 0.5,
+            "initial_error": 0.0,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.0,
+            "recovery_fraction": null,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1
+            ],
+            "late_min_contrast": 1.4586652035326402,
+            "low_to_high_original": 0,
+            "high_to_low_original": 0,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.2": {
+            "classification": "unresolved",
+            "usable": false,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5,
+            "final_fraction": 0.5,
+            "initial_error": 0.0,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.0,
+            "recovery_fraction": null,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1
+            ],
+            "late_min_contrast": 1.4586652035326402,
+            "low_to_high_original": 0,
+            "high_to_low_original": 0,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          }
+        },
+        "BDF": {
+          "0.05": {
+            "classification": "unresolved",
+            "usable": false,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5,
+            "final_fraction": 0.5,
+            "initial_error": 0.0,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.0,
+            "recovery_fraction": null,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1
+            ],
+            "late_min_contrast": 1.4586652035332783,
+            "low_to_high_original": 0,
+            "high_to_low_original": 0,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.1": {
+            "classification": "unresolved",
+            "usable": false,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5,
+            "final_fraction": 0.5,
+            "initial_error": 0.0,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.0,
+            "recovery_fraction": null,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1
+            ],
+            "late_min_contrast": 1.4586652035332783,
+            "low_to_high_original": 0,
+            "high_to_low_original": 0,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          },
+          "0.2": {
+            "classification": "unresolved",
+            "usable": false,
+            "late_labels_stable": true,
+            "baseline_fraction": 0.5,
+            "immediate_fraction": 0.5,
+            "final_fraction": 0.5,
+            "initial_error": 0.0,
+            "final_error": 0.0,
+            "best_attainable_error": 0.0,
+            "error_reduction": 0.0,
+            "recovery_fraction": null,
+            "final_high": 9,
+            "final_low": 9,
+            "final_unresolved": 0,
+            "final_labels": [
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              1,
+              -1
+            ],
+            "late_min_contrast": 1.4586652035332783,
+            "low_to_high_original": 0,
+            "high_to_low_original": 0,
+            "low_to_high_added": 0,
+            "high_to_low_added": 0
+          }
+        }
+      },
+      "numerically_passed": true,
+      "solver_log": 2.5230298993004745e-09,
+      "evaluations": {
+        "Radau": 4244,
+        "BDF": 1273
+      },
+      "arrays_sha256": "9e5f82e42114067e3a74a672e38b8c1fbc6fb0d5eef1ae34ba2d8fc04d9d26ee",
+      "clock_log_error": 1.5407238398050958e-05,
+      "clock_outcomes_agree": true,
+      "clock_passed": true
+    }
+  ],
+  "arrays_sha256": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/baseline_coarse.npz": "f40bfc0ab8f2d3be7b713323992f48003f3ec75a6ebe39e3eb0301d51b0cca04",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/baseline_fine.npz": "93844f129b97d2f667808d6bbbcb722ae97cb256e347aba19ca3350d37efb551",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/00_coarse.npz": "ba4a972e2d1a5a1bbb542e58dcf071568453c7988259e422ef854a1caf6dd284",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/00_fine.npz": "7f5ddc4b3a3d2a12fedcc8f4c7ef35582e2aa2610e09967c53999791d691efcf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/01_coarse.npz": "1d21af231147db051914f01090e74a5df2a11eab3e7a16701c9900d517883de2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/01_fine.npz": "b7f7f30a7c1cbc4f7b3f987d8f5bff0840bccd52323785815ceb14d1b9d0c3b9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/02_coarse.npz": "e76704eab762af46df98afbab87a1d80f114fa4f541cd0974fb191ef02697164",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/02_fine.npz": "ae38c8d338d4151a09960179ea663e04e673b40692c895469565ffa69cdd5440",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/03_coarse.npz": "c13ea1abca33a6c10130fffde25724aed99872b77cf38650f3274abd5249a144",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/03_fine.npz": "2633cd1aa4ae3d0a0a169af3b35314533ec13faadc12298c71ee43532304d628",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/04_coarse.npz": "31f04d57c5ec0984ead7aaeeb1721f1c3a5154cb982bcb5f2d21aca324b1a40f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/04_fine.npz": "9255e8171f3dfb27d655c0da68e211346ba5e663b51007d9f97459aecd7ba7a2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/05_coarse.npz": "faceb080f5a4849d31337b6cb7f7faddc93711fb6bfd441daefee64e282db9fa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/05_fine.npz": "e848a34c0cf53188d1b5e79c66d3b6f8efb922868d6e200b8e27a711ea955416",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/06_coarse.npz": "94ebfd284b4c0c031db92f8e8db96c521f1dbb371e93e07b257ebfc447e03d70",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/06_fine.npz": "c6c200abe479b350a708fe7ab50fd22410d0d56a60061e1f57ffc74bd8067b98",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/07_coarse.npz": "80c911aedfd2ef605ae848563d264cb0832695aebf64b85185a442e939ceafec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/07_fine.npz": "44f40a89d4bfd7ccddb987c05c137fcce9b750f99090c2027a36bcb019c45945",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/08_coarse.npz": "06f5b77c5bfd9273d6c3ea2ac4d354a10a9495a1b788747675f68f43d76f73f2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/08_fine.npz": "9fd42363210f56bf7a8ce7a07968c1377a2a231fa6a8d362af1514ce8211a8fe",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/09_coarse.npz": "b441a706125f15051479847d68900f6909cc6047ac8a46fef9edbe77f38aec4e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/09_fine.npz": "f94bc7206b2e0285b449737d79518476637c46f1717b49e43e65775eb00ba12f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/10_coarse.npz": "efc013a2df31b0ca61899b8a91961fcddd9587be63c60fc7eecd2cc1e53b5789",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/10_fine.npz": "a43fc54f7487473fd5d14e1f960ea82682276f4af6f7c8aee99d206b5365f6bd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/11_coarse.npz": "52ec8e49968405a6f0e2f584645f03ee522c34ff5674dee03bb227f85a77bbc2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/11_fine.npz": "aa3230e64d101800e41b1a53141a05469996a80ae0c145d9b47df96062511de4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/12_coarse.npz": "5057d8d0049b016b48139de7f260ac2a6b172dcc65c050b008a6b1069a2752b8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/12_fine.npz": "97d360f4b7bd48ee3e872a3f24ccf0d0abc504719d8581d4a0f4316056e34997",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/13_coarse.npz": "be5b2d2b9ad6ce7b089c71ffb8a46b6bbbc5abc5db086f0288b6f441a3e5ce0e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/13_fine.npz": "815a75973bb520171ed032283e505c16555ae8fa58471f06a00ec5300eacd2d0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/14_coarse.npz": "76fc4b99c8f965d4d759928a7986bd6220dbb76a27e9ed3dc6e5e4773a4938a6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/14_fine.npz": "b41fe5538fa96c3a178ccad79ccfa37a916fa5a254e0e2e0602c1514bfcd8c42",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/15_coarse.npz": "07fe03a4f9382f7e65ebd5d0e0ef9d864ebce0b6159086ad372a06289241fca0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/15_fine.npz": "e5f7674c4184b82477f847a5de76b8484734f0a3f8c5788889260b7e6e748e1b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/16_coarse.npz": "e2493ba8fb5a94cd01f3c9a96b910181d601a549ce37546c7d65b6a4d0261fcc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/16_fine.npz": "60f98e7e67c4c359e639a981a369a6be133b624194fde4c0bdf3ea661178dfd1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/17_coarse.npz": "075af85e48993a6424f5ed9f33a787c0f235126771b5bae7a297985ba4bddca7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/17_fine.npz": "9ac47d9c9a80e6bba2647bf0a32fd848c0b67f3ebd5ad8865b8529c4dfc0c5cc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/18_coarse.npz": "a541e7c02b10fd24f0f30223d9c62b165347202aee8350a350671885cb379929",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/18_fine.npz": "30bf2b7c7ea2f3c6697593f313756bbbfe351b9504929403b7ed7ec3ef8a9755",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/19_coarse.npz": "0f62782fa6c38f47c5ed6d35c7a0f2bd1c7e8cc816776a5ff2314c6c629edd4a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/19_fine.npz": "5f29c757e036357e9b000d572a88d3ae734f62d2a18976abb399a140b791d7e4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/20_coarse.npz": "8965159db1b9c2ff2f7205e2870f79f8e9744982d76043b0caa4a88dd5b864de",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/20_fine.npz": "1dbe462315097b246d81c60f38ecd3e05c9fb303e9cdb39a76cca3ac39cf555a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/21_coarse.npz": "0fe297377ac5fbefc85e0bed8b860d1d4a9af2dd1779b86e1019cc002747c6ad",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/21_fine.npz": "0aa1388497615cd2293af2bfa2ad9daa10c3f27f9fdf60c0792a254c48504f95",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/22_coarse.npz": "33bbb190e2ed09cab0e80a45ebf29c8ba28677bfd0c52e20f3e875a504e6ffe7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/22_fine.npz": "4f0a3dc161a04b7e4770d6a4894ea6d2947c8fb6e6628cf50cef80d15ec04cfe",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/23_coarse.npz": "4405e8803d4d1bda2e5aa9700ca06b2e6063139196a941a82abe9c87452fb2b9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/23_fine.npz": "0e3a40a26a41f5c772c2dd6e0e9a264a9e8a82d5ab639f239549b7ce76849917",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/24_coarse.npz": "61686ddaed400ac14d966e6a92ee37dd5d5f7e695ecdf359539fd8832944c579",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0/24_fine.npz": "31aaff59845ca7a75c8ca8adc0a0b0ae355c2ea6010f06e8e38617f73cadc2af",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/baseline_coarse.npz": "74412d7b6be804897bb89b38fe25b0561194be21af974f8aa08bbc4126c33f70",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/baseline_fine.npz": "cd5c7e78697a578190ed9bce12ff244717f4c155a19a6ebfed6da28bdc4f528a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/00_coarse.npz": "0e9fd463939cf99e6d9fda8076a5cc3949ab22c759cf6839f98dff36f80f4140",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/00_fine.npz": "3ad15b3d55d7dea041e8a4c450eb7b931df90b78a3daae6f0a0735e44335ad00",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/01_coarse.npz": "74ef28f9bd0d487675a40135bff8fc2f84fe49009e83d353f3433ed9a731c4a4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/01_fine.npz": "cc4ea05494b3d5fb7bc80e40bdac5308a91e209984a1d4fdd50b967747a2403e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/02_coarse.npz": "b57551d0eb9e4a3f7565af443ebfcee4ef9b5ac33736c3280a17c84f0b347f29",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/02_fine.npz": "284b52d8f136105400a24d760c29fddc1830f5a47a7f3384f70a172ec676196c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/03_coarse.npz": "cb23be624c2c22d0619867095b769a2127ee8398cea2cf01f4688cc5e89d8227",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/03_fine.npz": "6f189a44b8ea5bb069583a75791455ea2a5f6edad5da83d61633c22538e822da",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/04_coarse.npz": "a846032552d50830c935119e32dc4ed249f41d7bb1f6ae9e2a6698c75ab79acb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/04_fine.npz": "5e0cdb9feeead24f5468c6123be1d332ea3e82db75c22de10c90e636cbcfc4b3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/05_coarse.npz": "91aae0a2e78eeeade32069430b65bd287574776ff4af4b1bf8c51b69ca757ffd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/05_fine.npz": "e4faff0b44a9fa88bfeba3c9334b5fd47347d0508c3eb94eadb06d1008a44a12",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/06_coarse.npz": "da662e6ec0d1212f74a953993144679e90743ab8ad4e54d146c72ee659af9e98",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/06_fine.npz": "f9c6c75a21bb9d143b5e1bef1baaeddd743cc9832f7d24d89518a97031e3e8dc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/07_coarse.npz": "609dd46462f345f39a86c9626d57c18dd4dfe5c07c5c9357551e8dd34c790847",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/07_fine.npz": "0ab90abf4a77d1615f75112103762a0fe76a537296fc5fe1504ca3b3e398592d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/08_coarse.npz": "a717e80c4e14ca3ec0a054c7a9e8e6662713734a58b43554dc4c0c5be1da575e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/08_fine.npz": "dff235a810b995ed36ab0067a8525c051a2b080d405304f31ccc56f767ef472f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/09_coarse.npz": "519197509a43bd208a47f8194d40886dc5ba12b86dcc41af5577075bc4efe2b8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/09_fine.npz": "1e317d754a44e24a5481b8dcb39068fef27c3ef022430b7c67a7ed576c6cefc2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/10_coarse.npz": "620d7523e441b03a9e832a2693e4882a6fea1ffa6652c4e38e53f8b09ffd938e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/10_fine.npz": "6b20128f4a7913566add31d02f380a4449f021cdcccb035eb8fe1a3c2c4ff825",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/11_coarse.npz": "3b007445413737bdafb81cad879639649726b4dfd23c638f9681f2f8f8bca717",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/11_fine.npz": "5937815ab47253e16bb054f4ab5059edb981c7c6578ad6a95bd9989c11f5f100",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/12_coarse.npz": "f1d49437f2ebc08adbfb4e033595707097b067a4fa42a8d5ef3843573461c822",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/12_fine.npz": "6495c9465c706eab57fec5269bf2f16fa0de170f4506d4bd2fa4b0ebe8136671",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/13_coarse.npz": "e363b8f8afe1e2df780ba0c6ae3ad49c64295538b169526f0dd0c0308553fe2f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/13_fine.npz": "e8e7e4a8ea19770ee8c13469426e1b8676f57a5c7e4d7a2f01d5ba0f5c153e5e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/14_coarse.npz": "cc4ca9a3cd47c10430a44cecc82d7ce444601bdd621538e15cffd3383b0cd58c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/14_fine.npz": "487dd8920e09d93995adb9261b6c914d54ef16a8cae4a8068bc4048dcdf3c9f3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/15_coarse.npz": "b616461cca66b6117870c4d4ac2c7082ca414d95fe8c7a3d88c338a2d3eebf20",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/15_fine.npz": "db43b5d4fd085076d4481464af589318b2ac9ff42ee6f86ce843675e3ce5a7c0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/16_coarse.npz": "31e0d0d3193e690d5ec9f7d43c955ebac6f913bd0fc585af3c9536d4adc47654",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/16_fine.npz": "c9c49ef8da5f9e0fd9ada3285db58f1e50f436fb77d280bde8ae25e4ecb21e7d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/17_coarse.npz": "c22dd1bf30959ac6ce398e605ea78fed7bd63a8be45aa2f5b3e4d69641aa438e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/17_fine.npz": "dea39e5d095f88e01268d80160a7d999fa7663847f291c84150386c18d708ddb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/18_coarse.npz": "2c736d12f5fb358fac7c409cf44d9a732a3cfcca807f2e1355f0769231e615c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/18_fine.npz": "5a7cee929388ff03216d2059b2590b811bb457e41990af962a4022e5fb2f0b35",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/19_coarse.npz": "23f536d69532d50ccf589202b0cbee8bafb178de5e72d29c2005b13378065b2e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/19_fine.npz": "3eda811f8e0fd9c4dfc2dd85197d8b5f5a18431930df016220f4c535c0c63ea1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/20_coarse.npz": "f0145127f8c0b6e2431db042f3e8cb498767095d686684ef3eac3bae857e8934",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/20_fine.npz": "d1ccb141640b7d0b12ef5e09f880bf3de63bbdc0d8d2ed577b53427046b6351a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/21_coarse.npz": "393590efcb967005ac600825359e9a52e8d8f77025f773a409e69f08f0ef7328",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/21_fine.npz": "bc32027aa619a88dc8ccc22d167f0a0a974abda9b305a61209c19222290ce417",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/22_coarse.npz": "674e841bca97ab7e7c8dcc71a804be71bee5b31db68076438263f15450771a94",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/22_fine.npz": "bcedc83db6f1531c28ef86b245a2429e3e3db5a07cc31765487240955473d848",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/23_coarse.npz": "ebda5c128e6c69f24e0165065f4be46b4eaab3ce54deffd3ae192110fd62f7db",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/23_fine.npz": "578c122caf02873f72d049e3c5959d2558434bfacf637ac70cab2a81138b8352",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/24_coarse.npz": "e5f69fb58c4c548b4039bd3b57a589510ba869a3f278aa366583902f96bd9683",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1101_rho0.01/24_fine.npz": "9e5f82e42114067e3a74a672e38b8c1fbc6fb0d5eef1ae34ba2d8fc04d9d26ee",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/baseline_coarse.npz": "51cfbb1f42603d20e1f82653e879d257cacdc6b3b4f4496fb64027638ead4070",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/baseline_fine.npz": "67a6fb7f0808e7bf91fb6a57c803bc51ba9e190646b905468cc77771bad5e2a8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/00_coarse.npz": "49da25f723ea37454fe80c65f507ce07009d62119c2c9d6f1dcd3e45135d3f8e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/00_fine.npz": "ded2d9bc48934da0d758ca19f3077bdeac427e53efb94020b25e59e6b436183a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/01_coarse.npz": "b48de0edd23de7aab1b59a3eef741b4094ad71ca842b704bc9085b3b80a630c6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/01_fine.npz": "3650c9e0cab6d41e56c4e48b4702a087e9b3abee5d7cb534be3d847eabe0b39b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/02_coarse.npz": "b56bbc6d95a96e8f8374d7716674dc2e82495a677202d739dd14ac4148592bc1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/02_fine.npz": "e528b2143fc2430a348ebd5a29f10075e39055093bed98ea4d4dc19be0f4c4b3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/03_coarse.npz": "91c8c5593107f7b8e1eaff49f2ae38365a5ceb2c19d3e1ca8a8c458444ad78f8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/03_fine.npz": "1dd1a231dc5da0b846cb8f134fe1a77b5c66a9ed0c6ee8b786f25b3e225cb371",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/04_coarse.npz": "10434b4035ba1c0dcf83ef00ab9b01e887cbbbd3043099fff15a8c55a2e39bd0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/04_fine.npz": "87bacbc9d1ee51c4671428c2f4f1681b840d9ad4fa6d5b289ee749b100c9bda0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/05_coarse.npz": "2c575e98ad3e9a6b12161fd3fd78b03de3ab55b5cedff77ff422a707a5e69b54",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/05_fine.npz": "540bbaa76d6e81f17f9d6001ca1a8dfed9aaa66eadb633e5d581cb3216b43233",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/06_coarse.npz": "b8deb8cca1ca4b565dead3d1d998986a0f8556c6dbc7814e8f52faf0c3dacac5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/06_fine.npz": "695798bd6005178cbe3db9958c556dfa4f033c752b7a2f6d3e50bdd8067505a9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/07_coarse.npz": "f1f9487a92d0b0d2799e656b112243d494fce562a32f3abfb7929013623cafcb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/07_fine.npz": "bc0c55bf1b5ada73fb31c475eb562d1ae2623ef22496515f7cc218dbc2a49451",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/08_coarse.npz": "5d1daf2617187d1701446eebfe10c7d0a3a912faee1d9d9a5922253cc69007bb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/08_fine.npz": "daa0fe663209d1f07027bed6d874594d578c24f87c8e11e9fc54bd0de9c629af",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/09_coarse.npz": "274aa97ab7b0851578aafe0c1c5210cd93b546ac33c278a099d9c8c4547cfc68",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/09_fine.npz": "cb2ea2c87bac1038594dd9012b89089d86297d47463a95fcf071be302eda80d7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/10_coarse.npz": "fa08e472ee0ae9d8e4003c3489661b5f4f144d98fa13cb2d01248360f523a5f4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/10_fine.npz": "e769e553a32e2bbc5f337939b18c159c3e207be40110c89eff585307132a6927",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/11_coarse.npz": "46dfc80151112c75012058e2339ed60577cd7b27cf057a7f7ce4bd3123f013d8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/11_fine.npz": "db01325bb7f7fa1356b5e2904a241ab1242e743b195a21f81a35c33c3e099374",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/12_coarse.npz": "2d6ab991344f357469ae26e590f0dbc6521e3b509d7133aa5b5481e8116554a2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/12_fine.npz": "e0bb116bfab68592b9ed8a81a169d2ae2b009484e17ad02b477ecb915dcd676e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/13_coarse.npz": "8408202c24a16d807a7abdee1761e89952f627e1ff91aeb5d17c88a103698f40",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/13_fine.npz": "9f47d8f06246dd42380bfc19d25139a28f3389cecdc194e3553dbd9388d0463d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/14_coarse.npz": "e5b91c17f04e52123746219b56a693bb3acd7513f9e7fcc1319edf031fb34b45",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/14_fine.npz": "7cf57bc01ca421a65caa8d0c6f7153ae00fb91e44e1664230ee4ca99a921f23b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/15_coarse.npz": "a76fb592e954a1a8e03f7cc0f683dcc2264c19d89100f6c0905293552ffd8105",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/15_fine.npz": "b295d961bb468dc93225069dfc49daaa86f0f5e57e75d8b0b036a65ed657c749",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/16_coarse.npz": "cb786cdb0fa6b5d7d392bbc0b6086201f38221eca7e51d88ecbde29e5afba3c6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/16_fine.npz": "6cc30e1d690921c4b3895a6d2c47b41c6d5e75672eb6aa7aba440ed6c46e5d46",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/17_coarse.npz": "bb4e134659c029f9e2a4dd9b840a687c49422fbeae158535c9f8eed2d5ccf1b6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/17_fine.npz": "b13ec417406914a25ed6767a6f238808e97508c44c051cb1f82b78e7a3816020",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/18_coarse.npz": "276dc7fd29bb134cccd1a2289141b83ab28b87799cc59f33ed52a9108e8c766e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/18_fine.npz": "6ec6726a0aedddd9e700788a000511873ee6c8f2877f8d480e2f2e98763bc697",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/19_coarse.npz": "184641167fe5978c302668f9ab3a3c1e4455db46c6b8e02ffe77bb484fc58e3f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/19_fine.npz": "6b2afce8820fe991fbd0052bff32393169a5d082fe409d6f44d6f06d28316b8c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/20_coarse.npz": "66739a0936faee3c6436217002828f427cd8ed67f6343df86ee0f66c67164ca6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/20_fine.npz": "aae9b1545e438818ad884c13d2b8f164be8f564cb2b845c6a7f6b4a6ae704f0f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/21_coarse.npz": "758424e4fc6cc6bc1731624590ccc190a95855a3ba982354cf21cba3bd0aa7d2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/21_fine.npz": "10226475d072508a2f3d7e34315a9d7b253bbd6ecdc3b662332f98cca42d4034",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/22_coarse.npz": "b7136727c4038755b880d62e6c71c3f6fe5c00e614b0031de35d9e153f45b377",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/22_fine.npz": "38deff6fee9416eb3ca09a6eed5c6462065f5a92899980f058193b6e105f363b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/23_coarse.npz": "5633da67532903b3dab72cf4da3f15541baff286deffeccb96863fe11f2e89ba",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/23_fine.npz": "bc0e4c7389e1d43c2e3bd9e8d9267cff2103ae2da6200a6c1ed3e8504f90ec02",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/24_coarse.npz": "ba802d20b3e487b43babecb7be2e151d925cbfc2f4398cd9a838684616aa2659",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0/24_fine.npz": "9a1aafea8384883ba8d562690478054b180bac911033a7ae1c7519ba83a3f5e2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/baseline_coarse.npz": "c8c8d25227323457e337455b421eaa9d0a14a24a11b0a7807e14a6c82b4bcb31",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/baseline_fine.npz": "012d4a0126e6c682d830b872939d842ab12b64d2f50176a9ec05521ad8c526f2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/00_coarse.npz": "8ced7f0526ec623ab7612b208b22d0cd98bca74b69335a988c5cea901d11d687",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/00_fine.npz": "67bf76b13e9a364410e08220aa77f0adc63077a47b42b780b225a4b5f2f18a73",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/01_coarse.npz": "fe103c17c68a1f9df8ef074518981ff4f9c471f0d33038db5cce0477ba6a0a3a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/01_fine.npz": "944d7e726365140619716e28618ca8b4b84a373cdc42a843a48b778a9a73fb15",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/02_coarse.npz": "94970aa4e20aa2da5d990bbd6b714e1c89056c2a21042644ab51cab82b971ff3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/02_fine.npz": "c18b42a654b73b4a636fe3c51e6eddb7c1ed463b7a1db8ba505cafdf5b0648e1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/03_coarse.npz": "fc0be59d90a4abd01794cd2c8753bbe7ea6f5d754e3ed7a3785b5659ff134509",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/03_fine.npz": "a1e4031cc3050fc7ca4461b1cc1a48d638e11d4055e28c07d89e9e1b266582e6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/04_coarse.npz": "814bf417b618929285767de8a7b6cb2928471a399cb794dd7a7f875512487717",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/04_fine.npz": "553c4f000c6a53050fe20fb2f1f2f24f99937f0bbce149fd11a00198266ca2c0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/05_coarse.npz": "282eee24bd2a2b5e4cf42b5568769c656e67d4534bf4ec0d4a009708398ddd3c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/05_fine.npz": "7dd9f435684ade4db983744a17d83df54c3839025b26a2c2b1edff8886c13545",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/06_coarse.npz": "d33b7e7f1ddb3701339f5fffe5fb399e0f045f26384ac96f7175649c57fdac17",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/06_fine.npz": "e1fc13156b827c3097bb0521ca7b20a4ee39765f5b9a104ead87d450d459e7a5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/07_coarse.npz": "13e5524ff951112b167cf5c64b1247c675ced96f94ffe267dce34a73af8d9312",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/07_fine.npz": "f75740fbf4362e915b7ce6f5a5088268ab32b19bfc126306478d21de0d4cde21",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/08_coarse.npz": "293542558c575d69c647e7884eee2a0f0b08aa41975ee8846b34956d0bb3d959",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/08_fine.npz": "1ce999705b380b7d7da804ccfa4f73a1f640fe97727cd071db81fc2e8a8db255",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/09_coarse.npz": "25434ce590cd2278694280fea5e2612324d8a60183c82ce15bac532baccf1a99",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/09_fine.npz": "8b5093ddc5ac29c807051d6fc637e6663df379fa3d66fc22938ccf59ef79e278",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/10_coarse.npz": "b67dd80c886d4f3d4e2363019129080ddf69563a7e2f9a9c351a35c819863182",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/10_fine.npz": "7d4f9c1f90d6cddde38ec7ed85661e7ab834e17d3e3655f5d30bd267e0f22694",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/11_coarse.npz": "dbba70908895d17c29b60ff27955c80878defbe238237f856d166b9b9afdaadf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/11_fine.npz": "0160599343086f02e303becefb2d24b70a2bb49f9ced7c89b934e0d5f9ef4367",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/12_coarse.npz": "dafb026bd340564dca68a965e7b1a4c21927fc92ffbe224518b240f5e2ed4737",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/12_fine.npz": "0b46ff4b436c97bb78dc1d24b18df04496c3e65a3e9a7f81f29d3b5543ab0c4c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/13_coarse.npz": "5742ec5d3a34e1b1ae8d5767ecffa8af207b871e6e402d432582eb0fa4b19597",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/13_fine.npz": "44953a8616b84d47ca729db622b85e7f358345e80824232811b714eb23683501",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/14_coarse.npz": "7adec2554d47671403aad288a173af047b71c10d21f39c4273cdd62ed6d480fc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/14_fine.npz": "93e546efd92dd428d940d49f4170c087a0c820a09be6c69d0275c11e41af074f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/15_coarse.npz": "a64662db4e63978c19891ab7c9b95196aad93d919b54ea51d92e1bf3ca819f91",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/15_fine.npz": "d22a463f68471212a124b1ca83f5cb1233d96652f45139b2889f59c079d41761",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/16_coarse.npz": "ff5a9ae16c2102ecc3185477661c5b231a7cd58dc03e343acdc8b23046c8dfdf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/16_fine.npz": "9d5c62c80796f44a853faffaa222e7ffa6dc54ee28321ba1e87c889effece70b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/17_coarse.npz": "e398d7e16e1a1e18e4a1bd01bfcc629623252f7b3fad64db81e50e5a18a1c537",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/17_fine.npz": "e22e66d8a55f655fdfb92d4808ba0b46f119e48bf6ed83a3759f025cbb9fcd3a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/18_coarse.npz": "da35c409874abd3b13e1cd54a5169a17271c00f2165b3784336b4e6a6cf9f95f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/18_fine.npz": "ecedc0724681e421fade00bb6a12e9140229b5341cf3912fa26eae8c51f61e6a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/19_coarse.npz": "68e2cb5542d62d03cac2b6bb7b96bd977ffcd8c8aa304826135e2971f1bbdb38",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/19_fine.npz": "a07e0cd21b35ea5b8972b5084977c302196953dca7ccfed004827a40593e1e5e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/20_coarse.npz": "bbb0cfb0b687d93aec3ef81fe7ed51a2d58b10c5f244a6de5dfb1a107c961870",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/20_fine.npz": "22d56ab45fb6094d924428e561541326eb21e626d9e475ed2aee38cb277d5c7c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/21_coarse.npz": "b65ed4a4c942d10743633c02fed79d03d7d594a7aaefde0c6bc28caab3854d3b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/21_fine.npz": "4125c37d2c6c0fdc5da7bc9e5656fab65c01d89159e4153a8811c81156d0f4f0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/22_coarse.npz": "705fc250de23e9fd7912e3a8c09317c2469b9c7785603bc00ad23be7a9b2ee68",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/22_fine.npz": "3e485274a138a2d2f6fc06b4adab266b8ddcbb700c82862cf64e0376101eadbb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/23_coarse.npz": "e7efc37e871a50653b536d8108ad2d4d499f396f53f27fb91787afc924a72bb6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/23_fine.npz": "5916545cb0571ee24c7d804232269cbf46123fea07ac58a7863ebcf396454c58",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/24_coarse.npz": "6feca8871ee99364a76ebb412960904f7026af217becdc8491ec6de0eb560e68",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1102_rho0.01/24_fine.npz": "c05749115dfe1b38bc806501091582fa889d9d6280409b71bc444d3ccc8980b7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/baseline_coarse.npz": "48db13c534a3c01f50351c0ec43e23c6e2f53a772654438eefc38f9d0e6824c5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/baseline_fine.npz": "5b0d1c809b607feaec714c6d5a4baee37caafeebb39e129d7f99e0551b2514aa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/00_coarse.npz": "a8d921374bbb93da2daaa6afcb18ee992f3d60660d01f830502db13431369ae3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/00_fine.npz": "307c935dd372131f665d765121a6c159c60debbf137984cff172fd9e939e53e0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/01_coarse.npz": "a536e266340401b4739ea921adfc2d73943acb262e812fc83c903ddf22b0f3f1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/01_fine.npz": "98e36f14edd86cdcfab9a8b375092f35e602275917ee91c884638368709201a6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/02_coarse.npz": "d2acb166f3120dc83231292d10fabb15dc0483e9b7ad4f8a17cebecdcc51a17c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/02_fine.npz": "eae41be3b87d988fde1906d9707c75025e7b820ce56e710f43b5dc7bb1e494b5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/03_coarse.npz": "a9893ae91cdc84d6e1e6e10c55991034e294315909a0bcd41049cf56b5842dab",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/03_fine.npz": "0e57d223c8743d0de2ff365052584fc41de7fee2eb8c72a79e565bc0d1e82b00",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/04_coarse.npz": "7b6e1875eded9ddf95c900ce5ef8573a15261fb81b7eeee5f48deea751cc00f9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/04_fine.npz": "95d66ff0bf04edbc005e00fe4df4841683f0d08cf13a1f29bcf6c9bd46a69502",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/05_coarse.npz": "8dcace52df1b569f840ddeef16c304131bf2e3b552e65beb60c983646c1cce99",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/05_fine.npz": "dcbe49d0da6b0b367be32c1cbad3503c17bb6e497086533b4fc48c65f9df34eb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/06_coarse.npz": "c186de34abda22195b03a1d37cc566ef26e51faf7b11236822b1831da2834424",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/06_fine.npz": "08d1ca40f6535df08366d113821f1f75bf8ab515c27be41bd3de8f326be22fea",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/07_coarse.npz": "88e3195a76ae43bfc61bc1e8e865abfe094d8f34951832c5246df957f1e3e344",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/07_fine.npz": "c229aa5d0d692fd9a9fa4d1019406e048f5a2f31a48ed492ca7960c2b348b2ad",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/08_coarse.npz": "edfec9376c9ee808dc6d735b0746950a8e727781b4c8e79868f65ddac3dd0d34",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/08_fine.npz": "0270feee8a8918587b709aa19206f9ae091489a060e7950b5474957ef794a2f9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/09_coarse.npz": "aad9a3d160e8fa770b795abda9196776f89efce8375b2bc0587c61fc63bebe4d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/09_fine.npz": "b416e909a844cb13ee7ae4f662cdb7da23376075a1721609f6dba0520c606dc6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/10_coarse.npz": "5f0e15a127ca894b6f6b8b7b64c1c7d327de4b1b32a89ade8761243d9c944f76",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/10_fine.npz": "6bc25ddcc040fac0b526ef37fc9476067ea4f4c5957a91017132a620f05e4446",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/11_coarse.npz": "8b615be6694454629341a2994e1a2f5838a1c073d305a9e906767eeea203d714",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/11_fine.npz": "1509d4af7c8097e153ccb139dc8f4dead8eb311e46c367cb2d7a3da9a1f951ea",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/12_coarse.npz": "48185685b446251a62df5e3ce689ad37ca5724cf74de0c1644af73a3666654db",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/12_fine.npz": "a51b726394658d857ce2bcf7b80b0600c622ccf06802fc4c55727eb5bc381668",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/13_coarse.npz": "ff4b8f50a26ddc9384a67116d50fa32aaad36a29afc2da343385a2b44d2a9186",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/13_fine.npz": "3d2d87eef3aae3617391d11e72f59b42fdc777ace9b772cdacecb265d4fdf4db",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/14_coarse.npz": "5da9341e2c76502a497aa68ebcdf105f4131c6bbff513559032e4b20d6337693",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/14_fine.npz": "67e2fc28ab0501c49132e9525a5f832287ad2a3955490e80e4486951150cb7d5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/15_coarse.npz": "16543e8aedf0b6f4feb9c9ab6c9ac8f17d9c4fb04ce7f0e0652d32ee076cffb5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/15_fine.npz": "e19a955fd82179fb4e35db777325f781ad1c0b0709dfbc4a17338f038e006250",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/16_coarse.npz": "c32893202e04f5ada85736bbe77a1ba5ae0f436e16beec9e96919e6d00ba89b3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/16_fine.npz": "9c2b2ead47031082f4d5449ae37730286c1739b3e248e7cbcf4611c234a346c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/17_coarse.npz": "efb80da9fe8a1503f656e03d5e21cbe3a59a176c205cac7e93dc4fce83fce785",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/17_fine.npz": "999f68e3e3914bca6923a2182df9c661f98a734ce1d646545b142a1ccd0ca6b3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/18_coarse.npz": "315b4aa14e45f703dd583641fcae86960b57f245c15489c72120d13c6f271e88",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/18_fine.npz": "ba10239a0bf9c3beab1c7beb5b0a0fca3a4dfb52f966a36665b8741708008129",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/19_coarse.npz": "44618f77d77e3c705cca87525b913343a5bbfa67c11da6c08084b948a9fd7cd4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/19_fine.npz": "c21675eb06dd0638e5ee147d7a7c2da7b8090a68c00cc7c69c3bcb5c55481780",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/20_coarse.npz": "5e0af631a1b8c80ab4e999054390b1020e53673c2685bbcba87daf43e98fd6b6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/20_fine.npz": "2351bdfe0428b71463f79f0f850184bf0145d385acb7c40f3b086288b42cf600",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/21_coarse.npz": "2e29415ad3d5ad2cdbfe82e9ae720f8289363053d80dec7128f65dded6915cc4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/21_fine.npz": "38901a53fbc8a6f2a2fae25bfd45d9c3e4c1d2ba87bbf043ed6a587ed70cd43b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/22_coarse.npz": "2a558b15ec62fd0829d52dfa26f5c9f3b3e2d8b7a7dacc56bb4aa09535158b72",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/22_fine.npz": "1239adafd4206408d81c2856a4986ca0f776a28d66141f78de012e855bdeda35",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/23_coarse.npz": "ccd762dfe5e57afeec7d0c354c8324295ca7fed711c996610a89adb264ea9f40",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/23_fine.npz": "66997ebe011a03578d87a28d06a5e86d14d3bbc90fed6e6198222d77e66204c2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/24_coarse.npz": "e6d01aa627cae7739d3de535d0a04a49074940c8c1df71d68c21f5c15be1bbe7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0/24_fine.npz": "bd117cb791370589fbdf60dedc2ee74987a92e34570334462b521bc59fa79839",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/baseline_coarse.npz": "125c3326a6ba14c01fe4e179d0f417357728e2272050465a9fc0e31708d60df1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/baseline_fine.npz": "4f0be5ac1900205b5b7ee965d5c14cade15dcb148277d7362d642103d18baacb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/00_coarse.npz": "cbd05d5c67e931b56fceaddfce991cb82be2c68ae402e14ab455617c547c9aa2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/00_fine.npz": "f5ef588b84f9085805684a0c6091e2aa11a03d33d3cfd4e33114682a95ac11f1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/01_coarse.npz": "3ded32d2a09192cacc17ea7bdb4911a5936de7121564ac3d83773c43bf29da57",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/01_fine.npz": "05ca47deb409b741d6facabf1c82dcff226123fa3dc7d199b6dbe87338c7fdd9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/02_coarse.npz": "e8381c38c88cedd8fc6e85f72ef8454d96474e8aad3f832170b53d3183dd4dcf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/02_fine.npz": "763b278dbf9ea49f355e0cb9686e0944e4873aec042bae0436cc6674333ae1a0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/03_coarse.npz": "a4305f4cc6c3d0502775e318cae841cc21aa1f2954c9264994cf56ec897927f0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/03_fine.npz": "fe0f1cf5ff31dba9e6693e455a44f3ac7fa6eb1cf8cf05659d5f3bd7abb87c5d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/04_coarse.npz": "6324c6f7455cf73d5f40ecabbf03c3ec6d967f1b08285d5702312850490d3705",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/04_fine.npz": "db10370f828b389f197cec0b46473d2f470b1ae028e3cce3d2b1066397b8c077",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/05_coarse.npz": "b4638d5e979d6d071ee2bc7c00f9828e0f06d7695a9150d2c922049d50d43cec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/05_fine.npz": "d3e99bf9378df49f5c61a2c60c8f8321adabdd8f5259ec05ab6a4a40e6d06202",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/06_coarse.npz": "66927e7a279a24ea9cf11b9df8b92c7ff90bb9b5284f2e9b225cb0d78df59c91",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/06_fine.npz": "9d008fcb3f4412fafaf28cd2777c183fd5333c6caf7268ed1683ba4db18baf65",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/07_coarse.npz": "5dfa4bccffd09c98ed1ca64e02d297212876b4949cb9092d34e169b39dd4feb0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/07_fine.npz": "3cca394fa0f75339b44830b901e9452729dc7cb7d438fa59c2168a2fd121377a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/08_coarse.npz": "79418665bad9c757e3c81415f4efd1d7c83ea5c5ca05e2a7c0aace0f5562509a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/08_fine.npz": "015e3562551022d180a57600d1bc91788e23880759e411df87310f45f184321c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/09_coarse.npz": "4e657e4030ef276fbf7b5d870d32e6f298b2341fcbb7d8f419a8c310489fa130",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/09_fine.npz": "c0a23f0ab1b10a10adc46a0d2bbb309a41898044e3e5a422232b687792938990",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/10_coarse.npz": "70e0555cac0bd565b5f1b5b92fbd4fedd0af0477d4cddd2b702233b016bbe5a5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/10_fine.npz": "f6251c7d285155b6c6c37be418986603c125693fb0f103b66bab84f3829f1735",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/11_coarse.npz": "5e5775a81cd5418846bd28cc51f2201305866b62139fdc73da70db36a75aeaa6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/11_fine.npz": "7e8d4cf1cebbe5ff3fbf6a8b6af81178295a3dd2e6059ba7ae6d027202e537d8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/12_coarse.npz": "325401de0bb4918208f7b3dd5235a57fd098f03016c00a46e0cfe36c40282e90",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/12_fine.npz": "e5b17c41db14e3b1dccfaa73220464f484c0b8ed1157328eb02cc4ef5d9d1d43",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/13_coarse.npz": "50880c96789cf2c6bce8fee5564afed7b50488647fabd5bceb0cb949642ec810",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/13_fine.npz": "c5170285fdeca2846b396552d58ae61d89facb324dd60ce111a6f05fd2df6d91",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/14_coarse.npz": "b5e7fe270768ad750a9b77edb14209b9ae1592fdaf9763b99d738f1d56787a28",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/14_fine.npz": "48c4b30f5be1472685bdbef0f058ce7209e012df2f3e167d2642ecfcffc6d271",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/15_coarse.npz": "3efa2d3ca2cbdc481366ef5c7ba860940ea22a0c7eeeb403330db5a25acaa4cb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/15_fine.npz": "727b9981ddb1d8a7bb23a914cbe2d08c73619bd25359aeb8d990bda17144daa6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/16_coarse.npz": "3bd83dbe1224f6c77b6a92703fd0b5cef4a394b3c0855fc783c0760aeb5758b5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/16_fine.npz": "70bd3f7224fa53894ed20020ecba513f692068c2d6fd46f8d073118842ff2f2f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/17_coarse.npz": "ca2429f09ca45eece40c7abc513af11020bf7c4d010bdee2e35a170415be1557",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/17_fine.npz": "7dccae9fb995d3a249fbfc93b5de506ef0213678ad3098f8caf9d6578d3fff2e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/18_coarse.npz": "3e682f18e113a4ac941f0725d809216980d40af53e1212fe38e6d250326b482c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/18_fine.npz": "80ed0c95e822b0da7c4f5e1fcdc638ef348a776aa208dc18340ab5e163e93c5c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/19_coarse.npz": "6a8bcaccfba0f933c4e02eeb75bf3d135e66b28b825337d9a6055b3a5b8fda18",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/19_fine.npz": "294a354506be36402c46723b39fe6796a60172d33a60039212c353193f2df996",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/20_coarse.npz": "c4263124a5f8916daac11a9238f967b5a8ea9402e2d0211759bc21e479ff7082",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/20_fine.npz": "a7e72aa6453472ccbc350f0562c0397ddfe8513d1f7838901b23fda9fdc44b87",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/21_coarse.npz": "6d40484d191a94c7c49207542ccc860f323cb1743a020f38de769f0f1a438be3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/21_fine.npz": "8be44946b4838ee4686906a7379faff55cf9a7edad2ce109c7395c35db2f62ca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/22_coarse.npz": "52075b6add3e4217a8825b00c68c97ecfed553b256252edf0b05a4fa650b6aff",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/22_fine.npz": "f8eb06b6793a4c9a2f029a83789a9c8fe295a34669671edafd6d4f9f649a5b30",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/23_coarse.npz": "38437bdf9208605497998155fdedbae534cc0b5d5edfb23720a4aaf541555a4d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/23_fine.npz": "4a40c9492c7dc44592c56cdff3008875dd57598682fc0025b11957666cc5ed9d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/24_coarse.npz": "21697165352b3f81019dcef4a53af3f3b21c07b1b211b2bafa9164721d6ac4a1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/population-regulation/h1103_rho0.01/24_fine.npz": "9de649a1ac2a37e6ee5d69c0a84a0bf53bbc544dfb54c26780cb5e8a3cba66e7"
+  }
+}

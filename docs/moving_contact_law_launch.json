@@ -1,0 +1,29 @@
+{
+  "launched_utc": "2026-10-26T15:32:04.036726+00:00",
+  "pid": 1525400,
+  "command": [
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-m",
+    "embryo.moving_assays",
+    "run",
+    "--root",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law"
+  ],
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-contact-law",
+  "protocol_sha256": "733e602510e2405a1ac9f58c3c4867fa36845dc8e36eb8344de0c4226ff8b075",
+  "tests_passed": 45,
+  "full_paths": 8,
+  "independent_histories": 1,
+  "history": 1103,
+  "duration": 240.0,
+  "timesteps": [
+    0.001875,
+    0.0009375
+  ],
+  "scope": "All eight CPU/GPU actual-start prefixes gate launch of the paired long paths; scientific acceptance requires full-window review.",
+  "unchanged_optimized_backend_check": {
+    "passed": true,
+    "previous_protocol": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-delayed-crossed-age-response/protocol.json",
+    "previous_protocol_sha256": "dd80f5a7ebc5b2cff0a02f1f05407b281500d6003570e5bc2dc4dc732acb6a3e"
+  }
+}

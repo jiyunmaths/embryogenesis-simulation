@@ -1,0 +1,312 @@
+{
+  "scoped_numerical_acceptance": true,
+  "scope": "Target-only kinetics sensitivity under historical held-neighbor supply; not full-network continuation",
+  "independent_histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "new_histories": 0,
+  "kinetics_variants": 8,
+  "finite_coupling_low_branch_loss_with_basal_production": true,
+  "arbitrary_weak_supply_memory_generalization_supported": false,
+  "full_network_robustness_established": false,
+  "live_gpu_equations_changed": false,
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/kinetics-robustness",
+  "protocol_sha256": "650bd049fa74532799b9b391d2d7b992b4d8c330fb1f750b261703639abe41da",
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-26-kinetics-robustness/review.json",
+  "review_sha256": "873fd78b1d49b81df8f64bc1c6815e72e269918ad557e86812c331a23bd5654a",
+  "trajectories": 2844,
+  "variants": [
+    {
+      "rho": 0.0,
+      "kappa": 0.0,
+      "contexts": 72,
+      "histories": {
+        "1101": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 0
+        },
+        "1102": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 0
+        },
+        "1103": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 0
+        }
+      },
+      "two_stable_full": 72,
+      "distinct_crossed": 72,
+      "converged_crossed": 0,
+      "unresolved_crossed": 0,
+      "folds": 0,
+      "fold_points": 0,
+      "root_count_increases": 0,
+      "root_count_decreases": 0,
+      "fold_range": null
+    },
+    {
+      "rho": 0.0001,
+      "kappa": 0.0,
+      "contexts": 72,
+      "histories": {
+        "1101": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        },
+        "1102": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        },
+        "1103": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        }
+      },
+      "two_stable_full": 72,
+      "distinct_crossed": 72,
+      "converged_crossed": 0,
+      "unresolved_crossed": 0,
+      "folds": 72,
+      "fold_points": 72,
+      "root_count_increases": 72,
+      "root_count_decreases": 0,
+      "fold_range": [
+        0.0008808828307562053,
+        0.003983991137987551
+      ]
+    },
+    {
+      "rho": 0.001,
+      "kappa": 0.0,
+      "contexts": 72,
+      "histories": {
+        "1101": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        },
+        "1102": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        },
+        "1103": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        }
+      },
+      "two_stable_full": 72,
+      "distinct_crossed": 72,
+      "converged_crossed": 0,
+      "unresolved_crossed": 0,
+      "folds": 72,
+      "fold_points": 72,
+      "root_count_increases": 72,
+      "root_count_decreases": 0,
+      "fold_range": [
+        0.008844205203150317,
+        0.04047304463999003
+      ]
+    },
+    {
+      "rho": 0.01,
+      "kappa": 0.0,
+      "contexts": 72,
+      "histories": {
+        "1101": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        },
+        "1102": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        },
+        "1103": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        }
+      },
+      "two_stable_full": 72,
+      "distinct_crossed": 72,
+      "converged_crossed": 0,
+      "unresolved_crossed": 0,
+      "folds": 72,
+      "fold_points": 72,
+      "root_count_increases": 72,
+      "root_count_decreases": 0,
+      "fold_range": [
+        0.09219007251442282,
+        0.47918394928075025
+      ]
+    },
+    {
+      "rho": 0.1,
+      "kappa": 0.0,
+      "contexts": 72,
+      "histories": {
+        "1101": {
+          "contexts": 24,
+          "distinct_crossed": 0,
+          "two_stable_full": 0,
+          "folds": 0
+        },
+        "1102": {
+          "contexts": 24,
+          "distinct_crossed": 0,
+          "two_stable_full": 0,
+          "folds": 0
+        },
+        "1103": {
+          "contexts": 24,
+          "distinct_crossed": 0,
+          "two_stable_full": 0,
+          "folds": 0
+        }
+      },
+      "two_stable_full": 0,
+      "distinct_crossed": 0,
+      "converged_crossed": 72,
+      "unresolved_crossed": 0,
+      "folds": 0,
+      "fold_points": 0,
+      "root_count_increases": 0,
+      "root_count_decreases": 0,
+      "fold_range": null
+    },
+    {
+      "rho": 0.0,
+      "kappa": 0.1,
+      "contexts": 72,
+      "histories": {
+        "1101": {
+          "contexts": 24,
+          "distinct_crossed": 21,
+          "two_stable_full": 21,
+          "folds": 3
+        },
+        "1102": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 0
+        },
+        "1103": {
+          "contexts": 24,
+          "distinct_crossed": 21,
+          "two_stable_full": 21,
+          "folds": 3
+        }
+      },
+      "two_stable_full": 66,
+      "distinct_crossed": 66,
+      "converged_crossed": 6,
+      "unresolved_crossed": 0,
+      "folds": 6,
+      "fold_points": 6,
+      "root_count_increases": 0,
+      "root_count_decreases": 6,
+      "fold_range": [
+        0.9033611263136015,
+        0.9972154024447174
+      ]
+    },
+    {
+      "rho": 0.001,
+      "kappa": 0.1,
+      "contexts": 72,
+      "histories": {
+        "1101": {
+          "contexts": 24,
+          "distinct_crossed": 21,
+          "two_stable_full": 21,
+          "folds": 24
+        },
+        "1102": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        },
+        "1103": {
+          "contexts": 24,
+          "distinct_crossed": 23,
+          "two_stable_full": 23,
+          "folds": 24
+        }
+      },
+      "two_stable_full": 68,
+      "distinct_crossed": 68,
+      "converged_crossed": 4,
+      "unresolved_crossed": 0,
+      "folds": 72,
+      "fold_points": 76,
+      "root_count_increases": 72,
+      "root_count_decreases": 4,
+      "fold_range": [
+        0.00884419587664775,
+        0.9653609834057633
+      ]
+    },
+    {
+      "rho": 0.01,
+      "kappa": 0.1,
+      "contexts": 72,
+      "histories": {
+        "1101": {
+          "contexts": 24,
+          "distinct_crossed": 23,
+          "two_stable_full": 23,
+          "folds": 24
+        },
+        "1102": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        },
+        "1103": {
+          "contexts": 24,
+          "distinct_crossed": 24,
+          "two_stable_full": 24,
+          "folds": 24
+        }
+      },
+      "two_stable_full": 71,
+      "distinct_crossed": 71,
+      "converged_crossed": 1,
+      "unresolved_crossed": 0,
+      "folds": 72,
+      "fold_points": 73,
+      "root_count_increases": 72,
+      "root_count_decreases": 1,
+      "fold_range": [
+        0.09217912370111689,
+        0.9801767115996457
+      ]
+    }
+  ]
+}

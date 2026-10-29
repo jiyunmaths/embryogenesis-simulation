@@ -1,0 +1,22 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation",
+  "reference": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/extracellular-geometry-refinement/chemistry-recovery",
+  "design": "docs/online_regulation.md",
+  "duration": 12.0,
+  "record_interval": 0.075,
+  "preflight_step": 0.001875,
+  "clocks": ["fine", "refined"],
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+  "limits": {
+    "cuda_kernel": 1e-11,
+    "solver_log": 1e-5,
+    "chemical_log": 0.001,
+    "recorded_geometry_log": 0.01,
+    "source_clock_log": 0.01,
+    "event_budget": 1e-10,
+    "online_budget": 1e-10,
+    "continuous_budget": 1e-8,
+    "birth_log": 1e-7,
+    "event_volume_adjustment": 1e-7
+  }
+}

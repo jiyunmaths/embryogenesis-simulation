@@ -1,0 +1,390 @@
+{
+  "scoped_numerical_acceptance": false,
+  "failures": [
+    {
+      "clock": "fine",
+      "start": "near_uniform",
+      "check": "solvers"
+    },
+    {
+      "clock": "refined",
+      "start": "near_uniform",
+      "check": "solvers"
+    }
+  ],
+  "review": {
+    "saved_data_consistent": true,
+    "all_gates_passed": false,
+    "results": [
+      {
+        "clock": "fine",
+        "start": "near_uniform",
+        "passed": false,
+        "checks": {
+          "solvers": false,
+          "native_reference": true,
+          "substep": true,
+          "event": true,
+          "birth": true,
+          "volume_adjustment": true,
+          "budget": true,
+          "online_budget": true,
+          "recorded_reference": true
+        },
+        "solver_log": 3.78742157054428e-05,
+        "native_reference_log": {
+          "Radau": 2.0868061122771718e-05,
+          "BDF": 3.692742889066569e-05
+        },
+        "full_step_reference_log": {
+          "Radau": 1.9298587686443882e-05,
+          "BDF": 3.6653998667647496e-05
+        },
+        "substep_log": 1.3748428333822419e-05,
+        "event_error": 3.9249583481148613e-16,
+        "birth_log": 1.90340942825924e-09,
+        "volume_adjustment": 1.903409208026119e-09,
+        "budget_error": 5.999273109158095e-09,
+        "online_budget_error": 2.1837210063319563e-16,
+        "recorded_reference_log": 0.003791582736066408,
+        "profiles": {
+          "0.15/0.85": {
+            "N_high": 16,
+            "G_high": 16,
+            "intermediate": 0
+          },
+          "0.2/0.8": {
+            "N_high": 16,
+            "G_high": 16,
+            "intermediate": 0
+          },
+          "0.25/0.75": {
+            "N_high": 16,
+            "G_high": 16,
+            "intermediate": 0
+          }
+        },
+        "final_N_log_sd": 2.92760973467298,
+        "seconds": 35.86281244305428,
+        "reference_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/independent-near_uniform.json",
+        "reference_sha256": "08074001cc2940fd15347aaa76ccb99bb37a6230c56b0f24595df0e6493d09d5"
+      },
+      {
+        "clock": "fine",
+        "start": "patterned",
+        "passed": true,
+        "checks": {
+          "solvers": true,
+          "native_reference": true,
+          "substep": true,
+          "event": true,
+          "birth": true,
+          "volume_adjustment": true,
+          "budget": true,
+          "online_budget": true,
+          "recorded_reference": true
+        },
+        "solver_log": 5.27231974536211e-07,
+        "native_reference_log": {
+          "Radau": 6.876471920425403e-06,
+          "BDF": 6.866189480680994e-06
+        },
+        "full_step_reference_log": {
+          "Radau": 1.7464458921159925e-05,
+          "BDF": 1.7468808858196967e-05
+        },
+        "substep_log": 1.2114902555764177e-05,
+        "event_error": 3.9249583481148613e-16,
+        "birth_log": 1.90340942825924e-09,
+        "volume_adjustment": 1.903409208026119e-09,
+        "budget_error": 7.59917284167463e-09,
+        "online_budget_error": 2.1837210063319563e-16,
+        "recorded_reference_log": 0.001941849204808727,
+        "profiles": {
+          "0.15/0.85": {
+            "N_high": 18,
+            "G_high": 14,
+            "intermediate": 0
+          },
+          "0.2/0.8": {
+            "N_high": 18,
+            "G_high": 14,
+            "intermediate": 0
+          },
+          "0.25/0.75": {
+            "N_high": 18,
+            "G_high": 14,
+            "intermediate": 0
+          }
+        },
+        "final_N_log_sd": 3.1746235982352213,
+        "seconds": 35.715094204992056,
+        "reference_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/independent-patterned.json",
+        "reference_sha256": "f7c72a67fae5780591ce05bdabda94663f528109d57784889086ef45fd2e6107"
+      },
+      {
+        "clock": "refined",
+        "start": "near_uniform",
+        "passed": false,
+        "checks": {
+          "solvers": false,
+          "native_reference": true,
+          "substep": true,
+          "event": true,
+          "birth": true,
+          "volume_adjustment": true,
+          "budget": true,
+          "online_budget": true,
+          "recorded_reference": true
+        },
+        "solver_log": 8.502368272755157e-05,
+        "native_reference_log": {
+          "Radau": 6.103522762657828e-06,
+          "BDF": 8.714733741794509e-05
+        },
+        "full_step_reference_log": {
+          "Radau": 6.689280870478428e-06,
+          "BDF": 8.61210634439872e-05
+        },
+        "substep_log": 1.0262739738736592e-06,
+        "event_error": 4.106293622692615e-16,
+        "birth_log": 1.810627868219008e-09,
+        "volume_adjustment": 1.8106278698581946e-09,
+        "budget_error": 8.210765831842135e-09,
+        "online_budget_error": 2.1325351249212334e-16,
+        "recorded_reference_log": 0.0035848943121335277,
+        "profiles": {
+          "0.15/0.85": {
+            "N_high": 16,
+            "G_high": 16,
+            "intermediate": 0
+          },
+          "0.2/0.8": {
+            "N_high": 16,
+            "G_high": 16,
+            "intermediate": 0
+          },
+          "0.25/0.75": {
+            "N_high": 16,
+            "G_high": 16,
+            "intermediate": 0
+          }
+        },
+        "final_N_log_sd": 2.9277492196911217,
+        "seconds": 48.57059741998091,
+        "reference_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/independent-near_uniform.json",
+        "reference_sha256": "7a84e6be981966964900dfaf7c5d530644fe4dfe744614be476e39363e0c0991"
+      },
+      {
+        "clock": "refined",
+        "start": "patterned",
+        "passed": true,
+        "checks": {
+          "solvers": true,
+          "native_reference": true,
+          "substep": true,
+          "event": true,
+          "birth": true,
+          "volume_adjustment": true,
+          "budget": true,
+          "online_budget": true,
+          "recorded_reference": true
+        },
+        "solver_log": 7.692089362464057e-07,
+        "native_reference_log": {
+          "Radau": 1.6407351246805765e-06,
+          "BDF": 1.6296334996734783e-06
+        },
+        "full_step_reference_log": {
+          "Radau": 6.877614362481202e-06,
+          "BDF": 6.866512737436535e-06
+        },
+        "substep_log": 5.23687923776578e-06,
+        "event_error": 4.106293622692615e-16,
+        "birth_log": 1.810627868219008e-09,
+        "volume_adjustment": 1.8106278698581946e-09,
+        "budget_error": 9.221845231509091e-09,
+        "online_budget_error": 2.1325351249212334e-16,
+        "recorded_reference_log": 0.0016273141645467926,
+        "profiles": {
+          "0.15/0.85": {
+            "N_high": 18,
+            "G_high": 14,
+            "intermediate": 0
+          },
+          "0.2/0.8": {
+            "N_high": 18,
+            "G_high": 14,
+            "intermediate": 0
+          },
+          "0.25/0.75": {
+            "N_high": 18,
+            "G_high": 14,
+            "intermediate": 0
+          }
+        },
+        "final_N_log_sd": 3.174630870277971,
+        "seconds": 47.74327963893302,
+        "reference_file": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/independent-patterned.json",
+        "reference_sha256": "2c5121582c4992f2520d4e9ddfa2887a704543011693164fe833d37ff34fc10a"
+      }
+    ],
+    "source_clock": [
+      {
+        "start": "near_uniform",
+        "max_log": 0.006439242653587135,
+        "passed": true
+      },
+      {
+        "start": "patterned",
+        "max_log": 0.0018431957968658627,
+        "passed": true
+      }
+    ],
+    "online_comparisons": [
+      {
+        "clock": "fine",
+        "passed": true,
+        "comparisons": [
+          {
+            "start": "near_uniform",
+            "reference_log": 0.003791582736066408,
+            "substep_log": 1.3748428333822419e-05,
+            "passed": true
+          },
+          {
+            "start": "patterned",
+            "reference_log": 0.001941849204808727,
+            "substep_log": 1.2114902555764177e-05,
+            "passed": true
+          }
+        ],
+        "full_endpoint_bitwise_equal": true,
+        "matched_observations": 161,
+        "event_count": 16,
+        "quality": {
+          "max_volume_error": 0.01842673151156915,
+          "min_radius": 6.730964240208872,
+          "max_clipping": 0.0,
+          "dilution_amount_error": 4.440892098500626e-16
+        },
+        "budget_error": 3.133875342696702e-16,
+        "event_error": 2.220446049250313e-16,
+        "birth_log": 1.90340942825924e-09,
+        "volume_adjustment": 1.903409208026119e-09,
+        "max_chemical_substeps": 10,
+        "seconds": 668.7574766860344,
+        "files": {
+          "history.json": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/history.json",
+            "sha256": "d959e69b2afa6d7b97f431695a0f96001e391a8f414b2f02e7952a7bb3b3af0e"
+          },
+          "events.json": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/events.json",
+            "sha256": "49875207c8b3a20ce8b42c2c90a267c60ae3eb4eaa06f68e3b30138c97bb5359"
+          },
+          "mechanical-events.json": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/mechanical-events.json",
+            "sha256": "38de5ce98a2350707e6bf8b4cee30da1df921f188543dda961314a86b6167c16"
+          },
+          "native-geometry.npz": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/native-geometry.npz",
+            "sha256": "7cbc1f2eb7e27f448b8e4552ac40623140d9aa50e450340875a452238db86f99"
+          },
+          "prefix.json": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/fine/prefix.json",
+            "sha256": "76c9e2e65b40b80444e4886024cb10e1d3a4116fb36a096c0385577cd05abe9f"
+          }
+        }
+      },
+      {
+        "clock": "refined",
+        "passed": true,
+        "comparisons": [
+          {
+            "start": "near_uniform",
+            "reference_log": 0.0035848943121335277,
+            "substep_log": 1.0262739738736592e-06,
+            "passed": true
+          },
+          {
+            "start": "patterned",
+            "reference_log": 0.0016273141645467926,
+            "substep_log": 5.23687923776578e-06,
+            "passed": true
+          }
+        ],
+        "full_endpoint_bitwise_equal": true,
+        "matched_observations": 161,
+        "event_count": 16,
+        "quality": {
+          "max_volume_error": 0.018407728794559874,
+          "min_radius": 6.731043357482623,
+          "max_clipping": 0.0,
+          "dilution_amount_error": 4.440892098500626e-16
+        },
+        "budget_error": 3.5121627329208034e-16,
+        "event_error": 3.4353914086797755e-16,
+        "birth_log": 1.810627868219008e-09,
+        "volume_adjustment": 1.8106278698581946e-09,
+        "max_chemical_substeps": 5,
+        "seconds": 1251.3094237920595,
+        "files": {
+          "history.json": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/history.json",
+            "sha256": "a2633e113269c5ed361e8b9f616ab5c5932c971ce969165def1751c9dbabea44"
+          },
+          "events.json": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/events.json",
+            "sha256": "3b84f48e2b5be7a4534e1f3dbbce06e99d75b0c838a1f4549bb5ad8370341a7b"
+          },
+          "mechanical-events.json": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/mechanical-events.json",
+            "sha256": "c163e31936793e8be6ffa6a4448d35679e292fcfa2fa17479bf637cf0783db37"
+          },
+          "native-geometry.npz": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/native-geometry.npz",
+            "sha256": "2fc259e487251dc43971118ad3584ec5a376f5bd60cf55243de2d9b808611551"
+          },
+          "prefix.json": {
+            "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/online-regulation/refined/prefix.json",
+            "sha256": "2e5825a4c7b354711953bbacf2004579c8cfa07531ba3acf18cde0d9e997ebcf"
+          }
+        }
+      }
+    ],
+    "independent_histories": [
+      1101
+    ],
+    "new_histories": 0,
+    "protocol_sha256": "0ba738f024ddf1e540ec3c3250464dd5d2ad77e2bcb2a90053bae4cbaf8b9025",
+    "summary_sha256": "d0f13c9053406d8b715d12b625dd335362e2f5531f1886c8b6bccc80d011e1e1",
+    "review_source_sha256": "70e46ecffdeb66580adab083bf7e98f552db4173ea11afda13ff2c078734448b",
+    "seconds": 53.070162779069506,
+    "reviewed_utc": "2026-10-29T03:35:43.387950+00:00"
+  },
+  "review_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-28-online-regulation/review.json",
+  "review_sha256": "467f3b7f110333e53bdb935c4aee825193192f2dc537b11e040617da6b044150",
+  "scope": "One history, one generation, two preparations; regulatory chemistry has no mechanics feedback.",
+  "preflight": {
+    "passed": true,
+    "kernel_error": 1.7763568394002505e-15,
+    "replay_errors": {
+      "1": [
+        2.385927044744949e-05,
+        2.248047458064136e-05
+      ],
+      "2": [
+        6.8480149548547165e-06,
+        6.4611753126423765e-06
+      ]
+    },
+    "event_error": 3.442788458005588e-16,
+    "birth_log": 5.551115123125785e-16,
+    "budget_error": 3.235031101545255e-16,
+    "substeps": 10,
+    "seconds": 118.23645849805325,
+    "protocol_sha256": "0ba738f024ddf1e540ec3c3250464dd5d2ad77e2bcb2a90053bae4cbaf8b9025"
+  },
+  "mechanics_seconds": 1923.9312863469822
+}

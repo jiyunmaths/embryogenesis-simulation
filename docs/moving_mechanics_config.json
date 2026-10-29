@@ -1,0 +1,63 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-mechanics",
+  "design": "docs/moving_mechanics.md",
+  "screen_assessment": "docs/mechanics_shape_screen_assessment.json",
+  "screen_config": "docs/mechanics_shape_screen_config.json",
+  "maintenance_protocol": "output/studies/fresh-zygote-maintenance/protocol.json",
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+  "histories": [
+    1101,
+    1102,
+    1103
+  ],
+  "branches": {
+    "passive": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adhesion": [
+      0.0,
+      0.9,
+      0.0
+    ],
+    "polarity": [
+      0.0,
+      0.0,
+      0.35
+    ],
+    "combined": [
+      0.0,
+      0.9,
+      0.35
+    ]
+  },
+  "clocks": {
+    "fine": 0.001875,
+    "refined": 0.0009375
+  },
+  "origin": 258.0,
+  "short_duration": 6.0,
+  "duration": 60.0,
+  "interval": 0.3,
+  "prefix_steps": 8,
+  "phase_limit": 0.02,
+  "axis_gap": 0.05,
+  "contact_window": 1.5,
+  "late_window": 12.0,
+  "diagnostic_cutoffs": [
+    0.01,
+    0.02,
+    0.04
+  ],
+  "permutations": 9999,
+  "permutation_seed": 90210,
+  "metric_limits": {
+    "moran_max": 0.005,
+    "position_moment_max": 0.0005,
+    "axis_relative_max": 0.01,
+    "axis_angle_max": 0.5,
+    "support_mismatch_samples": 2,
+    "axis_availability_mismatches": 0
+  }
+}
