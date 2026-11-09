@@ -30,16 +30,23 @@ all cells with common regulatory coefficients lie on the same strictly
 decreasing N/G curve, even with cell-specific signals. The previous suggestion
 that spatial ligand alone could remove this equilibrium constraint was wrong.
 
-The active task is an analytic and saved-data check of that statement, using
-all six first-intact-32-cell preparations from three existing histories, both
+The [completed analytic and saved-data check](regulatory_constraint_assessment.md)
+uses all six first-intact-32-cell preparations from three existing histories, both
 source clocks and four previously saved native full-ligand solver variants.
 These are three reused independent histories, not six or twenty-four new
 experiments. No new ODE integration, equilibrium search, developmental run,
 parameter sweep or GPU qualification is needed for this question.
 
+All six preparations end with inverse N/G ranks across the four numerical
+variants, despite heterogeneous ligand. Sixteen of 24 endpoints pass both
+strict stationarity gates; history 1201's eight endpoints narrowly miss the
+absolute-rate gate. The analytic constraint is exact; these saved paths are a
+supporting check. Independent reconstruction passes. Spatial ligand alone is
+therefore closed as a proposed remedy for equilibrium ordering.
+
 The check must retain numerical and rank qualifications. A near-stationary
-state is different from a transient; agreement of an algebraic curve residual
-with zero does not itself establish stationarity. Two source histories fail
+finite-time state is not an accepted equilibrium; agreement of an algebraic
+curve residual with zero does not itself establish stationarity. Two source histories fail
 their whole-trajectory source-clock comparison, even though the selected
 frozen native integrations pass their individual numerical gates.
 

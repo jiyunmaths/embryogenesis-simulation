@@ -1,5 +1,10 @@
 # Embryogenesis in 3D
 
+[Current scientific decisions](docs/current_state.md). The
+[completed regulatory constraint check](docs/regulatory_constraint_assessment.md)
+shows that spatial ligand alone cannot remove stationary inverse N/G ordering
+in the current circuit, even when local signals differ between cells.
+
 ## Scientific objective
 
 **How much developmental organization can a small set of mathematical rules explain?** This project studies whether activator–inhibitor chemistry, communication between cells, and polarity-dependent mechanics can turn small fluctuations into persistent differences during development from a single zygote.
