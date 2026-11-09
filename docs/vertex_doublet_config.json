@@ -1,0 +1,103 @@
+{
+  "kind": "vertex_doublet",
+  "name": "free-vertex-doublet-v1",
+  "cases": [
+    {
+      "id": "gm1",
+      "gamma_medium": 1.0,
+      "initial_a": 0.8298265333662436
+    }
+  ],
+  "parameters": {
+    "volume": 4.1887902047863905,
+    "gamma_contact": 1.2,
+    "mobility": 0.05,
+    "perturbation_epsilon": 0.08,
+    "interface_bump": 0.04
+  },
+  "preparations": [
+    "control",
+    "distorted"
+  ],
+  "mesh_levels": [
+    {
+      "polar": 6,
+      "azimuth": 24
+    },
+    {
+      "polar": 9,
+      "azimuth": 36
+    }
+  ],
+  "timesteps": [
+    0.02,
+    0.01
+  ],
+  "duration": 60.0,
+  "sample_interval": 0.5,
+  "maximum_steps": 200000,
+  "solver": {
+    "volume_tolerance": 2e-13,
+    "minimum_triangle_quality": 0.05,
+    "minimum_area_scaled": 1e-10,
+    "minimum_edge_scaled": 1e-08,
+    "maximum_backtracks": 12,
+    "maximum_newton_iterations": 10,
+    "maximum_newton_backtracks": 12,
+    "armijo": 0.0001
+  },
+  "gates": {
+    "volume_relative": 1e-10,
+    "energy_step_relative": 1e-12,
+    "final_area_relative": [
+      0.08,
+      0.05
+    ],
+    "fitted_young_angle_absolute": [
+      0.08726646259971647,
+      0.05235987755982989
+    ],
+    "sphere_fit_rms_scaled": [
+      0.02,
+      0.01
+    ],
+    "interface_planarity_rms_scaled": [
+      0.005,
+      0.003
+    ],
+    "final_rim_axis_ratio": [
+      1.05,
+      1.03
+    ],
+    "initial_distorted_rim_axis_ratio_min": 1.1,
+    "initial_distorted_planarity_rms_scaled_min": 0.002,
+    "terminal_rms_velocity_scaled": 0.02,
+    "late_energy_span_relative": 0.0001,
+    "mesh_area_relative": 0.03,
+    "mesh_fitted_angle_absolute": 0.03490658503988659,
+    "dt_area_relative": 0.001,
+    "dt_vertex_rms_scaled": 0.001,
+    "actual_step_mean_ratio_min": 1.5,
+    "gram_condition_max": 100000000.0,
+    "projected_volume_rate_absolute": 1e-10,
+    "intersection_length_scaled": 1e-10,
+    "intersection_area_scaled": 1e-10
+  },
+  "budget": {
+    "paths": 8,
+    "developmental_histories": 0,
+    "experimental_datasets": 0,
+    "parameter_fits": 0,
+    "extra_reference_trajectories": 0
+  },
+  "design_path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-vertex-doublet-v1/source/registered_design.md",
+  "sources": [
+    "embryo/vertex_doublet.py",
+    "embryo/contact_dynamics.py",
+    "benchmarks/vertex_doublet.py",
+    "tests/test_vertex_doublet.py",
+    "tests/test_vertex_doublet_workflow.py"
+  ],
+  "scope": "All vertex coordinates move under constrained surface-energy forces on an initially bonded fixed doublet topology. Cap geometry is initialization/reference only. No wet-contact nucleation, detachment, remeshing, calibrated time, chemical identity, or developmental promotion.",
+  "stop_rule": "One tension pair, two prescribed preparations, two mesh levels and two timestep ceilings, all to time 60. No horizon extensions, replacements, extra tension branches or scientific gate relaxation after scoring. Preserve operational and scientific failures; one independent saved-geometry/gradient audit closes this pilot."
+}

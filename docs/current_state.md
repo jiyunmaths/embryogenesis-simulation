@@ -64,6 +64,18 @@ an imposed spherical-cap reduction and area-dependent passive exchange. It
 does not qualify general moving-mesh mechanics, contact nucleation, a new
 tissue axis, experimental calibration or biological identity.
 
+The [free-vertex doublet pilot](vertex_doublet.md) completes eight paths with
+all coordinates active, precise volume conservation and passing full-window
+timestep and mesh comparisons. Independent force/geometry checks pass, with no
+intersections detected at 968 saved checkpoints. **Registered qualification
+fails:** coarse meshes exceed the late energy-span limit, and a node-based rim
+ratio fails in the distorted cases. A separate post hoc diagnostic shows that
+the latter confounds vertex density with shape: the fine endpoint's node ratio
+is 1.0841, while the same polygon's arc-length ratio is 1.0029. This is not
+evidence of persistent physical ellipticity. The original failure flags remain;
+an invariant shape readout and the independent energy-settling issue must be
+addressed before any promotion. No new developmental histories were run.
+
 ## Closed work and external dependencies
 
 - The four early Saiz litters and NG-2/4/5/7 are development/calibration data,
