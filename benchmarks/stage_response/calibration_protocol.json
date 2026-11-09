@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "name": "conditional_early_calibration_v1",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/calibration-v1",
+  "input_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/prepared",
+  "parameters": {
+    "alpha": 10.0,
+    "K": 0.9,
+    "tau_g": 0.1,
+    "tau_f": 0.1
+  },
+  "log_parameter_names": [
+    "model_units_per_hour",
+    "remaining_signal",
+    "N_gain",
+    "G_gain"
+  ],
+  "positive_bounds": [
+    [
+      0.02,
+      1.0
+    ],
+    [
+      0.0001,
+      1.0
+    ],
+    [
+      0.5,
+      2.0
+    ],
+    [
+      0.5,
+      2.0
+    ]
+  ],
+  "observation_log_width": 0.25,
+  "anchors": {
+    "N_low_over_alpha": 0.05,
+    "N_high_over_alpha": 0.95,
+    "G_low_over_gstar": 0.25,
+    "G_high_over_gstar": 4.0
+  },
+  "initial_ligand_mean_N_factor": 1.0,
+  "reference_rtol": 1e-10,
+  "reference_atol": 1e-12,
+  "optimizer": {
+    "maxiter": 24,
+    "popsize": 8,
+    "seeds": [
+      1108,
+      1109
+    ],
+    "polish": false
+  },
+  "profile_optimizer": {
+    "maxiter": 16,
+    "popsize": 6,
+    "seed": 1110
+  },
+  "near_optimal_loss_increment": 0.0025,
+  "limits": {
+    "arm_absolute": 0.1,
+    "effect_absolute": 0.1,
+    "initial_absolute": 0.1,
+    "solver_log": 0.0001,
+    "fraction_numerical": 0.0001
+  },
+  "sensitivities": {
+    "initial_ligand_factors": [
+      0.5,
+      2.0
+    ],
+    "observation_widths": [
+      0.15,
+      0.4
+    ],
+    "duplicate_policy": "exact_rows_removed_without_refitting"
+  },
+  "scope": "Conditional early response given untreated starting profiles; does not qualify stage-only extrapolation",
+  "late_evaluation_allowed": false,
+  "stop": "No kinetics expansion or late scoring within this test. A failed bounded fit is not a proof that all parameterizations fail.",
+  "cross_validation_workers": 4,
+  "optimizer_solver": "LSODA",
+  "optimizer_rtol": 1e-10,
+  "optimizer_atol": 1e-12
+}

@@ -1,0 +1,26 @@
+Pre-launch command:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /home/sji/miniforge3/envs/deeplearning/bin/python -m pytest -q tests/test_transient_feasibility.py tests/test_joint_marker.py tests/test_endpoint_observation.py tests/test_observation_bridge.py tests/test_bounded_response.py tests/test_stage_response_calibration.py tests/test_experimental_prediction_benchmark.py tests/test_phenotype_screen.py
+
+Final result: 55 passed in 12.19s.
+The first preflight exposed Numba's unsupported float(bool) conversion in the
+new observable kernel. It was replaced by explicit 1.0/0.0 before registration.
+No tolerance, physics or data selection changed.
+
+User service: embryo-transient-feasibility-v1.service
+Four processes; OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1, MKL_NUM_THREADS=1.
+Output: data4 output/benchmarks/saiz2016-stage-response/transient-feasibility-v1/
+Log: data4 output/benchmarks/saiz2016-stage-response/transient-feasibility-v1.log
+The service records actual completion and separate numerical/scientific flags.
+Test success alone does not qualify a scientific prediction.
+
+Completion: all 45 grids finished; original runner failed only while serializing
+np.bool_ in its first selected-reference assessment. Original pinned source and
+outputs preserved. Added complete_transient_feasibility.py plus four tests of
+scalar serialization and continued strict rejection of nonfinite JSON.
+Focused recovery + feasibility suite: 9 passed in 6.15s.
+Recovery output: transient-feasibility-v1-completion/ under the same data4 base.
+Independent review: 114 pins, 45 grids, 270 selected solver trajectories.
+Original full reference arrays exactly reproduced. All selected numerical gates
+pass; full and omitted-litter scientific criteria fail. Late data unopened.
+
+Final combined regression suite: 59 passed in 12.30s.

@@ -1,0 +1,22 @@
+...F...........................                                          [100%]
+=================================== FAILURES ===================================
+________________ test_reference_at_extreme_signal_and_intensity ________________
+
+    def test_reference_at_extreme_signal_and_intensity():
+        cfg=config();y=np.array([.01,20.,100.,.005,10.,40.,40.])
+        for r in [.0001,1.]:
+            rhs,jac=c.reference_equations(r,cfg,3)
+            solution=solve_ivp(rhs,(0,5),y,method='Radau',jac=jac,rtol=1e-11,atol=1e-13)
+            actual=c.integrate_fast(y,5.,cfg['step'],r,10.,.9,.1,.1)
+>           assert np.max(abs(np.log(actual/solution.y[:,-1])))<cfg['limits']['solver_log']
+E           AssertionError: assert np.float64(0.003666128549122009) < 0.0001
+E            +  where np.float64(0.003666128549122009) = <function max at 0x76e3a8d3aab0>(array([3.66612855e-03, 5.44642893e-05, 3.01256478e-06, 1.34357759e-06,\n       1.14701101e-05, 1.34786431e-05, 6.30286872e-06]))
+E            +    where <function max at 0x76e3a8d3aab0> = np.max
+E            +    and   array([3.66612855e-03, 5.44642893e-05, 3.01256478e-06, 1.34357759e-06,\n       1.14701101e-05, 1.34786431e-05, 6.30286872e-06]) = abs(array([ 3.66612855e-03, -5.44642893e-05, -3.01256478e-06,  1.34357759e-06,\n        1.14701101e-05,  1.34786431e-05,  6.30286872e-06]))
+E            +      where array([ 3.66612855e-03, -5.44642893e-05, -3.01256478e-06,  1.34357759e-06,\n        1.14701101e-05,  1.34786431e-05,  6.30286872e-06]) = <ufunc 'log'>((array([ 0.02739158,  0.18778892, 10.30526002,  3.55443025,  3.41401398,\n        0.0328235 ,  3.53044218]) / array([ 0.02729134,  0.18779915, 10.30529106,  3.55442548,  3.41397482,\n        0.03282306,  3.53041993])))
+E            +        where <ufunc 'log'> = np.log
+
+tests/test_stage_response_calibration.py:45: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_stage_response_calibration.py::test_reference_at_extreme_signal_and_intensity
+1 failed, 30 passed in 5.75s

@@ -1,0 +1,49 @@
+{
+  "schema": "regulatory-constraint-audit-v1",
+  "question": "Can spatially heterogeneous ligand remove the stationary N/G inverse-order constraint of the current intracellular equations?",
+  "independent_histories": [
+    1201,
+    1202,
+    1203
+  ],
+  "sources": [
+    "h1201_fine",
+    "h1201_refined",
+    "h1202_fine",
+    "h1202_refined",
+    "h1203_fine",
+    "h1203_refined"
+  ],
+  "variants": [
+    "Radau_original",
+    "BDF_original",
+    "Radau_tighter",
+    "BDF_tighter"
+  ],
+  "primary_variant": "Radau_tighter",
+  "expected_samples": 301,
+  "expected_cells": 32,
+  "duration": 44.0,
+  "inventory_sha256": "92535c0bdb2b03e72af430596292c1cae0fe7121b61212808ebeb2cce7f1ad9d",
+  "limits": {
+    "identity": 1e-10,
+    "steady_relative": 1e-08,
+    "steady_absolute": 1e-08,
+    "relative_floor": 1e-12,
+    "jacobian_limit": 1e-10,
+    "eigenvalue_limit": 1e-07,
+    "stability_margin": 1e-06,
+    "budget": 1e-08,
+    "solver_log": 1e-05,
+    "rank_range": 1e-05,
+    "rank_spread": 0.02,
+    "rank_tie_shift": 0.05,
+    "rank_tie_absolute": 1e-06,
+    "nearly_inverse_rho": -0.95
+  },
+  "new_integrations_allowed": false,
+  "new_roots_allowed": false,
+  "experimental_data_allowed": false,
+  "gpu_allowed": false,
+  "stop_rule": "No spatial-vs-homogenized equilibrium sweep: the signal-independent stationary curve decides that question. Retain transients, rank ineligibility, failed source-clock and parent-review qualifications; do not infer biological identity or prediction success."
+}

@@ -1,0 +1,41 @@
+To: Eszter Posfai <eposfai@princeton.edu>
+Subject: Forecast-time ICM annotations or image subsets for Kim-Yip et al. (2025)
+Status: Local draft; not sent
+
+Dear Dr Posfai,
+
+We are developing a mechanistic model of early embryonic differentiation and
+would like to compare its predictions with the live NANOG/GATA6 measurements
+from your 2025 Current Biology study (doi:10.1016/j.cub.2025.07.031). Thank you
+for making the processed data and analysis code available.
+
+We use four untreated recordings for model development: NG-2 (t1–202), NG-4
+(t1–160), NG-5 (t1–176), and NG-7 (t1–136). We want to identify mothers that
+occupy the ICM at the forecast time, without selecting them by later ICM
+contribution or eventual EPI/PrE fate. Our current worklist contains 201 mother
+nodes, with their exact recording identifiers and forecast frames attached.
+
+Do you have existing frame-specific ICM/TE annotations for these recordings,
+with information about when and how membership was assessed? It would help to
+know whether later images or descendant identities informed any earlier call.
+Unknown or ambiguous cells can remain unclassified; we are not asking for new
+manual annotation of every event.
+
+If such annotations are unavailable, could suitable 3D image subsets and the
+segmentation/registration-to-node mapping be shared so that we can annotate
+position using only information available at the forecast time? Anatomical
+context around the relevant frames, voxel spacing and channel identities would
+be useful. An existing public accession or a smaller recommended subset would
+also be welcome. We can agree on the subset before any large transfer.
+
+The accompanying specification explains the node/frame convention and the
+annotation provenance we need. We would be grateful for any guidance on the
+most appropriate existing data and for any applicable attribution or reuse
+requirements.
+
+Best wishes,
+[Your name and affiliation]
+
+Proposed attachments:
+- annotation_worklist.json (201 blank records; exact mother IDs and frames)
+- annotation_specification.md

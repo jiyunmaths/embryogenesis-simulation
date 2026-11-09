@@ -1,0 +1,12 @@
+Saved-data diagnostic verification, 2026-11-08.
+Pre-registration targeted suite: 6 passed in 0.49s.
+Final diagnostic + source-feasibility regression: 11 passed in 5.90s.
+Command: OPENBLAS_NUM_THREADS=1 /home/sji/miniforge3/envs/deeplearning/bin/python -m pytest -q tests/test_transient_diagnostic.py tests/test_transient_feasibility.py
+Independent reviewer: 20 pins, 9 full grids, 1170 primary-solver profile samples.
+Source endpoint readouts reproduced: 270 (90 paths, three solvers).
+Additional centered directional-derivative audit of q along the original RHS:
+1170 samples, step 1e-6, max scaled qdot error 3.11905223870923e-11 < 1e-7.
+All nine full-fit mappings have identical initial-fraction constraints.
+Final source completion 114 pins and diagnostic 20 pins unchanged.
+No integrations, new parameter fits, GPU jobs or late-outcome access.
+Timing figure rendered and inspected; final title scoped to selected windows.

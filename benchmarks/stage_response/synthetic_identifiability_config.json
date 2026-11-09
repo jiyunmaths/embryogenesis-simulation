@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "initial_hour": -2.0,
+  "parameters": {"alpha": 10.0, "K": 0.9, "tau_g": 0.1, "tau_f": 0.1},
+  "truths": {
+    "low_ligand": {"state": [2.0, 0.5, 0.5], "clock": 0.05, "gain": [100.0, 200.0], "background": [20.0, 10.0]},
+    "high_ligand": {"state": [2.0, 0.5, 4.0], "clock": 0.05, "gain": [100.0, 200.0], "background": [20.0, 10.0]}
+  },
+  "schedules": {
+    "hourly_aligned": [-2.0, -1.0, 0.0],
+    "hourly_offset": [-1.75, -0.75],
+    "half_hourly_aligned": [-2.0, -1.5, -1.0, -0.5, 0.0],
+    "half_hourly_offset": [-1.75, -1.25, -0.75, -0.25],
+    "dense_diagnostic": [-2.0, -1.75, -1.5, -1.25, -1.0, -0.75, -0.5, -0.25, 0.0]
+  },
+  "optics": ["known", "unknown"],
+  "dense_diagnostic_known_only": true,
+  "forecast_hours": [0.5, 1.0, 1.5, 2.0],
+  "tubes": {"exact": 0.000001, "one_percent": 0.01},
+  "forecast_ambiguity_threshold": 0.01,
+  "state_bounds": [[0.05, 10.0], [0.005, 10.0], [0.05, 10.0]],
+  "clock_bounds": [0.005, 0.5],
+  "gain_bounds": [10.0, 1000.0],
+  "background_maximum_fraction_of_minimum_pre_intensity": 0.8,
+  "multistarts": 8,
+  "start_log_standard_deviation": 0.55,
+  "affine_projection_trials": 32,
+  "affine_projection_log_range": 0.9,
+  "max_nfev": 180,
+  "optimizer_tolerance": 1e-10,
+  "random_seed": 240208,
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "rank_relative_thresholds": [1e-8, 1e-6],
+  "audit_state_tolerance": 1e-7,
+  "audit_observation_tolerance": 1e-7,
+  "equilibrium": {"clock_values": [0.005, 0.05, 0.5], "gain": [100.0, 200.0], "background": [20.0, 10.0]},
+  "experimental_arrays_permitted": false
+}

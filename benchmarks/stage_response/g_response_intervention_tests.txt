@@ -1,0 +1,11 @@
+2026-11-08 controlled G-response intervention.
+Command: OPENBLAS_NUM_THREADS=1 /home/sji/miniforge3/envs/deeplearning/bin/python -m pytest -q tests/test_g_response_intervention.py tests/test_transient_feasibility.py
+Result: 9 passed in 6.00s before registration.
+Numerical state, fraction and rank gates pass at endpoints and all saved times.
+Independent review: 13 pins, 1404 solver/time samples, cached baseline exact.
+Maximum scaled state discrepancy: 3.21183968310379e-10 < 1e-7.
+Initial solver-output interpolation roundoff: 1.7763568394002505e-15.
+Reviewer initially required bitwise t=0 outputs across methods; corrected only
+that assertion to 8 machine epsilons * alpha. No dynamics/input changes or
+changes to scientific tolerances. Review rerun passed.
+Model scientific joint criteria fail in both branches. No late-data access.

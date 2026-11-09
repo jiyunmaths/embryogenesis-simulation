@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "source_commit": "7d97303703c40fa754c37990fab3049690e57cff",
+  "source_sha256": "79f133909665b259573dfa2188f98cc54aafd742c9e384bce14e83c4967e63e0",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response",
+  "marker_panel": "C2G6NG",
+  "control": "Control",
+  "intervention": "PD03_1",
+  "calibration_regimes": [
+    "R5",
+    "R3"
+  ],
+  "evaluation_regimes": [
+    "R4",
+    "R6"
+  ],
+  "primary_regime": "R4",
+  "secondary_regime": "R6",
+  "split_by": "Experiment; exclude calibration experiments sharing collection dates with evaluation",
+  "endpoint": "ep",
+  "primary_outcome": "equal-litter mean of within-litter differences in embryo-mean EPI/ICM fraction (PD03_1 minus Control)",
+  "equivalence_margin": 0.1,
+  "baseline_improvement_margin": 0.05,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20161118,
+  "fit_status": "not_started",
+  "evaluation_status": "not_opened_for_fitting",
+  "novelty": "retrospective outcome holdout; published trend and qualitative failures already known",
+  "production_changes": false,
+  "cell_row_policy": "Preserve published rows; flag exact duplicates and report deduplicated sensitivity; conflicting duplicate IDs fail"
+}

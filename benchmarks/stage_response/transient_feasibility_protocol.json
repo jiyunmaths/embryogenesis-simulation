@@ -1,0 +1,15 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/transient-feasibility-v1",
+  "input_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/prepared",
+  "parameters": {"alpha": 10.0, "K": 0.9, "tau_g": 0.1, "tau_f": 0.1},
+  "early_clock_points": 33,
+  "old_range_clock_points": 65,
+  "log_signal_points": 65,
+  "linear_signal_points": 71,
+  "width_factors": [0.25, 0.5, 1.0],
+  "workers": 4,
+  "rtol": 1e-11,
+  "atol": 1e-13,
+  "limits": {"initial_absolute": 0.1, "arm_absolute": 0.1, "effect_absolute": 0.1, "rho_absolute": 0.2, "state_scaled": 1e-7, "fraction_numerical": 1e-8, "solver_rho": 0.02},
+  "late_evaluation_allowed": false
+}

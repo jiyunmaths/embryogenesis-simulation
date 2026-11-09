@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "split_salt": "raw-division-v1|",
+  "frame_hours": 0.25,
+  "pre_frames": 8,
+  "post_frames": 8,
+  "bin_frames": 4,
+  "minimum_pre_samples": 2,
+  "markers": ["Nanog", "Gata6", "Histone"],
+  "primary_markers": ["Nanog", "Gata6"],
+  "recordings": {
+    "NG-1": {"file": "NG-1_graph_signal_t24_t240.npz", "role": "evaluation", "stride": 4, "quality_intervals": []},
+    "NG-2": {"file": "NG-2_graph_signal_t1_t202.npz", "role": "development", "stride": 2, "quality_intervals": []},
+    "NG-3": {"file": "NG-3_graph_signal_t1_t162.npz", "role": "evaluation", "stride": 2, "quality_intervals": [[55, 70]]},
+    "NG-4": {"file": "NG-4_graph_signal_t1_t160.npz", "role": "development", "stride": 2, "quality_intervals": [[75, 125]]},
+    "NG-5": {"file": "NG-5_graph_signal_t1_t176.npz", "role": "development", "stride": 4, "quality_intervals": []},
+    "NG-6": {"file": "NG-6_graph_signal_t76_t160.npz", "role": "quarantine", "stride": 4, "quality_intervals": []},
+    "NG-7": {"file": "NG-7_graph_signal_t1_t136.npz", "role": "development", "stride": 4, "quality_intervals": []}
+  }
+}

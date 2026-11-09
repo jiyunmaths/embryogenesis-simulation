@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "development": ["NG-2", "NG-4", "NG-5", "NG-7"],
+  "reserved": ["NG-1", "NG-3"],
+  "quarantine": ["NG-6"],
+  "markers": ["Nanog", "Gata6", "Histone"],
+  "primary_markers": ["Nanog", "Gata6"],
+  "expected_primary_events": {"NG-2": 64, "NG-4": 22, "NG-5": 61, "NG-7": 54},
+  "models": ["constant", "adjusted"],
+  "tie_tolerance": 1e-12,
+  "audit_absolute_tolerance": 1e-12,
+  "estimator": "exact rational weighted median; midpoint of minimizing interval",
+  "development_gate": "lower aggregate joint MAE; no embryo joint MAE degradation; neither primary marker aggregate MAE degradation"
+}

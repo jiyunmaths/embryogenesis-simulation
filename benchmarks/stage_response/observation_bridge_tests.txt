@@ -1,0 +1,11 @@
+Command:
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /home/sji/miniforge3/envs/deeplearning/bin/python -m pytest -q tests/test_observation_bridge.py tests/test_experimental_prediction_benchmark.py tests/test_stage_response_calibration.py tests/test_phenotype_screen.py
+
+Result: 36 passed in 5.28s
+
+Independent saved-data reconstruction:
+/home/sji/miniforge3/envs/deeplearning/bin/python benchmarks/stage_response/review_observation_bridge.py
+
+Result: 8 pins verified; 190 unique held-out classifications and 1710 bounded
+mapped states reconstructed; nested fraction errors and balanced accuracy match.
+No late outcome data used. See observation-bridge-v1/review.json on data4.
