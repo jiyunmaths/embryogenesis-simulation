@@ -85,9 +85,21 @@ changes are small. The fine distorted pair is unresolved: dt=0.02 predicts
 2.904 times its measured late energy loss, while dt=0.01 closes its own budget.
 Their close positions and energy losses had concealed a rate-level timestep
 failure. Independent recomputation confirms this diagnosis without new
-trajectories. Original qualification remains failed. The next numerical gate
-is a focused dissipation/timestep comparison for that preparation, using the
-corrected geometry utility.
+trajectories. Original qualification remains failed. This motivated a focused
+dissipation/timestep comparison for that preparation, using the corrected
+geometry utility.
+
+The [focused dt=0.01/0.005 comparison](vertex_timestep_refinement.md) passes:
+one new fine distorted trajectory and the immutable dt=0.01 reference agree
+in late integrated dissipation to 0.001425%. Their energy-budget defects are
+0.002867% and 0.001433%, and their distinct actual clocks and paired geometry
+pass the registered checks. The independent audit finds no intersections at
+all 121 new saved checkpoints. Both paths support the conditional
+mesh-redistribution description with over 99.966% late tangential dissipation.
+The failed dt=0.02 comparison and the original pilot's qualification remain
+unchanged. The targeted rate issue is resolved for this preparation; spatial
+mesh/settling limitations still precede any general multicell or developmental
+mechanics claim.
 
 ## Closed work and external dependencies
 
