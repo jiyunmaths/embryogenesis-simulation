@@ -1,0 +1,52 @@
+{
+  "kind": "vertex_relaxation_diagnostics",
+  "name": "free-vertex-relaxation-diagnostics-v1",
+  "input_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-vertex-doublet-v1/analysis",
+  "frozen_model_path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-vertex-doublet-v1/source/embryo/vertex_doublet.py",
+  "case_ids": [
+    "gm1-control-mesh0-dt0",
+    "gm1-control-mesh0-dt1",
+    "gm1-distorted-mesh0-dt0",
+    "gm1-distorted-mesh0-dt1",
+    "gm1-control-mesh1-dt0",
+    "gm1-control-mesh1-dt1",
+    "gm1-distorted-mesh1-dt0",
+    "gm1-distorted-mesh1-dt1"
+  ],
+  "late_window": [
+    50.0,
+    60.0
+  ],
+  "gates": {
+    "late_budget_relative": 0.05,
+    "sampled_budget_relative": 0.05,
+    "dt_late_loss_relative": 0.01,
+    "dt_late_dissipation_relative": 0.01,
+    "source_velocity_absolute": 1e-10,
+    "source_dissipation_absolute": 1e-10,
+    "partition_relative": 1e-10,
+    "wire_subdivision_relative": 1e-10,
+    "circle_subdivision_relative": 1e-08,
+    "positive_budget_floor_relative": 1e-12,
+    "tangential_dominance_min": 0.8,
+    "geometry_direction_dominance_min": 0.8,
+    "late_area_relative_span": 0.001,
+    "late_wire_ratio_span": 0.001
+  },
+  "budget": {
+    "saved_paths": 8,
+    "saved_meshes": 968,
+    "new_trajectories": 0,
+    "new_endpoint_roots": 0,
+    "new_experimental_datasets": 0
+  },
+  "design_path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-vertex-relaxation-diagnostics-v1/source/registered_design.md",
+  "sources": [
+    "embryo/mesh_observables.py",
+    "benchmarks/vertex_relaxation_diagnostics.py",
+    "tests/test_mesh_observables.py",
+    "tests/test_vertex_relaxation_diagnostics.py"
+  ],
+  "scope": "Saved-data diagnosis of a known failed free-vertex mechanics pilot. Exact arc-length geometry readouts and energy/dissipation accounting only. No replacement of original gates, requalification, new trajectories, or developmental promotion.",
+  "stop_rule": "Analyze all eight saved paths once using the fixed late window 50 to 60. Preserve mixed or unresolved classifications. Do not change the old 1e-4 energy-span gate, extend duration, refit mechanics, or launch another preparation/tension/timestep panel. One independent reader verifies the saved-data diagnosis."
+}

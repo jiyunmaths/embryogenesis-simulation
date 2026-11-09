@@ -76,6 +76,19 @@ evidence of persistent physical ellipticity. The original failure flags remain;
 an invariant shape readout and the independent energy-settling issue must be
 addressed before any promotion. No new developmental histories were run.
 
+The [saved-data relaxation diagnosis](vertex_relaxation_diagnostics.md) then
+introduces exact arc-length shape observations and verifies their invariance
+on every saved rim. Six of eight numerical paths pass the accounting/coverage
+checks: over 99.97% of their late dissipation is tangential in the chosen
+discrete frames, compatible with mesh redistribution while measured area/rim
+changes are small. The fine distorted pair is unresolved: dt=0.02 predicts
+2.904 times its measured late energy loss, while dt=0.01 closes its own budget.
+Their close positions and energy losses had concealed a rate-level timestep
+failure. Independent recomputation confirms this diagnosis without new
+trajectories. Original qualification remains failed. The next numerical gate
+is a focused dissipation/timestep comparison for that preparation, using the
+corrected geometry utility.
+
 ## Closed work and external dependencies
 
 - The four early Saiz litters and NG-2/4/5/7 are development/calibration data,
