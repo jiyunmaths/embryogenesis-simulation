@@ -1,0 +1,136 @@
+{
+  "kind": "vertex_mechanics_qualification",
+  "name": "free-vertex-mechanics-qualification-budgeted-v2",
+  "parameters": {
+    "volume": 4.1887902047863905,
+    "gamma_medium": 1.0,
+    "gamma_contact": 1.2,
+    "mobility": 0.05,
+    "initial_a": 0.6638612266929949,
+    "perturbation_epsilon": 0.08,
+    "interface_bump": 0.04
+  },
+  "mesh_levels": [
+    {
+      "polar": 6,
+      "azimuth": 24
+    },
+    {
+      "polar": 9,
+      "azimuth": 36
+    },
+    {
+      "polar": 12,
+      "azimuth": 48
+    }
+  ],
+  "timesteps": [
+    [
+      0.01,
+      0.005
+    ],
+    [
+      0.01,
+      0.005
+    ],
+    [
+      0.005,
+      0.0025
+    ]
+  ],
+  "duration": 180.0,
+  "sample_interval": 1.0,
+  "late_window": [
+    170.0,
+    180.0
+  ],
+  "maximum_steps": 200000,
+  "solver": {
+    "volume_tolerance": 2e-13,
+    "minimum_triangle_quality": 0.05,
+    "minimum_area_scaled": 1e-10,
+    "minimum_edge_scaled": 1e-08,
+    "maximum_backtracks": 12,
+    "maximum_newton_iterations": 10,
+    "maximum_newton_backtracks": 12,
+    "armijo": 0.0001
+  },
+  "gates": {
+    "volume_relative": 1e-10,
+    "energy_step_relative": 1e-12,
+    "final_area_relative": [
+      0.08,
+      0.05,
+      0.035
+    ],
+    "fitted_young_angle_absolute": [
+      0.08726646259971647,
+      0.05235987755982989,
+      0.03490658503988659
+    ],
+    "sphere_fit_rms_scaled": [
+      0.02,
+      0.01,
+      0.007
+    ],
+    "interface_planarity_rms_scaled": [
+      0.005,
+      0.003,
+      0.002
+    ],
+    "final_rim_axis_ratio": [
+      1.05,
+      1.03,
+      1.02
+    ],
+    "initial_distorted_rim_axis_ratio_min": 1.1,
+    "initial_distorted_planarity_rms_scaled_min": 0.002,
+    "terminal_rms_velocity_scaled": 0.02,
+    "late_energy_span_relative": 0.0001,
+    "mesh_area_relative": 0.03,
+    "mesh_fitted_angle_absolute": 0.03490658503988659,
+    "analytic_error_monotonic_slack": 1e-12,
+    "dt_area_relative": 0.001,
+    "dt_vertex_rms_scaled": 0.001,
+    "actual_step_mean_ratio_min": 1.5,
+    "gram_condition_max": 100000000.0,
+    "projected_volume_rate_absolute": 1e-10,
+    "late_budget_relative": 0.05,
+    "whole_budget_relative": 0.05,
+    "sampled_budget_relative": 0.05,
+    "dt_late_loss_relative": 0.01,
+    "dt_late_dissipation_relative": 0.01,
+    "positive_budget_floor_relative": 1e-12,
+    "wire_subdivision_relative": 1e-10,
+    "circle_subdivision_relative": 1e-08,
+    "intersection_length_scaled": 1e-10,
+    "intersection_area_scaled": 1e-10
+  },
+  "budget": {
+    "new_trajectories": 6,
+    "preparations": 1,
+    "developmental_histories": 0,
+    "experimental_datasets": 0,
+    "parameter_fits": 0,
+    "new_equilibrium_roots": 0
+  },
+  "sources": [
+    "embryo/vertex_doublet.py",
+    "embryo/contact_dynamics.py",
+    "embryo/mesh_observables.py",
+    "benchmarks/vertex_mechanics_qualification.py",
+    "tests/test_vertex_mechanics_qualification.py",
+    "embryo/vertex_mechanics_fast.py",
+    "tests/test_vertex_mechanics_fast.py",
+    "embryo/vertex_mechanics_budgeted.py",
+    "tests/test_vertex_mechanics_budgeted.py"
+  ],
+  "scope": "Force-driven free 3D vertices, interface and contact rim; one bonded fixed topology. No contact creation, detachment, remeshing or developmental promotion.",
+  "backend": "budgeted",
+  "design_path": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/mechanics_integration.md",
+  "energy_accounting": {
+    "relative_fraction": 0.01,
+    "maximum_halvings": 12,
+    "roundoff_factor": 128
+  }
+}

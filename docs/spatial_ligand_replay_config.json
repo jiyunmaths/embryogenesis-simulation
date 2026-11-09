@@ -1,0 +1,111 @@
+{
+  "kind": "spatial_ligand_contact_replay_v1",
+  "duration": 100.0,
+  "samples": 401,
+  "max_step": 0.25,
+  "maximum_accepted_steps": 50000,
+  "clock_factor": 0.002,
+  "permeability": 0.2,
+  "permeability_units": "effective capacity per geometric face area per chemical tau; not calibrated physical transport",
+  "branches": [
+    "fixed",
+    "moving_dt1",
+    "moving_dt2",
+    "moving_dt2_blocked_medium"
+  ],
+  "preparations": [
+    "formation",
+    "maintenance"
+  ],
+  "autoactivation": true,
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "primary_variant": "Radau_tighter",
+  "late_window": 20.0,
+  "maintenance_key": "published__plus__Radau_tighter__sampled_states",
+  "power_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/force-driven-contact-transport-v1",
+  "maintenance_path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/self-activation-maintenance-v1/analysis/paths.npz",
+  "thresholds": {
+    "solver_normalized": 1e-07,
+    "positive_log": 1e-05,
+    "log_eligibility": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "input_refinement": 0.01,
+    "effect_floor": 0.01,
+    "effect_uncertainty_multiple": 5.0,
+    "opposing_spread": 0.001,
+    "blocked_uniform": 1e-08
+  },
+  "budget": {
+    "integrations": 32,
+    "equilibrium_roots": 0,
+    "new_histories": 0,
+    "experimental_datasets": 0
+  },
+  "sources": [
+    "embryo/__init__.py",
+    "embryo/tristable.py",
+    "embryo/spatial_ligand.py",
+    "tests/test_spatial_ligand.py",
+    "docs/endogenous_pair_config.json"
+  ],
+  "scope": "ONE-WAY prescribed geometry to chemistry/context replay; not mechanical feedback, polarity, division, development, identity, inheritance or Turing proof"
+}

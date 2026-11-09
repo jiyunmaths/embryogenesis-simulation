@@ -24,6 +24,28 @@ execution history belongs in the [lab notebook](lab_notebook.md).
 
 ## Latest bounded decisions
 
+The [mechanics/contact integration report](mechanics_integration.md) records
+three new independently audited numerical passes. A distorted doublet now
+recovers with all surface, interface and rim coordinates free; a local
+energy-accounting timestep controller resolves the new six-path panel's
+whole-run dissipation failure. Finest contact-area error is 0.758%, and all
+1,086 saved mesh-time records pass the intersection audit. Earlier failed
+pilots remain failed. This qualifies the tested bonded doublet, not arbitrary
+multicell topology or division.
+
+A separate confined four-cell-plus-medium model passes force-driven contact
+loss/reformation, independent area/volume checks and conservative transport
+with zero direct transfer across resolved medium gaps. Full spatial ligand
+replay then passes all 32 chemical integrations: moving contacts produce
+resolved marker responses, and established opposing profiles survive the
+tested window. Blocking medium exchange preserves a uniform cell trajectory.
+These are **one-way context effects and chemical retention**, without new
+histories, bidirectional feedback, autonomous identity or experimental
+prediction. Active material-work accounting and coupled-clock qualification
+precede the next feedback/polarity comparison. Experimental loading prediction
+still lacks sample-linked pressure/radius metadata; no additional inputs are
+currently available.
+
 The [signal-independent constraint check](regulatory_constraint_assessment.md)
 shows that stationary cells in the current N/G circuit lie on the same strictly
 decreasing curve even with different local inputs. Spatial ligand alone cannot
