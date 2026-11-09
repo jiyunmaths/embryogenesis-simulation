@@ -1,0 +1,135 @@
+{
+  "kind": "local_circuit",
+  "model": "demot2016",
+  "question": "At the fixed author default FGF input, does the published intracellular architecture support three locally stable expression equilibria, including intermediate coexpression; what changes when both self-activation terms are removed?",
+  "source_ode": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/published-circuit-v1/source/demot1cell.ode",
+  "source_paper": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/published-circuit-v1/source/DeMot2016.pdf",
+  "source_urls": [
+    "https://didier.gonze.web.ulb.be/AUSSOIS2021/demot1cell.ode",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744165/"
+  ],
+  "source_ode_sha256": "500ffc1bc87d585cf8b61a159a49ddc1b427b33fda4a78b5f2f0e8bf3da2124b",
+  "source_paper_sha256": "9ce9bdc46fda60d1d29c7d6ac88047380e481451291d9892a45f7e0c568095f2",
+  "signal": 0.06,
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "state_order": [
+    "G",
+    "N",
+    "FGFR2",
+    "ERK"
+  ],
+  "starts": {
+    "author_zero_genes": [
+      0.0,
+      0.0,
+      2.8,
+      0.25
+    ],
+    "G_dominant": [
+      2.0,
+      0.05,
+      2.8,
+      0.25
+    ],
+    "N_dominant": [
+      0.05,
+      1.8,
+      2.8,
+      0.25
+    ]
+  },
+  "arms": {
+    "published": true,
+    "without_autoactivation": false
+  },
+  "duration": 100.0,
+  "samples": 401,
+  "max_step": 0.25,
+  "primary_variant": "Radau_tighter",
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "root_tolerance": 1e-12,
+  "root_max_evaluations": 200,
+  "limits": {
+    "solver_normalized_absolute": 1e-07,
+    "solver_positive_log": 1e-05,
+    "log_eligibility": 1e-08,
+    "physical_box": 1e-12,
+    "root_absolute_rhs": 1e-10,
+    "root_relative_rhs": 1e-10,
+    "relative_floor": 1e-12,
+    "endpoint_absolute_rhs": 1e-08,
+    "endpoint_relative_rhs": 1e-08,
+    "root_scaled_movement": 0.05,
+    "root_pair": 1e-07,
+    "stability_margin": 1e-06,
+    "duplicate_root": 1e-07,
+    "distinct_root": 0.001,
+    "intermediate_margin": 0.001,
+    "jacobian": 1e-08
+  },
+  "budget": {
+    "integrations": 24,
+    "root_calls": 24,
+    "parameter_fits": 0,
+    "experimental_datasets": 0,
+    "new_histories": 0
+  },
+  "sources": [
+    "embryo/tristable.py",
+    "embryo/frozen_assays.py",
+    "tests/test_tristable.py",
+    "tests/test_frozen_assays.py",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/published-circuit-v1/source/registered_design.md"
+  ],
+  "stop_rule": "One fixed signal, one published parameter set, three fixed starts, matched autoactivation ablation. No signal/parameter/start expansion or horizon extension after outcomes. At least three stable roots is a structural capacity, not a complete attractor atlas, marker DP identity, repair of marker ranks or held-out prediction. Endpoints and polished equilibria receive separate stationarity labels."
+}

@@ -22,33 +22,27 @@ execution history belongs in the [lab notebook](lab_notebook.md).
   validation, not validation of regulatory dynamics. There is no successful
   mechanistic developmental prediction excluded from fitting yet.
 
-## Present bounded question
+## Latest bounded decisions
 
-Does spatial ligand remove the N/G ordering constraint of the shared-ligand
-assay? Combining the current intracellular equilibrium equations shows that
-all cells with common regulatory coefficients lie on the same strictly
-decreasing N/G curve, even with cell-specific signals. The previous suggestion
-that spatial ligand alone could remove this equilibrium constraint was wrong.
+The [signal-independent constraint check](regulatory_constraint_assessment.md)
+shows that stationary cells in the current N/G circuit lie on the same strictly
+decreasing curve, even with different local inputs. Spatial ligand alone cannot
+remove that constraint. The saved check used three existing histories; histories
+1201/1202 retain their source-clock failures and eight history-1201 endpoints
+miss strict stationarity. Those qualifications remain unchanged.
 
-The [completed analytic and saved-data check](regulatory_constraint_assessment.md)
-uses all six first-intact-32-cell preparations from three existing histories, both
-source clocks and four previously saved native full-ligand solver variants.
-These are three reused independent histories, not six or twenty-four new
-experiments. No new ODE integration, equilibrium search, developmental run,
-parameter sweep or GPU qualification is needed for this question.
+The [published-circuit structural test](published_circuit.md) reproduces three
+locally stable equilibria at one common input in the De Mot/Bessonnard network,
+including an intermediate coexpressing state. Removing both self-activation
+terms makes the three probes polish to one common nearby root. This is a
+literature reproduction and matched control, not a new developmental history,
+proof of global monostability or experimental validation.
 
-All six preparations end with inverse N/G ranks across the four numerical
-variants, despite heterogeneous ligand. Sixteen of 24 endpoints pass both
-strict stationarity gates; history 1201's eight endpoints narrowly miss the
-absolute-rate gate. The analytic constraint is exact; these saved paths are a
-supporting check. Independent reconstruction passes. Spatial ligand alone is
-therefore closed as a proposed remedy for equilibrium ordering.
-
-The check must retain numerical and rank qualifications. A near-stationary
-finite-time state is not an accepted equilibrium; agreement of an algebraic
-curve residual with zero does not itself establish stationarity. Two source histories fail
-their whole-trajectory source-clock comparison, even though the selected
-frozen native integrations pass their individual numerical gates.
+All 24 numerical paths/root checks and the independent audit pass. Only 8/24
+finite-time endpoints are stationary; polished equilibria do not make the other
+trajectories settled. The three published roots remain inversely ordered, so
+tristability alone does not repair the experimental marker-rank mismatch.
+Production kinetics and the GPU backend are unchanged.
 
 ## Closed work and external dependencies
 
@@ -67,6 +61,8 @@ frozen native integrations pass their individual numerical gates.
 Use one question, one bounded analysis and one report. Reuse existing equations
 and saved states, checkpoint the relevant source, and stop once the decision is
 resolved. Do not create another assay chain to answer an algebraic question.
-If the structural constraint is confirmed, a changed intracellular mechanism
-needs independent biological motivation and a declared observable before any
-refitting; increasing ligand resolution alone is not a remedy.
+The fixed structural comparison is closed. Before another fit or developmental
+integration, declare an observable that distinguishes the candidate mechanism
+and a defensible observation map. Stable coexpression is a useful capacity,
+not evidence that the marker-distribution or biological identity gaps are solved.
+Increasing ligand resolution alone remains an inadequate equilibrium remedy.

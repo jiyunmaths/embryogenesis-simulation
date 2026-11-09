@@ -66,3 +66,79 @@ def test_wait_and_ramp_have_distinct_paths_and_correct_clock():
 def test_invalid_coefficients_rejected():
     with pytest.raises(ValueError): Kinetics(rho=-.1)
     with pytest.raises(ValueError): Kinetics(kappa=float('nan'))
+
+
+def _local_registration(tmp_path):
+    """Synthetic publication metadata; no dynamics or biological scoring."""
+    import json
+    from pathlib import Path
+    from embryo.frozen_assays import digest, prepare_local_circuit
+    config = json.loads((Path(__file__).resolve().parents[1]/'docs/published_circuit_config.json').read_text())
+    parameters = dict(config['parameters'], Fp=config['signal'])
+    parameters['vi'] = parameters.pop('vin'); parameters['kdf'] = parameters.pop('kdfr')
+    ode = tmp_path/'author.ode'
+    ode.write_text('param '+', '.join(f'{key}={value}' for key,value in parameters.items())+
+                   '\nini G=0, N=0, FR=2.8, ERK=.25\n')
+    paper = tmp_path/'paper.pdf'; paper.write_bytes(b'synthetic provenance fixture')
+    config.update(source_ode=str(ode), source_paper=str(paper), source_ode_sha256=digest(ode),
+                  source_paper_sha256=digest(paper), sources=[str(ode)])
+    path = tmp_path/'config.json'; path.write_text(json.dumps(config))
+    output = tmp_path/'prepared'
+    prepare_local_circuit(path, output)
+    return path, ode, output
+
+
+def test_local_prepare_checks_existing_output_before_loading_configuration(tmp_path):
+    from embryo.frozen_assays import prepare_local_circuit
+    with pytest.raises(FileExistsError): prepare_local_circuit(tmp_path/'absent', tmp_path)
+
+
+def test_local_registration_pins_coefficients_sources_and_author_start(tmp_path):
+    import json
+    from embryo.frozen_assays import prepare_local_circuit
+    config_path, ode, output = _local_registration(tmp_path)
+    protocol = json.loads((output/'protocol.json').read_text())
+    assert protocol['independent_histories'] == 0
+    assert all(protocol['source_validation'].values())
+    config = json.loads(config_path.read_text()); config['parameters']['Ka'] *= 2
+    config_path.write_text(json.dumps(config))
+    with pytest.raises(ValueError, match='coefficients'):
+        prepare_local_circuit(config_path, tmp_path/'changed-parameters')
+    assert not (tmp_path/'changed-parameters').exists()
+    config['parameters']['Ka'] /= 2; config['starts']['author_zero_genes'][0] = .01
+    config_path.write_text(json.dumps(config))
+    with pytest.raises(ValueError, match='Author initial'):
+        prepare_local_circuit(config_path, tmp_path/'changed-start')
+
+
+def test_local_run_rejects_mutated_inputs_before_any_solver_call(tmp_path, monkeypatch):
+    from embryo import frozen_assays as module
+    _, ode, output = _local_registration(tmp_path)
+    ode.write_text(ode.read_text()+'\n# changed source')
+    monkeypatch.setattr(module, 'solve_ivp', lambda *a,**k: pytest.fail('Must not integrate'))
+    with pytest.raises(ValueError, match='Changed pinned input'): module.run_local_circuit(output)
+    assert not (output/'summary.json').exists()
+
+
+def test_local_run_rejects_mutated_protocol_and_nonprepared_state(tmp_path, monkeypatch):
+    import json
+    from embryo import frozen_assays as module
+    _, _, output = _local_registration(tmp_path)
+    status = json.loads((output/'status.json').read_text()); status['state'] = 'completed_pending_review'
+    (output/'status.json').write_text(json.dumps(status))
+    monkeypatch.setattr(module, 'solve_ivp', lambda *a,**k: pytest.fail('Must not integrate'))
+    with pytest.raises(ValueError, match='unchanged prepared'): module.run_local_circuit(output)
+
+
+def test_local_endpoint_and_root_stationarity_gates_remain_separate():
+    from embryo.frozen_assays import _local_diagnostics
+    class LinearFixture:
+        upper_bounds = np.full(4, 2.)
+        @staticmethod
+        def rhs(y): return np.array([1.+1e-9, 1., 1., 1.])-y
+        @staticmethod
+        def jacobian(y): return -np.eye(4)
+    limits = dict(relative_floor=1e-12, endpoint_absolute_rhs=1e-8, endpoint_relative_rhs=1e-8,
+                  root_absolute_rhs=1e-10, root_relative_rhs=1e-10, physical_box=1e-12)
+    assert _local_diagnostics(LinearFixture(), np.ones(4), dict(limits=limits))['stationary']
+    assert not _local_diagnostics(LinearFixture(), np.ones(4), dict(limits=limits), True)['stationary']

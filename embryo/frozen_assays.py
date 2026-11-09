@@ -13,6 +13,7 @@ import hashlib
 import json
 import multiprocessing
 from pathlib import Path
+import re
 import time
 
 import numpy as np
@@ -269,6 +270,203 @@ def run(output):
         raise
 
 
+def prepare_local_circuit(config_path, output):
+    """Pin one published single-cell reproduction before any integrations."""
+    from .tristable import TristableCircuit
+    output = Path(output)
+    if output.exists():
+        raise FileExistsError(output)
+    config = json.loads(Path(config_path).read_text())
+    if config['kind'] != 'local_circuit' or config['model'] != 'demot2016':
+        raise ValueError('Unsupported local circuit')
+    model = TristableCircuit(config['parameters'], config['signal'])
+    source = Path(config['source_ode'])
+    for name in ('ode', 'paper'):
+        if digest(config['source_' + name]) != config['source_' + name + '_sha256']:
+            raise ValueError('Changed published source: ' + name)
+    entries = {'param': {}, 'ini': {}}
+    for kind, text in re.findall(r'^\s*(param|ini)\s+([^\r\n]+)', source.read_text(), re.M):
+        for assignment in text.split(','):
+            key, value = assignment.strip().split('=')
+            entries[kind][key.strip()] = float(value)
+    params = entries['param']; signal = params.pop('Fp')
+    if TristableCircuit(params, signal).parameters != model.parameters or signal != model.signal:
+        raise ValueError('Configuration differs from author ODE coefficients')
+    author_start = [entries['ini'][key] for key in ('G', 'N', 'FR', 'ERK')]
+    if (config['state_order'] != ['G', 'N', 'FGFR2', 'ERK'] or
+            config['starts']['author_zero_genes'] != author_start):
+        raise ValueError('Author initial condition or state order changed')
+    for y in config['starts'].values():
+        y = np.asarray(y)
+        if y.shape != (4,) or not np.isfinite(y).all() or np.any(y < 0) or np.any(y > model.upper_bounds):
+            raise ValueError('Initial condition outside physical box')
+    expected = len(config['arms']) * len(config['starts']) * len(config['variants'])
+    if expected != config['budget']['integrations'] or expected != config['budget']['root_calls']:
+        raise ValueError('Configuration exceeds declared calculation budget')
+    if config['primary_variant'] not in config['variants']:
+        raise ValueError('Missing primary numerical variant')
+    sources = [Path(config_path), source, Path(config['source_paper'])]
+    sources.extend(Path(path) for path in config['sources'])
+    pins = {str(path.resolve()): digest(path) for path in sources}
+    output.mkdir(parents=True)
+    write(output/'protocol.json', dict(config=config, sha256=pins,
+          independent_histories=0, experimental_datasets=0,
+          source_validation=dict(parameters=True, signal=True, author_initial=True)))
+    write(output/'status.json', dict(state='prepared', total=expected,
+          protocol_sha256=digest(output/'protocol.json')))
+
+
+def _local_diagnostics(model, state, config, is_root=False):
+    """Rates, spectra and physical bounds; endpoint and root gates stay distinct."""
+    y = np.asarray(state); limits = config['limits']; f = model.rhs(y)
+    jac = model.jacobian(y); eig = np.linalg.eigvals(jac)
+    absolute = float(np.max(abs(f)))
+    relative = float(np.max(abs(f)/np.maximum(abs(y), limits['relative_floor'])))
+    violation = float(max(0., np.max(-y/model.upper_bounds), np.max(y/model.upper_bounds-1)))
+    prefix = 'root' if is_root else 'endpoint'
+    result = dict(state=y.tolist(), rhs=f.tolist(), absolute_rhs=absolute, relative_rhs=relative,
+        stationary=absolute <= limits[prefix+'_absolute_rhs'] and relative <= limits[prefix+'_relative_rhs'],
+        physical=violation <= limits['physical_box'] and (not is_root or bool(np.all(y > 0))),
+        box_violation=violation, growth=float(eig.real.max()),
+        eigenvalues_real=eig.real.tolist(), eigenvalues_imag=eig.imag.tolist())
+    if is_root:
+        numeric = np.column_stack([model.rhs(y.astype(complex)+1e-25j*e).imag/1e-25 for e in np.eye(4)])
+        result.update(jacobian=jac.tolist(), jacobian_error=float(np.max(abs(jac-numeric))))
+    return result
+
+
+def run_local_circuit(output):
+    """Bounded single-cell reproduction using the pinned configuration only."""
+    from .tristable import TristableCircuit
+    output = Path(output); protocol = json.loads((output/'protocol.json').read_text())
+    status = json.loads((output/'status.json').read_text())
+    protocol_sha256 = digest(output/'protocol.json')
+    if status['state'] != 'prepared' or status['protocol_sha256'] != protocol_sha256:
+        raise ValueError('Only an unchanged prepared study can run')
+    if (output/'paths.npz').exists() or (output/'summary.json').exists():
+        raise FileExistsError('Saved study outcomes already exist')
+    def verify():
+        if digest(output/'protocol.json') != protocol_sha256:
+            raise ValueError('Changed prepared protocol')
+        for path, expected in protocol['sha256'].items():
+            if digest(path) != expected:
+                raise ValueError('Changed pinned input: ' + path)
+    verify()
+    config = protocol['config']; limits = config['limits']; started = time.monotonic()
+    times = np.linspace(0., config['duration'], config['samples'])
+    arrays = {'times': times}; records = []; groups = []
+    write(output/'status.json', dict(state='running', completed=0,
+          total=config['budget']['integrations'], protocol_sha256=digest(output/'protocol.json')))
+    try:
+        for arm, autoactivation in config['arms'].items():
+            model = TristableCircuit(config['parameters'], config['signal'], autoactivation)
+            for start, initial in config['starts'].items():
+                group = []; paths = []
+                for variant, settings in config['variants'].items():
+                    key = '__'.join((arm, start, variant))
+                    sol = solve_ivp(lambda t,y: model.rhs(y), (0., config['duration']), initial,
+                        jac=lambda t,y: model.jacobian(y), dense_output=True,
+                        max_step=config['max_step'], **settings)
+                    if not sol.success:
+                        raise RuntimeError('ODE solver failed for '+key+': '+sol.message)
+                    y = sol.sol(times).T; internal = sol.y.T
+                    if not np.isfinite(y).all() or not np.isfinite(internal).all():
+                        raise RuntimeError('Nonfinite ODE states: '+key)
+                    violation = float(max(0., np.max(-y/model.upper_bounds), np.max(y/model.upper_bounds-1),
+                                          np.max(-internal/model.upper_bounds), np.max(internal/model.upper_bounds-1)))
+                    end = _local_diagnostics(model, y[-1], config)
+                    solved = root(model.rhs, y[-1], jac=model.jacobian, tol=config['root_tolerance'],
+                                  options={'maxfev': config['root_max_evaluations']})
+                    polished = _local_diagnostics(model, solved.x, config, is_root=True)
+                    movement = float(np.max(abs(solved.x-y[-1])/model.upper_bounds))
+                    polished.update(optimizer_success=bool(solved.success), message=str(solved.message),
+                        nfev=int(solved.nfev), scaled_movement=movement)
+                    polished['verified'] = (polished['physical'] and polished['stationary'] and
+                        polished['jacobian_error'] <= limits['jacobian'] and movement <= limits['root_scaled_movement'])
+                    polished['accepted'] = polished['verified'] and polished['growth'] < -limits['stability_margin']
+                    record = dict(key=key, arm=arm, start=start, variant=variant, initial=initial,
+                        solver=dict(success=bool(sol.success), message=sol.message,
+                                    nfev=int(sol.nfev), njev=int(sol.njev), nlu=int(sol.nlu)),
+                        trajectory_physical=violation <= limits['physical_box'], box_violation=violation,
+                        endpoint=end, root=polished)
+                    records.append(record); group.append(record); paths.append(y)
+                    arrays[key+'__sampled_states'] = y
+                    arrays[key+'__internal_times'] = sol.t
+                    arrays[key+'__internal_states'] = internal
+                    write(output/'status.json', dict(state='running', completed=len(records),
+                        total=config['budget']['integrations'], seconds=time.monotonic()-started,
+                        protocol_sha256=protocol_sha256))
+                absolute, positive_log, eligible, root_pair = 0., 0., 0, 0.
+                for i in range(len(group)):
+                    for j in range(i):
+                        a, b = paths[i], paths[j]
+                        absolute = max(absolute, float(np.max(abs(a-b)/model.upper_bounds)))
+                        mask = (a > limits['log_eligibility']*model.upper_bounds) & (b > limits['log_eligibility']*model.upper_bounds)
+                        eligible += int(mask.sum())
+                        if np.any(mask):
+                            positive_log = max(positive_log, float(np.max(abs(np.log(a[mask]/b[mask])))))
+                        root_pair = max(root_pair, float(np.max(abs(np.array(group[i]['root']['state'])-
+                                                                  group[j]['root']['state'])/model.upper_bounds)))
+                agreement = (absolute <= limits['solver_normalized_absolute'] and eligible > 0 and
+                             positive_log <= limits['solver_positive_log'] and root_pair <= limits['root_pair'])
+                groups.append(dict(arm=arm, start=start, normalized_absolute=absolute,
+                    positive_log=positive_log, eligible_log_values=eligible, root_pair=root_pair,
+                    solver_agreement=agreement, qualified=agreement and all(
+                        r['trajectory_physical'] and r['root']['verified'] for r in group)))
+        arms = {}
+        for arm in config['arms']:
+            primary = [r for r in records if r['arm'] == arm and r['variant'] == config['primary_variant']]
+            accepted = [r for r in primary if r['root']['accepted']]
+            points = np.array([r['root']['state'] for r in accepted]); representatives = []; ambiguous = False
+            pair_distances = [float(np.max(abs(point-other)/model.upper_bounds))
+                              for i,point in enumerate(points) for other in points[:i]]
+            ambiguous = any(limits['duplicate_root'] < distance < limits['distinct_root']
+                            for distance in pair_distances)
+            for point in points:
+                distances = [float(np.max(abs(point-other)/model.upper_bounds)) for other in representatives]
+                if not distances or min(distances) >= limits['distinct_root']:
+                    representatives.append(point)
+                elif min(distances) > limits['duplicate_root']:
+                    ambiguous = True
+            qualified = all(g['qualified'] for g in groups if g['arm'] == arm) and not ambiguous
+            intermediate = []; ordering = []
+            if qualified and len(representatives) == 3:
+                for i, point in enumerate(representatives):
+                    others = np.delete(np.array(representatives), i, axis=0)
+                    if np.all(point[:2] > others[:, :2].min(axis=0)+limits['intermediate_margin']*model.upper_bounds[:2]) and np.all(
+                            point[:2] < others[:, :2].max(axis=0)-limits['intermediate_margin']*model.upper_bounds[:2]):
+                        intermediate.append(i)
+            for i, point in enumerate(representatives):
+                for j in range(i):
+                    difference = (point-representatives[j])/model.upper_bounds
+                    ordering.append(dict(pair=[j, i], G_difference=float(difference[0]),
+                        N_difference=float(difference[1]), concordant=bool(difference[0]*difference[1] > 0)))
+            arms[arm] = dict(qualified=qualified, accepted_starts=[r['start'] for r in accepted],
+                distinct_stable_roots=len(representatives) if qualified else None,
+                representative_states=[point.tolist() for point in representatives], ambiguous_clustering=ambiguous,
+                pairwise_root_distances=pair_distances,
+                intermediate_representatives=intermediate,
+                supports_three_stable_with_intermediate=qualified and len(representatives) == 3 and len(intermediate) == 1,
+                coordinate_pair_ordering=ordering,
+                G_sorted_N_strictly_decreasing=bool(len(representatives)>1 and np.all(np.diff(
+                    np.array(sorted(representatives, key=lambda point: point[0]))[:,1]) < 0)))
+        verify()
+        np.savez_compressed(output/'paths.npz', **arrays)
+        summary = dict(cases=records, groups=groups, arms=arms,
+            numerical_checks_passed=all(g['qualified'] for g in groups),
+            independent_histories=0, experimental_datasets=0, parameter_fits=0,
+            integrations=len(records), root_calls=len(records), seconds=time.monotonic()-started,
+            protocol_sha256=digest(output/'protocol.json'), paths_sha256=digest(output/'paths.npz'))
+        write(output/'summary.json', summary)
+        write(output/'status.json', dict(state='completed_pending_review', completed=len(records),
+            protocol_sha256=digest(output/'protocol.json'), summary_sha256=digest(output/'summary.json'),
+            seconds=summary['seconds']))
+    except Exception as error:
+        write(output/'status.json', dict(state='stopped', completed=len(records), error=repr(error),
+            protocol_sha256=digest(output/'protocol.json')))
+        raise
+
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('action',choices=['prepare','run'])
@@ -277,7 +475,10 @@ if __name__=='__main__':
     args=parser.parse_args()
     configuration=json.loads((args.config if args.action=='prepare' else args.root/'protocol.json').read_text())
     if args.action=='run':configuration=configuration['config']
-    if configuration.get('kind')=='network_transport':
+    if configuration.get('kind')=='local_circuit':
+        if args.action=='prepare':prepare_local_circuit(args.config,args.root)
+        else:run_local_circuit(args.root)
+    elif configuration.get('kind')=='network_transport':
         from . import network_assays
         if args.action=='prepare':network_assays.prepare(args.config,args.root)
         else:network_assays.run(args.root)
