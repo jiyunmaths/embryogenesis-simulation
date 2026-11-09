@@ -30,37 +30,29 @@ decreasing curve even with different local inputs. Spatial ligand alone cannot
 remove that constraint. Histories 1201/1202 retain their source-clock failures;
 this algebraic result does not promote their developmental trajectories.
 
-The [published single-cell comparator](published_circuit.md) reproduces three
-stable expression equilibria, including coexpression. This is a documented
-capacity, not experimental validation or a repair of the marker-rank mismatch.
+The published circuit comparator line is complete. The
+[single-cell test](published_circuit.md) verifies stable coexpression;
+[finite-pool formation](endogenous_pair.md) amplifies an imposed sensing bias
+but loses the tested tiny transient seed. After
+[cue withdrawal](endogenous_withdrawal.md), the established pair retains about
+99% of its G/N differences. The [matched maintenance intervention](self_activation_maintenance.md)
+then erases that same split by removing self-activation production terms, while
+an intact continuation retains it. This supports a maintenance contribution
+from those terms, without isolating feedback from production strength.
+Conditional chemical memory remains distinct from biological identity,
+autonomy or inheritance, and the marker-distribution mismatch remains unresolved.
 
-The [finite-pool formation test](endogenous_pair.md) distinguishes a tiny
-initial fluctuation from persistent unequal sensing. The tested receptor seed
-briefly amplifies, then its chemical contrast fades. A maintained 3% reception
-bias establishes large opposing N/G differences with self-activation.
-
-The [paired cue-withdrawal test](endogenous_withdrawal.md) now shows that the
-established split persists after equalizing sensing: it retains 98.99% of its
-G difference and 99.48% of its N difference over the fixed follow-up window.
-Stable uniform and split equilibria coexist under identical unforced equations.
-This supports cue-induced selection followed by post-cue persistence in the
-endogenously communicating pair.
-
-The [matched maintenance intervention](self_activation_maintenance.md) starts
-both arms from that same established cue-free split. Removing the intracellular
-self-activation production terms erases the difference; the intact continuation
-retains effectively all of it. All 16 cases pass numerical consistency and
-root-discovery checks; 80 focused tests and 1,666 independent audit checks pass.
-Eight raw endpoints pass strict stationarity, while all 16 nearby polished
-roots are separately verified and stable. The ablated trajectories become
-uniform before they settle strictly.
-
-This identifies a maintenance contribution from these model terms, without
-separating feedback from their contribution to production. It does not establish
-autonomous cellular identity, inheritance or biological differentiation. These
-are numerical preparations and controls, not new histories or biological
-replicates. The published comparator still does not repair the older regulator's
-marker-order mismatch. Production kinetics, mechanics and GPU code are unchanged.
+The next integration blocker was addressed with an
+[explicit closed-partition tracking smoke test](contact_tracking.md).
+All nine prescribed-motion box-cell paths pass: the graph changes with shared
+faces, recontact gets a new interface ID, a resolved medium carries no direct
+cross-row flux, and changing-volume transport conserves amount to 1.55e-15.
+Finest concentration error is at most 1.283e-6. Ninety-two focused tests and
+49,108 independent audit checks pass. This chooses explicit shared interfaces
+for the restricted prototype; it does not decode old phase fields or qualify
+force-driven curved-cell mechanics. The motion is imposed, the outer box is
+fixed, and no spontaneous tissue-axis or biological prediction is established.
+Production mechanics, chemical kinetics and GPU code are unchanged.
 
 ## Closed work and external dependencies
 
@@ -79,10 +71,11 @@ marker-order mismatch. Production kinetics, mechanics and GPU code are unchanged
 Use one question, one bounded analysis and one report. Reuse existing equations
 and saved states, checkpoint the relevant source, and stop once the decision is
 resolved. Do not create another assay chain to answer an algebraic question.
-The published comparator line is closed: structural capacity, finite-pool
-formation, cue withdrawal and the matched maintenance intervention are complete.
-Do not follow with another isolation or attractor-survey chain. Before any
-fit, mechanistic expansion or developmental integration,
+The published comparator line and the kinematic contact-tracking smoke test
+are closed. Do not follow with another isolation, attractor-survey or
+prescribed-motion area panel. Force-driven closed surfaces and a physical
+contact/medium law remain prerequisites to replacing production mechanics.
+Before any fit, mechanistic expansion or developmental integration,
 declare a discriminating observable and its observation map. These simulations
 use normalized model activities, not antibody intensities. Stable coexpression
 and post-cue persistence do not solve the marker-distribution, inheritance

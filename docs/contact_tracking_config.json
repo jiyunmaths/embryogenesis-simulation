@@ -1,0 +1,44 @@
+{
+  "kind": "closed_partition_tracking",
+  "name": "four-cell-rectilinear-contact-tracking-v1",
+  "domain": {"lower": [-1.0, -1.0, 0.0], "upper": [1.0, 1.0, 1.0]},
+  "height": 1.0,
+  "amplitude": 0.3,
+  "reversal_time": 1.0,
+  "duration": 2.0,
+  "initial_concentrations": [1.0, 0.2, 0.8, 0.1],
+  "cases": [
+    {"name": "contact_cycle", "gap": 0.0, "permeability": 0.2},
+    {"name": "medium_layer", "gap": 0.1, "permeability": 0.2},
+    {"name": "zero_permeability", "gap": 0.0, "permeability": 0.0}
+  ],
+  "timesteps": [0.03125, 0.015625, 0.0078125],
+  "gates": {
+    "geometry_absolute": 1e-12,
+    "volume_relative": 1e-12,
+    "amount_relative": 1e-12,
+    "concentration_absolute": 1e-4,
+    "finest_concentration_absolute": 1e-5,
+    "reference_agreement": 1e-9,
+    "monotonic_slack": 1e-12
+  },
+  "budget": {
+    "paths": 9,
+    "reference_paths": 6,
+    "reference_solver_segments": 24,
+    "audit_reference_paths": 3,
+    "audit_reference_solver_segments": 12,
+    "developmental_histories": 0,
+    "experimental_datasets": 0,
+    "parameter_fits": 0
+  },
+  "design_path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/four-cell-contact-tracking-v1/source/registered_design.md",
+  "sources": [
+    "embryo/contact_geometry.py",
+    "benchmarks/contact_geometry.py",
+    "tests/test_contact_geometry.py",
+    "tests/test_contact_tracking.py"
+  ],
+  "scope": "Explicit closed axis-aligned box partition under prescribed motion, not phase-field decoding, force-driven mechanics, curved-cell topology or extracellular transport.",
+  "stop_rule": "One fixed topology-changing motion, one resolved-medium control and one zero-permeability control at three registered timesteps. All required states must resolve. Preserve failed gates without changing geometry, permeability, time horizon or tolerances. No meshes, force law or contact cutoff are fitted, no held-out observations are opened, and production integration is not promoted. Close the kinematic representation smoke test after one independent audit."
+}
