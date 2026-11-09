@@ -251,3 +251,170 @@ def test_pair_workflow_integrates_budgets_but_roots_only_physical_states(tmp_pat
             assert arrays[record['key']+'__sampled_budgets'].shape == (401, 2)
             assert arrays[record['key']+'__internal_states'].shape == (2, 9)
             assert arrays[record['key']+'__internal_budgets'].shape == (2, 2)
+
+
+def _restart_registration(tmp_path):
+    """Accepted synthetic parent with distinct raw endpoints for every variant.
+
+    No ODE or root is evaluated here. The forged scientific acceptance fields
+    serve only to exercise input/provenance and workflow validation.
+    """
+    import json
+    from embryo import frozen_assays as module
+    config_path, _, parent = _pair_registration(tmp_path)
+    original = json.loads(config_path.read_text())
+    arrays = {'times': np.linspace(0., original['duration'], original['samples'])}
+    cases = []
+    for arm in original['arms']:
+        for start in ('gamma_plus', 'gamma_minus'):
+            model = module.make_local_model(original, arm, start)
+            for index, variant in enumerate(original['variants']):
+                state = np.array([.2, 1., 2., .2, .8, .3, 3., .4, .066])
+                state[0] += index*.001
+                if start == 'gamma_minus':
+                    state = state[[4, 5, 6, 7, 0, 1, 2, 3, 8]]
+                budgets = np.full(2, 1.+index*.01)
+                key = '__'.join((arm, start, variant))
+                arrays[key+'__sampled_states'] = np.repeat(state[None], original['samples'], axis=0)
+                arrays[key+'__sampled_budgets'] = np.repeat(budgets[None], original['samples'], axis=0)
+                arrays[key+'__internal_states'] = np.repeat(state[None], 2, axis=0)
+                arrays[key+'__internal_budgets'] = np.repeat(budgets[None], 2, axis=0)
+                cases.append(dict(key=key, arm=arm, start=start, variant=variant,
+                    endpoint=dict(state=state.tolist(), rhs=model.rhs(state).tolist()),
+                    root=dict(state=(state*.5).tolist())))
+    np.savez_compressed(parent/'paths.npz', **arrays)
+    module.write(parent/'summary.json', dict(cases=cases, numerical_checks_passed=True,
+        protocol_sha256=module.digest(parent/'protocol.json'), paths_sha256=module.digest(parent/'paths.npz')))
+    module.write(parent/'independent_review.json', dict(passed=True, failures=[],
+        numerical_checks_passed_independent=True, protocol_sha256=module.digest(parent/'protocol.json'),
+        summary_sha256=module.digest(parent/'summary.json'), paths_sha256=module.digest(parent/'paths.npz')))
+    module.write(parent/'status.json', dict(state='completed', independent_review_passed=True,
+        protocol_sha256=module.digest(parent/'protocol.json'), summary_sha256=module.digest(parent/'summary.json'),
+        independent_review_sha256=module.digest(parent/'independent_review.json')))
+    config = dict(original, kind='local_circuit_restart', parent=str(parent),
+        parent_sha256={name: module.digest(parent/name) for name in
+            ('protocol.json', 'summary.json', 'paths.npz', 'status.json', 'independent_review.json')},
+        conditions={}, mirror_pairs=[['plus_maintain', 'minus_maintain'], ['plus_withdraw', 'minus_withdraw']],
+        budget=dict(integrations=32, root_calls=32, parameter_fits=0, experimental_datasets=0, new_histories=0))
+    for name in ('starts', 'condition_parameters', 'symmetry_reference', 'perturbation_epsilon'):
+        config.pop(name)
+    for orientation, gamma in (('plus', .03), ('minus', -.03)):
+        for intervention in ('maintain', 'withdraw'):
+            config['conditions'][orientation+'_'+intervention] = dict(parent_start='gamma_'+orientation,
+                gamma=gamma if intervention == 'maintain' else 0., intervention=intervention)
+    path = tmp_path/'restart-config.json'; module.write(path, config)
+    output = tmp_path/'restart'
+    module.prepare_local_restart(path, output)
+    return path, parent, output
+
+
+def test_restart_uses_own_raw_variant_endpoint_and_preserves_cumulative_budget(tmp_path):
+    import json
+    from embryo import frozen_assays as module
+    _, parent, output = _restart_registration(tmp_path)
+    protocol = json.loads((output/'protocol.json').read_text())
+    assert len(protocol['restart_initials']) == 32
+    old = json.loads((parent/'summary.json').read_text())
+    records = {row['key']: row for row in old['cases']}
+    for key, initial in protocol['restart_initials'].items():
+        arm, condition, variant = key.split('__')
+        source = records[initial['parent_key']]
+        assert initial['physical'] == source['endpoint']['state']
+        assert initial['physical'] != source['root']['state']
+        assert initial['parent_key'].endswith('__'+variant)
+        assert np.all(np.asarray(initial['budgets']) >= 1.)
+        assert initial['derivative_continuity_passed']
+        model = module.make_local_model(protocol['config'], arm, condition)
+        assert model.initial_ligand == .066
+        assert model.budget_error(initial['physical'][-1], *initial['budgets']) < 1e-12
+        jump = np.asarray(initial['intervention_derivative_change'])
+        if condition.endswith('maintain'):
+            assert np.array_equal(jump, np.zeros(11))
+        else:
+            assert np.count_nonzero(jump) == 2
+            assert np.count_nonzero(jump[[3, 7]]) == 2
+
+
+@pytest.mark.parametrize('change', ['parent_bytes', 'model', 'variants', 'bias', 'budget'])
+def test_restart_rejects_corruption_or_changes_before_creating_output(tmp_path, change):
+    import json
+    from embryo import frozen_assays as module
+    path, parent, _ = _restart_registration(tmp_path)
+    config = json.loads(path.read_text())
+    if change == 'parent_bytes':
+        with (parent/'paths.npz').open('ab') as stream:
+            stream.write(b'changed')
+    elif change == 'model': config['parameters']['Ka'] *= 2
+    elif change == 'variants': config['variants']['BDF_original']['rtol'] *= 2
+    elif change == 'bias': config['conditions']['plus_withdraw']['gamma'] = .01
+    elif change == 'budget': config['budget']['root_calls'] += 1
+    module.write(path, config)
+    output = tmp_path/'changed-restart'
+    with pytest.raises(ValueError): module.prepare_local_restart(path, output)
+    assert not output.exists()
+
+
+def test_restart_runner_carries_all_coordinates_and_never_restarts_from_root(tmp_path, monkeypatch):
+    import json
+    from types import SimpleNamespace
+    from embryo import frozen_assays as module
+    _, _, output = _restart_registration(tmp_path)
+    protocol = json.loads((output/'protocol.json').read_text())
+    pending = list(protocol['restart_initials'].values())
+    calls = dict(integrations=0, roots=0)
+    def synthetic_solver(fun, interval, initial, jac, **kwargs):
+        expected = pending[calls['integrations']]
+        assert np.array_equal(initial, np.r_[expected['physical'], expected['budgets']])
+        assert initial.shape == fun(0., initial).shape == (11,)
+        assert jac(0., initial).shape == (11, 11)
+        calls['integrations'] += 1
+        return SimpleNamespace(success=True, message='synthetic restart workflow only',
+            sol=lambda times: np.repeat(initial[:, None], len(times), axis=1),
+            t=np.array(interval), y=np.repeat(initial[:, None], 2, axis=1),
+            nfev=0, njev=0, nlu=0)
+    def synthetic_root(fun, initial, jac, **kwargs):
+        expected = pending[calls['roots']]
+        assert np.array_equal(initial, expected['physical'])
+        assert initial.shape == fun(initial).shape == (9,)
+        assert jac(initial).shape == (9, 9)
+        calls['roots'] += 1
+        return SimpleNamespace(x=initial.copy(), success=False,
+            message='synthetic restart workflow only', nfev=0)
+    monkeypatch.setattr(module, 'solve_ivp', synthetic_solver)
+    monkeypatch.setattr(module, 'root', synthetic_root)
+    module.run_local_restart(output)
+    assert calls == dict(integrations=32, roots=32)
+    result = json.loads((output/'summary.json').read_text())
+    assert result['integrations'] == result['root_calls'] == 32
+    assert not result['numerical_checks_passed']
+    with np.load(output/'paths.npz') as arrays:
+        for record in result['cases']:
+            key = record['key']; expected = protocol['restart_initials'][key]
+            assert np.array_equal(arrays[key+'__sampled_states'][0], expected['physical'])
+            assert np.array_equal(arrays[key+'__sampled_budgets'][0], expected['budgets'])
+            assert record['initial_budgets'] == expected['budgets']
+    with pytest.raises(ValueError, match='unchanged prepared'):
+        module.run_local_restart(output)
+
+
+def test_retention_requires_both_starting_genes_and_preserves_orientation(tmp_path):
+    import json
+    from embryo import frozen_assays as module
+    path, _, _ = _restart_registration(tmp_path)
+    config = json.loads(path.read_text())
+    model = module.make_local_model(config, 'published', 'plus_withdraw')
+    y = np.array([[.2, 1., 2., .2, .8, .3, 3., .4, .066]])
+    split = np.repeat(y, 3, axis=0)
+    times = np.array([0., 80., 100.])
+    retained = module._restart_descriptors(model, split, times, config)
+    assert retained['starting_split_eligible'] and retained['late_retained_split']
+    assert retained['final_G_retention_ratio'] == retained['final_N_retention_ratio'] == 1.
+    split[1:] = split[1:, [4, 5, 6, 7, 0, 1, 2, 3, 8]]
+    swapped = module._restart_descriptors(model, split, times, config)
+    assert swapped['late_opposing_gene_contrast'] and not swapped['late_retained_split']
+    split[:] = y
+    split[0, [0, 1]] = split[0, [4, 5]]
+    ineligible = module._restart_descriptors(model, split, times, config)
+    assert not ineligible['starting_split_eligible'] and not ineligible['late_retained_split']
+    assert ineligible['final_G_retention_ratio'] is None
+    assert ineligible['final_N_retention_ratio'] is None

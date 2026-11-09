@@ -1,0 +1,170 @@
+{
+  "kind": "local_circuit_restart",
+  "question": "Do the opposing G/N differences established under unequal sensing survive its removal, compared with the same state under maintained sensing bias?",
+  "model": "demot2016_endogenous",
+  "source_ode": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/endogenous-pair-v1/source/demot2cells.ode",
+  "source_paper": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/published-circuit-v1/source/DeMot2016.pdf",
+  "source_urls": [
+    "https://didier.gonze.web.ulb.be/AUSSOIS2021/demot2cells.ode",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744165/"
+  ],
+  "source_ode_sha256": "f9c04953e507f4c7c304991126ca18c6fe2a2b80178cc7e278dd973e39d342a4",
+  "source_paper_sha256": "9ce9bdc46fda60d1d29c7d6ac88047380e481451291d9892a45f7e0c568095f2",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "state_order": [
+    "G1",
+    "N1",
+    "FGFR2_1",
+    "ERK1",
+    "G2",
+    "N2",
+    "FGFR2_2",
+    "ERK2",
+    "F"
+  ],
+  "arms": {
+    "published": true,
+    "without_autoactivation": false
+  },
+  "duration": 100.0,
+  "samples": 401,
+  "max_step": 0.25,
+  "primary_variant": "Radau_tighter",
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "root_tolerance": 1e-12,
+  "root_max_evaluations": 200,
+  "limits": {
+    "solver_normalized_absolute": 1e-07,
+    "solver_positive_log": 1e-05,
+    "log_eligibility": 1e-08,
+    "physical_box": 1e-12,
+    "root_absolute_rhs": 1e-10,
+    "root_relative_rhs": 1e-10,
+    "relative_floor": 1e-12,
+    "endpoint_absolute_rhs": 1e-08,
+    "endpoint_relative_rhs": 1e-08,
+    "root_scaled_movement": 0.05,
+    "root_pair": 1e-07,
+    "stability_margin": 1e-06,
+    "jacobian": 1e-08,
+    "budget": 1e-09,
+    "symmetry": 1e-08,
+    "mirror": 1e-07,
+    "uniform_mode": 1e-07,
+    "persistent_contrast": 0.001
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "initial_ligand": 0.066,
+  "late_window": 20.0,
+  "parent": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/endogenous-pair-v1/analysis",
+  "parent_sha256": {
+    "protocol.json": "9ed4d4904cf3009724f83284dc2f1bd45ba27673d91d953c2d2a1eda0e920206",
+    "summary.json": "b6c0a018f0c7c5e2d2ecc059d72f5e811d9f8d2efb1e64e1ed7673926bd8e898",
+    "paths.npz": "0515d4166a3053d67c54bc6edbbc2e1dd8ab2d79b91ee347d7610ec8632c4212",
+    "status.json": "93a0da2209ba3456abc9a058eb37e619be7648552d5d14a276ea6930285d30ba",
+    "independent_review.json": "24bcd158f2a1feb8fab079653b9ab8489040172951b722032821e16a71ab5c10"
+  },
+  "conditions": {
+    "plus_maintain": {
+      "parent_start": "gamma_plus",
+      "gamma": 0.03,
+      "intervention": "maintain"
+    },
+    "plus_withdraw": {
+      "parent_start": "gamma_plus",
+      "gamma": 0.0,
+      "intervention": "withdraw"
+    },
+    "minus_maintain": {
+      "parent_start": "gamma_minus",
+      "gamma": -0.03,
+      "intervention": "maintain"
+    },
+    "minus_withdraw": {
+      "parent_start": "gamma_minus",
+      "gamma": 0.0,
+      "intervention": "withdraw"
+    }
+  },
+  "mirror_pairs": [
+    [
+      "plus_maintain",
+      "minus_maintain"
+    ],
+    [
+      "plus_withdraw",
+      "minus_withdraw"
+    ]
+  ],
+  "budget": {
+    "integrations": 32,
+    "root_calls": 32,
+    "parameter_fits": 0,
+    "experimental_datasets": 0,
+    "new_histories": 0
+  },
+  "sources": [
+    "embryo/tristable.py",
+    "embryo/frozen_assays.py",
+    "tests/test_tristable.py",
+    "tests/test_frozen_assays.py",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/endogenous-withdrawal-v1/source/registered_design.md"
+  ],
+  "stop_rule": "One paired removal versus maintenance of the pre-existing 3% sensing bias, from raw time-100 states of each arm, orientation and solver variant. Preserve all nine physical states and both cumulative ligand budgets. Fixed 100-unit follow-up, no new seeds, roots beyond one endpoint call, parameter scan, duration extension, geometry, fits, experimental datasets or histories. A finite-window retained contrast is not equilibrium, autonomous identity or inheritance. Report failed/unsettled numerical or stationarity gates without retries."
+}

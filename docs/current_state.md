@@ -34,21 +34,28 @@ The [published single-cell comparator](published_circuit.md) reproduces three
 stable expression equilibria, including coexpression. This is a documented
 capacity, not experimental validation or a repair of the marker-rank mismatch.
 
-The [finite endogenous-ligand test](endogenous_pair.md) now distinguishes tiny
-initial fluctuations from persistent unequal sensing. A one-part-per-million
-receptor seed produces at most 1.55-fold normalized cellular contrast, then
-chemical contrast fades. Maintained 3% reception bias produces large opposing N/G contrast with self-activation; the ablation
-fails the late contrast screen. The uniform endogenous state is stable to
-antisymmetric perturbations. This supports amplification of imposed context
-under the fixed protocol, not spontaneous differentiation from the tested seed.
+The [finite-pool formation test](endogenous_pair.md) distinguishes a tiny
+initial fluctuation from persistent unequal sensing. The tested receptor seed
+briefly amplifies, then its chemical contrast fades. A maintained 3% reception
+bias establishes large opposing N/G differences with self-activation.
 
-All 40 numerical consistency/root-discovery cases and the independent audit
-pass; none of the finite-time endpoints passes strict stationarity, while all
-40 nearby polished equilibria
-are separately verified and stable. These are model preparations, not new
-histories or biological replicates. Whether an established split survives
-removal of the bias remains untested. Production kinetics, mechanics and the
-GPU backend remain unchanged.
+The [paired cue-withdrawal test](endogenous_withdrawal.md) now shows that the
+established split persists after equalizing sensing: it retains 98.99% of its
+G difference and 99.48% of its N difference over the fixed follow-up window.
+Stable uniform and split equilibria coexist under identical unforced equations.
+This supports cue-induced selection followed by post-cue persistence in the
+endogenously communicating pair. It does not establish autonomous cellular
+identity, inheritance or biological differentiation. The self-activation
+ablation starts without resolved contrast and is a negative reference, not
+a matched memory-erasure experiment.
+
+All 32 continuation cases pass numerical consistency/root-discovery checks,
+and the independent audit passes 3,039 checks. Eight finite-time endpoints
+pass strict stationarity; all 32 nearby polished equilibria are separately
+verified and stable. These are numerical preparations and controls, not new
+histories or biological replicates. This published comparator does not repair
+the older production regulator's marker-order mismatch. Production kinetics,
+mechanics and GPU code remain unchanged.
 
 ## Closed work and external dependencies
 
@@ -67,10 +74,10 @@ GPU backend remain unchanged.
 Use one question, one bounded analysis and one report. Reuse existing equations
 and saved states, checkpoint the relevant source, and stop once the decision is
 resolved. Do not create another assay chain to answer an algebraic question.
-The fixed structural and finite-pool formation comparisons are closed. One
-cue-withdrawal control can distinguish initiation by context from a continuing
-need for that context; do not substitute a parameter or duration sweep. Before
-any fit or developmental integration, declare a discriminating observable and
-its observation map. These simulations use normalized model activities, not
-antibody intensities. Stable coexpression and imposed-context amplification do
-not solve the marker-distribution, inheritance or biological identity gaps.
+The fixed structural, finite-pool formation and cue-withdrawal comparisons
+are closed. Do not substitute an expanding parameter or duration sweep for
+a new scientific decision. Before any fit or developmental integration,
+declare a discriminating observable and its observation map. These simulations
+use normalized model activities, not antibody intensities. Stable coexpression
+and post-cue persistence do not solve the marker-distribution, inheritance
+or biological identity gaps.

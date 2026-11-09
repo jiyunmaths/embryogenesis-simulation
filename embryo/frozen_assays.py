@@ -277,9 +277,13 @@ def make_local_model(config, arm, start):
         return TristableCircuit(config['parameters'], config['signal'], config['arms'][arm])
     if config['model'] == 'demot2016_endogenous':
         from .tristable import EndogenousPairCircuit
+        restart = config['kind'] == 'local_circuit_restart'
+        gamma = (config['conditions'][start]['gamma'] if restart else
+                 config['condition_parameters'][start]['gamma'])
+        initial_ligand = (config['initial_ligand'] if restart else
+                          config['starts'][start][-1])
         return EndogenousPairCircuit(config['parameters'], config['ligand_parameters'],
-            config['condition_parameters'][start]['gamma'], config['arms'][arm],
-            initial_ligand=config['starts'][start][-1])
+            gamma, config['arms'][arm], initial_ligand=initial_ligand)
     raise ValueError('Unsupported local circuit')
 
 
@@ -371,6 +375,136 @@ def prepare_local_circuit(config_path, output):
           protocol_sha256=digest(output/'protocol.json')))
 
 
+def prepare_local_restart(config_path, output):
+    """Pin a matched continuation from each solver's unpolished parent endpoint.
+
+    Historical source-code paths need not match the current implementation. The
+    accepted parent's protocol, outcomes and independent review are immutable
+    consumed inputs; its old live-code paths are not consumed by this assay.
+    """
+    output = Path(output)
+    if output.exists():
+        raise FileExistsError(output)
+    config = json.loads(Path(config_path).read_text())
+    if (config['kind'] != 'local_circuit_restart' or
+            config['model'] != 'demot2016_endogenous'):
+        raise ValueError('Unsupported local restart')
+    parent = Path(config['parent'])
+    required = {'protocol.json', 'summary.json', 'paths.npz', 'status.json',
+                'independent_review.json'}
+    if set(config['parent_sha256']) != required:
+        raise ValueError('Every consumed parent artifact must be pinned')
+    pins = {}
+    for name, expected in config['parent_sha256'].items():
+        path = parent/name
+        if digest(path) != expected:
+            raise ValueError('Changed parent artifact: '+name)
+        pins[str(path.resolve())] = expected
+    old = json.loads((parent/'protocol.json').read_text())
+    summary = json.loads((parent/'summary.json').read_text())
+    status = json.loads((parent/'status.json').read_text())
+    review = json.loads((parent/'independent_review.json').read_text())
+    hashes = config['parent_sha256']
+    if (status['state'] != 'completed' or not status['independent_review_passed'] or
+            not summary['numerical_checks_passed'] or not review['passed'] or
+            not review['numerical_checks_passed_independent'] or review['failures']):
+        raise ValueError('Parent needs completed numerical and independent acceptance')
+    for artifact, metadata in (('protocol.json', [status, summary, review]),
+                               ('summary.json', [status, review]),
+                               ('paths.npz', [summary, review]),
+                               ('independent_review.json', [status])):
+        field = artifact.removesuffix('.json').removesuffix('.npz')+'_sha256'
+        if any(item[field] != hashes[artifact] for item in metadata):
+            raise ValueError('Inconsistent parent acceptance hashes: '+artifact)
+    original = old['config']
+    immutable = ('model', 'parameters', 'ligand_parameters', 'initial_ligand',
+                 'state_order', 'arms', 'variants', 'primary_variant',
+                 'source_ode_sha256', 'source_paper_sha256')
+    if any(config[key] != original[key] for key in immutable):
+        raise ValueError('Restart changes the accepted model or numerical variants')
+    expected_conditions = {}
+    for orientation in ('plus', 'minus'):
+        parent_start = 'gamma_'+orientation
+        gamma = original['condition_parameters'][parent_start]['gamma']
+        for intervention in ('maintain', 'withdraw'):
+            expected_conditions[orientation+'_'+intervention] = dict(
+                parent_start=parent_start, gamma=gamma if intervention == 'maintain' else 0.,
+                intervention=intervention)
+    if config['conditions'] != expected_conditions:
+        raise ValueError('Restart needs exactly matched maintained and withdrawn mirrors')
+    if config['mirror_pairs'] != [['plus_maintain', 'minus_maintain'],
+                                  ['plus_withdraw', 'minus_withdraw']]:
+        raise ValueError('Restart needs both cell-exchange mirror controls')
+    if 'starts' in config or 'condition_parameters' in config:
+        raise ValueError('Restart starts must come only from raw parent outcomes')
+    if not 0 < config['late_window'] <= config['duration']:
+        raise ValueError('Late observation window must lie inside the fixed duration')
+    expected = len(config['arms'])*len(config['conditions'])*len(config['variants'])
+    if any(config['budget'][key] != expected for key in ('integrations', 'root_calls')):
+        raise ValueError('Configuration exceeds declared calculation budget')
+    if (config['budget']['new_histories'] != 0 or config['budget']['parameter_fits'] != 0 or
+            config['budget']['experimental_datasets'] != 0):
+        raise ValueError('A restart is a numerical comparison, not a new cohort or fit')
+    records = {record['key']: record for record in summary['cases']}
+    if len(records) != len(summary['cases']):
+        raise ValueError('Duplicate parent outcome keys')
+    initial = {}
+    with np.load(parent/'paths.npz', allow_pickle=False) as saved:
+        if not np.array_equal(saved['times'], np.linspace(0., original['duration'], original['samples'])):
+            raise ValueError('Parent sampling clock differs from accepted configuration')
+        for arm in config['arms']:
+            for condition, settings in config['conditions'].items():
+                model = make_local_model(config, arm, condition)
+                for variant in config['variants']:
+                    key = '__'.join((arm, condition, variant))
+                    parent_key = '__'.join((arm, settings['parent_start'], variant))
+                    record = records[parent_key]
+                    physical = saved[parent_key+'__sampled_states'][-1]
+                    budgets = saved[parent_key+'__sampled_budgets'][-1]
+                    internal_physical = saved[parent_key+'__internal_states'][-1]
+                    internal_budgets = saved[parent_key+'__internal_budgets'][-1]
+                    if (record['arm'] != arm or record['start'] != settings['parent_start'] or
+                            record['variant'] != variant or
+                            not np.array_equal(physical, record['endpoint']['state']) or
+                            np.max(abs(physical-internal_physical)/model.upper_bounds) > 1e-12 or
+                            np.max(abs(budgets-internal_budgets)/np.maximum(1., abs(budgets))) > 1e-12):
+                        raise ValueError('Parent endpoint/variant continuity is inconsistent')
+                    augmented = np.r_[physical, budgets]
+                    if (augmented.shape != (11,) or not np.isfinite(augmented).all() or
+                            np.any(physical < 0) or np.any(physical > model.upper_bounds) or
+                            np.any(budgets < 0) or
+                            float(model.budget_error(physical[-1], *budgets)) > config['limits']['budget']):
+                        raise ValueError('Parent initial state fails physical or cumulative budget checks')
+                    parent_model = make_local_model(original, arm, settings['parent_start'])
+                    before = parent_model.augmented_rhs(augmented)
+                    after = model.augmented_rhs(augmented)
+                    replay = float(np.max(abs(before[:9]-record['endpoint']['rhs'])))
+                    unchanged = np.ones(11, dtype=bool)
+                    if settings['intervention'] == 'withdraw':
+                        unchanged[[3, 7]] = False
+                    nontarget = float(np.max(abs((after-before)[unchanged])))
+                    if max(replay, nontarget) > 1e-12:
+                        raise ValueError('Restart changes more than the declared sensing input')
+                    initial[key] = dict(parent_key=parent_key, physical=physical.tolist(),
+                        budgets=budgets.tolist(), parent_replay_error=replay,
+                        intervention_nontarget_derivative_error=nontarget,
+                        intervention_derivative_change=(after-before).tolist(),
+                        derivative_continuity_passed=True)
+    sources = [Path(config_path), Path(config['source_ode']), Path(config['source_paper'])]
+    sources.extend(Path(path) for path in config['sources'])
+    for name in ('ode', 'paper'):
+        if digest(config['source_'+name]) != config['source_'+name+'_sha256']:
+            raise ValueError('Changed published source: '+name)
+    pins.update({str(path.resolve()): digest(path) for path in sources})
+    output.mkdir(parents=True)
+    write(output/'protocol.json', dict(config=config, sha256=pins,
+        restart_initials=initial, independent_histories=0, experimental_datasets=0,
+        source_validation=dict(parent_numerical_acceptance=True, parent_independent_review=True,
+            exact_model_and_variants=True, raw_variant_endpoints=True, cumulative_budgets=True)))
+    write(output/'status.json', dict(state='prepared', total=expected,
+                                    protocol_sha256=digest(output/'protocol.json')))
+
+
 def _local_diagnostics(model, state, config, is_root=False):
     """Rates, spectra and physical bounds; endpoint and root gates stay distinct."""
     y = np.asarray(state); limits = config['limits']; f = model.rhs(y)
@@ -420,6 +554,74 @@ def _pair_descriptors(model, states, times, config):
         late_minimum_N_contrast=float(abs(difference[late, 1]).min()),
         late_opposing_gene_contrast=bool(np.all(opposite[late]) and
             np.all(abs(difference[late, :2]) > threshold)))
+
+
+def _restart_descriptors(model, states, times, config):
+    """Retention is eligible only when both genes start with opposing contrasts."""
+    y = np.atleast_2d(states)
+    difference = (y[:, :2]-y[:, 4:6])/model.upper_bounds[:2]
+    initial = difference[0]
+    threshold = config['limits']['persistent_contrast']
+    late = np.asarray(times) >= config['duration']-config['late_window']
+    eligible = bool(initial[0]*initial[1] < 0 and np.all(abs(initial) > threshold))
+    descriptors = _pair_descriptors(model, y, times, config)
+    same_orientation = bool(np.all(difference[late]*initial > 0))
+    descriptors.update(starting_split_eligible=eligible,
+        initial_signed_G=float(initial[0]), initial_signed_N=float(initial[1]),
+        late_same_orientation_as_initial=same_orientation,
+        late_retained_split=eligible and descriptors['late_opposing_gene_contrast'] and same_orientation)
+    for index, name in enumerate(('G', 'N')):
+        denominator = abs(initial[index])
+        descriptors['final_'+name+'_retention_ratio'] = (
+            float(abs(difference[-1, index])/denominator) if denominator > threshold else None)
+        descriptors['late_minimum_'+name+'_retention_ratio'] = (
+            float(abs(difference[late, index]).min()/denominator) if denominator > threshold else None)
+    return descriptors
+
+
+def _restart_arm_summaries(config, records, groups, arrays):
+    """Summarize matched restarts without treating mirrors as independent units."""
+    result = {}; limits = config['limits']
+    permutation = [4, 5, 6, 7, 0, 1, 2, 3, 8]
+    for arm in config['arms']:
+        mirrors = []; primary = []
+        for plus, minus in config['mirror_pairs']:
+            physical_error = 0.; budget_error = 0.
+            model = make_local_model(config, arm, plus)
+            for variant in config['variants']:
+                left = '__'.join((arm, plus, variant))
+                right = '__'.join((arm, minus, variant))
+                a = arrays[left+'__sampled_states']
+                b = arrays[right+'__sampled_states'][:, permutation]
+                physical_error = max(physical_error, float(np.max(abs(a-b)/model.upper_bounds)))
+                a = arrays[left+'__sampled_budgets']; b = arrays[right+'__sampled_budgets']
+                budget_error = max(budget_error, float(np.max(abs(a-b)/np.maximum(1., np.maximum(abs(a), abs(b))))))
+            mirrors.append(dict(pair=[plus, minus], normalized_error=physical_error,
+                budget_normalized_error=budget_error,
+                passed=max(physical_error, budget_error) <= limits['mirror']))
+        for record in records:
+            if record['arm'] != arm or record['variant'] != config['primary_variant']:
+                continue
+            initial = np.asarray(record['initial'])
+            model = make_local_model(config, arm, record['start'])
+            root_difference = (np.asarray(record['root']['state'])[:2]-
+                np.asarray(record['root']['state'])[4:6])/model.upper_bounds[:2]
+            initial_difference = (initial[:2]-initial[4:6])/model.upper_bounds[:2]
+            root_split = bool(root_difference.prod() < 0 and np.all(abs(root_difference) > limits['persistent_contrast']))
+            root_orientation = bool(np.all(root_difference*initial_difference > 0))
+            eligible = record['contrast']['starting_split_eligible']
+            primary.append(dict(start=record['start'], **config['conditions'][record['start']],
+                parent_key=record['restart_source']['parent_key'], trajectory=record['contrast'],
+                endpoint_stationary=record['endpoint']['stationary'],
+                root_verified=record['root']['verified'], root_accepted=record['root']['accepted'],
+                root_signed_G=float(root_difference[0]), root_signed_N=float(root_difference[1]),
+                root_opposing_gene_contrast=root_split,
+                root_same_orientation_as_initial=root_orientation,
+                root_retained_split=eligible and record['root']['accepted'] and root_split and root_orientation,
+                root_uniform_modes=record['root']['uniform_modes']))
+        result[arm] = dict(qualified=all(g['qualified'] for g in groups if g['arm'] == arm) and
+            all(row['passed'] for row in mirrors), mirror_controls=mirrors, cases=primary)
+    return result
 
 
 def _pair_arm_summaries(config, records, groups, arrays):
@@ -478,22 +680,30 @@ def run_local_circuit(output):
                 raise ValueError('Changed pinned input: ' + path)
     verify()
     config = protocol['config']; limits = config['limits']; started = time.monotonic()
+    restart = config['kind'] == 'local_circuit_restart'
+    starts = config['conditions'] if restart else config['starts']
     times = np.linspace(0., config['duration'], config['samples'])
     arrays = {'times': times}; records = []; groups = []
     write(output/'status.json', dict(state='running', completed=0,
           total=config['budget']['integrations'], protocol_sha256=digest(output/'protocol.json')))
     try:
         for arm, autoactivation in config['arms'].items():
-            for start, initial in config['starts'].items():
+            for start in starts:
                 model = make_local_model(config, arm, start)
-                nphysical = len(initial)
+                nphysical = len(model.upper_bounds)
                 augmented = hasattr(model, 'budget_initial')
-                integration_initial = np.r_[initial, model.budget_initial] if augmented else initial
                 integration_rhs = model.augmented_rhs if augmented else model.rhs
                 integration_jacobian = model.augmented_jacobian if augmented else model.jacobian
                 group = []; paths = []
                 for variant, settings in config['variants'].items():
                     key = '__'.join((arm, start, variant))
+                    if restart:
+                        source = protocol['restart_initials'][key]
+                        initial = source['physical']
+                        integration_initial = np.r_[initial, source['budgets']]
+                    else:
+                        initial = config['starts'][start]
+                        integration_initial = np.r_[initial, model.budget_initial] if augmented else initial
                     sol = solve_ivp(lambda t,y: integration_rhs(y), (0., config['duration']), integration_initial,
                         jac=lambda t,y: integration_jacobian(y), dense_output=True,
                         max_step=config['max_step'], **settings)
@@ -525,12 +735,15 @@ def run_local_circuit(output):
                                     nfev=int(sol.nfev), njev=int(sol.njev), nlu=int(sol.nlu)),
                         trajectory_physical=violation <= limits['physical_box'], box_violation=violation,
                         endpoint=end, root=polished)
+                    if restart:
+                        record.update(initial_budgets=source['budgets'], restart_source=source)
                     if augmented:
                         sampled_budgets, internal_budgets = sampled_all[:, nphysical:], internal_all[:, nphysical:]
                         budget_error = float(max(np.max(model.budget_error(y[:, -1], *sampled_budgets.T)),
                             np.max(model.budget_error(internal[:, -1], *internal_budgets.T))))
+                        descriptor = _restart_descriptors if restart else _pair_descriptors
                         record.update(budget_error=budget_error, budget_passed=budget_error <= limits['budget'],
-                                      contrast=_pair_descriptors(model, y, times, config))
+                                      contrast=descriptor(model, y, times, config))
                         arrays[key+'__sampled_budgets'] = sampled_budgets
                         arrays[key+'__internal_budgets'] = internal_budgets
                     records.append(record); group.append(record); paths.append(y)
@@ -557,7 +770,9 @@ def run_local_circuit(output):
                     positive_log=positive_log, eligible_log_values=eligible, root_pair=root_pair,
                     solver_agreement=agreement, qualified=agreement and all(
                         r['trajectory_physical'] and r.get('budget_passed', True) and r['root']['verified'] for r in group)))
-        if config['model'] == 'demot2016_endogenous':
+        if restart:
+            arms = _restart_arm_summaries(config, records, groups, arrays)
+        elif config['model'] == 'demot2016_endogenous':
             arms = _pair_arm_summaries(config, records, groups, arrays)
         else:
             arms = {}
@@ -615,6 +830,14 @@ def run_local_circuit(output):
         raise
 
 
+def run_local_restart(output):
+    """Execute exactly one prepared continuation; never substitute polished roots."""
+    protocol = json.loads((Path(output)/'protocol.json').read_text())
+    if protocol['config']['kind'] != 'local_circuit_restart':
+        raise ValueError('Expected a local circuit restart')
+    return run_local_circuit(output)
+
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('action',choices=['prepare','run'])
@@ -623,7 +846,10 @@ if __name__=='__main__':
     args=parser.parse_args()
     configuration=json.loads((args.config if args.action=='prepare' else args.root/'protocol.json').read_text())
     if args.action=='run':configuration=configuration['config']
-    if configuration.get('kind')=='local_circuit':
+    if configuration.get('kind')=='local_circuit_restart':
+        if args.action=='prepare':prepare_local_restart(args.config,args.root)
+        else:run_local_restart(args.root)
+    elif configuration.get('kind')=='local_circuit':
         if args.action=='prepare':prepare_local_circuit(args.config,args.root)
         else:run_local_circuit(args.root)
     elif configuration.get('kind')=='network_transport':
