@@ -1,0 +1,86 @@
+{
+  "kind": "cap_doublet_dynamics",
+  "name": "force-driven-cap-doublet-v1",
+  "parameters": {
+    "reference_radius": 1.0,
+    "volume": 4.1887902047863905,
+    "gamma_contact": 1.2,
+    "mobility": 0.05,
+    "P": 0.05,
+    "initial_concentrations": [
+      1.0,
+      0.2
+    ]
+  },
+  "gamma_medium": [
+    1.0,
+    2.0
+  ],
+  "initial_contact_radii": [
+    0.2,
+    1.1
+  ],
+  "timesteps": [
+    0.05,
+    0.025,
+    0.0125
+  ],
+  "duration": 60.0,
+  "sample_interval": 0.25,
+  "mesh_levels": [
+    {
+      "polar": 16,
+      "azimuth": 64
+    },
+    {
+      "polar": 32,
+      "azimuth": 128
+    }
+  ],
+  "reference": {
+    "methods": [
+      "Radau",
+      "BDF"
+    ],
+    "rtol": 1e-11,
+    "atol": 1e-13,
+    "max_step": 0.25
+  },
+  "gates": {
+    "volume_relative": 1e-12,
+    "energy_step_relative": 1e-12,
+    "end_force_normalized": 1e-08,
+    "young_angle_absolute": 1e-06,
+    "equilibrium_area_relative": 1e-06,
+    "candidate_a_absolute": 1e-05,
+    "candidate_J_scaled": 1e-06,
+    "candidate_concentration_absolute": 1e-07,
+    "amount_relative": 1e-12,
+    "energy_balance_relative": 1e-05,
+    "source_a_absolute": 1e-09,
+    "source_J_scaled": 1e-08,
+    "source_D_scaled": 1e-08,
+    "refinement_slack": 1e-12,
+    "mesh_coarse_relative": 0.02,
+    "mesh_fine_relative": 0.005
+  },
+  "budget": {
+    "paths": 12,
+    "source_reference_paths": 8,
+    "audit_reference_paths": 4,
+    "mesh_states": 8,
+    "mesh_levels": 2,
+    "developmental_histories": 0,
+    "experimental_datasets": 0,
+    "parameter_fits": 0
+  },
+  "design_path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/force-driven-cap-doublet-v1/source/registered_design.md",
+  "sources": [
+    "embryo/contact_dynamics.py",
+    "benchmarks/contact_dynamics.py",
+    "tests/test_cap_doublet.py",
+    "tests/test_cap_doublet_workflow.py"
+  ],
+  "scope": "Force-driven analytical spherical-cap family with fixed volumes and a pre-existing shared disk. Curved meshes are readouts, not the mechanical degrees of freedom. No contact nucleation, film drainage, detachment, general 3D rearrangement or experimental calibration.",
+  "stop_rule": "Two fixed free-surface tensions at unchanged contact tension, two positive initial contact sizes and three timesteps. No new starts, extra tension branches, horizon extensions, fitted contact law or cutoff after scoring. One independent saved-data audit closes the analytic-cap mechanics test; production mechanics and developmental integration are not promoted."
+}

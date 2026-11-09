@@ -54,6 +54,16 @@ force-driven curved-cell mechanics. The motion is imposed, the outer box is
 fixed, and no spontaneous tissue-axis or biological prediction is established.
 Production mechanics, chemical kinetics and GPU code are unchanged.
 
+The subsequent [force-driven curved-doublet check](cap_doublet.md) also passes:
+at fixed cell volume, small and broad initial contacts relax to the same
+Young-balance geometry for each of two tension settings. Doubling free-surface
+tension at fixed contact tension increases contact area by 64.77%. All 12
+numerical paths pass, with an independent height-coordinate audit of every
+saved internal state and the initial/final closed mesh readouts. This verifies
+an imposed spherical-cap reduction and area-dependent passive exchange. It
+does not qualify general moving-mesh mechanics, contact nucleation, a new
+tissue axis, experimental calibration or biological identity.
+
 ## Closed work and external dependencies
 
 - The four early Saiz litters and NG-2/4/5/7 are development/calibration data,
@@ -71,10 +81,12 @@ Production mechanics, chemical kinetics and GPU code are unchanged.
 Use one question, one bounded analysis and one report. Reuse existing equations
 and saved states, checkpoint the relevant source, and stop once the decision is
 resolved. Do not create another assay chain to answer an algebraic question.
-The published comparator line and the kinematic contact-tracking smoke test
-are closed. Do not follow with another isolation, attractor-survey or
-prescribed-motion area panel. Force-driven closed surfaces and a physical
-contact/medium law remain prerequisites to replacing production mechanics.
+The published comparator line, kinematic contact-tracking smoke test and
+restricted force-driven cap test are closed. Do not follow with another
+isolation, attractor-survey or cap-parameter panel. General force-driven
+closed-surface mechanics and a physical contact/medium law remain prerequisites
+to replacing production mechanics; an analytical cap readout does not meet
+those requirements by itself.
 Before any fit, mechanistic expansion or developmental integration,
 declare a discriminating observable and its observation map. These simulations
 use normalized model activities, not antibody intensities. Stable coexpression
