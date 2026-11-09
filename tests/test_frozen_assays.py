@@ -142,3 +142,112 @@ def test_local_endpoint_and_root_stationarity_gates_remain_separate():
                   root_absolute_rhs=1e-10, root_relative_rhs=1e-10, physical_box=1e-12)
     assert _local_diagnostics(LinearFixture(), np.ones(4), dict(limits=limits))['stationary']
     assert not _local_diagnostics(LinearFixture(), np.ones(4), dict(limits=limits), True)['stationary']
+
+
+def _pair_registration(tmp_path):
+    """Literal two-cell parameter schema, with separate kdf and kdfr rates."""
+    import json
+    from pathlib import Path
+    from embryo.frozen_assays import digest, prepare_local_circuit
+    config = json.loads((Path(__file__).resolve().parents[1]/'docs/endogenous_pair_config.json').read_text())
+    parameters = dict(config['parameters'], gamma=.03)
+    parameters['vi'] = parameters.pop('vin')
+    ligand = dict(config['ligand_parameters'])
+    ligand['vsf0'] = ligand.pop('basal')
+    parameters.update(ligand)
+    ode = tmp_path/'pair.ode'
+    ode.write_text('par '+', '.join(f'{key}={value}' for key,value in parameters.items())+
+        '\nini G1=0, N1=0, FR1=2.8, ERK1=.25, G2=0, N2=0, FR2=2.8, ERK2=.25, Fp1=.066, Fp2=.066\n')
+    paper = tmp_path/'paper.pdf'; paper.write_bytes(b'synthetic pair provenance fixture')
+    config.update(source_ode=str(ode), source_paper=str(paper), source_ode_sha256=digest(ode),
+                  source_paper_sha256=digest(paper), sources=[str(ode)])
+    path = tmp_path/'config.json'; path.write_text(json.dumps(config))
+    output = tmp_path/'prepared'
+    prepare_local_circuit(path, output)
+    return path, ode, output
+
+
+def test_pair_registration_distinguishes_ligand_and_receptor_loss_and_pins_budget(tmp_path):
+    import json
+    from embryo.frozen_assays import prepare_local_circuit, make_local_model
+    path, _, output = _pair_registration(tmp_path)
+    protocol = json.loads((output/'protocol.json').read_text())
+    assert all(protocol['source_validation'].values())
+    config = json.loads(path.read_text())
+    model = make_local_model(config, 'published', 'author_zero_genes')
+    assert model.parameters['kdfr'] == 1
+    assert model.ligand_parameters['kdf'] == .0825
+    assert model.upper_bounds.shape == (9,)
+    config['ligand_parameters']['kdf'] = 1
+    path.write_text(json.dumps(config))
+    with pytest.raises(ValueError, match='coefficients'):
+        prepare_local_circuit(path, tmp_path/'changed-ligand')
+
+
+@pytest.mark.parametrize('change', ['bias', 'perturbation', 'budget', 'clock'])
+def test_pair_registration_rejects_changes_to_matched_controls(tmp_path, change):
+    import json
+    from embryo.frozen_assays import prepare_local_circuit
+    path, _, _ = _pair_registration(tmp_path)
+    config = json.loads(path.read_text())
+    if change == 'bias': config['condition_parameters']['gamma_minus']['gamma'] = .03
+    if change == 'perturbation': config['starts']['receptor_minus'][2] += 1e-8
+    if change == 'budget': config['budget']['root_calls'] += 1
+    if change == 'clock': config['late_window'] = config['duration']+1
+    path.write_text(json.dumps(config))
+    with pytest.raises(ValueError): prepare_local_circuit(path, tmp_path/'changed')
+    assert not (tmp_path/'changed').exists()
+
+
+def test_pair_diagnostics_use_only_physical_jacobian_and_keep_modes_separate(tmp_path):
+    import json
+    from embryo.frozen_assays import make_local_model, _local_diagnostics
+    path, _, _ = _pair_registration(tmp_path)
+    config = json.loads(path.read_text())
+    model = make_local_model(config, 'published', 'author_zero_genes')
+    y = np.r_[np.array([1., 1., 2., .25]), np.array([1., 1., 2., .25]), .066]
+    result = _local_diagnostics(model, y, config, True)
+    assert len(result['eigenvalues_real']) == 9
+    assert np.asarray(result['jacobian']).shape == (9, 9)
+    assert result['jacobian_error'] < 1e-8
+    assert result['uniform_modes']['eligible']
+    assert result['uniform_modes']['block_error'] < 1e-7
+    assert result['uniform_modes']['stationarity_required_separately']
+    assert not result['stationary']
+
+
+def test_pair_workflow_integrates_budgets_but_roots_only_physical_states(tmp_path, monkeypatch):
+    import json
+    from types import SimpleNamespace
+    from embryo import frozen_assays as module
+    _, _, output = _pair_registration(tmp_path)
+    calls = dict(integrations=0, roots=0)
+    def synthetic_solver(fun, interval, initial, jac, **kwargs):
+        # This workflow fixture never evolves scientific states.
+        initial = np.asarray(initial)
+        assert initial.shape == fun(0., initial).shape == (11,)
+        assert jac(0., initial).shape == (11, 11)
+        calls['integrations'] += 1
+        return SimpleNamespace(success=True, message='synthetic workflow only',
+            sol=lambda times: np.repeat(initial[:, None], len(times), axis=1),
+            t=np.array(interval), y=np.repeat(initial[:, None], 2, axis=1),
+            nfev=0, njev=0, nlu=0)
+    def synthetic_root(fun, initial, jac, **kwargs):
+        assert initial.shape == fun(initial).shape == (9,)
+        assert jac(initial).shape == (9, 9)
+        calls['roots'] += 1
+        return SimpleNamespace(x=initial.copy(), success=False,
+                               message='synthetic workflow only', nfev=0)
+    monkeypatch.setattr(module, 'solve_ivp', synthetic_solver)
+    monkeypatch.setattr(module, 'root', synthetic_root)
+    module.run_local_circuit(output)
+    assert calls == dict(integrations=40, roots=40)
+    result = json.loads((output/'summary.json').read_text())
+    assert result['integrations'] == result['root_calls'] == 40
+    assert not result['numerical_checks_passed']
+    with np.load(output/'paths.npz') as arrays:
+        for record in result['cases']:
+            assert arrays[record['key']+'__sampled_states'].shape == (401, 9)
+            assert arrays[record['key']+'__sampled_budgets'].shape == (401, 2)
+            assert arrays[record['key']+'__internal_states'].shape == (2, 9)
+            assert arrays[record['key']+'__internal_budgets'].shape == (2, 2)

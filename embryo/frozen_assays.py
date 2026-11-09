@@ -270,35 +270,90 @@ def run(output):
         raise
 
 
+def make_local_model(config, arm, start):
+    """Construct one declared local model; no assay can change its parameters."""
+    from .tristable import TristableCircuit
+    if config['model'] == 'demot2016':
+        return TristableCircuit(config['parameters'], config['signal'], config['arms'][arm])
+    if config['model'] == 'demot2016_endogenous':
+        from .tristable import EndogenousPairCircuit
+        return EndogenousPairCircuit(config['parameters'], config['ligand_parameters'],
+            config['condition_parameters'][start]['gamma'], config['arms'][arm],
+            initial_ligand=config['starts'][start][-1])
+    raise ValueError('Unsupported local circuit')
+
+
 def prepare_local_circuit(config_path, output):
-    """Pin one published single-cell reproduction before any integrations."""
+    """Pin a bounded local-circuit comparison before any integrations."""
     from .tristable import TristableCircuit
     output = Path(output)
     if output.exists():
         raise FileExistsError(output)
     config = json.loads(Path(config_path).read_text())
-    if config['kind'] != 'local_circuit' or config['model'] != 'demot2016':
+    if config['kind'] != 'local_circuit' or config['model'] not in ('demot2016', 'demot2016_endogenous'):
         raise ValueError('Unsupported local circuit')
-    model = TristableCircuit(config['parameters'], config['signal'])
+    pair = config['model'] == 'demot2016_endogenous'
+    model = make_local_model(config, next(iter(config['arms'])), next(iter(config['starts'])))
     source = Path(config['source_ode'])
     for name in ('ode', 'paper'):
         if digest(config['source_' + name]) != config['source_' + name + '_sha256']:
             raise ValueError('Changed published source: ' + name)
     entries = {'param': {}, 'ini': {}}
-    for kind, text in re.findall(r'^\s*(param|ini)\s+([^\r\n]+)', source.read_text(), re.M):
+    for kind, text in re.findall(r'^\s*(param|par|ini)\s+([^\r\n]+)', source.read_text(), re.M):
+        kind = 'param' if kind == 'par' else kind
         for assignment in text.split(','):
             key, value = assignment.strip().split('=')
             entries[kind][key.strip()] = float(value)
-    params = entries['param']; signal = params.pop('Fp')
-    if TristableCircuit(params, signal).parameters != model.parameters or signal != model.signal:
-        raise ValueError('Configuration differs from author ODE coefficients')
-    author_start = [entries['ini'][key] for key in ('G', 'N', 'FR', 'ERK')]
-    if (config['state_order'] != ['G', 'N', 'FGFR2', 'ERK'] or
+    params = entries['param']
+    if pair:
+        gamma = params.pop('gamma')
+        ligand = {name: params.pop(name) for name in ('vsf', 'Kaf', 'z', 'kdf')}
+        ligand['basal'] = params.pop('vsf0')
+        # In this source kdf is extracellular loss, while kdfr is receptor loss.
+        # Remove kdf before TristableCircuit's single-cell legacy alias handling.
+        if (TristableCircuit(params, 1.).parameters != model.parameters or
+                ligand != config['ligand_parameters']):
+            raise ValueError('Configuration differs from author ODE coefficients')
+        state_order = ['G1', 'N1', 'FGFR2_1', 'ERK1', 'G2', 'N2', 'FGFR2_2', 'ERK2', 'F']
+        author_start = [entries['ini'][key] for key in
+                        ('G1', 'N1', 'FR1', 'ERK1', 'G2', 'N2', 'FR2', 'ERK2')]
+        author_start.append((entries['ini']['Fp1']+entries['ini']['Fp2'])/2)
+        if set(config['condition_parameters']) != set(config['starts']):
+            raise ValueError('Every paired start needs declared condition parameters')
+        expected_gamma = dict(author_zero_genes=0., receptor_plus=0., receptor_minus=0.,
+                              gamma_plus=gamma, gamma_minus=-gamma)
+        if (set(config['starts']) != set(expected_gamma) or any(
+                config['condition_parameters'][key] != dict(gamma=value)
+                for key,value in expected_gamma.items())):
+            raise ValueError('Changed declared sensing-bias controls')
+        expected_starts = {key: list(author_start) for key in expected_gamma}
+        epsilon = config['perturbation_epsilon']
+        if not np.isfinite(epsilon) or epsilon <= 0:
+            raise ValueError('A positive receptor perturbation is required')
+        expected_starts['receptor_plus'][2] *= 1+epsilon
+        expected_starts['receptor_plus'][6] = 2*author_start[2]-expected_starts['receptor_plus'][2]
+        plus = expected_starts['receptor_plus']
+        expected_starts['receptor_minus'] = plus[4:8]+plus[:4]+plus[8:]
+        if config['starts'] != expected_starts or config['initial_ligand'] != author_start[-1]:
+            raise ValueError('Author initial condition or matched perturbation changed')
+        if not 0 < config['late_window'] <= config['duration']:
+            raise ValueError('Late observation window must lie inside the fixed duration')
+        validation = dict(parameters=True, ligand=True, author_initial=True,
+                          sensing_bias_controls=True, mean_ligand_reduction=True)
+    else:
+        signal = params.pop('Fp')
+        if TristableCircuit(params, signal).parameters != model.parameters or signal != model.signal:
+            raise ValueError('Configuration differs from author ODE coefficients')
+        state_order = ['G', 'N', 'FGFR2', 'ERK']
+        author_start = [entries['ini'][key] for key in ('G', 'N', 'FR', 'ERK')]
+        validation = dict(parameters=True, signal=True, author_initial=True)
+    if (config['state_order'] != state_order or
             config['starts']['author_zero_genes'] != author_start):
         raise ValueError('Author initial condition or state order changed')
-    for y in config['starts'].values():
+    for start, y in config['starts'].items():
+        model = make_local_model(config, next(iter(config['arms'])), start)
         y = np.asarray(y)
-        if y.shape != (4,) or not np.isfinite(y).all() or np.any(y < 0) or np.any(y > model.upper_bounds):
+        if y.shape != model.upper_bounds.shape or not np.isfinite(y).all() or np.any(y < 0) or np.any(y > model.upper_bounds):
             raise ValueError('Initial condition outside physical box')
     expected = len(config['arms']) * len(config['starts']) * len(config['variants'])
     if expected != config['budget']['integrations'] or expected != config['budget']['root_calls']:
@@ -311,7 +366,7 @@ def prepare_local_circuit(config_path, output):
     output.mkdir(parents=True)
     write(output/'protocol.json', dict(config=config, sha256=pins,
           independent_histories=0, experimental_datasets=0,
-          source_validation=dict(parameters=True, signal=True, author_initial=True)))
+          source_validation=validation))
     write(output/'status.json', dict(state='prepared', total=expected,
           protocol_sha256=digest(output/'protocol.json')))
 
@@ -330,14 +385,84 @@ def _local_diagnostics(model, state, config, is_root=False):
         box_violation=violation, growth=float(eig.real.max()),
         eigenvalues_real=eig.real.tolist(), eigenvalues_imag=eig.imag.tolist())
     if is_root:
-        numeric = np.column_stack([model.rhs(y.astype(complex)+1e-25j*e).imag/1e-25 for e in np.eye(4)])
+        numeric = np.column_stack([model.rhs(y.astype(complex)+1e-25j*e).imag/1e-25 for e in np.eye(len(y))])
         result.update(jacobian=jac.tolist(), jacobian_error=float(np.max(abs(jac-numeric))))
+    if hasattr(model, 'uniform_spectrum'):
+        result['uniform_modes'] = model.uniform_spectrum(y, tolerance=limits['symmetry'])
+        modes = result['uniform_modes']
+        modes['stationarity_required_separately'] = True
+        if modes['eligible']:
+            for name in ('symmetric', 'antisymmetric'):
+                values = np.asarray(modes[name+'_eigenvalues'])[:, 0]
+                modes[name+'_growth'] = float(values.max())
+                modes[name+'_unstable_modes'] = int(np.count_nonzero(values > limits['stability_margin']))
+    return result
+
+
+def _pair_descriptors(model, states, times, config):
+    """Continuous cell contrasts; numerical preparations are never fate labels."""
+    y = np.atleast_2d(states)
+    difference = (y[:, :4]-y[:, 4:8])/model.upper_bounds[:4]
+    gene = np.max(abs(difference[:, :2]), axis=1)
+    full = np.max(abs(difference), axis=1)
+    initial = float(full[0])
+    late = np.asarray(times) >= config['duration']-config['late_window']
+    threshold = config['limits']['persistent_contrast']
+    opposite = difference[:, 0]*difference[:, 1] < 0
+    return dict(final_signed_G=float(difference[-1, 0]),
+        final_signed_N=float(difference[-1, 1]),
+        maximum_gene_contrast=float(gene.max()), final_gene_contrast=float(gene[-1]),
+        maximum_full_contrast=float(full.max()), initial_full_contrast=initial,
+        maximum_full_gain=float(full.max()/initial) if initial > 0 else None,
+        maximum_gene_gain=float(gene.max()/initial) if initial > 0 else None,
+        gain_denominator='initial maximum box-normalized four-coordinate cell contrast',
+        late_minimum_G_contrast=float(abs(difference[late, 0]).min()),
+        late_minimum_N_contrast=float(abs(difference[late, 1]).min()),
+        late_opposing_gene_contrast=bool(np.all(opposite[late]) and
+            np.all(abs(difference[late, :2]) > threshold)))
+
+
+def _pair_arm_summaries(config, records, groups, arrays):
+    """Symmetry and cell-exchange checks on all numerical variants."""
+    result = {}; limits = config['limits']; permutation = [4, 5, 6, 7, 0, 1, 2, 3, 8]
+    for arm in config['arms']:
+        model = make_local_model(config, arm, 'author_zero_genes')
+        symmetric_error = 0.; mirrors = []
+        for variant in config['variants']:
+            key = '__'.join((arm, 'author_zero_genes', variant))
+            y = arrays[key+'__sampled_states']
+            symmetric_error = max(symmetric_error,
+                float(np.max(abs(y[:, :4]-y[:, 4:8])/model.upper_bounds[:4])))
+        for plus, minus in [('receptor_plus', 'receptor_minus'), ('gamma_plus', 'gamma_minus')]:
+            error = 0.
+            for variant in config['variants']:
+                a = arrays['__'.join((arm, plus, variant))+'__sampled_states']
+                b = arrays['__'.join((arm, minus, variant))+'__sampled_states'][:, permutation]
+                error = max(error, float(np.max(abs(a-b)/model.upper_bounds)))
+            mirrors.append(dict(pair=[plus, minus], normalized_error=error,
+                                passed=error <= limits['mirror']))
+        primary = [r for r in records if r['arm'] == arm and r['variant'] == config['primary_variant']]
+        scientific_cases = []
+        for record in primary:
+            key = record['key']; model = make_local_model(config, arm, record['start'])
+            path = arrays[key+'__sampled_states']
+            scientific_cases.append(dict(start=record['start'], gamma=model.gamma,
+                trajectory=_pair_descriptors(model, path, arrays['times'], config),
+                endpoint_stationary=record['endpoint']['stationary'],
+                root_verified=record['root']['verified'], root_accepted=record['root']['accepted'],
+                root_signed_G=float((record['root']['state'][0]-record['root']['state'][4])/model.upper_bounds[0]),
+                root_signed_N=float((record['root']['state'][1]-record['root']['state'][5])/model.upper_bounds[1]),
+                root_uniform_modes=record['root']['uniform_modes']))
+        symmetry_passed = symmetric_error <= limits['symmetry']
+        result[arm] = dict(qualified=all(g['qualified'] for g in groups if g['arm'] == arm) and
+            symmetry_passed and all(row['passed'] for row in mirrors),
+            symmetric_control_error=symmetric_error, symmetric_control_passed=symmetry_passed,
+            mirror_controls=mirrors, cases=scientific_cases)
     return result
 
 
 def run_local_circuit(output):
-    """Bounded single-cell reproduction using the pinned configuration only."""
-    from .tristable import TristableCircuit
+    """Bounded local-circuit comparison using the pinned configuration only."""
     output = Path(output); protocol = json.loads((output/'protocol.json').read_text())
     status = json.loads((output/'status.json').read_text())
     protocol_sha256 = digest(output/'protocol.json')
@@ -359,19 +484,25 @@ def run_local_circuit(output):
           total=config['budget']['integrations'], protocol_sha256=digest(output/'protocol.json')))
     try:
         for arm, autoactivation in config['arms'].items():
-            model = TristableCircuit(config['parameters'], config['signal'], autoactivation)
             for start, initial in config['starts'].items():
+                model = make_local_model(config, arm, start)
+                nphysical = len(initial)
+                augmented = hasattr(model, 'budget_initial')
+                integration_initial = np.r_[initial, model.budget_initial] if augmented else initial
+                integration_rhs = model.augmented_rhs if augmented else model.rhs
+                integration_jacobian = model.augmented_jacobian if augmented else model.jacobian
                 group = []; paths = []
                 for variant, settings in config['variants'].items():
                     key = '__'.join((arm, start, variant))
-                    sol = solve_ivp(lambda t,y: model.rhs(y), (0., config['duration']), initial,
-                        jac=lambda t,y: model.jacobian(y), dense_output=True,
+                    sol = solve_ivp(lambda t,y: integration_rhs(y), (0., config['duration']), integration_initial,
+                        jac=lambda t,y: integration_jacobian(y), dense_output=True,
                         max_step=config['max_step'], **settings)
                     if not sol.success:
                         raise RuntimeError('ODE solver failed for '+key+': '+sol.message)
-                    y = sol.sol(times).T; internal = sol.y.T
-                    if not np.isfinite(y).all() or not np.isfinite(internal).all():
+                    sampled_all = sol.sol(times).T; internal_all = sol.y.T
+                    if not np.isfinite(sampled_all).all() or not np.isfinite(internal_all).all():
                         raise RuntimeError('Nonfinite ODE states: '+key)
+                    y = sampled_all[:, :nphysical]; internal = internal_all[:, :nphysical]
                     violation = float(max(0., np.max(-y/model.upper_bounds), np.max(y/model.upper_bounds-1),
                                           np.max(-internal/model.upper_bounds), np.max(internal/model.upper_bounds-1)))
                     end = _local_diagnostics(model, y[-1], config)
@@ -383,12 +514,25 @@ def run_local_circuit(output):
                         nfev=int(solved.nfev), scaled_movement=movement)
                     polished['verified'] = (polished['physical'] and polished['stationary'] and
                         polished['jacobian_error'] <= limits['jacobian'] and movement <= limits['root_scaled_movement'])
+                    if 'uniform_modes' in polished:
+                        modes = polished['uniform_modes']
+                        polished['mode_decomposition_passed'] = (not modes['eligible'] or
+                            modes['block_error'] <= limits['uniform_mode'])
+                        polished['verified'] = polished['verified'] and polished['mode_decomposition_passed']
                     polished['accepted'] = polished['verified'] and polished['growth'] < -limits['stability_margin']
                     record = dict(key=key, arm=arm, start=start, variant=variant, initial=initial,
                         solver=dict(success=bool(sol.success), message=sol.message,
                                     nfev=int(sol.nfev), njev=int(sol.njev), nlu=int(sol.nlu)),
                         trajectory_physical=violation <= limits['physical_box'], box_violation=violation,
                         endpoint=end, root=polished)
+                    if augmented:
+                        sampled_budgets, internal_budgets = sampled_all[:, nphysical:], internal_all[:, nphysical:]
+                        budget_error = float(max(np.max(model.budget_error(y[:, -1], *sampled_budgets.T)),
+                            np.max(model.budget_error(internal[:, -1], *internal_budgets.T))))
+                        record.update(budget_error=budget_error, budget_passed=budget_error <= limits['budget'],
+                                      contrast=_pair_descriptors(model, y, times, config))
+                        arrays[key+'__sampled_budgets'] = sampled_budgets
+                        arrays[key+'__internal_budgets'] = internal_budgets
                     records.append(record); group.append(record); paths.append(y)
                     arrays[key+'__sampled_states'] = y
                     arrays[key+'__internal_times'] = sol.t
@@ -412,48 +556,52 @@ def run_local_circuit(output):
                 groups.append(dict(arm=arm, start=start, normalized_absolute=absolute,
                     positive_log=positive_log, eligible_log_values=eligible, root_pair=root_pair,
                     solver_agreement=agreement, qualified=agreement and all(
-                        r['trajectory_physical'] and r['root']['verified'] for r in group)))
-        arms = {}
-        for arm in config['arms']:
-            primary = [r for r in records if r['arm'] == arm and r['variant'] == config['primary_variant']]
-            accepted = [r for r in primary if r['root']['accepted']]
-            points = np.array([r['root']['state'] for r in accepted]); representatives = []; ambiguous = False
-            pair_distances = [float(np.max(abs(point-other)/model.upper_bounds))
-                              for i,point in enumerate(points) for other in points[:i]]
-            ambiguous = any(limits['duplicate_root'] < distance < limits['distinct_root']
-                            for distance in pair_distances)
-            for point in points:
-                distances = [float(np.max(abs(point-other)/model.upper_bounds)) for other in representatives]
-                if not distances or min(distances) >= limits['distinct_root']:
-                    representatives.append(point)
-                elif min(distances) > limits['duplicate_root']:
-                    ambiguous = True
-            qualified = all(g['qualified'] for g in groups if g['arm'] == arm) and not ambiguous
-            intermediate = []; ordering = []
-            if qualified and len(representatives) == 3:
+                        r['trajectory_physical'] and r.get('budget_passed', True) and r['root']['verified'] for r in group)))
+        if config['model'] == 'demot2016_endogenous':
+            arms = _pair_arm_summaries(config, records, groups, arrays)
+        else:
+            arms = {}
+            for arm in config['arms']:
+                primary = [r for r in records if r['arm'] == arm and r['variant'] == config['primary_variant']]
+                accepted = [r for r in primary if r['root']['accepted']]
+                points = np.array([r['root']['state'] for r in accepted]); representatives = []; ambiguous = False
+                pair_distances = [float(np.max(abs(point-other)/model.upper_bounds))
+                                  for i,point in enumerate(points) for other in points[:i]]
+                ambiguous = any(limits['duplicate_root'] < distance < limits['distinct_root']
+                                for distance in pair_distances)
+                for point in points:
+                    distances = [float(np.max(abs(point-other)/model.upper_bounds)) for other in representatives]
+                    if not distances or min(distances) >= limits['distinct_root']:
+                        representatives.append(point)
+                    elif min(distances) > limits['duplicate_root']:
+                        ambiguous = True
+                qualified = all(g['qualified'] for g in groups if g['arm'] == arm) and not ambiguous
+                intermediate = []; ordering = []
+                if qualified and len(representatives) == 3:
+                    for i, point in enumerate(representatives):
+                        others = np.delete(np.array(representatives), i, axis=0)
+                        if np.all(point[:2] > others[:, :2].min(axis=0)+limits['intermediate_margin']*model.upper_bounds[:2]) and np.all(
+                                point[:2] < others[:, :2].max(axis=0)-limits['intermediate_margin']*model.upper_bounds[:2]):
+                            intermediate.append(i)
                 for i, point in enumerate(representatives):
-                    others = np.delete(np.array(representatives), i, axis=0)
-                    if np.all(point[:2] > others[:, :2].min(axis=0)+limits['intermediate_margin']*model.upper_bounds[:2]) and np.all(
-                            point[:2] < others[:, :2].max(axis=0)-limits['intermediate_margin']*model.upper_bounds[:2]):
-                        intermediate.append(i)
-            for i, point in enumerate(representatives):
-                for j in range(i):
-                    difference = (point-representatives[j])/model.upper_bounds
-                    ordering.append(dict(pair=[j, i], G_difference=float(difference[0]),
-                        N_difference=float(difference[1]), concordant=bool(difference[0]*difference[1] > 0)))
-            arms[arm] = dict(qualified=qualified, accepted_starts=[r['start'] for r in accepted],
-                distinct_stable_roots=len(representatives) if qualified else None,
-                representative_states=[point.tolist() for point in representatives], ambiguous_clustering=ambiguous,
-                pairwise_root_distances=pair_distances,
-                intermediate_representatives=intermediate,
-                supports_three_stable_with_intermediate=qualified and len(representatives) == 3 and len(intermediate) == 1,
-                coordinate_pair_ordering=ordering,
-                G_sorted_N_strictly_decreasing=bool(len(representatives)>1 and np.all(np.diff(
-                    np.array(sorted(representatives, key=lambda point: point[0]))[:,1]) < 0)))
+                    for j in range(i):
+                        difference = (point-representatives[j])/model.upper_bounds
+                        ordering.append(dict(pair=[j, i], G_difference=float(difference[0]),
+                            N_difference=float(difference[1]), concordant=bool(difference[0]*difference[1] > 0)))
+                arms[arm] = dict(qualified=qualified, accepted_starts=[r['start'] for r in accepted],
+                    distinct_stable_roots=len(representatives) if qualified else None,
+                    representative_states=[point.tolist() for point in representatives], ambiguous_clustering=ambiguous,
+                    pairwise_root_distances=pair_distances,
+                    intermediate_representatives=intermediate,
+                    supports_three_stable_with_intermediate=qualified and len(representatives) == 3 and len(intermediate) == 1,
+                    coordinate_pair_ordering=ordering,
+                    G_sorted_N_strictly_decreasing=bool(len(representatives)>1 and np.all(np.diff(
+                        np.array(sorted(representatives, key=lambda point: point[0]))[:,1]) < 0)))
         verify()
         np.savez_compressed(output/'paths.npz', **arrays)
         summary = dict(cases=records, groups=groups, arms=arms,
-            numerical_checks_passed=all(g['qualified'] for g in groups),
+            numerical_checks_passed=all(g['qualified'] for g in groups) and
+                (config['model'] != 'demot2016_endogenous' or all(a['qualified'] for a in arms.values())),
             independent_histories=0, experimental_datasets=0, parameter_fits=0,
             integrations=len(records), root_calls=len(records), seconds=time.monotonic()-started,
             protocol_sha256=digest(output/'protocol.json'), paths_sha256=digest(output/'paths.npz'))

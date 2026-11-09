@@ -4,7 +4,7 @@ import itertools
 import numpy as np
 import pytest
 
-from embryo.tristable import TristableCircuit
+from embryo.tristable import EndogenousPairCircuit, TristableCircuit
 
 
 P = dict(vsg1=1.202, vsg2=1., vsn1=.856, vsn2=1., vsfr1=2.8, vsfr2=2.8,
@@ -85,3 +85,80 @@ def test_schema_state_and_solver_iterates():
         with pytest.raises(ValueError): model.rhs(y)
         with pytest.raises(ValueError): model.jacobian(y)
     assert np.isfinite(model.rhs([-1e-14, 0., 2.8, 1. + 1e-14])).all()
+
+
+L = dict(vsf=.6, Kaf=5., z=4, kdf=.0825, basal=0.)
+
+
+def literal_two_cell_rhs(y, gamma):
+    """Independent ten-state transcription: [G,N,R,E,F] for each cell."""
+    out = np.zeros_like(y)
+    mean = (y[4] + y[9]) / 2
+    for k, signal in ((0, (1 - gamma) * mean), (5, (1 + gamma) * mean)):
+        G, N, R, E, F = y[k:k + 5]
+        out[k:k + 5] = [
+            (1.202 * E**3 / (.28**3 + E**3) + G**4 / (.55**4 + G**4)) * 2**4 / (2**4 + N**4) - G,
+            (.856 * .28**3 / (.28**3 + E**3) + N**4 / (.55**4 + N**4)) * 2**4 / (2**4 + G**4) - N,
+            2.8 * G / (.5 + G) + 2.8 * .5 / (.5 + N) - R,
+            20 * R * signal / (2 + signal) * (1 - E) / (.7 + 1 - E) - 3.3 * E / (.7 + E),
+            .6 * N**4 / (5**4 + N**4) - .0825 * F]
+    return out
+
+
+def test_mean_pool_is_exact_projection_of_literal_two_compartment_equations():
+    model = EndogenousPairCircuit(P, L, .3)
+    for y in np.random.default_rng(25).uniform(.01, .99, (8, 9)) * model.upper_bounds:
+        # Distinct compartments are retained in the literal equations; only their mean is needed.
+        ten = np.r_[y[:4], .7 * y[8], y[4:8], 1.3 * y[8]]
+        d = literal_two_cell_rhs(ten, .3)
+        np.testing.assert_allclose(model.rhs(y), np.r_[d[:4], d[5:9], (d[4] + d[9]) / 2], atol=1e-15)
+    assert model.jacobian(y)[5, 3] == 0 and model.jacobian(y)[5, 7] != 0
+
+
+@pytest.mark.parametrize('autoactivation', [True, False])
+def test_pair_analytic_jacobians_bounds_and_continuous_ligand_budget(autoactivation):
+    model = EndogenousPairCircuit(P, L, -.2, autoactivation)
+    assert model.upper_bounds[-1] == pytest.approx(.6 * 1.856**4 / (5**4 + 1.856**4) / .0825)
+    rng = np.random.default_rng(73)
+    states = [np.zeros(9), model.upper_bounds, *rng.uniform(.01, .99, (8, 9)) * model.upper_bounds]
+    for y in states:
+        z = np.r_[y, .03, .02]
+        numerical = np.column_stack([model.augmented_rhs(z.astype(complex) + 1e-25j * a).imag / 1e-25 for a in np.eye(11)])
+        np.testing.assert_allclose(model.augmented_jacobian(z), numerical, rtol=2e-12, atol=2e-14)
+        d = model.augmented_rhs(z)
+        assert d[8] - d[9] + d[10] == pytest.approx(0., abs=1e-17)
+    for face in range(9):
+        for scale in rng.uniform(0., 1., (15, 9)):
+            y = scale * model.upper_bounds
+            y[face] = 0.
+            assert model.rhs(y)[face] >= -1e-14
+            y[face] = model.upper_bounds[face]
+            assert model.rhs(y)[face] <= 1e-14
+    np.testing.assert_allclose(model.budget_error(np.array([.066, .076]), [0., .03], [0., .02]), 0., atol=1e-15)
+    assert model.budget_residual(np.r_[np.zeros(8), .076], [.03, .02], np.r_[np.zeros(8), .066]) < 1e-15
+    np.testing.assert_array_equal(model.budget_initial, np.zeros(2))
+
+
+def test_exchange_symmetry_and_uniform_mode_block_spectra_without_root_search():
+    model = EndogenousPairCircuit(P, L, .35)
+    y = np.array([.2, 1.1, 2.2, .2, 1.3, .5, 2.8, .6, .066])
+    perm = np.r_[np.arange(4, 8), np.arange(4), 8]
+    other = EndogenousPairCircuit(P, L, -.35)
+    np.testing.assert_allclose(other.rhs(y[perm]), model.rhs(y)[perm])
+    np.testing.assert_allclose(other.jacobian(y[perm]), model.jacobian(y)[np.ix_(perm, perm)])
+    assert not model.uniform_spectrum(np.r_[y[:4], y[:4], y[8]])['eligible']
+    uniform = EndogenousPairCircuit(P, L, 0.)
+    result = uniform.uniform_spectrum(np.r_[y[:4], y[:4], y[8]])
+    assert result['eligible'] and result['block_error'] < 1e-12
+    assert len(result['symmetric_eigenvalues']) == 5 and len(result['antisymmetric_eigenvalues']) == 4
+    assert not uniform.uniform_spectrum(y)['eligible']
+
+
+def test_optional_signal_preserves_default_and_pair_rejects_invalid_parameters():
+    y = [.3, .5, 2., .4]
+    model = TristableCircuit(P, .06)
+    np.testing.assert_array_equal(model.rhs(y), model.rhs(y, .06))
+    np.testing.assert_array_equal(model.jacobian(y), model.jacobian(y, .06))
+    np.testing.assert_allclose(model.signal_derivative(y), model.rhs(y, .06 + 1e-25j).imag / 1e-25)
+    for p, gamma in [({**L, 'z': 2.5}, 0.), ({**L, 'basal': -1.}, 0.), (L, 1.), (L, np.nan)]:
+        with pytest.raises(ValueError): EndogenousPairCircuit(P, p, gamma)

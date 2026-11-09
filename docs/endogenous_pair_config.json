@@ -1,0 +1,216 @@
+{
+  "kind": "local_circuit",
+  "model": "demot2016_endogenous",
+  "question": "Does the published intracellular circuit amplify a tiny initial cell-state difference when ligand is synthesized and lost in a finite shared pool, or is persistent unequal reception needed under this fixed protocol?",
+  "source_ode": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/endogenous-pair-v1/source/demot2cells.ode",
+  "source_paper": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/published-circuit-v1/source/DeMot2016.pdf",
+  "source_urls": [
+    "https://didier.gonze.web.ulb.be/AUSSOIS2021/demot2cells.ode",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744165/"
+  ],
+  "source_ode_sha256": "f9c04953e507f4c7c304991126ca18c6fe2a2b80178cc7e278dd973e39d342a4",
+  "source_paper_sha256": "9ce9bdc46fda60d1d29c7d6ac88047380e481451291d9892a45f7e0c568095f2",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "state_order": [
+    "G1",
+    "N1",
+    "FGFR2_1",
+    "ERK1",
+    "G2",
+    "N2",
+    "FGFR2_2",
+    "ERK2",
+    "F"
+  ],
+  "starts": {
+    "author_zero_genes": [
+      0.0,
+      0.0,
+      2.8,
+      0.25,
+      0.0,
+      0.0,
+      2.8,
+      0.25,
+      0.066
+    ],
+    "receptor_plus": [
+      0.0,
+      0.0,
+      2.8000027999999997,
+      0.25,
+      0.0,
+      0.0,
+      2.7999972,
+      0.25,
+      0.066
+    ],
+    "receptor_minus": [
+      0.0,
+      0.0,
+      2.7999972,
+      0.25,
+      0.0,
+      0.0,
+      2.8000027999999997,
+      0.25,
+      0.066
+    ],
+    "gamma_plus": [
+      0.0,
+      0.0,
+      2.8,
+      0.25,
+      0.0,
+      0.0,
+      2.8,
+      0.25,
+      0.066
+    ],
+    "gamma_minus": [
+      0.0,
+      0.0,
+      2.8,
+      0.25,
+      0.0,
+      0.0,
+      2.8,
+      0.25,
+      0.066
+    ]
+  },
+  "arms": {
+    "published": true,
+    "without_autoactivation": false
+  },
+  "duration": 100.0,
+  "samples": 401,
+  "max_step": 0.25,
+  "primary_variant": "Radau_tighter",
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "root_tolerance": 1e-12,
+  "root_max_evaluations": 200,
+  "limits": {
+    "solver_normalized_absolute": 1e-07,
+    "solver_positive_log": 1e-05,
+    "log_eligibility": 1e-08,
+    "physical_box": 1e-12,
+    "root_absolute_rhs": 1e-10,
+    "root_relative_rhs": 1e-10,
+    "relative_floor": 1e-12,
+    "endpoint_absolute_rhs": 1e-08,
+    "endpoint_relative_rhs": 1e-08,
+    "root_scaled_movement": 0.05,
+    "root_pair": 1e-07,
+    "stability_margin": 1e-06,
+    "jacobian": 1e-08,
+    "budget": 1e-09,
+    "symmetry": 1e-08,
+    "mirror": 1e-07,
+    "uniform_mode": 1e-07,
+    "persistent_contrast": 0.001
+  },
+  "budget": {
+    "integrations": 40,
+    "root_calls": 40,
+    "parameter_fits": 0,
+    "experimental_datasets": 0,
+    "new_histories": 0
+  },
+  "sources": [
+    "embryo/tristable.py",
+    "embryo/frozen_assays.py",
+    "tests/test_tristable.py",
+    "tests/test_frozen_assays.py",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/endogenous-pair-v1/source/registered_design.md"
+  ],
+  "stop_rule": "One finite endogenous mean pool, one source parameter set, five declared conditions, both autoactivation settings and four numerical variants. No parameter/signal/seed/horizon expansion. Contrast with persistent gamma bias is imposed-context selection, not spontaneous symmetry breaking. A 1e-6 initial receptor-state perturbation is transient only. A failed or unsettled case stays failed/unsettled; no retries or code/backend promotion. Zero experimental datasets and new histories.",
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "initial_ligand": 0.066,
+  "condition_parameters": {
+    "author_zero_genes": {
+      "gamma": 0.0
+    },
+    "receptor_plus": {
+      "gamma": 0.0
+    },
+    "receptor_minus": {
+      "gamma": 0.0
+    },
+    "gamma_plus": {
+      "gamma": 0.03
+    },
+    "gamma_minus": {
+      "gamma": -0.03
+    }
+  },
+  "perturbation_epsilon": 1e-06,
+  "late_window": 20.0,
+  "symmetry_reference": "author_zero_genes",
+  "mirror_pairs": [
+    [
+      "receptor_plus",
+      "receptor_minus"
+    ],
+    [
+      "gamma_plus",
+      "gamma_minus"
+    ]
+  ]
+}

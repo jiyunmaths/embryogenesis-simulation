@@ -26,23 +26,29 @@ execution history belongs in the [lab notebook](lab_notebook.md).
 
 The [signal-independent constraint check](regulatory_constraint_assessment.md)
 shows that stationary cells in the current N/G circuit lie on the same strictly
-decreasing curve, even with different local inputs. Spatial ligand alone cannot
-remove that constraint. The saved check used three existing histories; histories
-1201/1202 retain their source-clock failures and eight history-1201 endpoints
-miss strict stationarity. Those qualifications remain unchanged.
+decreasing curve even with different local inputs. Spatial ligand alone cannot
+remove that constraint. Histories 1201/1202 retain their source-clock failures;
+this algebraic result does not promote their developmental trajectories.
 
-The [published-circuit structural test](published_circuit.md) reproduces three
-locally stable equilibria at one common input in the De Mot/Bessonnard network,
-including an intermediate coexpressing state. Removing both self-activation
-terms makes the three probes polish to one common nearby root. This is a
-literature reproduction and matched control, not a new developmental history,
-proof of global monostability or experimental validation.
+The [published single-cell comparator](published_circuit.md) reproduces three
+stable expression equilibria, including coexpression. This is a documented
+capacity, not experimental validation or a repair of the marker-rank mismatch.
 
-All 24 numerical paths/root checks and the independent audit pass. Only 8/24
-finite-time endpoints are stationary; polished equilibria do not make the other
-trajectories settled. The three published roots remain inversely ordered, so
-tristability alone does not repair the experimental marker-rank mismatch.
-Production kinetics and the GPU backend are unchanged.
+The [finite endogenous-ligand test](endogenous_pair.md) now distinguishes tiny
+initial fluctuations from persistent unequal sensing. A one-part-per-million
+receptor seed produces at most 1.55-fold normalized cellular contrast, then
+chemical contrast fades. Maintained 3% reception bias produces large opposing N/G contrast with self-activation; the ablation
+fails the late contrast screen. The uniform endogenous state is stable to
+antisymmetric perturbations. This supports amplification of imposed context
+under the fixed protocol, not spontaneous differentiation from the tested seed.
+
+All 40 numerical consistency/root-discovery cases and the independent audit
+pass; none of the finite-time endpoints passes strict stationarity, while all
+40 nearby polished equilibria
+are separately verified and stable. These are model preparations, not new
+histories or biological replicates. Whether an established split survives
+removal of the bias remains untested. Production kinetics, mechanics and the
+GPU backend remain unchanged.
 
 ## Closed work and external dependencies
 
@@ -61,8 +67,10 @@ Production kinetics and the GPU backend are unchanged.
 Use one question, one bounded analysis and one report. Reuse existing equations
 and saved states, checkpoint the relevant source, and stop once the decision is
 resolved. Do not create another assay chain to answer an algebraic question.
-The fixed structural comparison is closed. Before another fit or developmental
-integration, declare an observable that distinguishes the candidate mechanism
-and a defensible observation map. Stable coexpression is a useful capacity,
-not evidence that the marker-distribution or biological identity gaps are solved.
-Increasing ligand resolution alone remains an inadequate equilibrium remedy.
+The fixed structural and finite-pool formation comparisons are closed. One
+cue-withdrawal control can distinguish initiation by context from a continuing
+need for that context; do not substitute a parameter or duration sweep. Before
+any fit or developmental integration, declare a discriminating observable and
+its observation map. These simulations use normalized model activities, not
+antibody intensities. Stable coexpression and imposed-context amplification do
+not solve the marker-distribution, inheritance or biological identity gaps.
