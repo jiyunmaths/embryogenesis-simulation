@@ -417,24 +417,44 @@ def prepare_local_restart(config_path, output):
         if any(item[field] != hashes[artifact] for item in metadata):
             raise ValueError('Inconsistent parent acceptance hashes: '+artifact)
     original = old['config']
+    intervention = config.get('restart_intervention', 'sensing_bias')
+    if intervention not in ('sensing_bias', 'autoactivation'):
+        raise ValueError('Unsupported restart intervention')
     immutable = ('model', 'parameters', 'ligand_parameters', 'initial_ligand',
                  'state_order', 'arms', 'variants', 'primary_variant',
                  'source_ode_sha256', 'source_paper_sha256')
     if any(config[key] != original[key] for key in immutable):
         raise ValueError('Restart changes the accepted model or numerical variants')
     expected_conditions = {}
-    for orientation in ('plus', 'minus'):
-        parent_start = 'gamma_'+orientation
-        gamma = original['condition_parameters'][parent_start]['gamma']
-        for intervention in ('maintain', 'withdraw'):
-            expected_conditions[orientation+'_'+intervention] = dict(
-                parent_start=parent_start, gamma=gamma if intervention == 'maintain' else 0.,
-                intervention=intervention)
+    if intervention == 'autoactivation':
+        if (config.get('parent_arm') != 'published' or
+                config['arms'] != dict(published=True, without_autoactivation=False) or
+                original['kind'] != 'local_circuit_restart' or
+                original['arms'].get(config['parent_arm']) is not True):
+            raise ValueError('Autoactivation removal needs the accepted self-activated source arm')
+        for orientation in ('plus', 'minus'):
+            parent_start = orientation+'_withdraw'
+            if original['conditions'].get(parent_start, {}).get('gamma') != 0.:
+                raise ValueError('Autoactivation removal needs an unbiased parent continuation')
+            expected_conditions[orientation] = dict(parent_start=parent_start, gamma=0.,
+                                                   intervention='continue')
+        expected_mirrors = [['plus', 'minus']]
+    else:
+        if 'parent_arm' in config:
+            raise ValueError('Sensing-bias continuations must preserve each original arm')
+        for orientation in ('plus', 'minus'):
+            parent_start = 'gamma_'+orientation
+            gamma = original['condition_parameters'][parent_start]['gamma']
+            for change in ('maintain', 'withdraw'):
+                expected_conditions[orientation+'_'+change] = dict(
+                    parent_start=parent_start, gamma=gamma if change == 'maintain' else 0.,
+                    intervention=change)
+        expected_mirrors = [['plus_maintain', 'minus_maintain'],
+                            ['plus_withdraw', 'minus_withdraw']]
     if config['conditions'] != expected_conditions:
-        raise ValueError('Restart needs exactly matched maintained and withdrawn mirrors')
-    if config['mirror_pairs'] != [['plus_maintain', 'minus_maintain'],
-                                  ['plus_withdraw', 'minus_withdraw']]:
-        raise ValueError('Restart needs both cell-exchange mirror controls')
+        raise ValueError('Restart conditions differ from the declared matched intervention')
+    if config['mirror_pairs'] != expected_mirrors:
+        raise ValueError('Restart needs the declared cell-exchange mirror controls')
     if 'starts' in config or 'condition_parameters' in config:
         raise ValueError('Restart starts must come only from raw parent outcomes')
     if not 0 < config['late_window'] <= config['duration']:
@@ -455,15 +475,16 @@ def prepare_local_restart(config_path, output):
         for arm in config['arms']:
             for condition, settings in config['conditions'].items():
                 model = make_local_model(config, arm, condition)
+                parent_arm = config['parent_arm'] if intervention == 'autoactivation' else arm
                 for variant in config['variants']:
                     key = '__'.join((arm, condition, variant))
-                    parent_key = '__'.join((arm, settings['parent_start'], variant))
+                    parent_key = '__'.join((parent_arm, settings['parent_start'], variant))
                     record = records[parent_key]
                     physical = saved[parent_key+'__sampled_states'][-1]
                     budgets = saved[parent_key+'__sampled_budgets'][-1]
                     internal_physical = saved[parent_key+'__internal_states'][-1]
                     internal_budgets = saved[parent_key+'__internal_budgets'][-1]
-                    if (record['arm'] != arm or record['start'] != settings['parent_start'] or
+                    if (record['arm'] != parent_arm or record['start'] != settings['parent_start'] or
                             record['variant'] != variant or
                             not np.array_equal(physical, record['endpoint']['state']) or
                             np.max(abs(physical-internal_physical)/model.upper_bounds) > 1e-12 or
@@ -475,16 +496,26 @@ def prepare_local_restart(config_path, output):
                             np.any(budgets < 0) or
                             float(model.budget_error(physical[-1], *budgets)) > config['limits']['budget']):
                         raise ValueError('Parent initial state fails physical or cumulative budget checks')
-                    parent_model = make_local_model(original, arm, settings['parent_start'])
+                    parent_model = make_local_model(original, parent_arm, settings['parent_start'])
+                    if intervention == 'autoactivation':
+                        contrast = (physical[:2]-physical[4:6])/model.upper_bounds[:2]
+                        threshold = config['limits']['persistent_contrast']
+                        late = _pair_descriptors(parent_model,
+                            saved[parent_key+'__sampled_states'], saved['times'], original)
+                        if not (contrast.prod() < 0 and np.all(abs(contrast) > threshold) and
+                                late['late_opposing_gene_contrast']):
+                            raise ValueError('Autoactivation removal needs established opposing parent contrasts')
                     before = parent_model.augmented_rhs(augmented)
                     after = model.augmented_rhs(augmented)
                     replay = float(np.max(abs(before[:9]-record['endpoint']['rhs'])))
                     unchanged = np.ones(11, dtype=bool)
-                    if settings['intervention'] == 'withdraw':
+                    if intervention == 'autoactivation' and not config['arms'][arm]:
+                        unchanged[[0, 1, 4, 5]] = False
+                    elif settings['intervention'] == 'withdraw':
                         unchanged[[3, 7]] = False
                     nontarget = float(np.max(abs((after-before)[unchanged])))
                     if max(replay, nontarget) > 1e-12:
-                        raise ValueError('Restart changes more than the declared sensing input')
+                        raise ValueError('Restart changes more than the declared intervention')
                     initial[key] = dict(parent_key=parent_key, physical=physical.tolist(),
                         budgets=budgets.tolist(), parent_replay_error=replay,
                         intervention_nontarget_derivative_error=nontarget,

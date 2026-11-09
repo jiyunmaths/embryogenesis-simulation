@@ -418,3 +418,159 @@ def test_retention_requires_both_starting_genes_and_preserves_orientation(tmp_pa
     assert not ineligible['starting_split_eligible'] and not ineligible['late_retained_split']
     assert ineligible['final_G_retention_ratio'] is None
     assert ineligible['final_N_retention_ratio'] is None
+
+
+def _autoactivation_registration(tmp_path, prepare=True, parent_split=True):
+    """Synthetic accepted withdrawal parent; no ODE/root evaluations occur."""
+    import json
+    from embryo import frozen_assays as module
+    _, _, parent = _restart_registration(tmp_path)
+    original = json.loads((parent/'protocol.json').read_text())['config']
+    arrays = {'times': np.linspace(0., original['duration'], original['samples'])}
+    cases = []
+    for arm in original['arms']:
+        for start in original['conditions']:
+            model = module.make_local_model(original, arm, start)
+            for index, variant in enumerate(original['variants']):
+                state = np.array([.2+index*.001, 1., 2., .2, .8, .3, 3., .4, .066])
+                if not parent_split:
+                    state[4:6] = state[:2]
+                if start.startswith('minus'):
+                    state = state[[4, 5, 6, 7, 0, 1, 2, 3, 8]]
+                budgets = np.full(2, 2.+index*.01)
+                key = '__'.join((arm, start, variant))
+                arrays[key+'__sampled_states'] = np.repeat(state[None], original['samples'], axis=0)
+                arrays[key+'__sampled_budgets'] = np.repeat(budgets[None], original['samples'], axis=0)
+                arrays[key+'__internal_states'] = np.repeat(state[None], 2, axis=0)
+                arrays[key+'__internal_budgets'] = np.repeat(budgets[None], 2, axis=0)
+                cases.append(dict(key=key, arm=arm, start=start, variant=variant,
+                    endpoint=dict(state=state.tolist(), rhs=model.rhs(state).tolist()),
+                    root=dict(state=(state*.5).tolist())))
+    np.savez_compressed(parent/'paths.npz', **arrays)
+    module.write(parent/'summary.json', dict(cases=cases, numerical_checks_passed=True,
+        protocol_sha256=module.digest(parent/'protocol.json'), paths_sha256=module.digest(parent/'paths.npz')))
+    module.write(parent/'independent_review.json', dict(passed=True, failures=[],
+        numerical_checks_passed_independent=True, protocol_sha256=module.digest(parent/'protocol.json'),
+        summary_sha256=module.digest(parent/'summary.json'), paths_sha256=module.digest(parent/'paths.npz')))
+    module.write(parent/'status.json', dict(state='completed', independent_review_passed=True,
+        protocol_sha256=module.digest(parent/'protocol.json'), summary_sha256=module.digest(parent/'summary.json'),
+        independent_review_sha256=module.digest(parent/'independent_review.json')))
+    config = dict(original, parent=str(parent),
+        parent_sha256={name: module.digest(parent/name) for name in
+            ('protocol.json', 'summary.json', 'paths.npz', 'status.json', 'independent_review.json')},
+        restart_intervention='autoactivation', parent_arm='published',
+        conditions={orientation: dict(parent_start=orientation+'_withdraw', gamma=0., intervention='continue')
+                    for orientation in ('plus', 'minus')}, mirror_pairs=[['plus', 'minus']],
+        budget=dict(integrations=16, root_calls=16, parameter_fits=0, experimental_datasets=0, new_histories=0))
+    path = tmp_path/'autoactivation-config.json'; module.write(path, config)
+    output = tmp_path/'autoactivation'
+    if prepare:
+        module.prepare_local_restart(path, output)
+    return path, parent, output
+
+
+def test_postformation_ablation_uses_identical_full_arm_states_and_cumulative_budgets(tmp_path):
+    import json
+    from embryo import frozen_assays as module
+    _, parent, output = _autoactivation_registration(tmp_path)
+    protocol = json.loads((output/'protocol.json').read_text())
+    initial = protocol['restart_initials']
+    assert len(initial) == 16
+    parent_records = {record['key']: record for record in
+                      json.loads((parent/'summary.json').read_text())['cases']}
+    for key, record in initial.items():
+        arm, condition, variant = key.split('__')
+        source = parent_records[record['parent_key']]
+        assert source['arm'] == 'published'
+        assert source['start'] == condition+'_withdraw'
+        assert source['variant'] == variant
+        assert record['physical'] == source['endpoint']['state'] != source['root']['state']
+        control = initial['__'.join(('published', condition, variant))]
+        assert record['physical'] == control['physical']
+        assert record['budgets'] == control['budgets']
+        model = module.make_local_model(protocol['config'], arm, condition)
+        assert model.initial_ligand == .066
+        assert model.budget_error(record['physical'][-1], *record['budgets']) < 1e-12
+        jump = np.asarray(record['intervention_derivative_change'])
+        assert np.all(jump[[2, 3, 6, 7, 8, 9, 10]] == 0)
+        if arm == 'published':
+            assert np.array_equal(jump, np.zeros(11))
+        else:
+            assert np.count_nonzero(jump[[0, 1, 4, 5]]) == 4
+            assert np.all(jump[[0, 1, 4, 5]] < 0)
+            p = protocol['config']['parameters']
+            expected = np.zeros(11)
+            for offset in (0, 4):
+                G, N = np.asarray(record['physical'])[offset:offset+2]
+                expected[offset] = (-p['vsg2']*G**p['s']/(p['Kag2']**p['s']+G**p['s']) *
+                    p['Kig']**p['q']/(p['Kig']**p['q']+N**p['q']))
+                expected[offset+1] = (-p['vsn2']*N**p['v']/(p['Kan']**p['v']+N**p['v']) *
+                    p['Kin2']**p['w']/(p['Kin2']**p['w']+G**p['w']))
+            assert np.allclose(jump, expected, rtol=1e-13, atol=1e-15)
+
+
+@pytest.mark.parametrize('change', ['parent_arm', 'gamma', 'condition', 'budget', 'control',
+                                   'model', 'variants', 'unknown_intervention'])
+def test_postformation_ablation_rejects_mismatched_sources_and_controls(tmp_path, change):
+    import json
+    from embryo import frozen_assays as module
+    path, _, output = _autoactivation_registration(tmp_path, prepare=False)
+    config = json.loads(path.read_text())
+    if change == 'parent_arm': config['parent_arm'] = 'without_autoactivation'
+    elif change == 'gamma': config['conditions']['plus']['gamma'] = .03
+    elif change == 'condition': config['conditions']['plus']['parent_start'] = 'plus_maintain'
+    elif change == 'budget': config['budget']['root_calls'] += 1
+    elif change == 'control': config['arms'].pop('published')
+    elif change == 'model': config['parameters']['Ka'] *= 2
+    elif change == 'variants': config['variants']['BDF_original']['rtol'] *= 2
+    elif change == 'unknown_intervention': config['restart_intervention'] = 'ligand'
+    module.write(path, config)
+    with pytest.raises(ValueError): module.prepare_local_restart(path, output)
+    assert not output.exists()
+
+
+def test_postformation_ablation_requires_established_contrast_before_any_runs(tmp_path, monkeypatch):
+    from embryo import frozen_assays as module
+    path, _, output = _autoactivation_registration(tmp_path, prepare=False, parent_split=False)
+    monkeypatch.setattr(module, 'solve_ivp', lambda *a, **k: pytest.fail('Must not integrate'))
+    with pytest.raises(ValueError, match='established opposing'):
+        module.prepare_local_restart(path, output)
+    assert not output.exists()
+
+
+def test_postformation_ablation_runner_preserves_matched_preparation(tmp_path, monkeypatch):
+    import json
+    from types import SimpleNamespace
+    from embryo import frozen_assays as module
+    _, _, output = _autoactivation_registration(tmp_path)
+    protocol = json.loads((output/'protocol.json').read_text())
+    pending = list(protocol['restart_initials'].values())
+    calls = dict(integrations=0, roots=0)
+    def synthetic_solver(fun, interval, initial, jac, **kwargs):
+        expected = pending[calls['integrations']]
+        assert np.array_equal(initial, np.r_[expected['physical'], expected['budgets']])
+        assert initial.shape == fun(0., initial).shape == (11,)
+        assert jac(0., initial).shape == (11, 11)
+        calls['integrations'] += 1
+        return SimpleNamespace(success=True, message='synthetic postformation workflow only',
+            sol=lambda times: np.repeat(initial[:, None], len(times), axis=1),
+            t=np.array(interval), y=np.repeat(initial[:, None], 2, axis=1), nfev=0, njev=0, nlu=0)
+    def synthetic_root(fun, initial, jac, **kwargs):
+        expected = pending[calls['roots']]
+        assert np.array_equal(initial, expected['physical'])
+        assert initial.shape == fun(initial).shape == (9,)
+        assert jac(initial).shape == (9, 9)
+        calls['roots'] += 1
+        return SimpleNamespace(x=initial.copy(), success=False,
+            message='synthetic postformation workflow only', nfev=0)
+    monkeypatch.setattr(module, 'solve_ivp', synthetic_solver)
+    monkeypatch.setattr(module, 'root', synthetic_root)
+    module.run_local_restart(output)
+    assert calls == dict(integrations=16, roots=16)
+    result = json.loads((output/'summary.json').read_text())
+    assert not result['numerical_checks_passed']
+    with np.load(output/'paths.npz') as arrays:
+        for record in result['cases']:
+            key = record['key']; expected = protocol['restart_initials'][key]
+            assert np.array_equal(arrays[key+'__sampled_states'][0], expected['physical'])
+            assert np.array_equal(arrays[key+'__sampled_budgets'][0], expected['budgets'])

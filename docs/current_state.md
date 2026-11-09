@@ -44,18 +44,23 @@ established split persists after equalizing sensing: it retains 98.99% of its
 G difference and 99.48% of its N difference over the fixed follow-up window.
 Stable uniform and split equilibria coexist under identical unforced equations.
 This supports cue-induced selection followed by post-cue persistence in the
-endogenously communicating pair. It does not establish autonomous cellular
-identity, inheritance or biological differentiation. The self-activation
-ablation starts without resolved contrast and is a negative reference, not
-a matched memory-erasure experiment.
+endogenously communicating pair.
 
-All 32 continuation cases pass numerical consistency/root-discovery checks,
-and the independent audit passes 3,039 checks. Eight finite-time endpoints
-pass strict stationarity; all 32 nearby polished equilibria are separately
-verified and stable. These are numerical preparations and controls, not new
-histories or biological replicates. This published comparator does not repair
-the older production regulator's marker-order mismatch. Production kinetics,
-mechanics and GPU code remain unchanged.
+The [matched maintenance intervention](self_activation_maintenance.md) starts
+both arms from that same established cue-free split. Removing the intracellular
+self-activation production terms erases the difference; the intact continuation
+retains effectively all of it. All 16 cases pass numerical consistency and
+root-discovery checks; 80 focused tests and 1,666 independent audit checks pass.
+Eight raw endpoints pass strict stationarity, while all 16 nearby polished
+roots are separately verified and stable. The ablated trajectories become
+uniform before they settle strictly.
+
+This identifies a maintenance contribution from these model terms, without
+separating feedback from their contribution to production. It does not establish
+autonomous cellular identity, inheritance or biological differentiation. These
+are numerical preparations and controls, not new histories or biological
+replicates. The published comparator still does not repair the older regulator's
+marker-order mismatch. Production kinetics, mechanics and GPU code are unchanged.
 
 ## Closed work and external dependencies
 
@@ -74,9 +79,10 @@ mechanics and GPU code remain unchanged.
 Use one question, one bounded analysis and one report. Reuse existing equations
 and saved states, checkpoint the relevant source, and stop once the decision is
 resolved. Do not create another assay chain to answer an algebraic question.
-The fixed structural, finite-pool formation and cue-withdrawal comparisons
-are closed. Do not substitute an expanding parameter or duration sweep for
-a new scientific decision. Before any fit or developmental integration,
+The published comparator line is closed: structural capacity, finite-pool
+formation, cue withdrawal and the matched maintenance intervention are complete.
+Do not follow with another isolation or attractor-survey chain. Before any
+fit, mechanistic expansion or developmental integration,
 declare a discriminating observable and its observation map. These simulations
 use normalized model activities, not antibody intensities. Stable coexpression
 and post-cue persistence do not solve the marker-distribution, inheritance
