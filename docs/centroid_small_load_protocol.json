@@ -1,0 +1,40 @@
+{
+  "version": "centroid-small-load-v1",
+  "registered_by": "Claude session, 16 November 2026, after the user's go-ahead to register; no path of this study has been run",
+  "scope": "Same 16-sector shared-shape scalar-gap doublet, volume-centroid load, consistent P1 surface+rim drag (friction length 0.2, mobility 0.05), gamma_medium 1, gamma_contact 1.2, cohesive depth 0.1, two-update retraction, projected midpoint integrator and start (control_n16_dt16384 frame 0) as centroid-load-release-v1. Uncalibrated model units.",
+  "motivation": "centroid-load-release-v1 found no bonded resting state at F = 12 or 24: about 94% of load work was dissipated, stored energy rose only about 1 per unit q, and the contact peeled (shrinking the contact costs 2*gamma_medium - gamma_contact = 0.8 per area, against 8 per area for normal opening). This study asks whether the bonded doublet rests under any small load, and up to what load.",
+  "question": "For which plateau loads does the bonded doublet come to rest, and at rest does the bond reaction equal 8A - F?",
+  "design_estimates_from_v1": "From the v1 F12 early plateau (outcome data already seen, used only for design): effective q mobility about 0.167/12 = 0.014 per unit force; initial decline of q velocity with q gives a resistance slope k of about 8.6; hence relaxation time tau = 1/(0.014*8.6) of about 8. These are crude and the resistance saturated later in v1.",
+  "load": "F(t) = F_plateau * min(t/(1/128), 1); plateau F in {0, 0.5, 1, 2, 4}; applied as F*q with q = zbar_0 - zbar_1 + g, exact gradients; work = F_mid * exact delta q",
+  "clocks": [512, 1024],
+  "clock_note": "Pre-registration zero-load probe (centroid-load-release-v1 prerun) was stable at dt 1/256 to 1/1024; a zero-load smoke of this runner at dt 1/512 to t = 0.25 completed with |budget| 1.4e-8 at about 0.031 s per step. No nonzero load has been run with this runner.",
+  "horizon": 32.0,
+  "horizon_reason": "about 4 tau with the design estimate tau = 8",
+  "integrator_event_policy_and_gates": "Unchanged from centroid-load-release-v1 (near margin 1.0, 16 substeps, bisection 1e-10, open phase, volume 1e-10, KKT 1e-10, triangle quality 0.15, interface quality 0.5, sampled embedding, energy <= 1e-4*max(1, D) with coarse/fine residual ratio >= 3 when the coarse residual exceeds 1e-9). Word 'certified' never used.",
+  "control": "F = 0 at both clocks to t = 32 is the drift reference: the start itself is not exactly at rest (v1: speed RMS 1.8e-3 and q velocity -7e-4 at t = 4).",
+  "rest_criteria": {
+    "excess_q_velocity": "qv_ex(t) = qv_F(t) - qv_F0(t) on the same clock, matched by time index",
+    "rested": "bonded throughout, completes to t = 32, and |qv_ex(32)| <= 0.05 * qv_ex(plateau start)",
+    "equilibrium_identity": "at t = 32, |[R - (8A - F)]_F - [R - 8A]_F0| <= max(0.05, 0.1*F)",
+    "relaxation_fit": "readout, not a gate: fit qv_ex(t) = a*exp(-t/tau) on t in [1, 32] by least squares on log|qv_ex| where qv_ex > 0, and report tau",
+    "excess_displacement": "delta q_ex = trapezoid integral of qv_ex over [0, 32] (the F0 drift subtracted; F0 work is zero so W/F cannot be used for it)"
+  },
+  "readouts": "per path: as v1, plus qv_ex trajectory, delta q from work/F on the plateau, end reaction, end 8A - F, end area relative to F0, fitted tau; per load: rested yes/no on both clocks",
+  "clock_agreement": "rested yes/no identical on both clocks; end reactions agree within max(0.05, 1%); qv_ex(32) agree within max(1e-4, 10%)",
+  "resources": "one process per load (both clocks in sequence), single-thread BLAS, nice 19, 6 GiB address space, 2400 s wall per path, no GPU",
+  "forecast_probabilities": {
+    "F0_completes_both_clocks": 0.95,
+    "no_release_any_path": 0.95,
+    "F0p5_rested": 0.7,
+    "F1_rested": 0.55,
+    "F2_rested": 0.35,
+    "F4_rested": 0.15,
+    "rested_set_is_monotone_in_load": 0.9,
+    "for_each_rested_load_equilibrium_identity_holds": 0.6,
+    "F0p5_delta_q_ex_within_factor_2_of_F_over_8.6": 0.45,
+    "F4_stops_on_quality_guard_before_t32": 0.4,
+    "energy_gates_pass_all_paths": 0.75,
+    "clock_agreement_all_loads": 0.8
+  },
+  "stop": "Run exactly the 10 registered paths once; no load, clock, horizon, margin, tolerance or criterion changes after any outcome. Any follow-up is separately registered."
+}

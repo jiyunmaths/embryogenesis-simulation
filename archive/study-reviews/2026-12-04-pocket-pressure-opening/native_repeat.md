@@ -1,0 +1,3 @@
+# Repeating both passed pressure regimes
+
+Both native-pressure wall compliances in history 1314 passed the registered transfer and retention test. The main replication repeats the first passing setting, the stiffer wall under tight confinement. Repeat the two native-pressure arms in history 1315 as well, with its matched fixed-wall and geometry-imposed pulse controls at both original clocks. This keeps the second history's trans-compartment pressure head and confinement free of the sudden 0.50% free-swelling switch. The geometry, displacement law, acceptance thresholds, and clocks are unchanged.

@@ -1,0 +1,3 @@
+# Independent mesh comparison
+
+After the factor-4 readout and before examining the force on an archived axial mesh, add a separate check on the same 16 material triangles. Reconstruct the saved piecewise-affine velocity and element pressure on the previous flow experiment's levels 4 and 5. Evaluate the same weak wall reaction with those fields and integrate their stress traces. First reproduce the fresh factor-4 forces through this reconstruction to within 1e-6 relative on each patch. Report differences from the new finest mesh and from level 4 to 5 of the old mesh. These axial meshes are an independent refinement sequence on the same polyhedron. The primary test continues to use the joint axial and transverse meshes only.

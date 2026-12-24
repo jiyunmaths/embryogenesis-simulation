@@ -1,0 +1,152 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "edge_conductance": 0.0825,
+  "initial_ligand_concentration": 0.066,
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "primary_variant": "Radau_tighter",
+  "limits": {
+    "normalized_path": 1e-07,
+    "positive_log_path": 1e-05,
+    "log_floor": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "uniformity": 1e-08,
+    "rotation": 1e-07,
+    "uniform_reference": 1e-07,
+    "jacobian": 1e-08,
+    "opposing_range": 0.001,
+    "source_replay": 1e-07,
+    "initial_equality": 0.0,
+    "partition": 1e-12,
+    "lifted_path": 1e-07,
+    "spectrum": 1e-12,
+    "nearness_margin": 0.01,
+    "reference_separation": 0.05,
+    "opposite_neighborhood": 0.05,
+    "reference_interpolation": 1e-08,
+    "sham_exact": 0.0
+  },
+  "version": "graph-daughter-exchange-v1",
+  "question": "Do exchanged daughter profiles remain closer to donor or recipient counterfactual profiles under evolving versus replayed recipient signals?",
+  "scope": "One static post-cleavage graph, reciprocal intracellular-state/ancestry exchange. No physical migration, biological identity or resistance to an instructive opposite signal is presumed.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1",
+  "cells": 32,
+  "parent_families": 16,
+  "source_template": "ring_inherit-{sign}-{variant}",
+  "signs": [
+    "plus",
+    "minus"
+  ],
+  "arms": [
+    "native",
+    "sham",
+    "crossed_live",
+    "crossed_replay"
+  ],
+  "start_time": 190.0,
+  "duration": 280.0,
+  "late_window": 20.0,
+  "max_step": 0.25,
+  "observation_interval": 0.25,
+  "samples": 361,
+  "targets_plus": [
+    1,
+    2
+  ],
+  "minus_rotation": 2,
+  "mapping": "Exchange only full G/N/R/E profiles and their source-cell ancestry between boundary daughters. Keep capacities, graph, ligand amounts and total secretion/loss budgets at recipient sites. Equal site capacities conserve capacity-weighted intracellular activity totals. Sham copies selected states back to their own sites.",
+  "replay": "In crossed_replay only the two exchanged daughters read the native recipient-site F(t) from that variant/orientation native continuation. All actual ligand pools retain their full dynamics and secretion from current N; perceived and actual signal are recorded separately. This is a one-way input intervention, not an independent reservoir or a replacement conservation law.",
+  "reference_interpolation": "Cubic Hermite interpolation on native observations at spacing 0.25, using exact ligand RHS slopes. No extrapolation; compare against every accepted native internal state within 1e-8 normalized concentration.",
+  "outcome": {
+    "distance": "Root mean square of G/N/R/E differences divided by their invariant upper bounds. At each time use native counterfactual profile at the donor-origin site versus native counterfactual profile at the recipient site.",
+    "margin": "d_recipient - d_donor. Donor-nearer if >0.01 throughout [260,280]; recipient-nearer if <-0.01 throughout; otherwise mixed/unresolved. Report absolute distances and continuous margins, not forced cell types.",
+    "exposure": "Report initial F shift relative to native donor input, its direct ERK-rate effect, actual/perceived ligand histories and neighborhood responses. Opposite neighbor profiles do not imply chemically opposing instruction: higher F directly favors ERK/G, and native N-high sites have higher F.",
+    "limits": "One reciprocal pair, orientations and numerical variants are nested controls. A donor-nearer result under reinforcing or remodeled signals is not autonomous memory or instructive-cue resistance."
+  },
+  "execution": {
+    "workers": 2,
+    "maximum_total_integrations": 32,
+    "native_integrations": 8,
+    "dependent_integrations": 24,
+    "new_prefix_integrations": 0,
+    "root_calls": 0,
+    "fits": 0,
+    "new_developmental_histories": 0,
+    "overwrite": false,
+    "stop_rule": "One pair, one graph, fixed duration and fixed kinetics. No stronger cue, new pair, division, timing or horizon sweep follows automatically. Preserve failed gates and ambiguous nearness."
+  },
+  "parent_receipts": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/registration.json": "1baefa602c1773f1005d9e772628bc68dc6c7d4ccc60e834a95bd687d0d4dcaf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/result.json": "1eb9ae0dab8626f1b037a9a70c60f5bd376d5f8478ae0a4cc668540dd980cc6d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/completion.json": "cb83574a7e7978a913d8105d1ae97d18429bf93f78a123226a0c5606bf260119",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/independent_audit.json": "258922a76ed06c687f676f5cf625f023a2cfa1a0711e84eb9397a536c16bbaee",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/verification.json": "7ec37894d8728c0f116e323bd8b7edebc6bc4f0f0089b6a0b774bf1e353c3175"
+  },
+  "source_files": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-plus-Radau_original.npz": "250034f7ce789881d8fb3106bda1f0399623f40bab8972311697f908ed4955d9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-plus-Radau_tighter.npz": "4ab9c1c436fd9dcfa967202b97202b1992b607b5caa36fdab8fc28500bdaa430",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-plus-BDF_original.npz": "e98b65aa45ed4727fc97ab280d62c9a646d70e3e10444a9e1033b1ed742f1eab",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-plus-BDF_tighter.npz": "0de3ecff1fc6e2f68a475464b5c7aa39ce69b6da89eb08aaa24d3217cff9bf7b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-minus-Radau_original.npz": "2c3d7e03f337cd3ed1a13e1d591b5431abd134bab69609266d1168ab3a07fe91",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-minus-Radau_tighter.npz": "8840c83b93bcf6b483b6ea7327cd2414e1875c06a837fef2e7302af1e75a0eb1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-minus-BDF_original.npz": "14325b9d5f8f2dbe4955bac46a4164f6a5e73c8a9a3cb2edc50a824ef2435322",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-minus-BDF_tighter.npz": "4af518742eb2f66c2ed94563efd7aebb290efbe53f577d906723cce051f91a37"
+  }
+}

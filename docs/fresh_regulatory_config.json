@@ -1,0 +1,41 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/fresh-regulatory-pilot",
+  "cohort_histories": [1201, 1202, 1203],
+  "pilot_history": 1201,
+  "duration": 24.0,
+  "interval": 0.15,
+  "checkpoint_interval": 6.0,
+  "clocks": {"fine": 0.000234375, "refined": 0.0001171875},
+  "branches": {
+    "control": {"cg": 0.0, "ca": 0.0, "chi": 0.0},
+    "material": {"cg": 0.25, "ca": 0.35, "chi": 0.0},
+    "polarity": {"cg": 0.0, "ca": 0.0, "chi": 0.35},
+    "combined": {"cg": 0.25, "ca": 0.35, "chi": 0.35}
+  },
+  "chemistry": {"eta": 0.1, "theta": 0.5, "alpha": 10.0, "K": 0.9, "tau_g": 0.1, "tau_f": 0.1, "length_squared": 0.4531189267839659},
+  "workers": 4,
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+  "prefix_steps": 8,
+  "limits": {
+    "prefix": 0.00001,
+    "cpu_phase": 0.00002,
+    "solver_log": 0.00001,
+    "online_reference_log": 0.001,
+    "chemistry_substep_log": 0.001,
+    "chemical_distribution_log": 0.01,
+    "contrast_absolute": 0.005,
+    "relative_spectrum": 0.01,
+    "relative_axis": 0.01,
+    "relative_total_volume": 0.005,
+    "relative_whole_amount": 0.005,
+    "mean_polarity": 0.01,
+    "unmatched_observations": 40,
+    "cell_count_difference": 1,
+    "event_time": 0.05,
+    "endpoint_occupied_field": 0.01,
+    "continuous_budget": 0.00000001,
+    "event_budget": 0.0000000001,
+    "birth_log": 0.0000001,
+    "event_volume_adjustment": 0.0000001
+  }
+}

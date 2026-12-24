@@ -1,9 +1,29 @@
 """Numerical/representation fixtures, not an experimental calibration panel."""
+import gc
+import tracemalloc
+
 import numpy as np
 import pytest
 
 from embryo.power_partition import (PowerPartition, PowerPartitionMechanics, amount_generator,
                                      exchange_amounts, four_cell_medium_fixture)
+
+
+def test_repeated_geometry_does_not_retain_per_evaluation_arrays():
+    model = four_cell_medium_fixture()
+    model.partition.geometry(model.initial_sites)
+    gc.collect()
+    tracemalloc.start()
+    try:
+        before = tracemalloc.get_traced_memory()[0]
+        for _ in range(80):
+            model.partition.geometry(model.initial_sites)
+        gc.collect()
+        retained = tracemalloc.get_traced_memory()[0]-before
+    finally:
+        tracemalloc.stop()
+    # The NumPy 2.4.0 flatiter leak retained about 11.6 MB in this fixture.
+    assert retained < 256_000
 
 
 def clipped_square_area(normal, offset, lower=-1., upper=1.):

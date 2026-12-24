@@ -1,0 +1,28 @@
+# Why did the frozen predictor overcall NANOG after 3% higher GATA6 production?
+
+**Transferring the lower starting GATA6 concentration from a cell that recovered NANOG restored recovery in 170 of 171 swaps into previously double-positive cells.** Every one of the 19 false-positive recipients recovered with at least one of the nine donors. Giving the higher GATA6 concentration to the recovering cells blocked recovery in 20 of 171 reciprocal swaps. The other three concentrations a cell carried therefore mattered for the effect of changing GATA6. The frozen predictor forecast NANOG for every hybrid, including all 430 that stayed double-positive.
+
+We used the original lower ligand level (0.05790566688642863 model units) and the measured intracellular concentrations immediately before restoring the original circuit after conditioning. There was one cell per preparation, nine with correct NANOG forecasts and 19 that stayed double-positive despite the same forecast. The six correctly predicted double-positive cells in the original 34-cell panel were outside the requested comparison. Each simulation began double-positive, with one concentration from the partner, and continued under full GATA6 feedback and constant ligand without noise for 1111 simulated hours. Each of the 171 pairings reuses the same two source groups. [Protocol](lower_ligand_component_swap_protocol.md) · [Frozen inputs and forecasts](../archive/study-launches/2026-11-25-lower-ligand-component-swap/registration.json) · [Cell IDs and initial concentrations](../archive/study-reviews/2026-11-25-lower-ligand-component-swap/source_cells.csv)
+
+## Which component transferred the donor's outcome?
+
+| Component transferred | Previously double-positive recipient recovered NANOG | Distinct recipients responding | Previously recovering recipient stayed double-positive | Distinct recipients responding | Same pair changed in both directions |
+|---|---:|---:|---:|---:|---:|
+| GATA6 | 170/171 | 19/19 | 20/171 | 8/9 | 19/171 |
+| NANOG | 48/171 | 6/19 | 0/171 | 0/9 | 0/171 |
+| Receptor | 56/171 | 14/19 | 0/171 | 0/9 | 0/171 |
+| Active ERK | 0/171 | 0/19 | 0/171 | 0/9 | 0/171 |
+
+The two source groups differed in every measured coordinate. Cells that recovered entered restoration with lower GATA6 (0.70927–0.72050 versus 0.72533–0.73253 model units), higher NANOG, lower receptor and lower ERK. Single-component exchange distinguished these correlated differences. GATA6 from any donor restored recovery in 18 of the 19 recipients. The sole exception was history 1013, cell 0, receiving GATA6 from history 1014, cell 0. The reverse exchange in this pair blocked NANOG recovery. Receptor and NANOG also changed endpoints in a subset of backgrounds. Replacing the initial ERK concentration alone left every endpoint unchanged over the tested range, with ERK continuing to evolve normally afterward. [Recipient-level responses](../archive/study-reviews/2026-11-25-lower-ligand-component-swap/recipients.csv) · [All 1,368 interventions](../archive/study-reviews/2026-11-25-lower-ligand-component-swap/swaps.csv.gz)
+
+![Number of endpoint changes by transferred component and the outcomes of reciprocal GATA6 swaps for all history pairs.](figures/lower_ligand_component_swap.png)
+
+## Why did the classifier miss the double-positive cells?
+
+The classifier assigns the label of the nearest training example after scaling each of the five coordinates by its original training range. Every one of the 1,368 hybrids landed closer to a NANOG-labeled training example. The circuit produced 938 NANOG endpoints and 430 double-positive endpoints. Every double-positive endpoint stayed in that band at all 1,112 hourly readings, including the starting state.
+
+After scoring the swaps, we inspected the original 19 false positives. For each cell, we decomposed the difference in squared distance to its closest double-positive and closest NANOG examples into the five coordinate contributions. In **13/19**, GATA6 and receptor favored the double-positive example, but NANOG and ERK together outweighed them. The two training examples had the same ligand within numerical precision. In the other **6/19**, the two examples had the same four intracellular concentrations within numerical precision and the ligand coordinate selected NANOG. This explains the classifier's calls in these cells. The exchanges separately show how the actual model responds to the measured concentrations, with GATA6 giving the largest change. [Neighbor-distance decomposition for all 19 cells](../archive/study-reviews/2026-11-25-lower-ligand-component-swap/native_neighbor_margins.csv)
+
+## Numerical checks and limits
+
+Both fine-input solvers agreed on every hourly band, endpoint class and forecast. All 28 native and 342 full-state transfer controls reproduced the expected archived classes in each panel, with maximum normalized endpoint error below 2.2 × 10⁻¹⁵. Using the coarser formation inputs changed 26 of 1,368 single-swap endpoints. The corresponding donor-outcome transfers were 169 gains and 32 losses for GATA6, 42 gains and zero losses for NANOG, 49 gains and zero losses for receptor, and zero in either direction for ERK. The dominant effect and its direction held, while the exact number of reciprocal GATA6 losses was sensitive to the formation timestep. These are causal interventions in copies of 28 outcome-selected model cells at one ligand level. The test does not estimate how often the phenomenon occurs across embryonic cells. [Numerical checks and paired counts](../archive/study-reviews/2026-11-25-lower-ligand-component-swap/assessment.json) · [Raw simulation manifest](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/lower-ligand-component-swap-v1/run.json)

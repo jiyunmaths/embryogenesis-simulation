@@ -1,0 +1,47 @@
+{
+  "started_utc": "2026-11-02T01:21:32.672461+00:00",
+  "unit": "embryo-fresh-regulatory-h1203-20261102.service",
+  "pid": 326054,
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/fresh-regulatory-h1203",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-02-fresh-regulatory-1203/run.log",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-fresh-regulatory-h1203-20261102",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-02-fresh-regulatory-1203/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--property=MemoryAccounting=yes",
+    "--property=MemoryMax=48G",
+    "--property=MemorySwapMax=0",
+    "--property=OOMPolicy=stop",
+    "--property=KillMode=control-group",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-02-fresh-regulatory-1203/run.py",
+    "run"
+  ],
+  "service": {
+    "MainPID": "326054",
+    "MemoryMax": "51539607552",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "independent_histories": [
+    1203
+  ],
+  "new_gpu_paths": 8,
+  "new_cpu_references": 32,
+  "cpu_workers": 2,
+  "concurrent_gpu_paths": 1,
+  "protocol_sha256": "d5fb619e9b5cdcf0577305dfeee1f5b5a7ba675e905d4a80f116e91153b47b67",
+  "queued_saved_data_review": true,
+  "next_history_queued": false
+}

@@ -1,0 +1,61 @@
+{
+  "started_utc": "2026-11-07T01:08:58.379107+00:00",
+  "unit": "embryo-moving-identity-cue-h1203-20261106.service",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-identity-cue-h1203",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-06-moving-identity-cue/run.log",
+  "protocol_sha256": "01e4838112e607f6f4e487bd37d92c0081ddacd3823e83c23beb42792d12d0e5",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-moving-identity-cue-h1203-20261106",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-06-moving-identity-cue/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--property=MemoryAccounting=yes",
+    "--property=MemoryMax=48G",
+    "--property=MemorySwapMax=0",
+    "--property=OOMPolicy=stop",
+    "--property=KillMode=control-group",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+    "--setenv=PYTHONPATH=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-06-moving-identity-cue/run.py",
+    "run",
+    "--root",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-identity-cue-h1203"
+  ],
+  "service": {
+    "MainPID": "1569614",
+    "MemoryMax": "51539607552",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "new_gpu_paths": 8,
+  "new_cpu_references": 32,
+  "frozen_integrations": 16,
+  "independent_histories": [
+    1203
+  ],
+  "concurrent_gpu_paths": 1,
+  "cpu_workers": 2,
+  "numerical_tests_passed": 61,
+  "observed_stage": "gpu_preflight",
+  "frozen_screen": {
+    "passed": true,
+    "integrations": 16,
+    "maximum_solver_log_error": 9.685902682411752e-09
+  },
+  "first_actual_gpu_probe": {
+    "passed": true,
+    "restart_exact": true,
+    "midpoint_restart_exact": true,
+    "maximum_original_arithmetic_error": 1.1102230246251565e-16
+  }
+}

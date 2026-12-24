@@ -1,0 +1,5 @@
+# Fine-step replay control with a native pre-compaction prefix
+
+The first 1313 fine replay missed the strict all-cell label gate at 64 cells. One geometrically outer TE-class cell, `101010`, was undecided in the native run and GATA6-high in the replay. All ICM-class labels and memberships at that stage and all endpoint labels agreed. The first attempt remains archived.
+
+Repeat both 1313 source layouts with the same archived fine donor and the same BDF solver, schedule, tolerances and exact secretion matcher after compaction. Before t = 4.5 the donor's source weights are all one, so evolve both arms under the native equations during that shared prefix. Check their integrated emission against the donor ledger at each prefix step. This removes early interpolation error before the two interventions can differ. The correction applies to both replay arms, with the unchanged fine replay gates. Report the biased comparison as provisional if the stricter control still fails. Run 1311 under its original registered protocol.

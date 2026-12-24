@@ -1,0 +1,54 @@
+{
+  "study": "2026-12-05-implicit-hydraulic-replay-v3",
+  "source_sha256": "81da414fd6d4a150aa60398988474189106d7500909d8c5d0e92ac76b061897e",
+  "protocol_sha256": "4cc39268db233f460c6b91958d1c9caa001b190c4b6a84d400edffb4531b6b55",
+  "checkpoint_sha256": "12e0d83b59e6e237b63febbb05e7b60145c64428a2a4c991bfccd83e37701313",
+  "start": 43.0,
+  "end": 48.0,
+  "branches": [
+    {
+      "method": "BDF",
+      "maximum_step": 0.01,
+      "tolerance_factor": 1.0,
+      "rtol": 1e-07,
+      "bulk_atol": 1e-10,
+      "film_atol": 1e-13
+    },
+    {
+      "method": "BDF",
+      "maximum_step": 0.005,
+      "tolerance_factor": 1.0,
+      "rtol": 1e-07,
+      "bulk_atol": 1e-10,
+      "film_atol": 1e-13
+    },
+    {
+      "method": "BDF",
+      "maximum_step": 0.0025,
+      "tolerance_factor": 1.0,
+      "rtol": 1e-07,
+      "bulk_atol": 1e-10,
+      "film_atol": 1e-13
+    },
+    {
+      "method": "BDF",
+      "maximum_step": 0.005,
+      "tolerance_factor": 0.1,
+      "rtol": 1e-08,
+      "bulk_atol": 1.0000000000000001e-11,
+      "film_atol": 1.0000000000000002e-14
+    }
+  ],
+  "native_lift_method": "DOP853",
+  "independent_amount_method": "Radau",
+  "radau_interval": [
+    47.5,
+    48.0
+  ],
+  "cold_restart_interval": [
+    44.5,
+    44.51
+  ],
+  "input_metadata_note": "inputs.json records provenance of the common checkpoint and earlier explicit-clock input study; this manifest and protocol.md define the current implicit replay branches.",
+  "scope": "One history; prescribed geometry replay; inherited cavity maintenance"
+}

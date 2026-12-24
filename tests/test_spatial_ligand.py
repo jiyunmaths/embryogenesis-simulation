@@ -1,6 +1,8 @@
 """Published-circuit numerical fixtures, not a coupled developmental assay."""
+import gc
 import json
 from pathlib import Path
+import tracemalloc
 
 import numpy as np
 import pytest
@@ -30,6 +32,25 @@ def graph(model):
     g = np.full((model.n_pools, model.n_pools), .3)
     np.fill_diagonal(g, 0.)
     return g
+
+
+def test_repeated_rhs_and_jacobian_do_not_retain_per_evaluation_arrays():
+    model = fixture()
+    y, g = np.r_[state(model), .2, .1], graph(model)
+    model.augmented_rhs(0., y, g)
+    model.augmented_jacobian(0., y, g)
+    gc.collect()
+    tracemalloc.start()
+    try:
+        before = tracemalloc.get_traced_memory()[0]
+        for _ in range(500):
+            model.augmented_rhs(0., y, g)
+            model.augmented_jacobian(0., y, g)
+        gc.collect()
+        retained = tracemalloc.get_traced_memory()[0]-before
+    finally:
+        tracemalloc.stop()
+    assert retained < 256_000
 
 
 def complex_jacobian(fun, y):

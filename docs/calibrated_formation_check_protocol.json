@@ -1,0 +1,193 @@
+{
+  "version": "calibrated-formation-check-v1",
+  "registered_by": "Claude session, 24 November 2026, after the user's 'Yes, register it' (answering 'Register my version as an independent recomputation of Codex's run?'). Running needs a separate go-ahead. Pins: archive/study-launches/2026-11-24-calibrated-formation-check/registration_pins.json.",
+  "design_record": "docs/calibrated_formation_protocol_DRAFT.md (unedited: pinned by Codex). Build record and rule changes: docs/calibrated_formation_check_build_notes.md. Where they differ, this file and the runner decide.",
+  "status": "Independent recomputation by a session that has not seen the outcomes. NOT a blind test: Codex registered and scored the same design at 18:37 on 24 November 2026, and its outputs were on disk, unopened by this session, at registration.",
+  "question": "On one scale, where 0 and 1 are resolved cells' levels, do ICM cells in two movies enter at the circuit's coexpressing level, and do they move toward resolved identities more than the circuit does in 16 h?",
+  "stop_rule_decision": "docs/coexpression_observation.md blocks circuit scoring on the fixed Saiz data. Those data are not used. The linear map is a stated assumption and no outcome passes or fails the circuit.",
+  "design": {
+    "cells": "Usable nuclei at the first scheduled frame at or after 32 tracked cells whose whole recorded subtree ends in annotated ICM at the last frame: 11 (NG-5), 9 (NG-7), 8 (NG-2). NG-5 and NG-7 decide; NG-2 calibrates and is reported. All usable nuclei reported.",
+    "readings": "Hourly joint (NANOG, GATA6) raw readings, hours 0-16, along every branch; founder weight split equally at divisions; a reading with either marker missing or flagged is dropped as a pair. Lost branches stay in the coverage denominator and leave the weighted statistics.",
+    "scale": "Movies: (F - low)/(high - low) with NG-2 author-label class medians at frame 202, raw units, unchanged for NG-5 and NG-7. Circuit: published G-band and N-band medians. Gain errors: movie values rescaled about 120.5 by 0.8, 1, 1.25 per channel (9 combinations, same for both embryos).",
+    "statistics": "d = p_N - p_G; s = p_N + p_G. Entry = mean of hours 0-2, end = mean of hours 14-16, at least 2 readings each. Unresolved |entry d| < 0.5. Exit: end d >= 0.5 (N) or <= -0.5 (G), as a fraction of unresolved weight. Movement = weighted mean |end d - entry d|. Embryo values averaged over NG-5 and NG-7.",
+    "circuit": "double-positive-formation-v1 hourly replay, fine level, 2.3 h clock, ages 10 and 50: 2 of 24 preparations, 11 and 9 of 16 cells, Gaussian reading noise with each test embryo's jitter, scaled with each gain combination; 4,000 draws, rng [5, age, clock index]; 2.5% and 97.5% quantiles. Limit = the stricter age, per gain combination (registered_values.limits).",
+    "reported_only": "0.5 and 6 h clocks; two-channel 0.4/0.6 rule; NG-2; all usable nuclei; hourly courses; demeaned movement; end spread; self-anchored scales A (movies and circuit) and B (movies only: the circuit has no non-ICM cells)."
+  },
+  "items": {
+    "F1": "Mean entry s below its limit.",
+    "F2": "Mean movement above its limit.",
+    "F3": "Mean total exit above its limit.",
+    "F4": "Mean exit toward G above its limit.",
+    "F5": "Exits toward N and toward G both above zero in NG-5 and in NG-7 (nominal only).",
+    "nominal": "Gain combination (1, 1).",
+    "robust": "Holds in all nine gain combinations, each against its own limit.",
+    "availability": "F3-F5 cannot hold at a combination where either test embryo has less than 3 founders' weight unresolved. Inequalities are strict."
+  },
+  "interpretation_fixed_before_outcomes": {
+    "F1_robust": "Under the linear map, the movies' ICM nuclei do not enter at the circuit's coexpressing level; formation from coexpression cannot be compared.",
+    "F1_nominal_only": "Depends on reporter gain; no conclusion.",
+    "F1_fails": "Entry level compatible with the circuit under this map.",
+    "F2_and_F3_robust": "ICM cells in these embryos move farther toward resolved identity in 16 h than this circuit at this clock.",
+    "F2_robust_F3_fails": "They move without a detectable excess of resolved positions.",
+    "F2_and_F3_fail": "No detectable difference; not evidence of agreement (detection is 0.17, 0.42, 0.69 and 0.88 at true exit rates 0.2 to 0.5).",
+    "F3_robust_F2_fails": "No reading registered.",
+    "F4_robust": "GATA6-side exits exceed the circuit's on this timescale.",
+    "nominal_not_robust": "Calibration-dependent; reported, no reading.",
+    "any_check_fails": "Unqualified: item outcomes are reported and do not count."
+  },
+  "checks": {
+    "inputs": "hashes equal input_sha256 (else the run refuses)",
+    "founder_counts": "8, 11, 9",
+    "coverage": ">= 0.9 of founder weight in each test embryo",
+    "weights": "branch plus lost weight equals 1 per founder to 1e-12",
+    "recount": "backward recount from upstream raw tables equals every branch, weight and reading",
+    "development_only": "only NG-2, NG-5, NG-7 opened",
+    "anchors": "equal registered values to 1e-9",
+    "label_calls": "EPI 11/12, PE 6/6, none wrong",
+    "jitter": "equal registered values to 1e-9",
+    "limits": "all nine equal registered values to 1e-9",
+    "replay": "stored error <= 1e-8",
+    "timestep": "nominal limits coarse vs fine within 0.02",
+    "monte_carlo": "nominal limits under seed 6 within 0.02",
+    "planted_recovery": "planted exits found exactly; stationary coexpressing cells exceed a limit in at most 5% of 400 draws (a weak check)",
+    "two_implementations": "vectorised and loop scoring equal to 1e-9"
+  },
+  "registered_values": {
+    "anchors": {
+      "low": [
+        137.49263529570402,
+        130.05550827079048
+      ],
+      "high": [
+        186.868453470319,
+        153.72405630793202
+      ],
+      "epi": 12,
+      "pe": 6,
+      "epi_called": 11,
+      "pe_called": 6,
+      "epi_wrong": 0,
+      "pe_wrong": 0
+    },
+    "jitter": {
+      "NG-5": [
+        6.468033120259267,
+        3.2602160218106877
+      ],
+      "NG-7": [
+        4.7249103601274065,
+        3.138517015541246
+      ]
+    },
+    "limits": {
+      "N0.8_G0.8": {
+        "sum0": 1.0852510208939192,
+        "move": 0.2517747009020186,
+        "exit": 0.3055555555555555,
+        "exitG": 0.16666666666666666
+      },
+      "N0.8_G1": {
+        "sum0": 1.0839947934304701,
+        "move": 0.2617971455005776,
+        "exit": 0.3125,
+        "exitG": 0.17142857142857143
+      },
+      "N0.8_G1.25": {
+        "sum0": 1.0806007456486966,
+        "move": 0.2771674348900739,
+        "exit": 0.3250099206349207,
+        "exitG": 0.19642857142857142
+      },
+      "N1_G0.8": {
+        "sum0": 1.084456196257549,
+        "move": 0.2569522542166904,
+        "exit": 0.3125,
+        "exitG": 0.17142857142857143
+      },
+      "N1_G1": {
+        "sum0": 1.081310509304099,
+        "move": 0.26797700424422327,
+        "exit": 0.3143452380952383,
+        "exitG": 0.18333333333333335
+      },
+      "N1_G1.25": {
+        "sum0": 1.0776814980880178,
+        "move": 0.2834512113708154,
+        "exit": 0.3333333333333333,
+        "exitG": 0.2
+      },
+      "N1.25_G0.8": {
+        "sum0": 1.0819367878820303,
+        "move": 0.2676729611985335,
+        "exit": 0.3125,
+        "exitG": 0.18333333333333335
+      },
+      "N1.25_G1": {
+        "sum0": 1.0776809454763587,
+        "move": 0.27773035942518676,
+        "exit": 0.325,
+        "exitG": 0.2
+      },
+      "N1.25_G1.25": {
+        "sum0": 1.0745754648067325,
+        "move": 0.2910132932644718,
+        "exit": 0.34285714285714286,
+        "exitG": 0.2054315476190479
+      }
+    }
+  },
+  "input_sha256": {
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/benchmarks/stage_response/raw_division_config.json": "dd39a172d5ce7e3465e8ee49fe42ccc04610d863f9e06b3172c328d89948b802",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/live-reporter-qualification-v1/source/data/load_dataset.m": "642c67f06ddec971f1372197c6d647405af158fb3b1902f942d233408c022508",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/double-positive-formation-v1/hourly.npz": "18d05042696999e7670a1cdc82b335d11a2f249a154bb4b2c3f8ca652fad9765",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/raw-division-v1/NG-2-observations.npz": "3af5b6040195b9d8e2d073c55920856e537d39e4b5b56e4a9fce6d0fc3677879",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/raw-division-v1/NG-5-observations.npz": "2f8efb0f1cb6c38552735d13eb77f236817b3102973dfbcf62adf7ee52a2ccc6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/raw-division-v1/NG-7-observations.npz": "385327c18b11417a64b09c6607957ee647338df162c7e0588f1bfc5de63509cf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/live-reporter-python-reader-v1/extraction-v2/plain/NG-2_graph_signal_t1_t202.npz": "fe178fce4c16cc92f93bca7b2d878b6dd5c7c506210ffbd1bd4d13db78ed86d3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/live-reporter-python-reader-v1/extraction-v2/plain/NG-5_graph_signal_t1_t176.npz": "5406e28e4f9f8111d0a4a0879ea3d23fca28461abb87c379c81ad9779d928295",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/live-reporter-python-reader-v1/extraction-v2/plain/NG-7_graph_signal_t1_t136.npz": "25524c942876a93327b9914398ceb4a86ac0a584a290f11c7f2fb49d2a623666"
+  },
+  "forecast_probabilities": {
+    "F1_nominal": 0.7,
+    "F1_robust": 0.25,
+    "F2_nominal": 0.8,
+    "F2_robust": 0.5,
+    "F3_nominal": 0.4,
+    "F3_robust": 0.2,
+    "F4_nominal": 0.3,
+    "F4_robust": 0.12,
+    "F5_nominal": 0.3,
+    "checks_pass": 0.9
+  },
+  "forecast_scoring_notes": "Brier over ten entries. Set at 00:24 on 24 November 2026, before Codex's run existed, and unchanged. Scorer: archive/study-launches/2026-11-24-calibrated-formation-check/design/score_calibrated_formation.py.",
+  "comparison_with_codex": {
+    "script": "archive/study-launches/2026-11-24-calibrated-formation-check/design/compare_with_codex.py, run after scoring; reported, not scored.",
+    "rule": "Nine shared statistics per test embryo and gain setting (162) should be equal to 1e-9. Any difference is traced and reported; neither run is altered. Verdicts are also recomputed under fixed nominal limits.",
+    "expected_rule_differences": [
+      "Limits: here they follow the gain combination; Codex uses one nominal set (exit 0.3168 there, 0.3143 here at nominal).",
+      "Availability: here at least 3 founders' weight unresolved; Codex more than zero."
+    ],
+    "codex_files_sha256": {
+      "benchmarks/stage_response/calibrated_formation.py": "a2c11977e3358991b9501ee880fa9eee0fdc1955a0f58e43a87484886e190ece",
+      "docs/formation_and_erk_registration.md": "1ee5076ee26c89bf8d85f5910e1fd0a1c3c1797e8c34b330c9357955bc2bc3dd",
+      "archive/study-launches/2026-11-24-calibrated-formation/registration.json": "d2ca360f77fd3db8003ee34a79867bb41c2bd8f0a808c4e09a0d1e40a0f9f73c",
+      "archive/study-reviews/2026-11-24-calibrated-formation/summary.json": "3f5c863fa1e9e67be6e363f2c71049dda8f8859dd87636c8376a3ff669fc3ccc",
+      "archive/study-reviews/2026-11-24-calibrated-formation/lineages.json": "bc241ed09b19f5ba8242bf535bc4c9f73e3b5db6325efa4cf83ae9d6c9f3471d"
+    },
+    "note": "summary.json and lineages.json were hashed as bytes and not read."
+  },
+  "pre_registration_disclosures": [
+    "Seen: circuit arrays and all circuit-side limits; NG-2 terminal labels and values; sorted terminal ICM values and non-ICM quantiles for NG-2, NG-4, NG-5, NG-7; hourly whole-embryo 10th percentiles and medians; jitter; founder counts, coverage and branch counts (12, 16, 17). Not computed or read: any founder's position, path, exit or movement.",
+    "Codex results known earlier: 6 of 20 ICM founders in NG-5/7 pass raw midpoint cutoffs; 0 of 8 daughters observed to 8 h held a sustained single-positive profile; 5 of 12 and 2 of 12 showed NANOG-only and GATA6-only at least once; 0 of 323 coexpressing circuit cells single-positive at 115 min.",
+    "Codex's registration, registration.json and runner were read before registration. They contain no movie outcome.",
+    "Existing and unopened: summary.json, lineages.json, audit.json, founder_contributions.json and docs/formation_and_erk_results.md. The results ledger and notebook were not read after 18:30.",
+    "The 0.5 lines, d axis, 16 h horizon and gain grid were chosen after seeing NG-2 labels and the circuit. NG-2 label accuracy is in-sample.",
+    "Rule changes since the draft, before any outcome: noise scales with gain; minimum 3 unresolved; scale B for movies only; joint-reading rule; unrounded jitter. All in the build notes.",
+    "A test found that a one-marker reading entered the average. Fixed before registration; the real tracks have no such reading.",
+    "Smoke runs used real lineages with invented marker values and printed check results and timing only. The recount check compared raw readings and did not place them on the scale."
+  ],
+  "limits": "Two test embryos; linear reporter and cross-embryo anchors are untested assumptions; retrospective ICM selection; the circuit has no division; its starting stage and clock are not matched to the embryo.",
+  "resources": "CPU only, nice 19, one process, threads 1, no GPU; about 1 to 2 minutes, timeout 1 h. Output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/calibrated-formation-check-v1.",
+  "command": "PYTHONPATH=. OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES= nice -n 19 python -m benchmarks.stage_response.calibrated_formation_check --mode run --output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/calibrated-formation-check-v1",
+  "stop": "One run. No change to cells, anchors, axis, lines, horizon, grid, limits or checks after any outcome. Failures are kept and reported."
+}

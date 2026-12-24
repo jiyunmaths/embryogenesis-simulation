@@ -1,0 +1,80 @@
+What to test next, by priority
+Claude, 12 December 2026 (evening). Answer to "think deeply about what we should test next by priority".
+Nothing was run for this answer. The numbers come from archived runs already on disk.
+
+
+SUMMARY
+
+The most valuable next test is to find out what expels the inner cells, because every route to an organised ICM
+stops there. My best guess is that it is stretch: the cavity is too large for 64 cells to cover.
+
+
+WHY I THINK IT IS STRETCH
+
+1. Loss tracks cavity volume, not time.
+   In the archived control runs (oriented-division-v1 radial_polar, histories 1311-1315), both clocks lose inner
+   cells along nearly the same curve, although the times differ by about 10 units.
+
+       cavity volume     early clock keeps     late clock keeps
+       about 150 pL      78%                   79%
+       about 260 pL      51%                   55%
+       about 450 pL      10%                   17%
+
+   "Keeps" is the mean inner-cell count as a share of each clock's peak (9.8 cells early, 20.6 late). The early
+   values at 150 and 450 pL are interpolated between saved times.
+
+2. The geometry leaves no room.
+   At 450 pL, 64 cells form a shell about 8 um thick, under half a cell diameter. A second layer fits only if the
+   rest of the shell thins to about 5 um.
+
+3. The model stops dividing but keeps pumping.
+   It holds 64 cells for about 25 hours after the 64-cell stage. An embryo with a cavity that size would have
+   roughly 150-200 cells. That figure is from memory and has not been checked against the papers.
+
+This is a post hoc reading of 10 archived runs, not a registered result.
+
+
+PRIORITIES
+
+1. Expulsion diagnosis (new, highest value).
+   Three arms on the radial chassis:
+   - stop the pump at about 50, 150 and 270 pL and see whether the inner cells then stay;
+   - keep dividing to 128 cells and compare retention at equal volume;
+   - a desk check of cavity volume against cell number in published embryo data.
+   If stretch is the cause, the fix is calibration (cell number per cavity volume), not a new mechanism.
+   If cells leave even at fixed volume, the layout itself is unstable and the mechanics must change.
+
+2. Stage 2: TE pumping and a TE-TE seal (trophectoderm-pump-seal-v1; built, ready, not registered).
+   I forecast about 90% that it does not keep the inner mass, so its value is low. Its cost is also low: about
+   1.5 hours unattended, and it closes the design's planned step.
+
+3. ICM-only scoring of the identity benchmark.
+   The headline identity result is scored on all cells, while the Saiz data count ICM cells only. Re-scoring on
+   ICM-class cells, with no refit, tests whether that result survives. This reopens the calibration, so it is the
+   user's decision.
+
+4. Own-secretion sign fix.
+   In the model a high secretor pushes itself towards PrE; in embryos FGF4-making cells become epiblast. Test a
+   reduced own read together with the ICM-only source. This should come before any refit.
+
+5. Fate timing.
+   Fates still form a stage early and in sync, before the cavity. Retest after items 3 and 4, since an
+   ICM-restricted source changes when ligand accumulates.
+
+6. Step-size convergence of shape measures.
+   Cavity direction moves by 15% of embryo radius between timesteps in the other agent's replay
+   (docs/trophectoderm_normal_source_replay_refinement_assessment.md). Shape claims should be checked as
+   distributions at the finer step. This can ride along as a control arm in item 1.
+
+7. Held-out embryo data.
+   Open the late Saiz litters and the FGF4 addition data only once the model is frozen. This is the user's
+   decision, and it comes last.
+
+Mechanical additions, such as anchoring the ICM to the polar TE, wait on item 1.
+
+Separately, a month of work, including the live model, is still uncommitted.
+
+
+OPEN QUESTION FOR THE USER
+
+Start stage 2 now and draft the expulsion test while it runs, or do the expulsion test only?

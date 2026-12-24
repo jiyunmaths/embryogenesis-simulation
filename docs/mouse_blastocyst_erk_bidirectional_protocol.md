@@ -1,0 +1,14 @@
+# Test both directions of coupling with live ERK accumulation
+
+Registered on 14 December 2026. The [matched-ligand comparison](mouse_blastocyst_hybrid_erk_assessment.md) improved early ICM marker balance in hybrid histories 1313 and 1314. This test asks whether the resulting marker changes alter tissue geometry and whether the altered geometry feeds back to the marker circuit through ligand.
+
+Use the same faster hybrid at step 0.125 and the same ERK accumulation law. Run each history from its zygote, activate ERK accumulation at time 9.125, and branch from the exact same complete state at time 9.25, after one shared ERK interval. Follow both arms through time 20.0, including all 28 frames in the 64–89-cell bin.
+
+- **Live feedback.** Use the current NANOG/GATA6 contrast for cell contact tension and hydraulic loading. Let marker states, ligand, geometry and cavity evolve together.
+- **Reference mechanical drive.** Use the existing faster-clock recording's time- and address-matched marker contrast for tension and hydraulic loading. Keep the rest of the live model identical to the live-feedback arm. Geometry and fluid can still move, ligand can still change and secretion still responds to the current markers.
+
+The paired mechanical comparison tests whether using the new marker states to drive forces changes cavity water, position, tissue anisotropy and inside-cell organization. The same initial state and continuing polarity and TE/ICM laws apply to both arms. The archived trace supplies a reference force history and is not an exact replica of the new geometry. Retain both arms' raw per-cell ligand curves through all solver substeps, with frame-level ICM and inside masks. Record the actual force-input difference.
+
+For the return direction, replay both raw ligand histories on the same starting marker, memory and exposure states, keeping the circuit and division schedule fixed. Require each reconstruction to match its corresponding native ERK calls, with maximum normalized marker error at most 0.002. Report the stricter 0.00002 absolute check. Radau and DOP853 must agree on labels and within 0.000005 normalized marker units. Compare both rules on the same reference-arm ICM masks to isolate marker changes from a changing census, and score each arm's own ICM and strictly inside cells separately. A change transmitted by the ligand histories measures the net geometry-triggered return. It can include downstream changes in NANOG-dependent secretion. This assay does not separately estimate a direct conductance effect at matched secretion.
+
+Compare the live-feedback ICM balance with the previous same-history faster-clock recording as a contextual reference. The primary causal comparison uses the shared live restart. Report both histories separately. This test uses one mechanical step size and the hybrid's existing soft cavity seal.

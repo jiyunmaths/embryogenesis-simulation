@@ -1,0 +1,107 @@
+{
+  "protocol_version": "free-four-cell-full-clock-refinement-v1",
+  "question": "Do the pilot-supported smaller clocks preserve actual timestep separation and satisfy the complete original T180 mechanical recovery, temporal and spatial gates?",
+  "scope": "Six numerical paths from the same pinned prepared four-cell geometry at three mesh sizes. One engineered preparation, zero new developmental histories. The full original force, settling, spatial, embedding, physical-work and representation gates remain mandatory.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-interface-mesh-execution-followup-v1",
+  "parent_protocol_sha256": "29cec70763e5ea4f000055f19e3d17035019c0edcd36a0f0fb7ca1c3650c1f56",
+  "parent_config_file": "free_four_cell_interface_mesh_protocol.json",
+  "parent_config_sha256": "67e511c2d2263ece985b2ea5d221b4bded2999578a8208f4cb35b8f4f2845cc5",
+  "pilot_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-clock-separation-pilot-v1",
+  "pilot_protocol_sha256": "5223dd31278fd6d2253318a682dfde543a414678c57b16fce09ae7c4dea3791b",
+  "pilot_joint_assessment_sha256": "70200d1a47fddf6f0ea1e20d7a52d3ed4faabc6143e35cb007b9547ca668c9cf",
+  "pilot_must_be_complete_and_passed": true,
+  "requested_caps": {
+    "6": [
+      0.032,
+      0.016
+    ],
+    "9": [
+      0.008,
+      0.004
+    ],
+    "12": [
+      0.005,
+      0.0025
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "n6_base",
+      "mesh_index": 0,
+      "subdivisions": 6,
+      "clock_index": 0,
+      "dt": 0.032,
+      "energy_fraction": 0.01
+    },
+    {
+      "case_id": "n6_refined",
+      "mesh_index": 0,
+      "subdivisions": 6,
+      "clock_index": 1,
+      "dt": 0.016,
+      "energy_fraction": 0.005
+    },
+    {
+      "case_id": "n9_base",
+      "mesh_index": 1,
+      "subdivisions": 9,
+      "clock_index": 0,
+      "dt": 0.008,
+      "energy_fraction": 0.01
+    },
+    {
+      "case_id": "n9_refined",
+      "mesh_index": 1,
+      "subdivisions": 9,
+      "clock_index": 1,
+      "dt": 0.004,
+      "energy_fraction": 0.005
+    },
+    {
+      "case_id": "n12_base",
+      "mesh_index": 2,
+      "subdivisions": 12,
+      "clock_index": 0,
+      "dt": 0.005,
+      "energy_fraction": 0.01
+    },
+    {
+      "case_id": "n12_refined",
+      "mesh_index": 2,
+      "subdivisions": 12,
+      "clock_index": 1,
+      "dt": 0.0025,
+      "energy_fraction": 0.005
+    }
+  ],
+  "resolution_rule": "Resolved config equals the exact parent configuration plus this clock_refinement declaration. Active cases use these per-mesh caps; inherited parent clocks/registered paths are historical and superseded only for requested dt. Every other original field, formula, threshold and budget is unchanged.",
+  "source_donor": "Parent nN_refined initial_vertices, with bitwise matched target volumes and connectivity. Every new path starts from fresh prepared time zero; no mature restart and no retained parent partial trajectory.",
+  "duration": 180.0,
+  "sample_interval": 0.25,
+  "saved_frames": 721,
+  "late_window": [
+    170.0,
+    180.0
+  ],
+  "maximum_steps": 200000,
+  "mesh_maximum_maps": 8000,
+  "source_gates": "ALL original H.execute_case/H.summarize case, actual-clock, surface-position amendment and spatial gates remain mandatory. No short-pilot subset is substituted.",
+  "independent_audit": "All six 721-frame case audits, every accepted map before/raw/after, all three 721-frame same-mesh time comparisons and the original spatial comparison. Floating embedding gate remains mandatory and unchanged; separate exact diagnostics never overwrite original flags.",
+  "budget": {
+    "workers": 4,
+    "audit_workers": 2,
+    "start_method": "spawn",
+    "maximum_tasks_per_worker": 1,
+    "worker_rss_bytes": 1073741824,
+    "worker_as_bytes": 4294967296,
+    "total_rss_bytes": 6442450944,
+    "reserve_bytes": 17179869184,
+    "poll_seconds": 1.0,
+    "native_threads": 1,
+    "no_automatic_retry": true
+  },
+  "abort_policy": "Preserve every first attempt and partial journal; no automatic retries, longer horizon, alternate starting state, threshold adjustment or hidden mesh changes.",
+  "new_physical_paths": 6,
+  "physical_preparations": 1,
+  "new_developmental_histories": 0
+}

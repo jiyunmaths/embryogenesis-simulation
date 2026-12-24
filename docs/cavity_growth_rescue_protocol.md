@@ -1,0 +1,12 @@
+# Does early cavity expansion influence later cell identity through ligand sensing?
+
+Use the matched zygote histories 1311–1315. Keep the moving single-clock model, measured membrane permeability, cavity ligand compartment and GATA6 memory. Combine the early finite pump capacity of 4.813 µm³/s with the division schedule through 128 cells. Run all arms from the zygote. The archived pump-capacity controls lack the signal records needed for replay and ended at 64 cells.
+
+- **Control** uses the standard supply limit.
+- **Slow growth** halves the whole-embryo pump capacity from activation at t = 9.125 to t = 20. It restores normal supply afterward. The intervention limits influx through the existing moving hydraulic solver and ledger.
+- **Slow growth with signal replay** applies the same pump intervention. During that interval each cell reads the matched control's extracellular ligand level. In the first interval after a split both daughters read the mother's last control sample. Replay uses the previous control sample held over one integration interval. Intracellular memory and extracellular ligand production, uptake and exchange continue evolving in the recipient.
+- **Control with signal replay** applies the same replay to normal growth to reveal changes introduced by sampling and holding the signal.
+
+Follow all arms through t = 34.5. Measure cavity water at withdrawal and the endpoint, paired differences in the signal read by the regulatory equations before withdrawal, marker profiles at withdrawal and at the endpoint, and the predivision mother and both daughters at their first saved sample after 64→128 cleavage. Keep lineage matching by full address. Score NANOG-high, GATA6-high, and undecided with the circuit's existing thresholds.
+
+Run at dt = 0.125 and 0.0625 with the same activation and withdrawal times. Interpret a fate change or rescue only if matched histories qualify on both steps, the growth perturbation actually lowers early cavity water, the same daughter-level effects survive refinement, and the replay-only control leaves the relevant labels unchanged. Report continuous signal differences alongside endpoint labels. A null fate result gives no rescue effect to estimate. A replay effect can implicate altered signal reception in the simulator while leaving the individual contributions of cavity ligand, changing contacts and cell position unresolved.

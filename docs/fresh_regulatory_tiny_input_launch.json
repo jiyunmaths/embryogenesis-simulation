@@ -1,0 +1,52 @@
+{
+  "pid": 11308,
+  "started_utc": "2026-10-30T17:33:29.653574+00:00",
+  "unit": "embryo-regulatory-tiny-input-20261030.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-regulatory-tiny-input-20261030",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-10-30-fresh-regulatory-tiny-input/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-10-30-fresh-regulatory-tiny-input/run.py",
+    "run"
+  ],
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/fresh-regulatory-tiny-input",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-10-30-fresh-regulatory-tiny-input/run.log",
+  "workers": 4,
+  "new_integrations": 10,
+  "reused_baseline_references": 6,
+  "independent_histories": [
+    1201
+  ],
+  "new_independent_histories": 0,
+  "protocol_sha256": "7010a3931b07a8397a369a50780c92293da51884012443c76057fddcd07ab9a7",
+  "pinned_files": 219,
+  "gpu_required": false,
+  "queued_saved_data_review": true,
+  "next_scientific_job_queued": false,
+  "scope": "Single 1e-6 conservative N input at first division; replay of both qualified moving feedback-off geometries",
+  "service": {
+    "MainPID": "11308",
+    "Result": "success",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "stage": "interrupted_oom",
+  "active": false,
+  "completed_new_integrations": 4,
+  "total_new_integrations": 10,
+  "interruption_recorded_utc": "2026-10-30T17:55:59+00:00",
+  "review": "docs/fresh_regulatory_tiny_input_interim_review.md",
+  "status_note": "Raw running status is stale; kernel and service journal record a global OOM kill. No restart by this review."
+}

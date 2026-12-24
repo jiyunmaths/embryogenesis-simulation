@@ -1,0 +1,56 @@
+{
+  "started_utc": "2026-11-06T14:20:16.188927+00:00",
+  "unit": "embryo-division-feedback-h1203-recovery-20261106.service",
+  "pid": 1416249,
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/whole-generation-feedback-h1203-launch-recovery",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-06-division-feedback-1203-launch-recovery/run.log",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-division-feedback-h1203-recovery-20261106",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-06-division-feedback-1203-launch-recovery/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--property=MemoryAccounting=yes",
+    "--property=MemoryMax=48G",
+    "--property=MemorySwapMax=0",
+    "--property=OOMPolicy=stop",
+    "--property=KillMode=control-group",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-06-division-feedback-1203-launch-recovery/study.py",
+    "run"
+  ],
+  "service": {
+    "MainPID": "1416249",
+    "MemoryMax": "51539607552",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "independent_histories": [
+    1203
+  ],
+  "comparison_histories": [
+    1202,
+    1203
+  ],
+  "new_histories": 0,
+  "new_gpu_paths": 4,
+  "reused_gpu_paths": 4,
+  "new_cpu_references": 16,
+  "reused_cpu_references": 16,
+  "cpu_workers": 2,
+  "concurrent_gpu_paths": 1,
+  "actual_source_validation_required": true,
+  "source_cell_specific_claims_qualified": false,
+  "protocol_sha256": "173b4a2439fe097f713f18397b860a562a52d61ce86645aaef1e99a4d7db78d1",
+  "saved_data_audit_queued": true,
+  "next_history_queued": false
+}

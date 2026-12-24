@@ -1,0 +1,148 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "capacity_per_cell": 1.0,
+  "graph": "undirected periodic ring; identical capacities; no source-free medium",
+  "edge_conductance": 0.0825,
+  "contexts": [
+    "local",
+    "well_mixed"
+  ],
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "duration": 100.0,
+  "samples": 401,
+  "late_window": 20.0,
+  "max_step": 0.25,
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "primary_variant": "Radau_tighter",
+  "version": "regulatory-ligand-pulse-v1",
+  "question": "Can a temporary alternating reception bias establish opposing regulatory profiles that remain after reception coefficients become equal?",
+  "scope": "Theoretical cue-triggered formation and finite-window retention, not spontaneous patterning or experimental calibration.",
+  "parent_protocol": "docs/regulatory_network_formation_protocol.json",
+  "parent_protocol_sha256": "614594cf86e644fc6dcfa7f065ac30a223d285459a5591737ad93129a1ea915c",
+  "parent_configuration": "docs/endogenous_pair_config.json",
+  "parent_configuration_sha256": "88b3d73a6f38dbcffea6550d66a301110963f548300158a2b08fd5e16bc2dc8b",
+  "author_ode": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/endogenous-pair-v1/source/demot2cells.ode",
+  "author_ode_sha256": "f9c04953e507f4c7c304991126ca18c6fe2a2b80178cc7e278dd973e39d342a4",
+  "cue": {
+    "amplitude": 0.03,
+    "end": 10.0,
+    "profile": "(-1)^i",
+    "signs": [
+      1,
+      -1
+    ],
+    "rule": "S_i=(1+a*(-1)^i)*F_i; a=+/-0.03 before t=10, then 0 for withdrawn, same sign for maintained. No cue has a=0 throughout.",
+    "interpretation": "Proxy for unequal ligand access/reception. Not injected extracellular concentration, imposed regulatory states or a measured FGF gradient."
+  },
+  "arms": [
+    "no_cue",
+    "withdrawn_plus",
+    "withdrawn_minus",
+    "maintained_plus",
+    "maintained_minus"
+  ],
+  "source_pair": {
+    "summary": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/endogenous-pair-v1/analysis/summary.json",
+    "summary_sha256": "b6c0a018f0c7c5e2d2ecc059d72f5e811d9f8d2efb1e64e1ed7673926bd8e898",
+    "paths": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/endogenous-pair-v1/analysis/paths.npz",
+    "paths_sha256": "0515d4166a3053d67c54bc6edbbc2e1dd8ab2d79b91ee347d7610ec8632c4212",
+    "positive_mapping": "gamma_minus",
+    "negative_mapping": "gamma_plus"
+  },
+  "outcome": {
+    "rule": "Both box-normalized G/N ranges exceed 0.001 and centered G/N covariance is negative at every saved time in [80,100]. At t=10 use the same single-time rule.",
+    "retained": "Withdrawn arm is resolved at t=10 and throughout [80,100], with both alternating gene projections retaining their t=10 signs at every late observation.",
+    "delayed": "Withdrawn arm is unresolved at t=10 but has sustained late opposing contrast. This is delayed cue-triggered formation, not retention of an established split.",
+    "limitations": "Finite-window profile retention is not autonomous identity, commitment or division inheritance. The imposed alternating cue does not predict proportions. Equal coefficients after withdrawal do not guarantee equal local ligand signals."
+  },
+  "execution": {
+    "workers": 2,
+    "maximum_total_integrations": 64,
+    "represented_trajectories": 40,
+    "prefix_integrations": 24,
+    "suffix_integrations": 40,
+    "root_calls": 0,
+    "fits": 0,
+    "new_developmental_histories": 0,
+    "overwrite": false,
+    "stop_rule": "One amplitude, duration, spatial profile and transport setting. Preserve absent formation or numerical failures; no post hoc dose/horizon rescue, growth or division."
+  },
+  "limits": {
+    "normalized_path": 1e-07,
+    "positive_log_path": 1e-05,
+    "log_floor": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "uniformity": 1e-08,
+    "rotation": 1e-07,
+    "uniform_reference": 1e-07,
+    "jacobian": 1e-08,
+    "opposing_range": 0.001,
+    "source_replay": 1e-07
+  },
+  "epsilon": 0.0
+}

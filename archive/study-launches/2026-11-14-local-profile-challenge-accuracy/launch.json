@@ -1,0 +1,3372 @@
+{
+  "tasks": [
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-00-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-00-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-00-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-00-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-00-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-00-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-00-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-00-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-00-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 0,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-00-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-01-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-01-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-01-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-01-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-01-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-01-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-01-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-01-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-01-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 1,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-01-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-02-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-02-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-02-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-02-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-02-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-02-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-02-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-02-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-02-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 2,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-02-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-03-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-03-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-03-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-03-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-03-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-03-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-03-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-03-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-03-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 3,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-03-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-04-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-04-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-04-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-04-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-04-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-04-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-04-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-04-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-04-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 4,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-04-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-05-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-05-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-05-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-05-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-05-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-05-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-05-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-05-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-05-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 5,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-05-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-06-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-06-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-06-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-06-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-06-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-06-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-06-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-06-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-06-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 6,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-06-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-07-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-07-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-07-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-07-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-07-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-07-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-07-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-07-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-07-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 7,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-07-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-08-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-08-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-08-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-08-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-08-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-08-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-08-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-08-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-08-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 8,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-08-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-09-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-09-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-09-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-09-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-09-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-09-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-09-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-09-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-09-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 9,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-09-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-10-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-10-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-10-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-10-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-10-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-10-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-10-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-10-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-10-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 10,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-10-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-11-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-11-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-11-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-11-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-11-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-11-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-11-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-11-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-11-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 11,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-11-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-12-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-12-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-12-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-12-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-12-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-12-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-12-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-12-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-12-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 12,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-12-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-13-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-13-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-13-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-13-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-13-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-13-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-13-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-13-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-13-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 13,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-13-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-14-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-14-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-14-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-14-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-14-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-14-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-14-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-14-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-14-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 14,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-14-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-15-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-15-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-15-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-15-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-15-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-15-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-15-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-15-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-15-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 15,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-15-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-16-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-16-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-16-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-16-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-16-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-16-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-16-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-16-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-16-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 16,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-16-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-17-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-17-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-17-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-17-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-17-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-17-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-17-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-17-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-17-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 17,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-17-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-18-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-18-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-18-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-18-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-18-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-18-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-18-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-18-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-18-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 18,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-18-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-19-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-19-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-19-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-19-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-19-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-19-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-19-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-19-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-19-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 19,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-19-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-20-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-20-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-20-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-20-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-20-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-20-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-20-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-20-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-20-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 20,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-20-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-21-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-21-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-21-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-21-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-21-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-21-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-21-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-21-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-21-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 21,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-21-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-22-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-22-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-22-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-22-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-22-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-22-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-22-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-22-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-22-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 22,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-22-high_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c0-23-sham-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c0-23-sham-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c0-23-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c0-23-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c0-23-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c0-23-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c0-23-low_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c0-23-low_hold-Radau"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c0-23-high_hold-BDF"
+    },
+    {
+      "source_clock": 0,
+      "pi": 23,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c0-23-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-00-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-00-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-00-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-00-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-00-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-00-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-00-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-00-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-00-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 0,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-00-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-01-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-01-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-01-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-01-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-01-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-01-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-01-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-01-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-01-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 1,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-01-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-02-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-02-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-02-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-02-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-02-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-02-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-02-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-02-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-02-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 2,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-02-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-03-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-03-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-03-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-03-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-03-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-03-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-03-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-03-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-03-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 3,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-03-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-04-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-04-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-04-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-04-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-04-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-04-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-04-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-04-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-04-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 4,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-04-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-05-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-05-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-05-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-05-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-05-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-05-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-05-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-05-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-05-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 5,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-05-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-06-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-06-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-06-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-06-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-06-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-06-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-06-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-06-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-06-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 6,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-06-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-07-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-07-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-07-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-07-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-07-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-07-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-07-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-07-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-07-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 7,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-07-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-08-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-08-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-08-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-08-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-08-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-08-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-08-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-08-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-08-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 8,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-08-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-09-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-09-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-09-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-09-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-09-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-09-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-09-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-09-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-09-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 9,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-09-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-10-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-10-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-10-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-10-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-10-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-10-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-10-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-10-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-10-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 10,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-10-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-11-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-11-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-11-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-11-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-11-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-11-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-11-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-11-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-11-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 11,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-11-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-12-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-12-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-12-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-12-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-12-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-12-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-12-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-12-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-12-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 12,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-12-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-13-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-13-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-13-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-13-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-13-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-13-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-13-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-13-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-13-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 13,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-13-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-14-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-14-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-14-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-14-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-14-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-14-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-14-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-14-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-14-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 14,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-14-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-15-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-15-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-15-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-15-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-15-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-15-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-15-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-15-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-15-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 15,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-15-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-16-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-16-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-16-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-16-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-16-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-16-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-16-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-16-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-16-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 16,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-16-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-17-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-17-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-17-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-17-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-17-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-17-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-17-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-17-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-17-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 17,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-17-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-18-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-18-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-18-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-18-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-18-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-18-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-18-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-18-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-18-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 18,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-18-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-19-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-19-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-19-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-19-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-19-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-19-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-19-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-19-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-19-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 19,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-19-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-20-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-20-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-20-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-20-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-20-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-20-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-20-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-20-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-20-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 20,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-20-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-21-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-21-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-21-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-21-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-21-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-21-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-21-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-21-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-21-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 21,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-21-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-22-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-22-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-22-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-22-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-22-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-22-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-22-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-22-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-22-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 22,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-22-high_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "sham",
+      "solver": "BDF",
+      "key": "c1-23-sham-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "sham",
+      "solver": "Radau",
+      "key": "c1-23-sham-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "low_withdraw",
+      "solver": "BDF",
+      "key": "c1-23-low_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "low_withdraw",
+      "solver": "Radau",
+      "key": "c1-23-low_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "high_withdraw",
+      "solver": "BDF",
+      "key": "c1-23-high_withdraw-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "high_withdraw",
+      "solver": "Radau",
+      "key": "c1-23-high_withdraw-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "low_hold",
+      "solver": "BDF",
+      "key": "c1-23-low_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "low_hold",
+      "solver": "Radau",
+      "key": "c1-23-low_hold-Radau"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "high_hold",
+      "solver": "BDF",
+      "key": "c1-23-high_hold-BDF"
+    },
+    {
+      "source_clock": 1,
+      "pi": 23,
+      "arm": "high_hold",
+      "solver": "Radau",
+      "key": "c1-23-high_hold-Radau"
+    }
+  ],
+  "protocol_sha256": "18348b1d844800254b09849516ef23671bf1b3e26dace1d0129e42209ec9e5eb",
+  "python": "3.12.10",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3",
+  "workers": 4,
+  "threads_per_worker": 1,
+  "original_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/local-profile-challenge-v1",
+  "original_result_sha256": "0c65b5e185289646bc4a28b2d1d9903b034588b9e0e2d4ca2aac2063b98c358c"
+}

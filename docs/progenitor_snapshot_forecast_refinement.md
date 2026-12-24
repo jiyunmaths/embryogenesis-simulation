@@ -1,0 +1,5 @@
+# Reference refinement for history 57
+
+The initial prospective scoring pass qualified 107 of 108 arms. History 57 after NANOG-high depletion had matching settled endpoint markers, matching rosters and satisfactory conservation. The normalized full-path discrepancy was 3.01 × 10⁻⁶, above the unchanged 10⁻⁶ limit. The primary decision for the entire cohort remained open in the original scoring record.
+
+Before the extra integration, restrict this follow-up to that one arm. Starting from the saved stochastic endpoint, independently integrate the full 600-unit adaptation and 2600-unit follow-up with LSODA and Radau. Use relative tolerance 1e-13, absolute tolerance 1e-15 and maximum step 2. Keep both settling windows, physical/ligand-budget checks, final class agreement and the 1e-6 path limit. Compare removal IDs, tags and endpoint classes to the original. Preserve the original results. If these checks pass, recompute the whole-cohort primary scores using the refined Radau reference for this arm. Keep all sealed forecasts and scientific acceptance rules. If refinement fails, report the 35 qualified histories and the outstanding uncertainty.

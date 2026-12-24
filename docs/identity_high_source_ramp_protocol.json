@@ -1,0 +1,82 @@
+{
+  "version": "identity-high-source-ramp-v1",
+  "scope": "Fixed 16-cell finite shared-pool and local ring full-ligand regulatory circuit; externally imposed uniform high-source ramp; no physical development or calibrated fate claim.",
+  "parent": "docs/fresh_identity_protocol.json",
+  "parameters": "Use parent parameters, ligand_parameters and coexpressing initial_cell without modification; initial signal is parent common_signal S0.",
+  "contexts": [
+    "shared",
+    "ring"
+  ],
+  "cells": 16,
+  "capacity_per_cell": 1.0,
+  "ring_edge_conductance": 0.0825,
+  "map_edge_conductances": [
+    0.0,
+    0.04125,
+    0.0825,
+    0.165
+  ],
+  "equilibrium_input_parameter": "F held only to parameterize a coexpressing intracellular equilibrium; derive external source u=kdf*F-q(N). Compute full endogenous ligand-inclusive eigenmodes at fixed u; continuation stops on failure and is not an exhaustive branch search.",
+  "equilibrium_signal_min": 0.05,
+  "equilibrium_signal_max": 0.08,
+  "equilibrium_signal_increment": 0.00025,
+  "root_residual_limit": 1e-10,
+  "root_jump_box_normalized_limit": 0.1,
+  "ramp": {
+    "source_max_per_capacity": 0.008,
+    "rise_end": 100.0,
+    "hold_end": 200.0,
+    "fall_end": 300.0,
+    "end": 400.0
+  },
+  "source_interpretation": "Uniform externally imposed ligand source per unit signal capacity and model time. Ligand is dynamically produced, degraded and exchanged; no ligand clamping or biological calibration.",
+  "profiles": [
+    "uniform",
+    "common",
+    "alternating_plus",
+    "alternating_minus",
+    "long_plus",
+    "long_minus"
+  ],
+  "seed": "receptor concentration multiplied by 1+0.0001*profile, exactly matched across contexts, signs and forcing; no continuous noise or imposed cell identity",
+  "receptor_seed_amplitude": 0.0001,
+  "forcing_arms": [
+    "baseline",
+    "ramp"
+  ],
+  "solvers": [
+    "Radau",
+    "BDF"
+  ],
+  "relative_tolerance": 1e-10,
+  "absolute_tolerance": 1e-12,
+  "maximum_step": 1.0,
+  "sample_interval": 2.0,
+  "cases": 48,
+  "finite_time_modes": "Integrate 4x4 shared transverse and 5x5 ring modes m=0..8 around the common nonautonomous reference; normalize by declared positive state scales; report instantaneous spectra and propagator singular gains, not probabilities.",
+  "readout": "Sustained anticorrelated contrast requires normalized G and N ranges >0.001 and negative centered G/N covariance throughout sampled 380..400; report amplitudes and peak/endpoint separately. This is not the strict fresh marker-band criterion or a lineage label.",
+  "numeric_gates": {
+    "max_box_normalized_solver_difference": 1e-06,
+    "max_relative_ligand_budget_residual": 1e-09,
+    "uniform_cell_spread": 1e-10,
+    "physical_box_slack": 1e-09,
+    "max_full_spectral_match": 1e-07
+  },
+  "forecast": "Exploratory forecast: increasing source could move actual ligand past the single-cell fixed-input coexpression upper fold at F=0.0662813505; if a symmetry-breaking mode grows before a uniform mode, the model could amplify differences. No threshold is guaranteed, and a source above 0.005 alone is not a fold crossing.",
+  "stop": "Run exactly the preregistered higher ramp versus baseline 48 nonlinear paths and 40 mode paths, with one paired BDF/Radau comparison; no post-result parameter tuning or follow-up extension in this protocol.",
+  "branch_interpretation": "Previously used fixed-ligand branch scan is descriptive, finite, not exhaustive, and a source ramp does not imply the dynamic state crosses a fold. Track actual F(t), state, instantaneous uniform and nonuniform spectra and finite-time propagators. Positivity in a sampled instantaneous mode is not a demonstrated bifurcation or finite-time growth guarantee.",
+  "fold_readout": {
+    "reference": "previous fixed-input coexpression upper fold F=0.0662813505 in identity_state_map_assessment.md; not a fold of the dynamically coupled full system",
+    "threshold_test": "First sampled common ligand above 0.0662813505 for both BDF and Radau, with adjacent samples bracketing and timing interval in time units, report previous and next values and agreement; failure to exceed is a negative sampled crossing, ambiguity within solver errors is unresolved.",
+    "state_proximity": "For sampled times just before bracket, solve fixed-F intracellular root initialized from the old coexpression branch, require a physical converged root with residual <=1e-10 and normalized infinity distance <=0.02 to current common state. Otherwise label prior-branch tracking inconclusive; do not claim the dynamical system traversed a fold.",
+    "stability": "Report maximum instantaneous uniform and transverse growth rates and their earliest sampled positive times, and finite-time gains. Positive eigenvalues do not alone prove bifurcation, sustained growth, or fate."
+  },
+  "additional_readout": "Report actual time-varying ligand concentration at t=0, 100, 200, 300, 400 and sampled max/min, changes normalized by initial ligand, early/late average G and N and contrasts; give observed first-threshold bracket, lag and paired-solver agreement.",
+  "resources": {
+    "workers": 2,
+    "threads_per_worker": 1,
+    "maximum_wall_seconds": 600,
+    "memory": "<=6 GiB virtual memory per worker where possible",
+    "output": "new user-designated data4 benchmark directory; never overwrite"
+  }
+}

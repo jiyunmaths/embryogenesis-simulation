@@ -1,0 +1,187 @@
+{
+  "version": "intrinsic-memory-v1",
+  "date": "2026-11-14",
+  "question": "Do formed profiles encode regenerated, perturbation-resistant cell-intrinsic regulatory memory without neighbors, and which environmental support does it require?",
+  "scope": "Distinguish conditional intracellular memory at identical common signal from autocrine-supported and ligand-independent maintenance. Same24 reused preparations, both inherited source clocks, no new embryos, division, noise, mechanics or fitted kinetics.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "populations": 24,
+  "profiles": [
+    "G",
+    "N"
+  ],
+  "contexts": {
+    "common": {
+      "signal": "constant progenitor S0, endogenous F not perceived",
+      "autoactivation": true
+    },
+    "autocrine": {
+      "signal": "own evolving F only",
+      "autoactivation": true
+    },
+    "blocked": {
+      "signal": "zero receptor input, endogenous F evolves but is not perceived",
+      "autoactivation": true
+    },
+    "no_auto": {
+      "signal": "constant progenitor S0, endogenous F not perceived",
+      "autoactivation": false
+    }
+  },
+  "variants": {
+    "common": [
+      "native",
+      "mix10",
+      "RE_reset",
+      "pulse"
+    ],
+    "autocrine": [
+      "native",
+      "mix10"
+    ],
+    "blocked": [
+      "native",
+      "mix10"
+    ],
+    "no_auto": [
+      "native",
+      "mix10",
+      "RE_reset",
+      "pulse"
+    ]
+  },
+  "common_signal": 0.05854575468468396,
+  "uniform_state": [
+    0.9603980642291029,
+    1.5007110837952593,
+    2.541108470348332,
+    0.21148545980175185
+  ],
+  "source": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/local-profile-challenge-accuracy-v1",
+    "hashes": {
+      "registration.json": "18348b1d844800254b09849516ef23671bf1b3e26dace1d0129e42209ec9e5eb",
+      "result.json": "ae881b112dba6abab6b7f9862b37f8a8a4409da42873541c2271ae991a47a8bc",
+      "independent_audit.json": "f3fd1fbf5045f344f4090cf385d821288ce3dd6cd5d97185fdd9ddb0c723d2c9",
+      "verification.json": "231318f688618bd81358a9e16d45261099d4ccadcf3975bd72ced66bf38b6dbe",
+      "manifest.json": "85af842fecf2e95bcad35ef4b5bcb52a3eaf4926d87684521fb0cdcffaafa0db",
+      "initial.npz": "620224bdf920a8cc6ec1ab1482809bd6a93de435ae05b7b1aa6450eb21c091cd"
+    },
+    "fields": "Pinned initial.npz x,F,targets,source_dt,ids,capacities; use native unchallenged formed GNRE, not the previously instructed endpoints. targets row0=G row1=N common to bothsourceclocks. All24 retained. Source population counters stayprovenanceonly."
+  },
+  "uniform_source": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/growing-local-formation-v1",
+    "hashes": {
+      "initial.npz": "bad190ca6b18251663f3f2d207a049888a07010e7c04ff2545771a4afd92be24"
+    },
+    "selection": "All24x16 raw initial GNRE are bitwise identical; use [0,0] as original progenitor for perturbation and R/E reset. Not chosen from autonomy outcomes."
+  },
+  "initialization": "Each selected cell keeps its own constant capacity and raw GNRE. mix10=0.9source+0.1sameprogenitor. RE_reset preserves source G/N and sets R/E to sameprogenitor. native/pulse preserve allsourceGNRE. InEVERY context/variant wash extracellularF to sameS0; record V*(S0-sourceF) separately. Start newcell-only Q0=V*S0 andzero P/D/quadratures. Source population P/D must not be inherited asisolatedcellbudget.",
+  "duration": 200.0,
+  "segments": [
+    0.0,
+    100.0,
+    110.0,
+    200.0
+  ],
+  "readout_times": [
+    100.0,
+    110.0,
+    150.0,
+    200.0
+  ],
+  "readout_window": 10.0,
+  "sample_interval": 1.0,
+  "pulse": {
+    "start": 100.0,
+    "end": 110.0,
+    "relative_amplitude": 0.1,
+    "schedule": "Onlypulsevariant: identical commonS0 increased10% during100<=t<110 then restored. Allother variantsunchallenged. Allcases split at100/110; pulse/native prefix exact through100. Right-continuoussampledS/RHS atboundaries."
+  },
+  "solvers": {
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    },
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    }
+  },
+  "primary_solver": "Radau",
+  "workers": 4,
+  "maximum_integrations": 2304,
+  "maximum_segments": 6912,
+  "readouts": {
+    "bands": "Same strictN n>=.8,g<=.1;G g>=.8,n<=.1;C both>=.25;Other complement. Bounds BG2.202,BN1.856,BR5.6,E1. No fate-specific equations.",
+    "retention": "Native target retains its source strictband at BOTH150/200; no sourceprofile closeness necessary because commonenvironment can shift equilibrium. FullGNRE/F andsource/sham distances saved.",
+    "settled": "At200 x/F within normalized1e-5 of one independently verified stable physical5D equilibrium of final input; normalized residual<=1e-9, eigenmaxreal<=-1e-6, root and boundedleast_squares match<=1e-7. Failure to find a nearby stable root is scientificunresolved, not proofnoneexists and not anODEgatefailure.",
+    "conditional_memory": "At commonS0 withneighborsabsent andselfliganddisconnected, nativeG andN both retain strictbands150/200, converge todifferent stable roots with normalizedGN RMS separation>=.05, AND mix10 each recoversits own native root within normalizedGNRE maxdistance<=.01at150/200 andsameverifiedroot. Dominant-marker integrated newproduction by200>=10timesinitialmarkeramount andpassiveinherited G/N/R upperbound exp(-k*200) explicitly reported. Allconditionsholdineachsourceclock; robustcountsintersectboth. FullGNRE is intracellularstate: R/Ereset is an additional stronger localizationtest, NOTrequiredforfull-circuitintrinsicmemory since resettingintracellularcoordinates canerase a realmemory.",
+    "pulse_response": "UndercommonS0 comparepulse/native at ending110 GN10-unitwindow; differencebetweenG-origin andN-origin responsevectors maxabs>=.01definesresolved responsecontrast. AlsofullGNREinstantaneousresponses andsame-root recovery150/200. Reportzero/belowfloor results. Pulseisnotrequiredtoswitchidentity. conditional_memory_with_response additionally requires registeredconditional_memory (R/Eresetnotrequired) andeachpulseG/N returntoits ownnativeverifiedroot within.01 fullGNRE at150/200 androotmatch<=1e-7.",
+    "no_auto": "Delete only modeled directG/Nautoactivation terms withallothercoefficientsidentical; driftchangesarepartofintervention,notexperimentalKO. Reportpairedprofile-separation/memory/response comparison ratherthanassumeablationmusterase it. Criticalnormalizationcontrol: withoutGselfactivation,maxGproduction<=vsg1=1.202 <oldstrictGthreshold1.7616. Loss ofstrictGbandalone isthereforeNOTevidenceattractormemoryerasure. ReportcontinuouspairedGNdistanceandwhetherG/N-originpaths settleto SAME stable5Droot (rootmatch<=1e-7 andinstantaneousprofiledistance<=.01at150/200); onlythatmerging supports loststatechoice inthisablation. Noauto rootmultiplicityabsencecannotbeinferredfromfinitefewstarts. SymmetricallyNproduction<=vsn1=.856<oldstrictNthreshold1.4848. BOTHstrict-bandlossesaretrivialcapacitychanges; do notcallthatselectivememoryerasure. Continuoussame-rootmerging remainsrequired.",
+    "support_hierarchy": "commonpositive means cell-intrinsic conditional memory under declared supplied permissive signal; NOT signalindependence, closedcellselfsufficiency, autonomousbiologicallineage, or experimentalvalidation. autocrinepositive would mean self-ligandsupported isolatedmemory. blockedpositive would mean ligandindependent regulatorystates. Neverpooltheseclaims.",
+    "source_clock": "Keepbothownrawstates. Reportallperclockbands/flags/continuousdifferences; primarypreparationflagsintersectboth. No unique finesttruth or sourcefractiongate.",
+    "gene_flux": "TrackGNREproduction/loss amountintegrals andcellbalanceV*(x-x0)-P+D. InterpretERKcounterasactivityflux,notproteinbirth/death. Passive inherited-stock reference applies only linear G/N/R loss, not nonlinear ERK.",
+    "ligand_flux": "Fdot=q(N)-kF*F inALLcontexts; ScontrolisexplicitreceptionoverrideexceptautocrineS=F. Newbudget V*(F-F0)-P_F+D_F=0; noreservoirfluxafterwash sinceFnotclamped.",
+    "norms": "NormalizeGNREby[2.202,1.856,5.6,1]andFbyS0. Rootresidual, full5Dendpoint/rootmatch and full4Drecovery use maxabs. DistinctG/Nrootprofile separation is normalizedGN RMS. InstantaneousGNRE at150/200 testsweak-perturbation andR/Ereset recovery; source/retention bands use10-unitGN means. Allvariantsfinalrootscomparedtonativeunperturbedrootinsamecontext/source/profile/preparation.",
+    "hierarchy": "Native stable distinct regenerated attractors; additionally mix10 recovery gives registeredconditional_memory; additionally R/Ereset recovery gives GN_encoded_memory; additionally resolved weakpulse response contrast plus bothprofiles pulse-return givesconditional_memory_with_response. Report GN_encoded_memory_with_response asstrongestcombinedsubflag. Weakercomponents cannot substitute forfailedstrongerflags, and noflagestablishessignalindependentbiologicallineage."
+  },
+  "limits": {
+    "normalized_solver_path": 1e-06,
+    "solver_window": 1e-06,
+    "physical_box": 1e-09,
+    "relative_budget": 1e-09,
+    "source_equality": 0.0,
+    "prefix_equality": 0.0,
+    "independent_rhs": 1e-10,
+    "independent_window": 1e-11,
+    "solver_decision_disagreements": 0,
+    "root_residual": 1e-09,
+    "root_match": 1e-07,
+    "root_stability": -1e-06,
+    "settled_distance": 1e-05,
+    "perturbed_recovery": 0.01,
+    "pair_separation": 0.05,
+    "response_floor": 0.01,
+    "dominant_production_turnover": 10.0
+  },
+  "mathematical_precheck": "Derivephysicalboundsandclosed-isolationstationarylow-Nobstructionfromsamekineticsbeforeoutcomes; do notuseunsuccessfulrootsearchasabsenceproof. Root/spectrumpositiveevidencemustmatchdeclaredcontext.",
+  "stop": "Onefinite12context-variantmatrix,24preparations,2profiles,2sourceclocks,2solvers=2304cases/6912segments. No additional doses, horizons, targets, kinetics, rootsseedgrids or extra cohorts selectedafteroutcomes. Reportnegative/unresolvedsupportlevels. A positiveconditionalmemoryresultcannotbe renamedunqualifiedautonomousidentity."
+}

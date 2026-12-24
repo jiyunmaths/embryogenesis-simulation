@@ -1,0 +1,107 @@
+{
+  "version": "noise-formation-v1",
+  "question": "Do identical cells with ongoing intrinsic expression noise form discrete G/N activity states without any imposed reception heterogeneity, and does ligand communication change the resulting composition relative to non-communicating cells?",
+  "scope": "Theoretical model-unit assay at the published kinetics; 16 cells; no imposed cue, division, mechanics, fitted parameter or experimental outcome. Omega is an uncalibrated system-size scale.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "edge_conductance": 0.0825,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "contexts": [
+    "well_mixed",
+    "local",
+    "clamped"
+  ],
+  "noise": {
+    "law": "dX=(p-d)dt+sqrt((p+d)/omega)dW for X in G,N,R with p production and d first-order loss; ERK activity and ligand deterministic; negative values set to zero and counted",
+    "pairing": "identical standard-normal increments across omega levels, contexts and the two step sizes",
+    "choice": "levels fixed from order-of-magnitude reasoning (stationary relative spread roughly 1 to 12 percent) before any stochastic circuit run"
+  },
+  "omega_levels": [
+    null,
+    10000,
+    3000,
+    1000,
+    300,
+    100
+  ],
+  "populations": 96,
+  "seed": 20261111,
+  "duration": 300.0,
+  "fine_step": 0.0025,
+  "readout_times": [
+    100.0,
+    200.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "count_interval": 1.0,
+  "bands": "formation_assay cuts applied to G,N averaged over the readout window: N-dominant N/B>=0.8 and G/B<=0.1; G-dominant reciprocal; coactive both>=0.25; other",
+  "bootstrap_seed": 7,
+  "bootstrap_resamples": 2000,
+  "deterministic_reference": {
+    "well_mixed": [
+      0.9603835282021183,
+      1.500722531253329
+    ],
+    "local": [
+      0.9603835282021183,
+      1.500722531253329
+    ],
+    "source": "BDF zero-cue endpoints at time 100 from random-heterogeneity-formation-v1 per_cell_endpoints.csv"
+  },
+  "limits": {
+    "zero_noise_spread": 1e-12,
+    "fine_coarse_fraction": 0.03,
+    "deterministic_reference": 0.002
+  },
+  "decision": {
+    "formation": "Noise-driven formation is reported at an omega level if the mean non-coactive fraction at time 300 is at least 0.05 in a communicating context while the zero-noise row stays uniform.",
+    "communication": "Communication-dependent composition is reported only if the paired N-dominant count difference from the clamped control exceeds two standard errors in magnitude.",
+    "regulation": "Evidence for a regulated proportion additionally requires the bootstrap 95% interval of the N-count variance ratio (communicating/clamped) to lie below one. Otherwise report independent switching.",
+    "drift": "Report the change in N-dominant fraction from time 100 to 300 and the number of N-dominant cells at 100 that are not N-dominant at 300."
+  },
+  "stop": "One run. No additional omega level, population, horizon, step size or noise law after outcomes. Failures are reported.",
+  "prior_exposure": "No stochastic circuit run preceded registration. Unit tests cover drift equality with the pinned model classes, an Ornstein-Uhlenbeck variance check of the stepping rule and the noise-free limit."
+}

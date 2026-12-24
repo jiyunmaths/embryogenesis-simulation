@@ -1,0 +1,73 @@
+{
+  "unit": "embryo-contact-force-20261107.service",
+  "invocation_id": "4f5069304cef4e0e96ac53c6856c09a7",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-force-20261107",
+  "launched_utc": "2026-11-07T15:15:50.922942+00:00",
+  "protocol_sha256": "5e66427d7027663f3477752c3f9588738b4d0170017828bfc4534637ca840ef5",
+  "protocol_pins": 314,
+  "expected_paths": 36,
+  "new_developmental_histories": 0,
+  "backend": "unchanged ReferenceDevelopment mechanical_step; CPU",
+  "workers": 2,
+  "memory_limit_gib": 8,
+  "cpu_quota_percent": 200,
+  "nice": 10,
+  "config": "docs/contact_calibration_config.json",
+  "protocol_document": "docs/contact_calibration.md",
+  "runner": "archive/study-runs/2026-11-07-contact-calibration/run.py",
+  "log": "archive/study-runs/2026-11-07-contact-calibration/run.log",
+  "tests": {
+    "passed": true,
+    "exit_code": 0,
+    "passed_tests": 87,
+    "seconds": 42.52492534799967,
+    "command": [
+      "/home/sji/miniforge3/envs/deeplearning/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_contact_calibration_setup.py",
+      "tests/test_contact_calibration_metrics.py",
+      "tests/test_contact_static_profiles.py",
+      "tests/test_contact_calibration_audit.py",
+      "tests/test_contact_calibration_workflow.py"
+    ],
+    "started_utc": "2026-11-07T15:14:12.299380+00:00",
+    "completed_utc": "2026-11-07T15:14:54.824305+00:00"
+  },
+  "observed_status": {
+    "state": "running",
+    "completed": [],
+    "failed": [],
+    "total": 36,
+    "updated_utc": "2026-11-07T15:16:07.267356+00:00"
+  },
+  "verified_utc": "2026-11-07T15:16:50.292409+00:00",
+  "engineering_passed": true,
+  "service_observation": {
+    "main_pid": 1759728,
+    "active_state": "active",
+    "sub_state": "running",
+    "memory_max_bytes": 8589934592,
+    "cpu_quota_seconds_per_second": 2,
+    "nice": 10
+  },
+  "worker_observations": [
+    {
+      "key": "single_isolated_isolated_g120_coarse",
+      "observations": 5,
+      "time": 0.3,
+      "max_volume_error": 0.01676852694051134,
+      "boundary": 7.759497944134443e-26,
+      "clipped_fraction": 0.0
+    },
+    {
+      "key": "single_isolated_isolated_g120_fine",
+      "observations": 3,
+      "time": 0.15,
+      "max_volume_error": 0.016762399289900753,
+      "boundary": 3.692222702880146e-26,
+      "clipped_fraction": 0.0
+    }
+  ]
+}

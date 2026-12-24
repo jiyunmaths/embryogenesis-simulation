@@ -1,0 +1,3 @@
+# Diagnostic on three saved finest shapes
+
+After the base mesh showed disagreement at unconstrained halfway sections near 8 s, add one bounded stationary sensitivity. Do not replace the original moving or stationary scores. On the finest end grid at 7.6, 8 and 16 s (if reached with an open path), enforce flux equality also at the halfway sections of the very same tetrahedra. Compare the end conductance with the original solve, and independently measure the two quarter sections in each slab. Keep the original 5% relative gate and absolute zero floor. Account for the bubble reaction to the extra test pressures. This is a frozen-geometry sensitivity. Agreement cannot validate a new moving trajectory or an unresolved physical slit.

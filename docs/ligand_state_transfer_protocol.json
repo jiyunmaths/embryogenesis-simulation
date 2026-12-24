@@ -1,0 +1,193 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "capacity_per_cell": 1.0,
+  "graph": "undirected periodic ring; identical capacities; no source-free medium",
+  "edge_conductance": 0.0825,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "duration": 100.0,
+  "late_window": 20.0,
+  "max_step": 0.25,
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "primary_variant": "Radau_tighter",
+  "start_time": 10.0,
+  "observation_interval": 0.25,
+  "limits": {
+    "normalized_path": 1e-07,
+    "positive_log_path": 1e-05,
+    "log_floor": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "uniformity": 1e-08,
+    "rotation": 1e-07,
+    "uniform_reference": 1e-07,
+    "jacobian": 1e-08,
+    "opposing_range": 0.001,
+    "source_replay": 1e-07,
+    "initial_equality": 0.0
+  },
+  "version": "ligand-state-transfer-v1",
+  "question": "Does short-pulse retention follow inherited intracellular G/N/R/E priming, inherited ligand conditions, or their combination?",
+  "scope": "One fixed-kinetics theoretical 2x2 surgical state-transfer assay; no autonomous identity or experimental validation claim.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1",
+  "common_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1",
+  "cell_donors": [
+    "local",
+    "well_mixed"
+  ],
+  "ligand_donors": [
+    "local",
+    "well_mixed"
+  ],
+  "signs": [
+    "plus",
+    "minus"
+  ],
+  "contexts": [
+    "local"
+  ],
+  "samples": 361,
+  "post_cue_transport": "All four combinations use the same local 16-cell ring at conductance 0.0825 and equal reception throughout time 10-100.",
+  "mapping": "G/N/R/E are copied exactly from the cell donor at time 10. Ligand pools and cumulative total secretion/loss budgets are copied from the ligand donor; shared F is replicated into unit-capacity pools with total capacity 16. Preserve ligand donor total amount and original time-zero mass reference; no budget reset or correction. Donor cue orientations match.",
+  "outcome": {
+    "rule": "Both box-normalized G/N ranges exceed 0.001 and centered G/N covariance is negative at every saved time in [80,100]. At t=10 use the same single-time rule.",
+    "retained": "Withdrawn arm is resolved at t=10 and throughout [80,100], with both alternating gene projections retaining their t=10 signs at every late observation.",
+    "delayed": "Withdrawn arm is unresolved at t=10 but has sustained late opposing contrast. This is delayed cue-triggered formation, not retention of an established split.",
+    "limitations": "Finite-window profile retention is not autonomous identity, commitment or division inheritance. The imposed alternating cue does not predict proportions. Equal coefficients after withdrawal do not guarantee equal local ligand signals."
+  },
+  "interpretation": {
+    "intracellular": "If local-cell starts erase with either ligand donor and shared-cell starts retain with either donor, the endpoint decision follows the inherited intracellular block in this tested setting.",
+    "ligand": "If local-ligand starts erase with either intracellular donor and shared-ligand starts retain with either donor, the endpoint decision follows inherited ligand conditions in this tested setting.",
+    "both_crosses_retain": "Changing either donor block suffices to rescue retention relative to native local/local; neither block alone uniquely explains the outcome.",
+    "both_crosses_erase": "Both shared-donor blocks are needed to retain the split among these four starts.",
+    "other": "Reorientation, delayed formation, numerical failure or other outcomes remain unclassified; do not force a priming-versus-ligand conclusion.",
+    "limits": "Intracellular priming includes all G/N/R/E levels, not just G/N contrast. Ligand conditions include mean concentration and heterogeneity. No within-block mechanism, general basin boundary, irreversibility or autonomous identity is established."
+  },
+  "execution": {
+    "workers": 2,
+    "maximum_total_integrations": 32,
+    "new_prefix_integrations": 0,
+    "root_calls": 0,
+    "fits": 0,
+    "new_developmental_histories": 0,
+    "overwrite": false,
+    "stop_rule": "One 2x2 block comparison, both orientations and four solver variants; no post hoc block, dose, exchange, horizon or state-strength sweep. Preserve failed gates. No automatic division or developmental expansion."
+  },
+  "parent_receipts": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/registration.json": "7c15e58cca49d7767a65e0ca99eb42170269ea771fc8df224a6981f48bfab5d7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/result.json": "318ad76ae71a3fa6588f282da86d56776641a8aabecbcb107fe7653b877c09a0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/completion.json": "fbdaa524801b79ede53ea27de8c6a4eb670283a6f620c57c8dfa4d538ea11689",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/independent_audit.json": "55b39c7b37c88e9a860cbc47cefc3313c6192137519faac21172d1ec87fb8dfd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/verification.json": "af7aa1d6869b2576f4a24e8114fc5458b3b94bf916909d2933aff593965f8e9a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/registration.json": "b8d395b75821e4728099a6fc75a455528a06d608ebde3c13226152cb24471aec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/result.json": "b962ad814efb77c3f4bea87510ae436db3533227e24c2529906159d33847e8fd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/completion.json": "49c26652827945b453fc78549a88ab571711857d6533cfd011821cbab6f82fa3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/independent_audit.json": "dc25acf6395cc9460d63aa571763a359f03feb6d7763028cba306b95df859387",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/verification.json": "54833a922da0b85af61335e554e9364fbd3ccbe386c3ffbc87126f203448d75d"
+  },
+  "source_files": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-plus-Radau_original-prefix.npz": "2c17706275eb211e78904bbc56d66c32adbe2f4d38d18ab9ac0ed6a5877e00fa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-withdrawn_plus-Radau_original-suffix.npz": "edd011398f1add32090e5ee39aef72822f495306744d4a0ee747e1ea8ae51b96",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-plus-Radau_original-prefix.npz": "bfcd7931bdb06f1fa0c365cb16b884cc09c02dba92c0c49c752ee49c12e1d8ca",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-withdrawn_plus-Radau_original-suffix.npz": "9e493211086992b7010b9629e1594149f64518fc8044b0b27d7e7a76519d8f48",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/cases/local-plus-Radau_original.npz": "b09ca52d562d2294944766b63d63edf82068ee4dd276a560b4671e65595ad277",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-plus-Radau_tighter-prefix.npz": "040dd27e542e626e65900e66c53992f6e084fc6fb101fd1a9c19f2b28fdb3db6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-withdrawn_plus-Radau_tighter-suffix.npz": "52d06ca547e2d6baca60dc8713575e0fec680a9486d66def38365fc26ba826f1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-plus-Radau_tighter-prefix.npz": "4cf9a320258c56937f946aaef9eaff925e8754ed89b7393c2e96abc73842ceab",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-withdrawn_plus-Radau_tighter-suffix.npz": "845e7533dc8e7bccf35d0cc0adfe787a9296db21e1f37a62c949044e8a4f833a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/cases/local-plus-Radau_tighter.npz": "18efa2141a307f8dce4c7a39c44d689860bfffd3785b4d147f0ad4eb04a398a9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-plus-BDF_original-prefix.npz": "78d3d545c97dc9c90b0d5874ac86b15346fcec37c61697289e23a3175e8b76e1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-withdrawn_plus-BDF_original-suffix.npz": "56dee1f65926abdc4699600815be4dcab9d0c54eaeabee3342d38ebe7ad66f87",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-plus-BDF_original-prefix.npz": "2d47919bf3250b88582e4850033dd2ebe055ee03dfc4f19dd50f441c143cb59e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-withdrawn_plus-BDF_original-suffix.npz": "d651fd4048d83826de482d7fd01e82927b4c186ff1164f7d07618774ed6f81c9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/cases/local-plus-BDF_original.npz": "fc7282a384b63b3b0cd23eba64886bcf8cb83e56c2d42b716d5166a0d95cc600",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-plus-BDF_tighter-prefix.npz": "8215ea94df8e39ee5f785c4388ff98f0c92348b3a9d250c327c7ca213c1b4528",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-withdrawn_plus-BDF_tighter-suffix.npz": "47442f6b29f2c598875fb3269b119cd563fd46b2c85f98a9d122bd6681d192fa",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-plus-BDF_tighter-prefix.npz": "f9a51a8a7173e73f02390f64d9da9e841262b0f43e7ae33141b9ec2ba419011b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-withdrawn_plus-BDF_tighter-suffix.npz": "4e8c56a47d5a7d287ba932de1b151104dfbf07730e3304acaa3ce0ff1d83eb42",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/cases/local-plus-BDF_tighter.npz": "069f60651d8e8be383f95cce989c4cec2c8e547f565a377d648affb78afc104f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-minus-Radau_original-prefix.npz": "9162927de3ca37f026e744bb591aaa865ebdfeb24f92803674af0e0fbebd38ac",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-withdrawn_minus-Radau_original-suffix.npz": "83b603a735ae2bb38c4adecb95cbb7963c1aa9cbcc82a809ccde5b9e6344e722",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-minus-Radau_original-prefix.npz": "2122ae0a0cbcbc9237a7ddda8ccfe4f14a8576809dc6c17d72e19c04b0b7de46",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-withdrawn_minus-Radau_original-suffix.npz": "5bbd2b0ab9fb60d0cccd4299c6e2ebf2edc864a7e8f5838d75916e2efcfefc21",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/cases/local-minus-Radau_original.npz": "448b8e8182aa280ddf4de8c4550264888018c27cc0c8322b372fdc6583111c16",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-minus-Radau_tighter-prefix.npz": "6e620513de0cf6f56d930c62309c6cbe8c8d5b3043f880397b750b3a1b1eea58",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-withdrawn_minus-Radau_tighter-suffix.npz": "4ac59129a575a6fb69cc694b73df1a0d5d94b031be1a887e01637b58a18fb03d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-minus-Radau_tighter-prefix.npz": "39a7fa1feb5700d0d35aa41e7685bcdb831465a3413c24b08060cd27eeee2917",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-withdrawn_minus-Radau_tighter-suffix.npz": "11984500472332bc46c715e8bb1b87b4e4ff2659548c057a4ef82164d9ba01d6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/cases/local-minus-Radau_tighter.npz": "b4b5b9579254745e15cdcb4453605ea0c0437105d135aee8a36f2a31830f2eb8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-minus-BDF_original-prefix.npz": "30a2cbcbfb3095e697b01c0e42daf9d2b17bfd55fc70e37574e851dbbe45ce54",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-withdrawn_minus-BDF_original-suffix.npz": "efdc2e7d3a1724d8e6b66b8930c8820f8d92759d477028bf40f242dac3cb07c1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-minus-BDF_original-prefix.npz": "d09202e9d87bf22ab4b02ac84726f8fe721adb2b1aaf980d32a72a11de19b59e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-withdrawn_minus-BDF_original-suffix.npz": "58952ac66e031280a3fb7a43f03cc726324ad2f371433fc73c739b5c152159f0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/cases/local-minus-BDF_original.npz": "bea296778ce2156bb8ddc4450a8f1465f9f7d85914fdc57dd6bf50b912640e82",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-minus-BDF_tighter-prefix.npz": "d71276d9b54a7df3330027ebb36e1255145d5b65b3360f65902814530db360fc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/local-withdrawn_minus-BDF_tighter-suffix.npz": "db4fed1d21ef6c0149c9d30f1bd40aeea8762338d869b6f190430e94c7ecf13d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-minus-BDF_tighter-prefix.npz": "7f67c8d70e125bcd3092fe02477508b56e3f0b2c4cd3e55595c54319f65f2ce2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1/cases/well_mixed-withdrawn_minus-BDF_tighter-suffix.npz": "94a2ffdd32802afaf241ded36052b0a3da3ea6bc8fd125587d4cae79abc035ba",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/common-state-transport-v1/cases/local-minus-BDF_tighter.npz": "4b260b5757a283a2c8eae04d2aa7a81666087a2a65d08cdb1d042b36dd3dec50"
+  }
+}

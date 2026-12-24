@@ -1,0 +1,64 @@
+{
+  "version": "exposure-threshold-v1",
+  "registered_by": "Claude session, 21 November 2026, on the user's go-ahead to write the runner and register the draft as written (docs/exposure_threshold_protocol_DRAFT.md; open choices at drafted defaults: partial-inhibition axis included, bisection to 0.01, no second arm).",
+  "question": "Under strong NANOG self-activation with range-rescaled ligand (g1_n3_L), is there a minimum duration of complete ERK inhibition below 5 units for persistent G-high-to-N-high conversion, and does partial inhibition give partial or no conversion?",
+  "motivation": "ligand-rescaled-self-activation-v1 (qualified) gave the late-embryo direction at a published-like pool, but every tested inhibition duration, including the shortest (d = 5), converted fully and permanently; embryos need a minimum exposure (Bessonnard et al. 2017, doi:10.1038/s41598-017-12120-0).",
+  "model": "16 cells in one finite shared ligand pool, De Mot tristable cell, parameters from docs/fresh_identity_protocol.json with Kag2 = 0.55, vsn2 = 3, published receptor law, ligand Kaf = 10.388 (range-rescaled, as registered in docs/ligand_rescaled_self_activation_protocol.json). No division, mechanics, noise or stage. Uncalibrated units.",
+  "sampling_fix": "Each integration segment is sampled at arange(t0, t1 - 1e-9, 5) plus t1, so the segment end is always a sample and the next segment starts from it. The base runner's arange(t0, t1 + 1e-9, 5) never reaches t1 for segments shorter than 5 units, which would silently skip such challenges. For segment lengths that are multiples of 5 the two sample lists are identical (tested).",
+  "design": {
+    "starting_states": "identity-window-withdrawal-v1 '{profile}-abrupt-sham-{solver}' at t = 1200, counters reset; profiles alternating_plus, alternating_minus (8:8), long_plus, long_minus (5:11).",
+    "schedule": "Relax 600 under the arm law; challenge from 600 for d; follow-up 600 after the challenge ends. Sham continues from 600 to 1300 (matching earlier studies for replication).",
+    "complete_inhibition": "ERK activation x 0 for d in {0.25, 0.5, 1, 1.5, 2, 3, 4, 5}.",
+    "partial_inhibition": "ERK activation x s for s in {0.5, 0.25} and d in {5, 20, 100}; challenges named inhibit_s0.5 and inhibit_s0.25.",
+    "grid_paths": "4 starts x (1 sham + 8 complete + 6 partial) x 2 solvers (BDF, Radau) = 120",
+    "bisection": "For each start whose BDF complete-inhibition grid has a largest d with p = 0 below a smallest d with p = 1, bisect d (BDF) at the midpoint, moving hi to the midpoint if p = 1 and lo otherwise, until hi - lo <= 0.01 or 8 steps. Then run Radau at the final lo and hi. Final widths are reported as reached.",
+    "integrators": "BDF and Radau, rtol 1e-10, atol 1e-12, max_step 1, sampled every 5 plus segment ends"
+  },
+  "boxes": "G-high G >= 1.80 and N <= 0.20; N-high N >= 1.60 and G <= 0.20. Readouts only.",
+  "readouts": {
+    "denominators": "Per start: cells G-high at start and at relaxation end on the same start's BDF sham path.",
+    "c_GN": "Fraction of those cells in the N-high box at challenge end.",
+    "p_GN": "Fraction in the N-high box at follow-up end.",
+    "per_start_and_pooled": "c and p per start and pooled (weighted by denominators) for every challenge and d, including bisection points.",
+    "brackets": "Per start: grid bracket and refined bracket (lo, hi) of the complete-inhibition threshold; monotonicity of p in d.",
+    "also_report": "Every cell's G, N, R, E and box at start, relaxation end, challenge end and follow-up end; pool; box constancy over the last 100 units of follow-up; whether the challenge end was sampled."
+  },
+  "stated_expectation": "Same-box cells of one start are exchangeable and identical in a noise-free shared pool, so conversion within a start is expected to be all-or-none; pooled fractions strictly between 0 and 1 can only reflect different thresholds of the two compositions.",
+  "interpretation_fixed_before_outcomes": {
+    "interp1_finite_minimum_exposure": "For some start the BDF complete-inhibition grid has a d with p_GN = 0 below a d with p_GN = 1. Report refined d* brackets per start and their ratio to the GATA6 decay time 1/kdg = 1. The model then has a minimum exposure; its value is not calibrated to hours.",
+    "interp2_no_threshold_within_grid": "p_GN(0.25) = 1 in every start: conversion is effectively instantaneous at complete inhibition, a qualitative departure from the embryo.",
+    "interp3_composition_dependent_threshold": "The refined brackets of both 8:8 starts and both 5:11 starts do not overlap (every hi of one group <= every lo of the other).",
+    "interp4_partial_inhibition": "Per s: pooled p_GN by d. never_converts: p_GN = 0 at every d (incomplete inhibition never converts). converts_all_by_100: p_GN(100) = 1 (conversion needs ERK below a level, not abolished).",
+    "interp5_reversion": "Any start and challenge with c_GN = 1 but p_GN = 0: cells reach N-high during the pulse but return after release (the embryo-like 'too short' outcome)."
+  },
+  "numerical_gates": {
+    "solver_path": "max |BDF - Radau| over sampled physical state of every BDF/Radau pair (grid and bisection ends), normalised by the arm's cell upper bounds and ligand bound (basal+vsf+0.016)/kdf, <= 1e-6",
+    "labels": "no BDF/Radau disagreement in any reported box",
+    "budget": "relative shared-ligand budget residual <= 1e-9",
+    "physical_box": "slack <= 1e-9",
+    "challenge_end_sampled": "every challenge path samples t = 600 + d exactly",
+    "replication": "the 8 sham and 8 d = 5 complete-inhibition paths (both solvers) match ligand-rescaled-self-activation-v1 g1_n3_L paths with identical sample times and <= 1e-8 normalised state",
+    "success": "all 120 grid paths and all bisection paths complete; qualification needs every gate and no failures"
+  },
+  "forecast_probabilities": {
+    "replication_gate_passes": 0.95,
+    "interp1_finite_minimum_exposure_within_grid_for_some_start": 0.65,
+    "interp2_p_GN_0.25_equals_1_in_every_start": 0.15,
+    "interp3_8to8_and_5to11_thresholds_do_not_overlap": 0.55,
+    "some_grid_d_shows_reversion_in_some_start": 0.55,
+    "every_start_converts_all_or_none_at_every_d": 0.95,
+    "partial_s0.5_converts_no_G_high_cell_at_any_d": 0.45,
+    "partial_s0.25_converts_all_G_high_cells_by_d100": 0.50,
+    "all_numerical_gates_pass": 0.85
+  },
+  "forecast_scoring_notes": "Reversion is scored over the complete-inhibition grid and partial arms (any start, any d with c_GN = 1 and p_GN = 0). All-or-none is scored over every start and every d run (grid and bisection). Partial items use pooled p_GN.",
+  "pre_registration_disclosures": [
+    "The forecast values were fixed in the draft before any code or smoke run and are unchanged.",
+    "All earlier outcomes are known, including the ligand-rescaled g1_n3_L arm: p_GN = 1 at d = 5, 20, 100; no N-high conversion under excess.",
+    "Tests include a d = 0.5 complete-inhibition integration from the alternating_plus parent, checking only that the cell state moves by more than 1e-3 (its size was not printed).",
+    "Smoke runs (--smoke: relaxation 10, follow-up 10, complete d in {0.5, 5}, partial arms unchanged, 92 paths): the first attempt crashed when writing results (integer JSON keys; only the traceback was seen); after the fix all gates passed (solver path 1.98e-8 over 40 pairs, 0 label disagreements, budget 4.3e-14, slack 0, every challenge end sampled). The printout also showed that bisection ran (8 steps, the cap) in both long starts and in neither alternating start, so at these short smoke clocks the 5:11 starts had a grid bracket inside (0.5, 5) and the 8:8 starts did not. Smoke clocks differ from the study's (relaxation 10 vs 600), so this is not a study outcome, but it bears on interp1 and interp3. No other smoke readout was inspected."
+  ],
+  "resources": "One process, 2 workers, 1 thread each, nice 19, 6 GiB address space per worker, external hard wall 3600 s, no GPU. Estimated about 10-15 min. New output directory /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/exposure-threshold-v1; overwriting refused. Pins: archive/study-launches/2026-11-21-exposure-threshold/registration_pins.json, generated by benchmarks/pin_imports.py and rechecked before launch and after completion.",
+  "limits": "Uncalibrated time: d* in model units cannot be compared with hours. One arm; no noise, space, division or stage. All-or-none conversion within a start is structural in a noise-free shared pool. The partial-inhibition scale is a modelling choice, not a measured drug dose-response.",
+  "stop": "Run once. No change to the arm, grid, doses, clocks, bisection rule, thresholds or criteria after any outcome. Follow-ups are registered separately."
+}

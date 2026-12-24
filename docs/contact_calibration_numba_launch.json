@@ -1,0 +1,188 @@
+{
+  "state": "complete",
+  "updated_utc": "2026-11-07T22:11:10.751265+00:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-force-20261107",
+  "original_service": "embryo-contact-force-20261107.service",
+  "handoff_service": "embryo-contact-numba-handoff-20261107.service",
+  "handoff_invocation_id": "8e1c6012fae5448daaa6b6562240155c",
+  "qualification_service": "embryo-contact-numba-qualification-20261107.service",
+  "qualification_invocation_id": "a199429d13944d8ca2671bcbecdfa68f",
+  "protocol_sha256": "5e66427d7027663f3477752c3f9588738b4d0170017828bfc4534637ca840ef5",
+  "backend": "explicit passive Numba; reference-order arithmetic; fastmath=False",
+  "scope": "Current 36-path passive single-cell/doublet calibration only",
+  "workers": 2,
+  "numba_threads_per_worker": 2,
+  "cpu_quota_percent": 400,
+  "memory_limit_gib": 12,
+  "core_tests_passed": 61,
+  "qualification_tests_passed": 19,
+  "evidence": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-11-07-passive-numba",
+  "handoff_request": {
+    "schema": "passive-numba-safe-handoff-v1",
+    "created_utc": "2026-11-07T20:50:10.730505+00:00",
+    "old_unit": "embryo-contact-force-20261107.service",
+    "old_main_pid": 1759728,
+    "old_cmdline": [
+      "/home/sji/miniforge3/envs/deeplearning/bin/python",
+      "-u",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-07-contact-calibration/run.py",
+      "run",
+      "--root",
+      "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-force-20261107"
+    ],
+    "protocol_sha256": "5e66427d7027663f3477752c3f9588738b4d0170017828bfc4534637ca840ef5",
+    "handoff_sha256": "f3f5ba4a611ba27816aca6f3ed933db5759df57956c291ea91e62765286952e7",
+    "timeout_seconds": 2400.0
+  },
+  "handoff_status": {
+    "state": "complete",
+    "passed": true,
+    "updated_utc": "2026-11-07T22:00:43.331364+00:00"
+  },
+  "whole_job_speedup_not_yet_measured": true,
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.4.0",
+    "numba": "0.68.0",
+    "scipy": "1.16.3",
+    "cpu": "Intel Core i7-8700",
+    "physical_cores": 6,
+    "logical_cpus": 12
+  },
+  "qualification": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-11-07-passive-numba/qualification.json",
+  "qualification_sha256": "e06afc073d4c9f46583616a9c808bc951ef077628a5cf35dec741acf5c9e08b5",
+  "qualification_passed": true,
+  "full_replays": [
+    {
+      "passed": true,
+      "executed_pinned_sha256": {
+        "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-11-07-passive-numba/replay.py": "68700479a704833b2bffcdf5946c5bd998744dce19cfb1a23080375a2100e9b6",
+        "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-11-07-passive-numba/passive_numba.py": "95cc6f5337c7eebdd0dd7bbf9870c1631a8e0cc53961340d1fa93156753b2937"
+      },
+      "key": "doublet_tangent_area_scaled_g120_coarse",
+      "grid": 120,
+      "steps": 1600,
+      "threads": 2,
+      "observations": 41,
+      "bitwise_endpoint": true,
+      "exact_observations": true,
+      "exact_per_step_maxima": true,
+      "seconds": 490.32056586805265,
+      "reference_seconds": 691.5236850630026,
+      "observed_speedup": 1.4103501358772308,
+      "protocol_sha256": "5e66427d7027663f3477752c3f9588738b4d0170017828bfc4534637ca840ef5",
+      "source_result_sha256": "b76815540bfd50a06889ac20b641704598a044b7d34ff30863f0aee383af4df8",
+      "source_endpoint_sha256": "518b1c9587e8ddd7b091f193120cb369482d20f08d556acebea0b1972014a445"
+    },
+    {
+      "passed": true,
+      "executed_pinned_sha256": {
+        "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-11-07-passive-numba/replay.py": "68700479a704833b2bffcdf5946c5bd998744dce19cfb1a23080375a2100e9b6",
+        "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-11-07-passive-numba/passive_numba.py": "95cc6f5337c7eebdd0dd7bbf9870c1631a8e0cc53961340d1fa93156753b2937"
+      },
+      "key": "doublet_tangent_legacy_g160_coarse",
+      "grid": 160,
+      "steps": 1600,
+      "threads": 2,
+      "observations": 41,
+      "bitwise_endpoint": true,
+      "exact_observations": true,
+      "exact_per_step_maxima": true,
+      "seconds": 1017.4176767020253,
+      "reference_seconds": 1806.3857699950458,
+      "observed_speedup": 1.7754613500150684,
+      "protocol_sha256": "5e66427d7027663f3477752c3f9588738b4d0170017828bfc4534637ca840ef5",
+      "source_result_sha256": "a4b9d897dec5dedaf07e39671e17defc10d21816f2addd863f86f4efa782edf1",
+      "source_endpoint_sha256": "bca70306ab671a559ffcf533011fe7afe1ad80709fc2f968d97aadcc238014f7"
+    }
+  ],
+  "passed": true,
+  "execution_status": {
+    "state": "complete",
+    "passed": true,
+    "updated_utc": "2026-11-07T22:00:43.323686+00:00",
+    "completed_before_handoff": [
+      "single_isolated_isolated_g120_coarse",
+      "single_isolated_isolated_g120_fine",
+      "single_isolated_isolated_g160_coarse",
+      "single_isolated_isolated_g160_fine",
+      "doublet_tangent_repulsion_only_g120_coarse",
+      "doublet_tangent_repulsion_only_g120_fine",
+      "doublet_tangent_repulsion_only_g160_coarse",
+      "doublet_tangent_repulsion_only_g160_fine",
+      "doublet_overlap_repulsion_only_g120_coarse",
+      "doublet_overlap_repulsion_only_g120_fine",
+      "doublet_overlap_repulsion_only_g160_coarse",
+      "doublet_overlap_repulsion_only_g160_fine",
+      "doublet_tangent_legacy_g120_coarse",
+      "doublet_tangent_legacy_g120_fine",
+      "doublet_tangent_legacy_g160_coarse",
+      "doublet_tangent_legacy_g160_fine",
+      "doublet_overlap_legacy_g120_coarse",
+      "doublet_overlap_legacy_g120_fine",
+      "doublet_overlap_legacy_g160_coarse",
+      "doublet_overlap_legacy_g160_fine",
+      "doublet_tangent_area_scaled_g120_coarse",
+      "doublet_tangent_area_scaled_g120_fine",
+      "doublet_tangent_area_scaled_g160_coarse",
+      "doublet_tangent_area_scaled_g160_fine",
+      "doublet_overlap_area_scaled_g120_coarse",
+      "doublet_overlap_area_scaled_g120_fine"
+    ],
+    "newly_completed": [
+      {
+        "key": "doublet_overlap_area_scaled_g160_coarse",
+        "returncode": 0
+      },
+      {
+        "key": "doublet_tangent_stronger_g120_coarse",
+        "returncode": 0
+      },
+      {
+        "key": "doublet_overlap_area_scaled_g160_fine",
+        "returncode": 0
+      },
+      {
+        "key": "doublet_tangent_stronger_g120_fine",
+        "returncode": 0
+      },
+      {
+        "key": "doublet_tangent_stronger_g160_coarse",
+        "returncode": 0
+      },
+      {
+        "key": "doublet_overlap_stronger_g120_coarse",
+        "returncode": 0
+      },
+      {
+        "key": "doublet_tangent_stronger_g160_fine",
+        "returncode": 0
+      },
+      {
+        "key": "doublet_overlap_stronger_g120_fine",
+        "returncode": 0
+      },
+      {
+        "key": "doublet_overlap_stronger_g160_coarse",
+        "returncode": 0
+      },
+      {
+        "key": "doublet_overlap_stronger_g160_fine",
+        "returncode": 0
+      }
+    ],
+    "failed": [],
+    "expected_paths": 36,
+    "seconds": 2895.853080905974,
+    "amendment": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-force-20261107/execution-amendment.json",
+    "independent_review": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-force-20261107/review-execution.json",
+    "independent_review_sha256": "9aef3c465ba64e6a834fa969465cd92be008a2cf2c59ad03ef918e8031d3e9ce",
+    "scientific_protocol_unchanged": true,
+    "numerical_backend_changed": true,
+    "backend": "passive-numba"
+  },
+  "numba_cases_completed": 10,
+  "native_cases_preserved": 26,
+  "production_tail_minutes": 48.264218015099566,
+  "assessment": "docs/contact_calibration_assessment.md"
+}

@@ -1,0 +1,130 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "populations": 24,
+  "initial_ligand": 0.05854575468468396,
+  "version": "formed-profile-challenge-v1",
+  "date": "2026-11-14",
+  "question": "After a cue demonstrably reverses newly formed marker profiles, do those cells recover their original profiles or retain the switched profiles when the cue is withdrawn?",
+  "scope": "One theoretical, fixed-cell shared-pool challenge battery on24 reused random preparations. Coupled-population responses, not autonomous cellular identity, biological lineage validation or new zygote histories.",
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/progenitor-formation-v1",
+    "hashes": {
+      "registration.json": "8011c64a0176850860a00f743151e6686d8f8deed181a784792232f8d5e20dd8",
+      "result.json": "3705a9d1b0c2d5c67790299f9979f0cdad4e359acceb271594c2fb6c8db12005",
+      "independent_audit.json": "1f1a0684aee9f3f7861433809212d5a7e8a774137f6f6d4b0681d1301cc38314",
+      "verification.json": "fabd6e7d19522a79b2b6516ac5b55e01ad8f69f59fc6daabda6ba026e90c3d59",
+      "arrays.npz": "8f35c923cc9e1efe04eac02d7bd021335377e166db701e52cbb767ea886bc2ff"
+    }
+  },
+  "source": {
+    "timestep_index": 0,
+    "sample_index": 199,
+    "time": 200.0,
+    "amplitude_index": 0,
+    "noise_index": 2,
+    "context_index": 0,
+    "readout_index": 3
+  },
+  "initialization": "Every arm and solver starts from the same fine raw G/N/R/E/F at parent200, homogeneous-start Omega100 shared arm. All24 retained; source190-200 means define analysis tags only. Preserve original ligand amount and inherited secretion/loss counters; no state reset, homogenization, newnoise, isolation or fate-specific equations.",
+  "arms": [
+    "sham",
+    "low_withdraw",
+    "high_withdraw",
+    "low_hold",
+    "high_hold"
+  ],
+  "low_gain": 0.25,
+  "high_offset": 0.12,
+  "pulse_end": 50.0,
+  "duration": 150.0,
+  "readout_times": [
+    50.0,
+    100.0,
+    150.0
+  ],
+  "readout_window": 10.0,
+  "sample_interval": 1.0,
+  "workers": 4,
+  "reception": "Uniform receptor input to every cell: sham S=F; low S=.25F; high S=F+.12. Withdrawal arms restore S=F at elapsed50. Hold arms retain input through150. The .12 is an explicitly imposed receptor stimulus in signal units, not ligand silently added to the endogenous mass budget. Full endogenous F, q(N), loss and all G/N/R/E remain dynamic. Stimuli are uncalibrated mathematical interventions, not measured drug or ligand doses.",
+  "schedule": "Every integration restarts at exactly50, including sham/hold controls. The first segment includes pulse evolution to50; the second begins from exactly that augmented state. Sampled signal/rhs at50 use the right-continuous post-withdrawal input. No state or budget jump occurs. Pulse/hold chemistry prefixes through50 must match bitwise.",
+  "fold_rationale": {
+    "G_lower_fold": 0.053321745620202844,
+    "coactive_lower_fold": 0.05751182011042498,
+    "N_upper_fold": 0.10315576357094308,
+    "rationale": "Given invariant endogenous F bound from maximum source/loss and source initial F, .25F remains below known G/coactive branch ends. F+.12 is always above the N branch end. This motivates candidate instructions but does not prove switching within50 or exhaustive root absence; observed efficacy is separately checked."
+  },
+  "solvers": {
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-09,
+      "atol": 1e-11
+    },
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-09,
+      "atol": 1e-11
+    }
+  },
+  "primary_solver": "Radau",
+  "readouts": {
+    "normalization": "G,N,R by deterministic production bounds; E by1; endogenous F by original progenitor concentration. No correspondence to fluorescence assumed.",
+    "bands": "Unchanged N n>=.8,g<=.1; G g>=.8,n<=.1; C g,n>=.25; Other complement. Source tags from parent190-200 means; readouts exact continuous10-unit GN means.",
+    "primary": "Per-preparation mean normalized GN change vs matched sham at50,100,150 for allcells, and separately fixed sourceN/G/C/Other groups with explicit eligiblepreparation IDs. All24 primary denominator; cells/solvercopies not independent replicates. Full raw GNRE distances vs sham and matched maintainedcue reported separately.",
+    "effective": "Low targets every sourceG cell; high targets every sourceN cell. Effective at50 only if opposite strictband is reached and BOTH directed normalized GN differences vs matched sham exceed .1. No cue-effectiveness inference from bandloss alone. Effectiveness is a scientific readout, separate from numerical qualification.",
+    "recovery": "Among effectively switched targetcells, recovered means original sourceband at BOTH100 and150 AND GN RMS distance vs matched sham <=.05 at BOTH. Opposite-band persistence means oppositeband at BOTH100 and150, regardless of proximity to maintainedcue. Remaining effectively switched targets are mixed/unresolved. Source G/N taggedcells that fail efficacy remain ineffective and cannot count as memory.",
+    "maintained": "Hold arms report sustained opposite-band and directed response at50,100,150. Compare withdrawal vs hold and sham continuously; no intrinsic-memory inference from this population-wide experiment.",
+    "interpretation": "Switching/recovery describes model regulatory profiles, not biological identity/irreversibility or autonomous memory. Persisting coexpression is reported, not relabeled. Profiles retain all continuous coordinates and all384 sourcecells."
+  },
+  "limits": {
+    "normalized_solver_path": 1e-06,
+    "solver_window": 1e-06,
+    "physical_box": 1e-09,
+    "relative_budget": 1e-09,
+    "shared_spread": 1e-12,
+    "source_equality": 0.0,
+    "prefix_equality": 0.0,
+    "independent_rhs": 1e-10,
+    "independent_window": 1e-11,
+    "solver_decision_disagreements": 0
+  },
+  "maximum_integrations": 240,
+  "gate_before_launch": "The separately registered progenitor-crossover-accuracy-v1 must be numerically qualified before scientific launch. Its completed result/audit hashes are pinned in launch.json, without altering this scientific registration.",
+  "stop": "One two-direction pulse/withdrawal/maintained battery at these coefficients, signals and durations. No dose escalation, horizon extension, newseeds, kineticsfit or outcome-dependent rescue. Retain numericalfailure and ineffectivecue. No graphgrowth/division automatically follows; assess formation/coactive population and modelscope next."
+}

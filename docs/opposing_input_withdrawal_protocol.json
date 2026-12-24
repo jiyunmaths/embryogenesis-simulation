@@ -1,0 +1,161 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "edge_conductance": 0.0825,
+  "initial_ligand_concentration": 0.066,
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_corrected": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-15
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "primary_variant": "Radau_tighter",
+  "limits": {
+    "normalized_path": 1e-07,
+    "positive_log_path": 1e-05,
+    "log_floor": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "uniformity": 1e-08,
+    "rotation": 1e-07,
+    "uniform_reference": 1e-07,
+    "jacobian": 1e-08,
+    "opposing_range": 0.001,
+    "source_replay": 1e-07,
+    "initial_equality": 0.0,
+    "partition": 1e-12,
+    "lifted_path": 1e-07,
+    "spectrum": 1e-12,
+    "nearness_margin": 0.01,
+    "reference_separation": 0.05,
+    "opposite_neighborhood": 0.05,
+    "reference_interpolation": 1e-08,
+    "sham_exact": 0.0,
+    "marker_margin": 0.01,
+    "profile_margin": 0.01,
+    "opposing_drive": 1e-06
+  },
+  "cells": 32,
+  "parent_families": 16,
+  "targets_plus": [
+    1,
+    2
+  ],
+  "minus_rotation": 2,
+  "start_time": 280.0,
+  "duration": 370.0,
+  "late_window": 20.0,
+  "max_step": 0.25,
+  "observation_interval": 0.25,
+  "samples": 361,
+  "signs": [
+    "plus",
+    "minus"
+  ],
+  "version": "opposing-input-withdrawal-v1",
+  "question": "After bounded opposing-input switching, do profiles return toward the original native profiles or retain reversal when natural inputs are restored?",
+  "scope": "One engineered static post-cleavage preparation, no new division or mechanics. Imposed bounded input is not a calibrated or demonstrated attainable cue; finite-window retention is not autonomous identity.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1",
+  "arms": [
+    "native",
+    "sham",
+    "maintained",
+    "withdrawn"
+  ],
+  "execution": {
+    "workers": 2,
+    "maximum_total_integrations": 32,
+    "new_prefix_integrations": 0,
+    "root_calls": 0,
+    "fits": 0,
+    "new_developmental_histories": 0,
+    "overwrite": false,
+    "stop_rule": "One fixed withdrawal horizon and inherited bounded intervention; no stronger cue, saturation arm, timing sweep or further scientific integrations. Preserve failures and mixed outcomes."
+  },
+  "parent_variant": {
+    "Radau_original": "Radau_original",
+    "Radau_tighter": "Radau_tighter",
+    "BDF_corrected": "BDF_original",
+    "BDF_tighter": "BDF_tighter"
+  },
+  "design": "Native/sham continue native time-280 states. Maintained/withdrawn share the full bounded-challenge time-280 state including actual ligand and budgets. Copy original forced targets/occupancies; do not select them again from switched profiles.",
+  "input": "Maintained keeps source bounded opposing occupancies. Withdrawn restores natural u=F/(Kd+F) immediately at 280, with continuous physical state and budgets. Full ligand dynamics in every branch.",
+  "observation": "At every observation in 350-370, require both G/N directed midpoint margins >0.01 and full GNRE nearness margin >0.01 toward the relevant dynamic native reference. Return criteria point to the original site, retention criteria to the opposite selected site. Report unresolved cases explicitly; neither class asserts exact reference recovery.",
+  "parent_pins": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/registration.json": "e6ca47fdd5a024cf27e3171d1ee60f15af452c6f328bba817518d485a5c493a1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/result.json": "5e32003f1f9de6af35a5cc7b6bf7e5ab707d5d5b53dd0c7594c02b9fac16f352",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/completion.json": "80f9c7bd761ab62699f0a0e975579819ca7b1d5e8754ef60b6722da7021a73e4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/independent_audit.json": "0dad46e03086d0da2918e3dff7cb2b84cf1893aefd9f41f499508f3d1515d5e0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/verification.json": "4ef1a3efc4b20e831b2fb47dbffd85d2cdb37688bf95a1125c965d09266a3240",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/artifact_manifest.json": "7f9f6f176ce11ae4b59d71a98d168858f3e059099e32f0b12be1adc1509ea855"
+  },
+  "source_files": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/native-plus-Radau_original.npz": "811ca4a3b942394793cda531e282c2ccbf7257972bd7daed5b095c6f45295376",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/native-plus-Radau_tighter.npz": "9668a4e892f13ee95403ffd150cf5188139ac5e1f74ab235a6b96381a17b1cb3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/native-plus-BDF_original.npz": "a6afdcc1a4db273a5beac4f939ba6172d96d7f7c778ea47f96cef23ca901a871",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/native-plus-BDF_tighter.npz": "7876e02a35774464987432b070e5e51c354a2dbdf84c067b4f6aa572f587649b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/native-minus-Radau_original.npz": "bfd22e5ae7d1002e558aa8afbd79a14601a055ecec2b7ab9ed6bfa7d5e2deccc",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/native-minus-Radau_tighter.npz": "4a7987682037288d81d8321014e0804085fe82a9acd45982bb0ca0c16e187420",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/native-minus-BDF_original.npz": "fbf0c7d0c60982c8f0ed2f6c6fdd722c5b61a68ebf3a774d505902e510fa66d9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/native-minus-BDF_tighter.npz": "9307092086057ec30baf859c2ec8a3bda894ff109ac5e8aafa8fe58b6e81b918",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/bounded_opposing-plus-Radau_original.npz": "93fcbd1bed4f65abba5e5925218f8d186cb32103190874d1d006ac50df51e619",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/bounded_opposing-plus-Radau_tighter.npz": "afc9ecdf94c8703ae2d8f58ab2fe0a301e2c5fbbcb28ee82a9d77155919b4c7d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/bounded_opposing-plus-BDF_original.npz": "5dea5d766606b4b8e8c94191c9b4c2c3701a0cc8bbeef5f3bc96a1d93b4fb874",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/bounded_opposing-plus-BDF_tighter.npz": "5d3d161ccc38ed634dda1e870774ae6cd757954986773c37980667ee3f19f83a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/bounded_opposing-minus-Radau_original.npz": "4ce00456a4950cd82b5d47d6928450fbc99676f2dd40a86c1d428662262e715e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/bounded_opposing-minus-Radau_tighter.npz": "d76b4b285be189a09948fc66cb327d9bf363d02cf4c867748a9cc48987b40910",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/bounded_opposing-minus-BDF_original.npz": "53018d66a15928e0b87dd32583d8266ff07d4b54abdde3f897a2657e4e568570",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-accuracy-v1/cases/bounded_opposing-minus-BDF_tighter.npz": "cb8bad3ac9bf18057002176dc0adda8489e6e2d2e4e0f783ecdf0a97a4329b73"
+  }
+}

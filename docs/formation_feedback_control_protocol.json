@@ -1,0 +1,181 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.9603980642291029,
+    1.5007110837952593,
+    2.541108470348332,
+    0.21148545980175185
+  ],
+  "initial_ligand": 0.05854575468468396,
+  "populations": 24,
+  "workers": 4,
+  "batches": [
+    {
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "noise_seed": 2026112301,
+      "bridge_seed": 2026114301
+    },
+    {
+      "ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "noise_seed": 2026112302,
+      "bridge_seed": 2026114302
+    },
+    {
+      "ids": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "noise_seed": 2026112303,
+      "bridge_seed": 2026114303
+    },
+    {
+      "ids": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "noise_seed": 2026112304,
+      "bridge_seed": 2026114304
+    }
+  ],
+  "noise_stop": 100.0,
+  "duration": 200.0,
+  "readout_window": 10.0,
+  "sample_interval": 1.0,
+  "bands": "Original G/N activity bands on 10-unit means: N n>=.8,g<=.1; G g>=.8,n<=.1; coactive g,n>=.25; Other complement. Report continuous profiles; these are not calibrated lineages.",
+  "version": "formation-feedback-control-v1",
+  "date": "2026-11-14",
+  "arms": [
+    "intact",
+    "source_constant",
+    "self_activation_constant"
+  ],
+  "context": "shared",
+  "omega": 100.0,
+  "fine_step": 0.000625,
+  "coarse_factor": 2,
+  "readout_times": [
+    100.0,
+    150.0,
+    200.0
+  ],
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/progenitor-formation-v1",
+    "hashes": {
+      "registration.json": "8011c64a0176850860a00f743151e6686d8f8deed181a784792232f8d5e20dd8",
+      "initial.npz": "fa7fd7879a61857cab37e36bee641556bc4c1f83c2cafac23d0f9fefc9b9ef55",
+      "arrays.npz": "8f35c923cc9e1efe04eac02d7bd021335377e166db701e52cbb767ea886bc2ff",
+      "result.json": "3705a9d1b0c2d5c67790299f9979f0cdad4e359acceb271594c2fb6c8db12005",
+      "independent_audit.json": "1f1a0684aee9f3f7861433809212d5a7e8a774137f6f6d4b0681d1301cc38314",
+      "verification.json": "fabd6e7d19522a79b2b6516ac5b55e01ad8f69f59fc6daabda6ba026e90c3d59"
+    }
+  },
+  "question": "At fixed progenitor kinetics and one declared fluctuation exposure, how do state-dependent ligand production and G/N self-activation separately affect formation of partial N/G/coactive profiles?",
+  "scope": "24 reused random preparations, paired across3 feedback interventions and2timesteps; zero new zygote histories. One shared finite ligand context, no mechanics, division, fits, empirical outcomes or cue.",
+  "initialization": "Use all24 exact parent initial x[amplitude0] and F[amplitude0], initial IDs; every arm uses the same homogeneous coexpressing progenitor. No new initial noise or selected successful subset.",
+  "interventions": {
+    "intact": "Unchanged published cell terms and q(N).",
+    "source_constant": "Replace q(N) only by q(N_progenitor), everywhere in finite ligand dynamics and production budgets. Intracellular dynamics intact; ligand remains dynamic, never clamped.",
+    "self_activation_constant": "Replace vsg2*H(G;Kag2,s) and vsn2*H(N;Kan,v) only, inside their production numerators before unchanged mutual inhibition, by their progenitor values. All other terms/coefficients and state-dependent q(N) unchanged."
+  },
+  "noise": "Euler-Maruyama on G,N,R: sqrt(dt*(production+loss)*(1/Omega))*xi, using each arm own modified production/loss. E/F deterministic. Thus interventions change drift and Langevin intensity away from the progenitor; this is a model feedback intervention, not a pure architecture change or genetic knockout. No clipping above G/N/R production bounds. Count negative/E-box projections.",
+  "brownian_pairing": "At every coarse step through100, draw original xi from parent PCG64 batch noise_seed, and independent zeta from bridge_seed. Fine substeps use (xi+zeta)/sqrt2 and (xi-zeta)/sqrt2; coarse uses original xi DIRECTLY, never reconstructed sums. Share all draws across arms. Draw neither stream after100. Same per-step (6,16,3) C-order as parent fine stream.",
+  "parent_replay": "New coarse intact at.00125 must bitwise replay parent fine amplitude0/Omega100/shared for state/F/block_GN/production/degradation and window_GN at parent readout indices1,2,3. No requirement of bitwise replay at newfine or individual stochastic band equality across timesteps.",
+  "references": {
+    "population_ids": [
+      0,
+      1
+    ],
+    "methods": [
+      "BDF",
+      "Radau"
+    ],
+    "rtol": 1e-09,
+    "atol": 1e-11,
+    "scope": "Numerical validation only: first2 preparations from existing parent initial amplitude index2 (alpha.75), all3 arms and both zero-noise Euler steps;12 full adaptive integrations with GN/production/loss quadratures. No newseed/amplitude or scientificcohort is added. Off-root dynamics exercise altered rates; baseline root equivalence remains a manufactured check.",
+    "initial_amplitude_index": 2
+  },
+  "readouts": {
+    "primary": "N/G/coactive/Other fractions of10-unit means at100/150/200, preparation as unit; continuous normalized mean GN and dispersion. Report partial differentiation even without opposing bands.",
+    "opposing": "At least2 cells in each strict N and G band. Retained requires opposing at100,150,200 in same preparation. Nearly resolved adds12/16 N/G.",
+    "contrasts": "Paired intact-minus-control retained indicators for eachcontrol. Resolved if absolute mean>=.25 and>2pairedSE; decisions must agree across steps. Report signed effects and all fractions regardless.",
+    "mismatches": "Save every individual band/retained-preparation mismatch across steps. Aggregate qualification does not claim identical stochastic cell trajectories."
+  },
+  "limits": {
+    "initial_mean": 1e-12,
+    "shared_spread": 1e-12,
+    "relative_ligand_budget": 1e-10,
+    "transport_sum": 1e-12,
+    "fine_coarse_band_fraction": 0.03,
+    "fine_coarse_mean_GN": 0.03,
+    "reference_endpoint": 0.002,
+    "reference_solver_difference": 1e-06,
+    "projection_hit_fraction": 0.05,
+    "normalized_projection_rate": 0.005,
+    "independent_sample_update": 1e-11,
+    "window_reconstruction": 1e-11,
+    "initial_opposing_band_cells": 0,
+    "retained_fraction_step_difference": 0.125,
+    "parent_bitwise_replay": 0.0,
+    "paired_decision_disagreements": 0.0
+  },
+  "stop": "One declared3arm shared-context study, one noise amplitude/stop/horizon,4 original6-preparation batches and fixed bridge seeds, one paired timestep set and declared zero-noise subset. No added dose, graph, sourcefit, seed, duration, model coefficient or automatic refinement after outcomes. Preserve failed gates."
+}

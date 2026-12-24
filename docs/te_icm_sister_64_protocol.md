@@ -1,0 +1,7 @@
+# Follow the same guided sister lineages through 32→64
+
+Extend the ten archived guided-patch branches, histories 1311–1315 at both guidance strengths, at dt = 0.03125 from the zygote through t = 17.5. The last 32→64 division occurs at t = 16.5, so the endpoint allows one model-time unit after that division. Keep the archived model, marker equations and division schedule fixed. Require exact agreement of YAP, CDX2 and position through the archived t = 9.5 snapshot. Record reference numerical flags and retain failures for review.
+
+For each 32-cell daughter, follow both newborn descendants. Score inside position, CDX2 below 0.5 and both together at the new endpoint. Among the mothers already inside or CDX2-low at 32 cells, count descendants retaining that state at every saved sample through their own birth and the endpoint. Distinguish continuous retention, recovery by the endpoint and new entry into a state. Also report the same preselected 16-cell low/high YAP sister families for continuity with the earlier assay.
+
+For each guidance strength and endpoint, compare held-out-history forecasts from position alone and position plus the existing early exposed low-YAP indicator. Test the position at the original 16-cell forecast origin and separately at the 32-cell origin. Reuse the same smoothing, fallback and Brier score. The primary comparisons use clean paired histories, with any flagged completions identified separately. The CDX2 endpoint is a model marker driven by YAP.

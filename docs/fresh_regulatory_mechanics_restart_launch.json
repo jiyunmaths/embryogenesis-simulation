@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-10-30T22:26:35.895242+00:00",
+  "unit": "embryo-fresh-regulatory-mechanics-restart-20261030.service",
+  "pid": 33741,
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/fresh-regulatory-mechanics-controls-restart",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-10-30-fresh-regulatory-mechanics-restart/run.log",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-fresh-regulatory-mechanics-restart-20261030",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-10-30-fresh-regulatory-mechanics-restart/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--property=MemoryAccounting=yes",
+    "--property=MemoryMax=48G",
+    "--property=MemorySwapMax=0",
+    "--property=OOMPolicy=stop",
+    "--property=KillMode=control-group",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-10-30-fresh-regulatory-mechanics-restart/run.py",
+    "run"
+  ],
+  "service": {
+    "MainPID": "33741",
+    "MemoryMax": "51539607552",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "independent_histories": [
+    1201
+  ],
+  "new_gpu_paths": 6,
+  "reused_baseline_paths": 2,
+  "new_cpu_references": 24,
+  "cpu_workers": 2,
+  "concurrent_gpu_paths": 1,
+  "protocol_sha256": "ffbc9b4b1c57f963c68715c4c6f0e018dc5452302362b28b97d56565e83c866b",
+  "queued_saved_data_review": true,
+  "next_history_queued": false
+}

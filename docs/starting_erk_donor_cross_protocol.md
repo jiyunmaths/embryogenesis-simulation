@@ -1,0 +1,9 @@
+# Where does starting ERK change the outcome of each donor combination?
+
+Use the four NANOG–receptor combinations from donors 1025 and 1041. Preserve their exact archived concentrations, starting GATA6 of 0.724500, constant extracellular ligand of 0.05790566688642863 and the original deterministic kinetics. Change only starting active ERK. All intracellular variables evolve after the start.
+
+For each formation panel, use its own minimum and maximum active ERK from the eight archived recipients. Test every multiple of 0.000001 in that closed range plus the eight exact recipient values. Give every level to all four donor combinations. Where any outcome changes between adjacent samples, add every intervening multiple of 0.00000001 and give it to all four combinations. The fine-input range is primary. The coarse formation panel also covers its longer upper tail.
+
+Score through model hour 1111. Persistent double positivity requires double-positive bands at every hourly reading including hour zero and a settled double-positive endpoint. Settled NANOG recovery requires the last 25 hourly readings to be NANOG-dominant and maximum normalized terminal drift below 1e-6. Keep other endpoints, excursions and unresolved trajectories distinct. Report adjacent last-recovery and first-persistence concentrations for a single sampled transition. For an arm with a constant outcome, report the observed range and the outcome throughout. An empirical sweep can only resolve transitions on its sampled grid.
+
+Replay every original recipient level and require agreement with its archived hourly bands and final concentrations. Repeat with the alternate RK45 implementation on fine inputs and DOP853 on coarser formation inputs. Report a solver disagreement or a shift in a bracket across the two formation inputs if present.

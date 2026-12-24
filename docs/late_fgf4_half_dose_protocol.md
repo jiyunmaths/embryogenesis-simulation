@@ -1,0 +1,13 @@
+# Does late half-dose FGF4 preserve a formed GATA6-high profile?
+
+The frozen model made no GATA6-high ICM cells when FGF4 secretion was halved from the zygote in histories 1501–1505. Here we ask whether the same intervention also erases GATA6-high profiles that have already formed.
+
+Use the untreated, hash-pinned 100-cell checkpoints at `t = 21.5` from the late MEK contest and its replication. The saved input precedes the division to 104 cells. Every history must have at least ten cells of each resolved profile and at least 80% resolved ICM-class cells from `t = 21.25` through the switch. Fork each checkpoint into native full secretion and 0.5× secretion capacity for every cell. Compare each pair on its original GPU at the frozen `dt = 0.0625` through `t = 27`, by which time the embryo has 128 cells. Use the existing dose implementation, which scales only the secretion column. Keep signal gain, uptake, ligand exchange, GATA6 production, commitment, mechanics, cleavage and filling as in the frozen model. No external ligand is added or removed at the switch. The existing half-dose-from-zygote run for each history provides the formation comparison.
+
+## Readouts
+
+- **Population retention.** At `t = 27`, report GATA6-high count and share of all ICM-class cells, including unresolved cells in the denominator. Apply the original retention benchmark of at least one GATA6-high ICM cell and at least 25% of the matched control share in at least four of five histories. This is a simulation comparison of intervention times.
+- **Retention of established profiles.** Track all GATA6-high ICM cells at the switch using their lineage addresses. Count families whose surviving descendants are all GATA6-high at the endpoint and families whose descendants are GATA6-high at every saved frame. Report endpoint GATA6-high, NANOG-high and unresolved descendants, including any cells that move out of the ICM. Also report how many tagged GATA6-high descendants are still ICM-class.
+- **Mechanism readouts.** Record the actual FGF4 production integral and raw and effective per-cell signal after the switch, along with N/G and commitment memory. Half secretion capacity can change the number and state of secreting cells. The measured change in ligand exposure therefore need not be 50%.
+
+Both arms must share the exact checkpoint, have the expected 88 dose intervals, reach the registered endpoint at 128 cells after 96 unequal divisions, and pass the original ligand and water conservation tolerances. Keep history as the unit of comparison. Persistence over this window supports maintenance at half secretion over the tested time and with the existing commitment dynamics.

@@ -1,0 +1,21 @@
+# Testing quiet NANOG recovery from unfamiliar intracellular states
+
+## Question and design
+
+Can the frozen nearest-neighbor predictor classify quiet recovery after full GATA6 feedback returns when a cell starts double-positive but lies farther from the old training set? Select the lowest-ID settled double-positive NANOG-origin target at hour 169 in each eligible fresh fine-formation history, before looking at challenge outcomes. Use one target per history to give each preparation equal representation. These are new interventions in the previously generated cohort. Use the same target IDs on coarse inputs wherever they still qualify.
+
+Clamp ligand at the old native cutoff for the primary assay. Repeat at the two measured native concentrations that defined the cutoff (the upper switching value and lower retaining value). Set the clamp before preconditioning and keep it at exactly that value through recovery. Each target receives every condition.
+
+Create states through the circuit dynamics. Under the original 25% GATA6 feedback and its archived per-cell compensatory drive, temporarily scale one of four terms by −8%, −3%, +3% or +8%. The terms are GATA6 production (including compensation), NANOG production, receptor production and ERK activation. Also apply the four changes to GATA6 production with an equal and opposite change to NANOG production. Include a matched sham with every multiplier at one. Precondition for 600 simulated hours without noise. A state qualifies if it is double-positive across the last 25 hourly readings and has maximum absolute normalized intracellular drift below 1e-6 per model time unit at the last reading.
+
+## Distance and forecast
+
+Scale GATA6, NANOG, receptor and ERK separately by their **original training ranges**. Measure Euclidean distance to the nearest complete intracellular training state across those four coordinates. Ligand cannot contribute to this eligibility distance. The original expanded swap panel had a maximum intracellular distance of about 0.000044. Define distant as at least 0.10 before seeing any new outcomes. Report distances in [0,0.01), [0.01,0.10), [0.10,0.50) and [0.50,infinity), with the number of qualifying preparations and states. An additional five-coordinate distance uses the frozen predictor's own metric.
+
+The primary analysis is the nonsham, settled, distant set at the exact cutoff. Freeze its membership, the original state-plus-ligand classifier's per-case forecasts and the old ligand cutoff's forecasts before running any recovery trajectory. Also freeze the full panel, including other distances, the two flanking ligands and the sham. The original cutoff calls equality NANOG. Restore all production and activation coefficients to their original values and restore full GATA6 feedback, removing the compensatory drive. Follow each cell quietly at its assigned ligand for 1111 simulated hours. An extra untouched control for each target starts at its original checkpoint and uses its original ligand; reproduce its archived quiet restoration endpoint.
+
+## Evaluation
+
+Use the inherited endpoint rule with the final 25 hourly readings and four-variable normalized drift below 1e-6. Score both classes separately. Report the settled NANOG recoveries identified, persistent double-positive endpoints identified, false calls, other classes and unresolved cases. Here persistence denotes a settled double-positive endpoint. Report accuracy on all eligible cases, balanced accuracy over the two observed target classes, and the mean of within-preparation accuracy. Compare to the ligand cutoff and both constant predictions. As a descriptive criterion for retaining performance in both directions, require at least 80% recall for each class in the primary panel. Report each conditioning route, amplitude, distance stratum and clamp level. Multiple challenges to one target are repeated conditions on one history.
+
+Compare DOP853 with independently expressed RK45 on fine inputs for both preparation and recovery. Repeat with coarser formation inputs on matched IDs. Report changes of eligibility, prediction and outcome separately, retaining the fine-input primary definition for paired sensitivity. No refitting, revised distance cut, or additional conditioning levels enter this test.

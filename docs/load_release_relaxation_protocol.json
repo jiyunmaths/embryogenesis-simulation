@@ -1,0 +1,44 @@
+{
+  "version": "load-release-relaxation-v1",
+  "registered_by": "Claude session, 16 November 2026, before any registered path was run",
+  "scope": "16-sector shared-shape scalar-gap doublet (deformable_gap_contact.SharedShapeGap) with the qualified consistent P1 surface+rim drag, friction length 0.2, mobility 0.05, gamma_medium 1, gamma_contact 1.2, cohesive depth 0.1, two-update volume retraction, start = matched-clock control_n16_dt16384 frame 0. No parameter changed. Uncalibrated model units; not a biological detachment prediction.",
+  "relation_to_codex_study": "Complements modest-load-relaxation-v1 (bonded only, horizon 1/16, dt 1/8192 and 1/16384). This study runs a longer horizon at coarser clocks and continues past a bracketed release into the open phase. It does not replace or reclassify that study.",
+  "hypothesis": "At mechanical rest the bonded g-row gives reaction = 8A - F exactly, so release is expected near F = 8A (about 15.7). The previous pilots' large instantaneous threshold (about 270) is a drag-partition value while the shape is still flowing. Release should occur at a plateau above 8A only once shape velocities decay enough.",
+  "load": "F(t) = F_plateau * min(t/(1/128), 1); plateau F in {0, 12, 32}; applied as F*(b:x + g) with the existing exclusive-node mean load gradient b",
+  "clocks": [1024, 2048],
+  "clock_note": "A pre-registration zero-load probe (scratch, 64 steps) showed the midpoint scheme stable at dt up to 1/256 at about 0.022 s per step. Code paths were smoke-tested only at an unregistered load of 4000 over horizons up to 0.25.",
+  "horizon": 4.0,
+  "integrator": "projected explicit midpoint (start velocity, retract half step, midpoint velocity, retract full step) in both phases; work = F(t_mid)*(delta(b:x) + delta g); dissipation = h * midpoint v^T M v / mobility",
+  "event_policy": {
+    "near_margin": 1.0,
+    "empirical": "Bonded intervals whose start, midpoint-stage and end reactions all exceed 1.0 are labelled empirical_positive (sampled screen, not certified).",
+    "near_release": "Any interval with a sample <= 1.0 or a nonpositive sample is re-integrated in 16 substeps. If no substep end is nonpositive, integration continues from the refined chain end and the interval is reported refined_positive. Otherwise bisect the step length from the last positive substep start to 1e-10 and release at the nonpositive side (numerical_bracket of the discrete map, not certified).",
+    "open_phase": "g free with g >= 0; any negative trial gap stops the path as a closure candidate (reported, not resolved).",
+    "word_certified": "never used"
+  },
+  "gates": {
+    "volume_relative": 1e-10,
+    "kkt_and_tangent": 1e-10,
+    "triangle_quality": 0.15,
+    "interface_quality": 0.5,
+    "sampled_embedding": "bonded snapshots every 128 steps and at events pass the existing audit; open snapshots with g>0 have max cross-shell winding <= 0.5 (sampled only)",
+    "energy": "max |E - E0 - W + D| <= 1e-4 * max(1, total dissipation) per path; for paths with coarse residual > 1e-9, coarse/fine residual ratio >= 3",
+    "clock_agreement": "release yes/no identical on both clocks; if released |t_1024 - t_2048| <= max(2/1024, 0.02*t_2048); unreleased end reactions agree within max(0.05, 1%)",
+    "completion": "reach t = 4 on both clocks; a guard stop is a failed path, retained and reported",
+    "resources": "one process per path sequence, single-thread BLAS, nice 19, 6 GiB address space, 900 s wall per path"
+  },
+  "readouts": "per step: time, phase, force, reaction, midpoint-stage reaction, area, shape speed RMS, q velocity, gap, gap velocity, energy, work, dissipation, budget, volume error, KKT, quality; at release: bracket, area, 8A-F, speed RMS relative to plateau start, open gap velocity; open phase: gap at end",
+  "forecast_probabilities": {
+    "F32_released_within_T_both_clocks": 0.65,
+    "F12_no_release_through_T": 0.85,
+    "F0_no_release": 0.97,
+    "if_F32_released_time_in_0.05_to_2.0": 0.6,
+    "if_F32_released_speed_rms_at_release_at_most_half_of_plateau_start": 0.7,
+    "F12_end_reaction_within_1.0_of_8A_end_minus_12": 0.5,
+    "release_time_clock_agreement_if_released": 0.8,
+    "F0_and_F12_complete_all_gates": 0.7,
+    "F32_complete_to_T_including_open_phase": 0.4,
+    "energy_gates_pass_all_paths": 0.7
+  },
+  "stop": "Run exactly the 6 registered paths once; no load, clock, margin or tolerance changes after any outcome. Any follow-up is separately registered."
+}

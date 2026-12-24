@@ -1,0 +1,146 @@
+{
+  "version": "noise-enclosure-mechanism-v1",
+  "scope": "Same 24 reused starts/sites, original noise levels and full dynamic ligand. No new preparation, kinetics, fitting, calibration, growth, division or mechanics.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "omega_levels": [
+    300,
+    100
+  ],
+  "populations": 96,
+  "seed": 20261111,
+  "fine_step": 0.0025,
+  "duration": 300.0,
+  "readout_times": [
+    200.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "count_interval": 1.0,
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-enclosure-numerics-v1",
+    "hashes": {
+      "registration.json": "4c256d1b5a40bf8ba627988cdebd6bfd8ea636e2b77904d9e9b54aadff01aba6",
+      "result.json": "238f7e7dace47ef7d1e73bfec6d18eac229fd2b5f0e31ce4f0ecac63f8346b4d",
+      "initial.npz": "aec536450c05501a02e8224e92a1e4d3673cfa221a5ef8f44286d921a3e939b9",
+      "clip_h2.npz": "082526123d56bd06d0b977479420e9f7d970c286a642a34f428550daac57c1ba",
+      "clip_h4.npz": "66735b29a007d7d9ef5b6c60f32301344381a516b0e9be4705995c39a0de33e8"
+    }
+  },
+  "stop": "One fixed matrix at h/2,h/4. No added dose, input target, subset, level, horizon, gene intervention, threshold or method after outcomes. Retain failures and partial support.",
+  "edge_conductance": 0.0825,
+  "insertion_time": 100.0,
+  "added_seed": 20261114,
+  "question": "Does enclosure cause deterministic loss of N dominance from prepared states, or require continued noise, and does the central host ligand input mediate the response?",
+  "branches": [
+    "untouched",
+    "enclosed",
+    "one_side",
+    "coactive_both_sides",
+    "enclosed_self_replay",
+    "one_side_self_replay",
+    "enclosed_reads_one_side",
+    "one_side_reads_enclosed"
+  ],
+  "decision": {
+    "deterministic_response": "Off-condition enclosed minus one-side host loss >=0.25 supports a substantial deterministic response from inherited stochastic states, not a uniform-state bifurcation.",
+    "noise_assistance": "On-minus-off enclosed host loss >=0.25 and >2 paired population SE supports substantial additional switching with ongoing noise in this window.",
+    "input_rescue": "Within each noise condition, natural enclosed minus enclosed_reads_one_side host loss >=0.25 and >2 paired SE supports prevention by replacing host input.",
+    "input_sufficiency": "Within each noise condition, one_side_reads_enclosed minus natural one_side host loss >=0.25 and >2 paired SE supports sufficiency of the replayed input in that preparation.",
+    "unresolved": "A missed mechanism criterion is not a numerical failure or proof of absent continuous response. Report all bands, G/N/R/E, ligand and timing. Acceptance does not require a favorable effect.",
+    "replication": "24 reused paired stochastic preparations; levels, noise conditions, steps, cells and branches nested. Zero new developmental histories."
+  },
+  "limits": {
+    "parent_replay": 1e-12,
+    "same_start": 0.0,
+    "sham": 0.0,
+    "relative_ligand_budget": 1e-10,
+    "transport_sum": 1e-12,
+    "fraction_difference": 0.125,
+    "mean_normalized_host_GN_difference": 0.05,
+    "mechanism_fraction": 0.25,
+    "mechanism_standard_errors": 2.0
+  },
+  "subset_size": 24,
+  "bridge_seed": 2026111201,
+  "variants": {
+    "h2": {
+      "factor": 2
+    },
+    "h4": {
+      "factor": 4
+    }
+  },
+  "coupling": "Same original full-population PCG64 streams, original IDs and bridge seed as the qualified parent. Match noise across branches; off amplitudes exactly zero.",
+  "storage": "Full states, actual F, host receptor ligand input and cumulative ligand budgets every unit; ten-unit window means at 200/300; boundary diagnostics, fixed starts/maps and all-step sham maxima.",
+  "prior_exposure": "Parent response and conditional qualification known. No noise-off or reciprocal receptor-input replay mechanism study preceded this registration.",
+  "noise_conditions": [
+    "on",
+    "off"
+  ],
+  "noise_law": "Same clipped G/N/R chemical-Langevin law. Off sets future noise amplitudes to zero after 100, retaining inherited stochastic state. ERK and ligand deterministic.",
+  "branch_parent": [
+    0,
+    1,
+    2,
+    3,
+    1,
+    2,
+    1,
+    2
+  ],
+  "input_donor": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    2,
+    2,
+    1
+  ],
+  "input_intervention": "Only the central host receptor input S is replaced by its simultaneous natural reference donor, in the same noise condition, at each old-time Euler evaluation. Other cells read own F. Actual F retains full secretion, loss and transport. Reference donors receive no feedback from replay branches."
+}

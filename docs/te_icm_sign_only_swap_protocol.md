@@ -1,0 +1,9 @@
+# Reverse only the sign of the 15% surface-tension contrast
+
+Use one archived eligible sister pair per guidance strength in each of histories 1311–1315, giving ten pairs. For 1311, 1313 and 1315 use the earlier batch at halfway tilt and the later batch at full tilt. Reverse that assignment for 1312 and 1314. Choose the lexicographically first eligible mother in each stratum using addresses and exposure at birth. This yields five pairs per birth batch with no selection by the earlier internalization outcome.
+
+Run four branches per pair at dt = 0.03125 to t = 9.5. Use the same archived cleavage plane, sites, volumes and chemical amounts. Just after the selected birth, apply either the reversed tension factor 1 + 0.15(1 − p) or the flat factor 1.075, with either native or swapped polarity assignment. Each paired comparison uses the same new tension law on all cells. Advance true polarity and chemistry through the original laws. The run uses four low-priority CPU workers, with the existing stronger-contrast study independent.
+
+Compare inside descendants at the 32-cell endpoint and any internalization after birth, preserving the two sister identities. Under flat tension also compare the full mechanical position and recorded chemical trajectories by fingerprint. Compare the sampled effect with the original 15% law from the same archived pairs. Report by history and guidance strength. This is a sign-isolation pilot distinct from the full 78-pair study using the stronger corrected contrast.
+
+Registered forecasts are a probability of 0.99 for identical flat-arm position and chemistry trajectories, 0.65 for fewer inward lineages internalizing after a swap under reversed tension, and 0.80 for the swap failing to produce more outward than inward lineages with inside descendants under reversed tension.

@@ -1,0 +1,56 @@
+{
+ "files": {
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/support/protocol.md": "1e22cad42244be1fdd0fc17834341f9bff51b86adc5e9e7d9026d63a24c0a601",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/support/run.py": "276313bcfe323459c079384a17f5c9aa437b84014ff847968947875eb2831c94",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/support/walls.py": "1794348ceec6a058f64e7b032213eaa287208e2d7f485a0e11372922c193afdb",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/geometry.py": "0d45959d5fb30b3cd032a4274228a7f7397c09b16533ab96ab8569148885664f",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/hydraulics.py": "23f7b048718192873d8e4c2cb2ac764d0bdc614f99c594e0e27b11e2629fa485",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-shape-readiness/fixture.py": "7ab76845cf64b6b5b282e09c25cf0d78190b98a482031fd72f431bb98168315d",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-shape-readiness/common.py": "12b3f45bf786f6dd24a5831a2ebd7c26affe87e580c9512b4be6cccc444b86d9",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/vertex_doublet.py": "c85c695ead9a233e1b44f802386f4276f52706f407ab039d4ab4f44a01a2ba87"
+ },
+ "levels": [
+  [
+   "coarse",
+   8,
+   0.004,
+   0.1
+  ],
+  [
+   "middle",
+   16,
+   0.002,
+   0.05
+  ],
+  [
+   "fine",
+   32,
+   0.001,
+   0.025
+  ],
+  [
+   "clock",
+   32,
+   0.0005,
+   0.0125
+  ]
+ ],
+ "modes": [
+  "mobile",
+  "pinned",
+  "mirror",
+  "subthreshold",
+  "blocked"
+ ],
+ "traces": [
+  "positive",
+  "negative",
+  "reverse",
+  "zero"
+ ],
+ "conditions": "24 Pa normal, 3 Pa subthreshold, \u00b11 Pa axial head, 1\u20137 s pulse, 4 s reversal, 14 s endpoint",
+ "python": "3.12.10",
+ "numpy": "2.4.0",
+ "scipy": "1.16.3",
+ "numba": "0.68.0"
+}

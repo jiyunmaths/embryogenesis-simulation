@@ -1,0 +1,136 @@
+{
+  "version": "noise-input-window-v1",
+  "scope": "Bounded conditional deterministic host probes, 24 reused paired preparations, two live reference topologies/scales and two original timesteps; no new histories, kinetics, mechanics or fitting.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "omega_levels": [
+    300,
+    100
+  ],
+  "populations": 96,
+  "seed": 20261111,
+  "fine_step": 0.0025,
+  "duration": 300.0,
+  "readout_times": [
+    200.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "count_interval": 1.0,
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-host-input-cross-v1",
+    "hashes": {
+      "registration.json": "351165f8ac54eef08222d6266928c4e62bda61c1624384e241b684e0959f9f69",
+      "result.json": "21b9fbcd1f01eabb419fb07a9501541ca2ed4590bdb5cfd1b6b7852673c5a404",
+      "initial.npz": "fd23044ae56654db018170bea5588f652a34f626f6fbb0e364574ec9ea238553",
+      "h2-reference.npz": "9c6d4dc31950b8a20c503ab14847796d96d6bb2f78bb34879b331f1277ab86bf",
+      "h4-reference.npz": "88d37e6d32e7a92459107b3c18d194a546182a335fa009053d05a0670d4c1b35",
+      "h2-probe.npz": "f5c622c0e17f6b8ec1b637f915965a205a754b3b07eddeada44379e093889f23",
+      "h4-probe.npz": "e7ea7775e3a24bdd19f548ef57d70cb4d773a27843bafd1792fdcc37c34d3d8a"
+    }
+  },
+  "stop": "One fixed midpoint window matrix; no outcome-dependent cut, new seed, extra cutoff, smoothing, horizon extension or gate adjustment. Preserve null effects and failed gates.",
+  "edge_conductance": 0.0825,
+  "insertion_time": 100.0,
+  "added_seed": 20261114,
+  "question": "Can a first-half noisy input leave a retained conditional host response after withdrawal, and can a second-half noisy input induce a response without first-half exposure?",
+  "decision": {
+    "paired_contrasts": "At each original readout and topology, report early-only minus noise-free, late-only minus noise-free, early-only minus full-noisy, late-only minus full-noisy, and early-only minus late-only host N-band loss. Resolve only if absolute mean >=0.25 and >2 paired SE; retain signs and individual bands. Report null/mixed effects.",
+    "retention": "Early-only loss at 300 means sustained late-window response 100 units after input replacement, not autonomous memory. Late-only loss at 300 is an on-exposure response.",
+    "replication": "Same 24 reused paired stochastic preparations; noise scale, topology, schedule and timestep nested; zero new developmental histories.",
+    "acceptance": "Numerical gates separate from effect flags; preserve failed gates, withhold mechanism conclusions if qualification fails."
+  },
+  "limits": {
+    "parent_replay": 1e-12,
+    "same_start": 0.0,
+    "prefix_sham": 0.0,
+    "input_mapping": 0.0,
+    "relative_ligand_budget": 1e-10,
+    "transport_sum": 1e-12,
+    "fraction_difference": 0.125,
+    "mean_normalized_host_GN_difference": 0.05,
+    "contrast_decision_disagreement": 0,
+    "mechanism_fraction": 0.25,
+    "mechanism_standard_errors": 2.0
+  },
+  "subset_size": 24,
+  "bridge_seed": 2026111201,
+  "variants": {
+    "h2": {
+      "factor": 2
+    },
+    "h4": {
+      "factor": 4
+    }
+  },
+  "coupling": "Same original full-population PCG64 streams, original IDs and bridge seed as the qualified parent. Match noise across branches; off amplitudes exactly zero.",
+  "storage": "Reference full states/F and sampled budgets every unit; deterministic probe states, selected instantaneous input and last old-time substep input every unit; original ten-unit GN means at 200/300; exact switch states and before/after inputs; prefix sham maxima, boundary corrections, starts/maps.",
+  "prior_exposure": "Parent endpoints and exploratory timing known. Midpoint chosen before these window integrations to equalize 100-unit exposure durations, not fitted to individual transitions.",
+  "input_intervention": "Four noise-free feed-forward host probes. At each old-time Euler substep, select the noisy or noise-free live reference-host F. Full-noisy and noise-free controls never switch. Early-only uses noisy input for 100<=t<200 then noise-free input; late-only uses noise-free input for 100<=t<200 then noisy input. State is never reset, inputs are not interpolated or blended, and probes do not secrete into references.",
+  "topologies": [
+    "enclosed",
+    "one_side"
+  ],
+  "parent_reference_branches": [
+    0,
+    1
+  ],
+  "signal_histories": [
+    "noisy_reference",
+    "noise_free_reference"
+  ],
+  "host_noise": [
+    "off"
+  ],
+  "conditional_limits": "Noisy histories include donor feedback, mean/drift and fluctuations. The fixed midpoint does not isolate pre-transition from post-transition input. Early-only final readout has a 100-unit noise-free chase; late-only final readout is on exposure, so it is not a matched retention comparison. No autonomous identity, independent environmental noise or biological timing claim.",
+  "schedules": [
+    "full_noisy",
+    "noise_free",
+    "early_only",
+    "late_only"
+  ],
+  "switch_time": 200.0
+}

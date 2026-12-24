@@ -1,0 +1,13 @@
+# Fresh zygotes with the frozen live hybrid
+
+Registered on 14 December 2026 before running histories 1401 and 1402. These seed identifiers were checked against prior study files and run names. Both histories start from a single zygote. Each begins with the frozen hybrid's native initial state, cue, heterogeneity and cleavage schedule for that seed.
+
+Compare two model variants in each history. The control uses the faster adaptive clock alone. The candidate adds the one-unit ERK exposure state to GATA6 production at time 9.125. Both variants retain endogenous ligand secretion, uptake and exchange, marker-dependent mechanics and hydraulics, and the same polarity and TE/ICM rule. Share the exact zygote-derived state at time 9.125 before the intervention. Use the saved `m2/lead` parameters, the 0.125 mechanical step, native BDF chemistry, and time 20 as the stop. This covers the same 28 frames at 64–89 cells as the preceding coupled study. The later 128-cell stage lies beyond this test.
+
+Archive the source, model parameters, solver and readout alongside a SHA-256 manifest before the fresh runs. Run the paired arms from that snapshot. Leave both histories in the report, including incomplete or unqualified arms. Preserve raw ligand, dense within-step ligand curves, marker levels and the inside and ICM masks.
+
+Score the mean NANOG-high, GATA6-high and unresolved fractions over the 64–89-cell interval. The primary population is each run's model ICM. Repeat on the native ICM addresses and on strictly inside cells. The candidate improves the registered marker balance in a history if the GATA6-high share rises and the GATA6-minus-NANOG difference moves closer to the mouse reference of +18 percentage points. Score persistence and normalized coexpression separately. The simulated marker calls, experimental stain classes and anatomical masks differ.
+
+Report within-embryo ligand variability, cavity volume and dominant share, radial cavity position, envelope and cell anisotropy, sampled exterior cavity area or share, hydraulic crossings, and the strictly inside connected component. Measure retention of the fully inside founders present at the common 32-cell state by counting their covered descendants and fully covered families at time 20. Preserve the existing soft seal and report containment separately from dominance. Apply the native volume, ligand and water budget checks. This is a two-history independent test at the registered mechanical step.
+
+[Prior coupling test](mouse_blastocyst_erk_bidirectional_assessment.md) · [Mouse marker and geometry targets](mouse_blastocyst_targets.md)

@@ -1,0 +1,45 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-ternary-stable-20261108",
+  "alpha": 1.0,
+  "spacings": [
+    0.02,
+    0.01
+  ],
+  "clocks": [
+    5e-05,
+    2.5e-05
+  ],
+  "seeds": [
+    0.0,
+    0.001
+  ],
+  "delta": 0.03,
+  "radius": 0.45,
+  "end": 6.0,
+  "interval": 0.25,
+  "workers": 4,
+  "limits": {
+    "reference": 1e-10,
+    "simplex": 1e-10,
+    "energy_increase": 1e-12,
+    "paired_field": 0.002,
+    "paired_position": 0.002,
+    "paired_angle": 0.5,
+    "mesh_field": 0.03,
+    "mesh_position": 0.015,
+    "mesh_angle": 2.0,
+    "minimum_displacement": 0.05,
+    "sharp_position": 0.03,
+    "position_error_ratio": 0.25,
+    "late_rate": 0.001,
+    "sharp_angle": 5.0,
+    "tangent_band_difference": 2.0,
+    "absent_phase": 1e-12,
+    "seed_growth": 1.01,
+    "seed_final_ratio": 0.1,
+    "local_slope": -1e-08,
+    "local_growth": 1e-08
+  },
+  "developmental_integration_allowed": false,
+  "new_developmental_histories": 0
+}

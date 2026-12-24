@@ -1,0 +1,74 @@
+{
+  "version": "receptor-split-plasticity-v1",
+  "registered_by": "Claude session, 21 November 2026, on the user's go-ahead to write the runner and register. Built from docs/receptor_split_plasticity_protocol_DRAFT.md with the changes listed under changes_from_draft.",
+  "question": "Does making the NANOG-repressed (FGFR1-like) receptor term state-independent remove the circuit's symmetry-breaking window, and does any receptor law give the experimental direction of plasticity (G-high, PrE-like, cells redirectable by ERK inhibition; N-high, Epi-like, cells not redirected by excess ligand)?",
+  "literature_basis": "FGFR1 pan-ICM and critical for PrE, FGFR2 later and PrE-biased (Kang et al. 2017 doi:10.1016/j.devcel.2017.05.003; Molotkov et al. 2017 doi:10.1016/j.devcel.2017.05.004). Epiblast precursors less plastic than PrE precursors (Grabarek et al. 2012 doi:10.1242/dev.067702); PrE->Epi but never Epi->PrE in live imaging (Xenopoulos et al. 2015 doi:10.1016/j.celrep.2015.02.010); 4 h FGF/ERK inhibition before E3.75 converts almost all ICM cells to Epi (Bessonnard et al. 2017 doi:10.1038/s41598-017-12120-0). The literature fixes only a direction; no model-unit dose or time is calibrated. This is a qualitative development check, not a blind quantitative prediction.",
+  "model": "16 cells in one finite shared ligand pool (MeanLigandCircuit) with the De Mot tristable cell and fixed parameters from docs/fresh_identity_protocol.json. Cell law replaced by embryo/receptor_variants.ReceptorVariantCircuit. No division, mechanics, noise or stage. Uncalibrated model units.",
+  "reference": "The exact uniform equilibrium of the published law at external source 0.00516 per unit capacity, found by Newton from the identity-window-hold-v1 shared/0.00516/uniform/BDF seed record. Each removed feedback term is fixed at its value at this reference (G*, N*), so the reference is an exact uniform equilibrium of every variant.",
+  "variants": {
+    "published": "GATA6->R on, NANOG-|R on",
+    "fgfr1_constant": "GATA6->R on, NANOG-|R term fixed at reference (literature-motivated)",
+    "fgfr2_constant": "GATA6->R term fixed at reference, NANOG-|R on",
+    "constant": "both receptor production terms fixed at reference"
+  },
+  "part_a": {
+    "continuation": "Natural continuation of the uniform equilibrium from the reference down to source 0 and up to 0.012 on a 2.5e-5 grid; Newton tolerance 1e-13 (accepted <=1e-10); on failure approach the grid point in halving substeps down to 1e-7, else record a fold or branch end and stop that direction. Only the branch through the reference is followed.",
+    "window": "Grid points where the largest real eigenvalue of the uniform-mode Jacobian (5x5: cell plus shared ligand) is negative and that of the single-cell Jacobian at fixed ligand (cell-differing, zero-sum modes) is positive. Edges bisected on that joint condition to 1e-7.",
+    "dynamic_confirmation": "For the first window of each variant: start at the continued uniform equilibrium at the window midpoint, multiply receptor R by 1 + 1e-4*profile for profiles alternating_plus/minus and long_plus/minus, hold the source constant, integrate to 2500 with BDF and Radau. Report fitted contrast growth rate (t 50-600, contrast in 1e-14..1e-2), final states, final contrast and the number of distinct end states (G,N rounded to 1e-3)."
+  },
+  "part_b": {
+    "starting_states": "Full final states (t = 1200) of identity-window-withdrawal-v1 '{profile}-abrupt-sham-{solver}' for alternating_plus, alternating_minus, long_plus, long_minus, each solver from its own parent; integrated production/loss counters reset, physical ligand kept. Two distinct compositions (8:8 and 5:11) on one graph, not independent embryos.",
+    "boxes": "G-high: G>=1.80 and N<=0.20. N-high: N>=1.60 and G<=0.20 (set from the reported withdrawal endpoint ranges, so outcome-informed). Otherwise unresolved. Boxes are readouts only.",
+    "schedule": "Relax 0-600 under the variant law, no added source. Then challenge from 600 for d in {5, 20, 100}: inhibit (ERK activation multiplied by 0), excess (uniform added source 0.008 per unit capacity, the identity-high-source-ramp-v1 peak) or excess_double (0.016); then follow-up for 600 after the challenge ends with the variant law and no added source. Sham continues unchanged from 600 to 1300 and is read at 600+d+600 for each d. Ligand dynamics always on.",
+    "paths": "4 variants x 4 starting states x (1 sham + 3 challenges x 3 durations) x 2 solvers = 320"
+  },
+  "primary_readouts": {
+    "maintenance": "Per variant, the number of originally G-high and N-high cells still in their box at t = 600 of the sham relaxation, pooled over the four starting states.",
+    "p_GN(d)": "Among cells G-high at start and at relaxation end (same variant, same starting state, sham path), the fraction in the N-high box at the end of follow-up after inhibition of duration d. BDF primary; solver agreement is a gate.",
+    "p_NG(d)": "Among cells N-high at start and at relaxation end, the fraction in the G-high box at the end of follow-up after excess ligand 0.008 of duration d. Also report p_NG_double for 0.016.",
+    "A(d)": "p_GN(d) - p_NG(d); literature direction A > 0. Undefined if either denominator is zero.",
+    "also_report": "Every cell's G, N, R, E and box at start, relaxation end, challenge end and follow-up end; shared ligand; whether boxes are constant over the last 100 units of follow-up; Part A branch tables, folds and windows; dynamic confirmation results."
+  },
+  "interpretation_fixed_before_outcomes": [
+    "published A(d) <= 0 for all d and fgfr1_constant A(d) > 0 for some d: receptor wiring explains the wrong-direction lock; adopt FGFR1-constant wiring for further identity work, subject to Part A.",
+    "No variant gives A(d) > 0: the lock is not in the receptor law; next test G autoactivation strength.",
+    "published already gives A(d) > 0: the withdrawal asymmetry came from leaving endogenous ligand on, not from the attractors; revise the review framing.",
+    "A variant keeps fewer than half of either original box through relaxation: the two-state profile depended on the removed feedback; report as a finding; its A(d) is reported but not interpreted.",
+    "Inhibition is complete while excess ligand is a finite dose, so A(d) is directional only; the double-dose arm reports dose sensitivity."
+  ],
+  "numerical_gates": {
+    "integrator": "BDF and Radau, rtol 1e-10, atol 1e-12, max_step 1.0, sampled every 5; segments integrated separately at every schedule change",
+    "solver_path": "max |BDF - Radau| over sampled physical state, normalised by the cell upper bounds and ligand bound (basal+vsf+0.016)/kdf, <= 1e-6",
+    "labels": "no BDF/Radau disagreement in any reported box",
+    "budget": "relative shared-ligand budget residual (including added source) <= 1e-9",
+    "physical_box": "slack <= 1e-9 against the variant cell upper bounds and source-adjusted ligand bound",
+    "continuation": "max uniform-equilibrium residual <= 1e-10",
+    "success": "all 320 Part B paths and all dynamic-confirmation paths complete and saved"
+  },
+  "changes_from_draft": [
+    "Reference changed from the window-hold seed state (t = 500, residual 2.6e-5) to the exact published-law uniform equilibrium at 0.00516 (G 1.674547, N 0.751361, R 3.274970, E 0.319857, F 0.066252; residual 4e-16), so the shared equilibrium claim is exact. The four disclosed draft eigenvalues were computed at the seed state.",
+    "Window edges are bisected on the joint condition, not only the cell-differing eigenvalue.",
+    "Dynamic confirmation starts at the continued uniform equilibrium instead of a source ramp from the parent initial cell, so each variant is confirmed on the branch Part A analysed.",
+    "The published-window forecast item is removed from scoring: a smoke run (below) observed it."
+  ],
+  "pre_registration_disclosures": [
+    "Draft-stage single-point eigenvalues at the seed state, source 0.00516: published +0.0244, fgfr1_constant -0.2081, fgfr2_constant -0.0001, constant -0.2401.",
+    "Smoke runs (code-path checks with --smoke, scratch output, not study results): Part A for the published law only, giving its window 0.0051236-0.0052028 (no folds); Part B for published and constant laws with 10-unit relaxation, 5-unit challenge and 10-unit follow-up (64 paths), plus 8 seeded published paths to t = 20. All smoke gates passed (budget 6e-15, solver path 1.2e-8, no label disagreements). Part B smoke metrics were not inspected.",
+    "Parent withdrawal outcomes (G-high retained; coexpressing became N-dominant) and the endpoint value ranges used for the N-high box were known."
+  ],
+  "forecast_probabilities": {
+    "fgfr1_constant_has_window_in_0_to_0.012": 0.25,
+    "constant_has_window_in_0_to_0.012": 0.15,
+    "fgfr1_constant_keeps_both_boxes_in_at_least_90pct_of_cells_through_relaxation": 0.40,
+    "published_p_GN_100_at_least_0.5": 0.40,
+    "published_A_positive_for_some_d": 0.35,
+    "fgfr1_constant_A_positive_for_some_d_if_scorable": 0.50,
+    "fgfr1_constant_p_GN_100_greater_than_published": 0.55,
+    "every_variant_keeps_G_high_cells_under_inhibition_d5": 0.70,
+    "all_numerical_gates_pass": 0.85
+  },
+  "forecast_removed_after_smoke": {"published_window_reproduced_to_1e-5": 0.97},
+  "resources": "One process, 2 workers, 1 thread each, nice 19, 6 GiB address space per worker (set by the runner), external hard wall 3600 s, no GPU. New output directory /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/receptor-split-plasticity-v1; overwriting refused. Pins: archive/study-launches/2026-11-21-receptor-split-plasticity/registration_pins.json, generated by benchmarks/pin_imports.py and rechecked before launch and after completion.",
+  "limits": "Uncalibrated units; no division, mechanics, noise or stage; the literature direction is a late-specification property and A > 0 is necessary, not evidence of timing. Fixing a term at the reference preserves the reference but changes every other state's receptor level; it is not a two-receptor model with measured kinetics. Only the uniform branch through the reference is continued. Four starting profiles are two compositions on one graph.",
+  "stop": "Run the registered paths once. No change to variants, boxes, doses, durations, clocks or criteria after any outcome. Follow-ups are registered separately."
+}

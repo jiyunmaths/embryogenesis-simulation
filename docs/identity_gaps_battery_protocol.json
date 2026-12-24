@@ -1,0 +1,110 @@
+{
+  "version": "identity-gaps-battery-v1",
+  "registered_by": "Claude session, 22 November 2026, before any outcome of this battery was seen; pins in archive/study-launches/2026-11-22-identity-gaps-battery/registration_pins.json",
+  "authorization": "The user asked on 22 Nov to 'perform tests as many as possible to narrow down these gaps in one go'. I read that as the go-ahead to register and run without separate approvals; this departs from the usual separate register/run go-aheads and is disclosed here.",
+  "question": "Within the qualified g1_n3_L shared-pool circuit, (1) what kind of cell-to-cell variation can weaken the exact inverse NANOG/GATA6 ordering to the observed per-embryo Spearman range, and (2) does the population restore its composition after Saiz-type removal or addition of committed cells?",
+  "gaps_addressed": {
+    "gap_2_inverse_ordering_and_coexpression": "T1, T2, T4, T5",
+    "gap_4_population_repair": "T3",
+    "not_addressed": "Gap 1 (prediction excluded from fitting) needs new data or the reserved late outcomes; gap 3 (origin of first difference) needs verified forecast-time ICM annotations; gap 5 (physical clock) needs a calibration; gaps 6-8 (TE/ICM decision, 3D integration, sorting and cavity) need model extensions or GPU 3D runs. None is attempted here."
+  },
+  "model": {
+    "arm": "g1_n3_L (Kag2 0.55, vsn2 3, Kaf rescaled to 10.388), published receptor law, 16-cell shared pool dF/dt = mean(vsf hill(N; Kaf, 4)) - kdf F, kdf 0.0825, vsf 0.6, basal 0.",
+    "parents": "identity-window-withdrawal-v1 abrupt-sham endpoints (alternating_plus = 8:8, long_plus = 5:11), relaxed 600 units in the arm as in heterogeneity-noise-corrected-v1.",
+    "boxes": "G-high G >= 1.8 and N <= 0.2; N-high N >= 1.6 and G <= 0.2.",
+    "integration": "solve_ivp BDF (Radau on a subset), rtol 1e-12, atol 1e-14, max_step 1, samples every 5 units; production and loss integrals carried for the ligand budget."
+  },
+  "observable": {
+    "rho": "Spearman rank correlation of G and N across the cells of one population at one time. Before ranking, sorted neighbours whose difference is at most 1e-9 times the larger magnitude (floor 1e-14) are collapsed into one tie group (average ranks). Undefined if either marker has a single tie group.",
+    "cluster_bound": "The expected rho if cells are ordered between box clusters but randomly within each cluster: covariance of cluster mean ranks over the rank variance (n^2-1)/12. For 8 G-high / 8 N-high it is -0.7529; for 5 / 11 it is -0.6471. Exact zeros (e.g. from noise clipping) create ties and push rho below the bound.",
+    "observed_reference": "From JOINT_MARKER_RESULTS.md (early Saiz litters, already used adaptively): litter/arm means -0.728 to -0.393; individual embryos -0.830 to -0.287. The experimental populations include coexpressing cells and differ in size and stage; this is a reference band, not a fitted target."
+  },
+  "design_stage_analysis": {
+    "note": "Computed before registration from existing qualified relaxed states (exposure/requalify sham at t = 600) and the arm Jacobian. These are model properties, not outcomes of this battery.",
+    "monotonicity": "The cell circuit is cooperative in the order (G, R, E up; N down) and increasing in the ERK scale (heterogeneity-noise-corrected-v1 gate). Gain heterogeneity therefore orders steady states and forces rho = -1.",
+    "capacity_sensitivity": "At fixed F, scaling vsg1, vsg2, vsn1, vsn2 together by c moves (G, N) by (+2.11, -0.13) in G-high cells and (-0.0004, +3.86) in N-high cells (8:8), opposite signs in both clusters, so the linear prediction is rho = -1.",
+    "two_axis_sensitivity": "Independent G-side (a) and N-side (b) scalings with equal CV give a within-cluster linear correlation of -0.92 (G-high) and -0.99 (N-high); predicted population rho -0.99 (8:8), -0.99 (5:11).",
+    "linear_noise_approximation": "Within-cluster stationary G-N correlation from the Lyapunov equation at fixed F: -0.25 (G-high) and -0.01 (N-high) in 8:8; -0.15 and -0.02 in 5:11. Mapped to Spearman (6/pi asin(r/2)) and combined with the cluster bound: predicted population rho -0.783 (8:8) and -0.657 (5:11), independent of omega to first order.",
+    "relaxation": "Slowest cell eigenvalues -0.45 (G-high, 8:8) and -0.67 (G-high, 5:11); the next are -1.0 to -1.4.",
+    "fold_fraction": "With q_G ~ 0 and q_N = 0.011156, F = (q_N/kdf) f_N; the single-cell fold u_f = 0.027714 at e = 1 is F = 0.05701, so f_fold = 0.4216."
+  },
+  "T1": {
+    "design": "Per-cell variation drawn once per population (numpy default_rng([20261123, 1, source, level x 1000, start, draw])): 'gain' = lognormal ERK scale; 'capacity' = one lognormal factor on vsg1, vsg2, vsn1, vsn2; 'two_axis' = independent lognormal factors on (vsg1, vsg2) and on (vsn1, vsn2). CV in {0.05, 0.10, 0.20}, mean 1. 16 populations per (source, CV, start), BDF; Radau on draws 0-3. Relax 0-600 from the parent; read rho at 300 and 600.",
+    "paths": 360
+  },
+  "T2": {
+    "design": "Identical cells. The parent's G, N, R of each cell are multiplied by independent lognormal factors (CV 0.10) and E likewise, clipped to [0, 1] (rng [20261123, 2, start, draw]). Relax 0-600; read rho at t = 0, 0.5, 1, 2, 5, 10, 20, 50, 100, 300, 600. 16 populations per start, Radau on draws 0-3.",
+    "paths": 40
+  },
+  "T3": {
+    "design": "ERK-gain CV in {0, 0.10, 0.20} (rng [20261123, 3, cv x 1000, start, draw]); CV 0 has one population, others 16. Relax 0-600, then remove the k lowest-index cells of one box class or add k cells at that class's mean relaxed state (ERK scale 1), and continue to 1800. Operations: 8:8 sham, remove_N 1/2/3/4, remove_G 2/4, add_N 4/8, add_G 4/8; 5:11 sham, remove_N 4/6/8, remove_G 2/4, add_N 4/8, add_G 4/12. Radau on CV 0 and draws 0-1. If a class is too small after relaxation the path is recorded as skipped and excluded from items.",
+    "readout": "Kept original cells' end boxes (t = 1800) compared with the matched sham's end boxes (same start, CV, draw); f_N_end = N-high fraction among all cells present at 1800.",
+    "paths": 798
+  },
+  "T4": {
+    "design": "Chemical-Langevin noise as in heterogeneity-noise-plasticity-v1 (G, N, R noisy; ERK and pool deterministic; zero clipping counted), omega in {1000, 300, 100}, 16 populations of 16 cells per (start, omega) from the BDF parent, Euler-Maruyama fine step 0.0025 and coarse 0.005 from paired increments (rng [20261123, 4, start, omega]). Snapshots (instantaneous) at 300 and 600.",
+    "jobs": 6
+  },
+  "T5": {
+    "design": "Post-processing of the CV 0 T3 sham relaxed state (t = 600) of each start: G and N multiplied by independent lognormal factors with CV in {0.05, 0.10, 0.20, 0.40}, 256 replicates (rng [20261123, 5])."
+  },
+  "interpretation_fixed_before_outcomes": {
+    "T1g_gain_exact_inverse": "CONSISTENCY (forced by monotonicity). Every BDF gain population has rho = -1 at t = 600 and keeps its starting boxes.",
+    "T1c_capacity_inverse": "Mean rho <= -0.95 at t = 600 for capacity heterogeneity at every CV in both starts.",
+    "T1x_two_axis_inverse": "Mean rho <= -0.95 at t = 600 for two-axis heterogeneity at CV 0.05 and 0.10 in both starts.",
+    "T2a_start_at_cluster_bound": "CONSISTENCY. At t = 0, the mean rho is within 0.05 of the mean cluster bound in both starts.",
+    "T2b_inverse_within_10": "In both starts, the mean rho first reaches <= -0.95 at a sampled time <= 10.",
+    "T4n_noise_matches_LNA": "At omega 300, t = 600, the mean rho is within 0.08 of the linear-noise prediction (-0.783 for 8:8, -0.657 for 5:11) in both starts.",
+    "T5m_measurement_at_bound": "CONSISTENCY. At measurement CV 0.10, the mean rho is within 0.02 of the cluster bound in both starts.",
+    "T1band88_none_in_band": "For 8:8, none of gain 0.10, capacity 0.10, two-axis 0.10, noise omega 300 (t = 600) and measurement 0.10 has a mean rho inside the observed litter band [-0.728, -0.393].",
+    "T1band511_noise_and_measurement_in_band": "For 5:11, both noise omega 300 (t = 600) and measurement 0.10 have a mean rho inside the litter band.",
+    "T3a_identical_all_or_none_at_fold": "CV 0, remove_N: if the nominal post-removal N-high fraction exceeds 0.4216 + 0.01, no kept cell changes box versus sham; if below 0.4216 - 0.01, every kept G-high cell converts to N-high and none converts N to G. (8:8 k = 2, f 0.4286, is inside the margin and not scored.)",
+    "T3b_heterogeneous_partial": "Over CV 0.10 and 0.20 populations of the remove_N operations with nominal fraction below 0.4216 - 0.01, at least 75% show partial conversion (at least one kept sham-G-high cell converts and at least one stays).",
+    "T3s_setpoint_0.40_0.60": "Over the same populations, at least 75% end with f_N_end in [0.40, 0.60].",
+    "T3c_G_removal_no_change": "No kept cell differs from its sham end box after any remove_G operation, at any CV.",
+    "T3d_N_addition_no_change": "No kept cell differs from its sham end box after any add_N operation, at any CV.",
+    "T3e_G_addition_converts_identical": "CV 0: after each add_G operation with nominal N-high fraction below 0.4216 - 0.01 (8:8 k = 4, 8; 5:11 k = 12), every kept sham-G-high cell converts to N-high.",
+    "reading": "If T1g, T1c and T1x hold and only noise reaches the cluster bound, the rigid inverse ordering is a property of deterministic mutual repression, and weaker experimental correlations need within-lineage variation not slaved to the dominant regulator (intrinsic or measurement noise) or cells between the clusters. Observed means less negative than the cluster bound (-0.75 / -0.65) would then point to coexpressing or intermediate cells, which this arm lacks. If T3c and T3d hold while T3a/T3e hold, composition repair is one-directional: it restores an N-high fraction falling below the fold set point by converting G-high cells, and does not restore G-high losses or respond to N-high additions. Saiz et al. report compensation toward the deficient lineage in both directions; that comparison is qualitative and not scored."
+  },
+  "reported_not_scored": "T1 values at every CV and t = 300; box retention and unboxed cells; rho tie sensitivity; T2 full curves; T3 per-operation conversion counts, f_N_end distributions, raw relaxation-to-end changes and skipped paths; T4 omega 1000 and 100 and t = 300, coarse values, composition; T5 at all CVs.",
+  "numerical_gates": {
+    "per_part": "T1, T2, T3 and T4 qualify separately; T5 is post-processing of T3.",
+    "T1": "all paths complete; BDF/Radau max normalised state difference <= 1e-6 on common samples and no time-grid mismatch; 0 box disagreements at t = 600; ligand budget <= 1e-9; physical slack <= 1e-9 against max(upper bound, starting value) per variable; end rate (max |rhs|/upper bound) <= 1e-6 at t = 600; |rho(relative tie 1e-9) - rho(relative tie 1e-6)| <= 0.05 in every population.",
+    "T2": "complete; solver path <= 1e-6; 0 box disagreements at the snapshots; budget and slack (as T1) <= 1e-9; tie sensitivity <= 0.05 at t <= 10.",
+    "T3": "complete (skipped paths count as complete); solver path <= 1e-6; 0 box disagreements at t = 1800; budget and slack (as T1) <= 1e-9; boxes unchanged between 1700 and 1800 in every path; end rate <= 1e-4; CV 0 shams relax to 8:8 and 5:11.",
+    "T4": "complete; |mean rho fine - coarse| <= 0.05 for every (start, omega, snapshot); no clipped update of G, N or R from a value >= 0.01; no E clip."
+  },
+  "forecast_probabilities": {
+    "T1g_gain_exact_inverse": 0.95,
+    "T1c_capacity_inverse": 0.8,
+    "T1x_two_axis_inverse": 0.7,
+    "T2a_start_at_cluster_bound": 0.85,
+    "T2b_inverse_within_10": 0.7,
+    "T4n_noise_matches_LNA": 0.55,
+    "T5m_measurement_at_bound": 0.95,
+    "T1band88_none_in_band": 0.75,
+    "T1band511_noise_and_measurement_in_band": 0.7,
+    "T3a_identical_all_or_none_at_fold": 0.8,
+    "T3b_heterogeneous_partial": 0.6,
+    "T3s_setpoint_0.40_0.60": 0.55,
+    "T3c_G_removal_no_change": 0.85,
+    "T3d_N_addition_no_change": 0.85,
+    "T3e_G_addition_converts_identical": 0.8,
+    "T1_gates_pass": 0.9,
+    "T2_gates_pass": 0.9,
+    "T3_gates_pass": 0.8,
+    "T4_gates_pass": 0.85
+  },
+  "forecast_scoring_notes": "Scored from result.json items and qualified flags. Not a blind test of biology: the observed band comes from data already used. Consistency items (T1g, T2a, T5m) are reported apart from the informative items. Several forecasts lean on the design-stage linear analysis, so they test that analysis against full nonlinear runs.",
+  "pre_registration_disclosures": [
+    "Designed after the gap summary of 22 Nov, using the qualified heterogeneity-noise-corrected-v1 machinery (module C configure) without editing any pinned runner.",
+    "The design-stage analysis above was computed on existing qualified states before registration.",
+    "A smoke run (2 draws, 2 populations, omega 300 only) was made before registration to test the code; only gate values and timings were printed; its outputs are deleted. Draws 0-1 of the smoke coincide with draws 0-1 of this run.",
+    "After the smoke run, two gate definitions were corrected before registration (gate values only were seen): (a) physical slack is measured against max(upper bound, starting value) per variable, because capacity factors below 1 and the T2 perturbations put starting states above the scaled bound and that box is forward invariant (smoke slack 0.36 and 0.11 at t = 0); (b) tie collapsing uses a relative tolerance (1e-9 primary, 1e-6 sensitivity), because the absolute 1e-6 tolerance merged real differences among G values near 1e-4 in N-high cells (smoke T2 tie shift 0.15). A second smoke of T1, T2 and T3 (gate values only) followed; its assessment step exposed a bug (an excluded part with zero tasks counted as complete), fixed by requiring at least one task, and the saved smoke rows were re-assessed without rerunning. All T1-T3 gates passed; T4 gates had passed in the first smoke. Both smoke outputs are deleted.",
+    "During the smoke run I changed T3's readout from 'relaxed box versus end box' to 'versus the matched sham end box', so slow settling that happens anyway is not counted as a perturbation effect. No outcome was seen.",
+    "Tests: tests/test_identity_gaps_battery.py (8 tests)."
+  ],
+  "resources": "CPU only, nice 19, 4 workers, OMP/OpenBLAS/MKL threads 1, no GPU; timeout 4 h. Output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-gaps-battery-v1.",
+  "limits": "16 cells, shared pool, no space, no receptor uptake, one arm with no coexpressing steady state; heterogeneity in one or two factors; Langevin noise with zero clipping; measurement noise is multiplicative and uncalibrated. The Saiz comparison is qualitative. No held-out Saiz data, reserved NG-1/3 arrays or quarantined NG-6 are used.",
+  "stop": "One run. Failures are preserved; no rescue after outcomes."
+}

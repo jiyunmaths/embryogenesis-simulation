@@ -1,0 +1,68 @@
+{
+  "version": "identity-mode-ramp-refinement-v1",
+  "scope": "Fixed 16-cell ring and finite shared-pool De Mot regulatory model; uniform externally supplied ligand source, no physical development, experimental fit or biological identity claim.",
+  "parent": "docs/fresh_identity_protocol.json",
+  "parameters": "Use parent parameters, ligand_parameters and coexpressing initial_cell without modification; initial signal is parent common_signal S0.",
+  "contexts": [
+    "shared",
+    "ring"
+  ],
+  "cells": 16,
+  "capacity_per_cell": 1.0,
+  "ring_edge_conductance": 0.0825,
+  "map_edge_conductances": [
+    0.0,
+    0.04125,
+    0.0825,
+    0.165
+  ],
+  "equilibrium_input_parameter": "F held only to parameterize a coexpressing intracellular equilibrium; derive external source u=kdf*F-q(N). Compute full endogenous ligand-inclusive eigenmodes at fixed u; continuation stops on failure and is not an exhaustive branch search.",
+  "equilibrium_signal_min": 0.05,
+  "equilibrium_signal_max": 0.08,
+  "equilibrium_signal_increment": 0.00025,
+  "root_residual_limit": 1e-10,
+  "root_jump_box_normalized_limit": 0.1,
+  "ramp": {
+    "source_max_per_capacity": 0.0015,
+    "rise_end": 100.0,
+    "hold_end": 200.0,
+    "fall_end": 300.0,
+    "end": 400.0
+  },
+  "source_interpretation": "uniform externally imposed ligand source per unit capacity and model time; source-free baseline and full endogenous production/loss retained; not imposed F or calibrated FGF4 concentration.",
+  "profiles": [
+    "uniform",
+    "common",
+    "alternating_plus",
+    "alternating_minus",
+    "long_plus",
+    "long_minus"
+  ],
+  "seed": "receptor concentration multiplied by 1+0.0001*profile, exactly matched across contexts, signs and forcing; no continuous noise or imposed cell identity",
+  "receptor_seed_amplitude": 0.0001,
+  "forcing_arms": [
+    "baseline",
+    "ramp"
+  ],
+  "solvers": [
+    "Radau",
+    "BDF"
+  ],
+  "relative_tolerance": 1e-10,
+  "absolute_tolerance": 1e-12,
+  "maximum_step": 1.0,
+  "sample_interval": 2.0,
+  "cases": 48,
+  "finite_time_modes": "Integrate 4x4 shared transverse and 5x5 ring modes m=0..8 around the common nonautonomous reference; normalize by declared positive state scales; report instantaneous spectra and propagator singular gains, not probabilities.",
+  "readout": "Sustained anticorrelated contrast requires normalized G and N ranges >0.001 and negative centered G/N covariance throughout sampled 380..400; report amplitudes and peak/endpoint separately. This is not the strict fresh marker-band criterion or a lineage label.",
+  "numeric_gates": {
+    "max_box_normalized_solver_difference": 1e-06,
+    "max_relative_ligand_budget_residual": 1e-09,
+    "uniform_cell_spread": 1e-10,
+    "physical_box_slack": 1e-09,
+    "max_full_spectral_match": 1e-07
+  },
+  "forecast": "At baseline the homogeneous coexpressing root is stable in the previously examined local and shared modes. Exact-uniform deterministic starts remain uniform. A spatially uniform source may drive common-state change, but mixed identity from the tiny seeds is uncertain. Failures and numerical disagreement remain outcomes.",
+  "stop": "Exactly one full tenfold tighter repeat; retain any remaining gate failure and do not loosen thresholds or search tolerances.",
+  "refinement_context": "Registered after the original 48-case and 40-mode run failed the ligand-budget gate at 2.881402363256335e-9 versus 1e-9. Repeat all paths and mode propagators with only both solver tolerances tightened tenfold. All scientific inputs, stopping times and original numerical gates remain fixed; retain the original run and both outcomes. This is numerical qualification, not a blind independent scientific replication."
+}

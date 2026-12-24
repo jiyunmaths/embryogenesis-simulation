@@ -1,0 +1,92 @@
+{
+  "version": "noise-transition-timing-v1",
+  "date": "2026-11-13",
+  "question": "Do saved reference-input changes precede the noisy donor and deterministic-probe transitions, or mainly follow donor profile changes and secretion feedback?",
+  "scope": "Exploratory saved-array analysis of qualified crossover; no integrations, new preparations, fits or claims of temporal causality.",
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-host-input-cross-v1",
+    "hashes": {
+      "registration.json": "351165f8ac54eef08222d6266928c4e62bda61c1624384e241b684e0959f9f69",
+      "result.json": "21b9fbcd1f01eabb419fb07a9501541ca2ed4590bdb5cfd1b6b7852673c5a404",
+      "initial.npz": "fd23044ae56654db018170bea5588f652a34f626f6fbb0e364574ec9ea238553",
+      "h2-reference.npz": "9c6d4dc31950b8a20c503ab14847796d96d6bb2f78bb34879b331f1277ab86bf",
+      "h2-probe.npz": "f5c622c0e17f6b8ec1b637f915965a205a754b3b07eddeada44379e093889f23",
+      "h4-reference.npz": "88d37e6d32e7a92459107b3c18d194a546182a335fa009053d05a0670d4c1b35",
+      "h4-probe.npz": "e7ea7775e3a24bdd19f548ef57d70cb4d773a27843bafd1792fdcc37c34d3d8a",
+      "independent_audit.json": "9138cf05c9eab5286ddbe48d7d926f985e8a8ed26579655ec0b86323fcf023af",
+      "verification.json": "f35322e4c5189dcd58ebe26387e24c727466aa516ad239109b47e4fc7ff3e375"
+    }
+  },
+  "variants": {
+    "primary": {
+      "fraction": 0.05,
+      "dwell": 5
+    },
+    "marker_2p5": {
+      "fraction": 0.025,
+      "dwell": 5
+    },
+    "marker_10": {
+      "fraction": 0.1,
+      "dwell": 5
+    },
+    "dwell_3": {
+      "fraction": 0.05,
+      "dwell": 3
+    },
+    "dwell_10": {
+      "fraction": 0.05,
+      "dwell": 10
+    }
+  },
+  "event_rule": "First run of dwell consecutive qualifying saved samples, including exact initial state at 100. Run-start interval (previous sample,current sample]; confirmation at last sample in the run. No interpolation. Initial run left-censored. No confirmed run right-censored at last confirmable run start. Report transients separately from registered endpoint bands.",
+  "events": {
+    "donor_noisy_exit": "Noisy reference central host outside original N-dominant band.",
+    "donor_noise_free_exit": "Noise-free reference host outside original N band.",
+    "probe_noisy_input_noise_off_exit": "Noise-free host probe under noisy reference input outside N band.",
+    "probe_noise_free_input_noise_on_exit": "Noisy host probe under noise-free reference input outside N band.",
+    "probe_noisy_input_noise_off_G": "Noise-free probe under noisy input enters original G-dominant band.",
+    "probe_noise_free_input_noise_on_G": "Noisy probe under noise-free input enters original G band.",
+    "input_history_divergence": "Absolute noisy minus noise-free input >=fraction times common initial host F.",
+    "donor_profile_divergence": "Maximum absolute noisy minus noise-free donor G/N difference, normalized by original activity bounds, >=fraction.",
+    "input_topology_difference": "Enclosed minus one-sided noisy-reference host input >=fraction times common initial F; same marker retained on both topology rows.",
+    "donor_secretion_drop": "Noisy donor secretion q(N) <=(1-fraction) times initial q(N), using pinned source law.",
+    "input_drop": "Noisy input <=(1-fraction) times initial host F."
+  },
+  "comparisons": {
+    "input_vs_donor": [
+      "input_history_divergence",
+      "donor_noisy_exit"
+    ],
+    "profile_vs_input": [
+      "donor_profile_divergence",
+      "input_history_divergence"
+    ],
+    "input_vs_probe": [
+      "input_history_divergence",
+      "probe_noisy_input_noise_off_exit"
+    ],
+    "donor_vs_probe": [
+      "donor_noisy_exit",
+      "probe_noisy_input_noise_off_exit"
+    ],
+    "secretion_vs_donor": [
+      "donor_secretion_drop",
+      "donor_noisy_exit"
+    ],
+    "drop_vs_donor": [
+      "input_drop",
+      "donor_noisy_exit"
+    ],
+    "topology_vs_donor": [
+      "input_topology_difference",
+      "donor_noisy_exit"
+    ]
+  },
+  "ordering": "Primary comparisons require both events observed at both solver steps. Union each event interval over h2/h4. A precedes B only if A upper <= B lower; reversed analogously. Overlap is unresolved; any censored event or step-presence disagreement is counted separately, never dropped from denominator24. Report lag intervals and midpoint medians descriptively.",
+  "windows": "Ten saved samples immediately before noisy-donor exit and ten starting at exit; require complete windows. Evaluate actual input, G/N, secretion, -kdf*F and conservative neighbor flux from saved references, plus noise-free counterparts at the same absolute times. Also retain fixed 101\u2013120 and 281\u2013300 input means.",
+  "representative": "Smallest original population ID, fixed before event calculations, with all event counts retained; no favorable trace selection.",
+  "replication": "24 paired reused stochastic preparations, not cells/thresholds/timesteps as independent histories. All same original IDs, both levels and topologies. No new developmental histories.",
+  "prior_exposure": "Parent endpoint classes and input means inspected previously; all timing outcomes uncomputed when these markers were fixed. This is retrospective mechanism diagnosis, not prospective prediction.",
+  "stop": "Five fixed marker/dwell settings only. No extra threshold, duration, seed, smoothing, interpolation or integration after outcomes. Temporal precedence is descriptive, not proof of initiation or feedback causality."
+}

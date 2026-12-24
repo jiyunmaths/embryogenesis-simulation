@@ -1,0 +1,1143 @@
+{
+  "version": "identity-partition-robustness-v1",
+  "date": "2026-11-14",
+  "question": "Do established selected G/N choices survive one explicitly opposed but conservative gene-amount partition after birth?",
+  "scope": "Same fixed first6 reused chemical preparations; no new formation, histories, kinetic search, physical3D division or empirical prediction.",
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-next-v1-relaunch1",
+    "hashes": {
+      "registration.json": "4292170fbd80797d2ca9c6bd28907221cf81d986d3f088f7a9bcc0826a091f80",
+      "result.json": "d74ac77352cecaa745502c8b739f5704e45cae7f1c38fe0a9f1f17de91bb18fd",
+      "case_index.json": "fe2660f4881e715a3ec61143b9d8c24fedfdcba2f2814103625f443d09f51a37",
+      "sources.json": "b87ca0a8c41262b9017144de5735a937409fb4623508f3dc3add7763069276a9",
+      "independent_audit.json": "d5577f7c6d587f51cffbabea7e2ba9752bd9af8e8f8b96a7329ef2b548ec9e8b",
+      "verification.json": "096c7376371a117573a435edbe6302c20e273a0f6667c4fde77cccae902063e2",
+      "documentation_review.json": "c05d391941ec0f355e342c000a89ef3dd1325d507cb6bf8af367c334685a7f61",
+      "manifest.json": "19e64c994c1c451f62f7f9fa1a157044eb3f001dc6b43242b0d371193c01ef6b"
+    }
+  },
+  "inputs": [
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 0,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p00-pulse-native_no_birth-BDF.npz",
+      "sha256": "659c1db8eb672417beb0e6d3c9fa2fdacdf0a42f2db5d09d37652bd3fc5a8858",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 0,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p00-pulse-native_no_birth-Radau.npz",
+      "sha256": "3f8b71f58e9510e8a75a84fb370c45f737b360ba367cb6762ddcb6c4e507b9f9",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 0,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p00-sham-native_no_birth-BDF.npz",
+      "sha256": "a667626aff01a7406dd67ccf04b3e7f6804febb9181627ab89f8566fb1250f1d",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 0,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p00-sham-native_no_birth-Radau.npz",
+      "sha256": "b2b8637ef1114ea3e3f0bb5196274772379c9986735edfaf0541dbb8f78a6532",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 1,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p01-pulse-native_no_birth-BDF.npz",
+      "sha256": "578e6f370724d015d84cacaea418d760dddc30242bb9f276d5ce94f5a7ec0749",
+      "target_parent": 12
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 1,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p01-pulse-native_no_birth-Radau.npz",
+      "sha256": "d89d063c48f3b2207ed0b81e040c96482afad55295cc1bb008ae7434ed83cac5",
+      "target_parent": 12
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 1,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p01-sham-native_no_birth-BDF.npz",
+      "sha256": "66e2184173a832f9d57da15ddaafce50c4ec50e464b4661d618c1f4871122abd",
+      "target_parent": 12
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 1,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p01-sham-native_no_birth-Radau.npz",
+      "sha256": "9ff7eeb3bd3b054f64fde2a301ba16bbe8aa165c5079eca6e05c92f7f930a37c",
+      "target_parent": 12
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 2,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p02-pulse-native_no_birth-BDF.npz",
+      "sha256": "b02f22816b2f643f88cb90f02236945feddd09bd14a3708ac1a822250b5f93b1",
+      "target_parent": 2
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 2,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p02-pulse-native_no_birth-Radau.npz",
+      "sha256": "547d66859da648ecf92c91534df6cb1ec5956c8c0d42c5f691aaf7b7e5ffff3c",
+      "target_parent": 2
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 2,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p02-sham-native_no_birth-BDF.npz",
+      "sha256": "1bbe1cc9cbe8c18c0f9127028ef1f6f4492462b64b2afcff5b8d47aa985bf28e",
+      "target_parent": 2
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 2,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p02-sham-native_no_birth-Radau.npz",
+      "sha256": "8eb5d9986996bf0f38126b499e7c0ad37b3f695f196c6c3a4ddc9491773fc18d",
+      "target_parent": 2
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 3,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p03-pulse-native_no_birth-BDF.npz",
+      "sha256": "2860f449d7966d5c769387022be477bff4d34dac06da750bc65ab5a46093278e",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 3,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p03-pulse-native_no_birth-Radau.npz",
+      "sha256": "76934dec5be7aeadf7c3eca7a1779b070703d345f4a730e783752e339b7394aa",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 3,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p03-sham-native_no_birth-BDF.npz",
+      "sha256": "8afa818e4b6d28c8e2fc282c8736d7925160c7638fc406da88c13604ece8e125",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 3,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p03-sham-native_no_birth-Radau.npz",
+      "sha256": "2b10ef5cf1ad91af75c121ae2233e2c52db86a31cfb0b70afcc66e3034385785",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 4,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p04-pulse-native_no_birth-BDF.npz",
+      "sha256": "aac8d6f6cc0d7be5328d2a218179116abb3980ca67e9eda7245dab9ae3425430",
+      "target_parent": 1
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 4,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p04-pulse-native_no_birth-Radau.npz",
+      "sha256": "bdf9ab9d1b3262daf3f11b4fd6ac8de070ff88f101d5d797fc619a01cbd43e7f",
+      "target_parent": 1
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 4,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p04-sham-native_no_birth-BDF.npz",
+      "sha256": "7ae339677093d00e8e95d9a891bbbc5fd1e16f54f00243f86ff7435493a86e80",
+      "target_parent": 1
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 4,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p04-sham-native_no_birth-Radau.npz",
+      "sha256": "4634740279792c2491be5d354415c3dd6f1b7c904798c29390c07d4c9fc4dbb3",
+      "target_parent": 1
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 5,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p05-pulse-native_no_birth-BDF.npz",
+      "sha256": "d6dddc5877dec0cdaaa64beaf7c2c73ae45f1147d70dec75f4481db3755a8172",
+      "target_parent": 11
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 5,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p05-pulse-native_no_birth-Radau.npz",
+      "sha256": "8e5305c65cdc492c70e0270b97ec11a49b52ecc2edd28999b6e093bee6467a2b",
+      "target_parent": 11
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 5,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r0-p05-sham-native_no_birth-BDF.npz",
+      "sha256": "f781c29947da08c24a6d708883f715554bad7b84860d9f1ef5ad87bc1bf20f73",
+      "target_parent": 11
+    },
+    {
+      "context": "local",
+      "source_clock": 0,
+      "pi": 5,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r0-p05-sham-native_no_birth-Radau.npz",
+      "sha256": "5f311e467e03a8af994156722865216e28d9404191461f0c735a3fa9fc269f4b",
+      "target_parent": 11
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 0,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p00-pulse-native_no_birth-BDF.npz",
+      "sha256": "7daadf8ce553470b29f6b4875007ee10fb153ac30d5ebadcdfbbee4f38127853",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 0,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p00-pulse-native_no_birth-Radau.npz",
+      "sha256": "f7929fa77ba2433b8c2d48e52fe24e3c29115949060863d718f4232b33b47481",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 0,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p00-sham-native_no_birth-BDF.npz",
+      "sha256": "a705267843947a5037f5e7413e28b822c22312ce6091fa8ed675fd205d2e8704",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 0,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p00-sham-native_no_birth-Radau.npz",
+      "sha256": "734f2eac39f139e47fbbf002fe6b7c596a9f47fcc636670afa684090d883d0df",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 1,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p01-pulse-native_no_birth-BDF.npz",
+      "sha256": "c30c7b8fbbd1f5ce69b0836b13469f525f4120f84b2a7f3d94971ec7c8b62792",
+      "target_parent": 12
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 1,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p01-pulse-native_no_birth-Radau.npz",
+      "sha256": "38cb1b90a6ee18e736c1f770d49b080581a4f6eb6ccc94f5352fafc8d6645095",
+      "target_parent": 12
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 1,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p01-sham-native_no_birth-BDF.npz",
+      "sha256": "0b94fbf4cfcb4982cc87018d16015c5540326a86e2e07f36543bda8b7ad27b64",
+      "target_parent": 12
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 1,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p01-sham-native_no_birth-Radau.npz",
+      "sha256": "1eb01b9a954d96384694bef43c29ff41c1ed3f6cadc6be5d328c88a42cf80042",
+      "target_parent": 12
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 2,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p02-pulse-native_no_birth-BDF.npz",
+      "sha256": "4c977bae1e5ebfd68515ff837955c00b91050aed6daf0d7498758ad766852b07",
+      "target_parent": 2
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 2,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p02-pulse-native_no_birth-Radau.npz",
+      "sha256": "41897324bf006a0954c84c31432b9c1a8f03754767806903bc7d13f83056bc03",
+      "target_parent": 2
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 2,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p02-sham-native_no_birth-BDF.npz",
+      "sha256": "1f602a9aeec350f0cd769ec51089553d637685929183d81cfe6a62a67423d416",
+      "target_parent": 2
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 2,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p02-sham-native_no_birth-Radau.npz",
+      "sha256": "b72e3f3395da1111a7c6c0df2d171b448701ac68b1cdb6fc58a164cda0a33150",
+      "target_parent": 2
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 3,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p03-pulse-native_no_birth-BDF.npz",
+      "sha256": "e57279dcf2ed68f0142868b8426d0e46598d85f1c65c42fd23b6b7b8f1a83f76",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 3,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p03-pulse-native_no_birth-Radau.npz",
+      "sha256": "fed1d20c8e1ae84bb0eec3f7db84dabb30625f4d8a31e3bfa6379fd2219d6e40",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 3,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p03-sham-native_no_birth-BDF.npz",
+      "sha256": "df677fc70426e0c428a3928b707f3cbd765c17872083fdf940b1294d1b0d81da",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 3,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p03-sham-native_no_birth-Radau.npz",
+      "sha256": "85da9a202661a57148ca890f266007f040f838db8772b144c9021144752973be",
+      "target_parent": 9
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 4,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p04-pulse-native_no_birth-BDF.npz",
+      "sha256": "f0c83a7c0877b7c27fca56c23bae07df83ddbd55ba8ace10008289912705ac03",
+      "target_parent": 1
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 4,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p04-pulse-native_no_birth-Radau.npz",
+      "sha256": "fe42f80ca66f981468538a19c369f0f7ca001c7a0841514f1c4ba107a58d657c",
+      "target_parent": 1
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 4,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p04-sham-native_no_birth-BDF.npz",
+      "sha256": "e05da8bd3b598afc6b8c2ac9f5f26d3680c50898ea0a2f7d07f1fe4b149dfcee",
+      "target_parent": 1
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 4,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p04-sham-native_no_birth-Radau.npz",
+      "sha256": "ee5b0ecbc45d20ee23c3363831fca49ccc669fb262cd4e1242e2b2c4ed9ba148",
+      "target_parent": 1
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 5,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p05-pulse-native_no_birth-BDF.npz",
+      "sha256": "eb69ab3df2a42069a87b5aedbde2824c7354d65cef9b1f565978eb757fa3080d",
+      "target_parent": 11
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 5,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p05-pulse-native_no_birth-Radau.npz",
+      "sha256": "7fc915c5a5b852f92393989d77bf26d13bdddfa47b0c5bdff7c91ce31148d10f",
+      "target_parent": 11
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 5,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-local-r1-p05-sham-native_no_birth-BDF.npz",
+      "sha256": "d8f0f64d6574301dc22ee6a0d5121b0dd71ebcbeb74c509045b79790a05d69a8",
+      "target_parent": 11
+    },
+    {
+      "context": "local",
+      "source_clock": 1,
+      "pi": 5,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-local-r1-p05-sham-native_no_birth-Radau.npz",
+      "sha256": "a105a29aa01ab2f3daca6d5ea36488e4459dbf8314274557e1fa000651e2f7a4",
+      "target_parent": 11
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 0,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p00-pulse-native_no_birth-BDF.npz",
+      "sha256": "97d8e76670b8af8990e1026280245134971f0edde9e6418f72c86d117ef66dbf",
+      "target_parent": 4
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 0,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p00-pulse-native_no_birth-Radau.npz",
+      "sha256": "10a5cf96ae6ef84bd12cf87ffa0febe7b884ddc8491eafdc51e2793def8e8445",
+      "target_parent": 4
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 0,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p00-sham-native_no_birth-BDF.npz",
+      "sha256": "d61fa80bd8657fb71735e1dfe13472f92ad7dce80c0fdaeac596d57044885c9a",
+      "target_parent": 4
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 0,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p00-sham-native_no_birth-Radau.npz",
+      "sha256": "0b3fd5d5c6accda86849cc314c17769000a085bf70159c8943fd74f58ca8e1a4",
+      "target_parent": 4
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 1,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p01-pulse-native_no_birth-BDF.npz",
+      "sha256": "e2d964110b8ed5a8c3cf9cb590cf68d7d8725917b84215a1dea89efe10b02c2c",
+      "target_parent": 5
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 1,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p01-pulse-native_no_birth-Radau.npz",
+      "sha256": "7d1aa3fa68d5e93c3688ee930397e13dc0b513d647cb47aecab920ea2430d8f9",
+      "target_parent": 5
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 1,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p01-sham-native_no_birth-BDF.npz",
+      "sha256": "caf2f9a2a4a2866e30c4c37f5267314def8247867634f17794491e882235fc1b",
+      "target_parent": 5
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 1,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p01-sham-native_no_birth-Radau.npz",
+      "sha256": "b53028fb70cd6bbc648e27ea79329192824b345225983794f7294ef624bdfb62",
+      "target_parent": 5
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 2,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p02-pulse-native_no_birth-BDF.npz",
+      "sha256": "265099a25b03eb85a05bea8859adf209d1daf16f48de25ca1db6fa1dbebc25af",
+      "target_parent": 2
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 2,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p02-pulse-native_no_birth-Radau.npz",
+      "sha256": "c63751f23a08024348a5d6f933a5a799840809d011cae30f7c8a0daa359fe99f",
+      "target_parent": 2
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 2,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p02-sham-native_no_birth-BDF.npz",
+      "sha256": "301b0610347a4c1466a6ac46a9036df90d32364562f6f2027324ea0e8732b549",
+      "target_parent": 2
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 2,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p02-sham-native_no_birth-Radau.npz",
+      "sha256": "0f4a4efad9e2c0168a1e30901e8c7b278933396a13c31f817974ec2ceed9872d",
+      "target_parent": 2
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 3,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p03-pulse-native_no_birth-BDF.npz",
+      "sha256": "fe713da0ca2199f25a265ad31d70e455663ca91f2fb577299bd211f5b36e76e6",
+      "target_parent": 3
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 3,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p03-pulse-native_no_birth-Radau.npz",
+      "sha256": "13a2eb953f0ff119bc2466ec5c440946cff9474999796724a947afca5af21130",
+      "target_parent": 3
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 3,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p03-sham-native_no_birth-BDF.npz",
+      "sha256": "32e809b04d431245708bf029907264cf6fbfbf1f1bb073f88e983584df2d37a6",
+      "target_parent": 3
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 3,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p03-sham-native_no_birth-Radau.npz",
+      "sha256": "354ba0307d8dd5d4702cac31a0c02a59da9600ec284406e466399bef43312c4c",
+      "target_parent": 3
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 4,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p04-pulse-native_no_birth-BDF.npz",
+      "sha256": "8a27356270b6e2c6090ee88517983d42b3d215e1b9ea1cca3b149dc08ba3e6d9",
+      "target_parent": 1
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 4,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p04-pulse-native_no_birth-Radau.npz",
+      "sha256": "9e1b8a78b3571447c534b4a32b60ac69565c4d2a354a40ec824b9ccf1653c952",
+      "target_parent": 1
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 4,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p04-sham-native_no_birth-BDF.npz",
+      "sha256": "86074b99ff5ecfcec180b3a387ea4d6331c8e862d6cf4cf86a7000a9d625d336",
+      "target_parent": 1
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 4,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p04-sham-native_no_birth-Radau.npz",
+      "sha256": "ac91c374aff330ffc6db143ff49480ad06647d9ce7ab5ef550a1231bcdb961bb",
+      "target_parent": 1
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 5,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p05-pulse-native_no_birth-BDF.npz",
+      "sha256": "83a3b5d5ef480ce9418a221ad614f2c04e9f4f014cb3eb199b61aec68e22ae90",
+      "target_parent": 6
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 5,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p05-pulse-native_no_birth-Radau.npz",
+      "sha256": "f37edf9587878b7e963e51d4afbf836a42cbc4d9b09e370a08aa086c8261a690",
+      "target_parent": 6
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 5,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r0-p05-sham-native_no_birth-BDF.npz",
+      "sha256": "2e0207f0eaf12d929d29b4b25c1c8256211a9a7b077b75f2b654bcd1f39acaa0",
+      "target_parent": 6
+    },
+    {
+      "context": "shared",
+      "source_clock": 0,
+      "pi": 5,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r0-p05-sham-native_no_birth-Radau.npz",
+      "sha256": "80e2f7ff998cdcb0932a03fcac4b4dc552dca6e894e9b6a405f68c259cb2bc88",
+      "target_parent": 6
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 0,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p00-pulse-native_no_birth-BDF.npz",
+      "sha256": "fe8f49061f1efb941d712f0c8cc1637c271cb6bd3549e31be6cadbd395e5ddb2",
+      "target_parent": 4
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 0,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p00-pulse-native_no_birth-Radau.npz",
+      "sha256": "3b47fcb8ec026565764c1dd4a36a7a870ddebded976f296197b2baa526d34118",
+      "target_parent": 4
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 0,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p00-sham-native_no_birth-BDF.npz",
+      "sha256": "4b55dd4ba46c3cf5d7eaf695bae3858fcee9524ff375a46673242c3aebbac4ec",
+      "target_parent": 4
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 0,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p00-sham-native_no_birth-Radau.npz",
+      "sha256": "41ab845f652d9c2d74b9c1d2ba49cf569fa984e6f1355e9c5ec8314a29ae2311",
+      "target_parent": 4
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 1,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p01-pulse-native_no_birth-BDF.npz",
+      "sha256": "e8fefc21232c57a1a055c2dcb3459a1a48a3ef62a9018840de298ff6b5bf741e",
+      "target_parent": 5
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 1,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p01-pulse-native_no_birth-Radau.npz",
+      "sha256": "1a3cebc208deee54ebf74ea6378bf22a469d02840adb24e8fc076d4d034c8867",
+      "target_parent": 5
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 1,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p01-sham-native_no_birth-BDF.npz",
+      "sha256": "a762cc429c86ed5fa355972bc38a0bd065e3af95391ce2c02e5ac6cebf77363d",
+      "target_parent": 5
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 1,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p01-sham-native_no_birth-Radau.npz",
+      "sha256": "f259da1dafe9a21ceda7d2ebca61084496701dbc81a5eec0ffc7398bb7370372",
+      "target_parent": 5
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 2,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p02-pulse-native_no_birth-BDF.npz",
+      "sha256": "a3ad4e054ae652330ca147ce6a258c5f4c8106992c9696513f831585082c2a3c",
+      "target_parent": 2
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 2,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p02-pulse-native_no_birth-Radau.npz",
+      "sha256": "027655e0f9210dc287f997dae9c2e82b69657c2c74e92f1eb48a1720b5094535",
+      "target_parent": 2
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 2,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p02-sham-native_no_birth-BDF.npz",
+      "sha256": "57b4a6e1ad9f9100e39420c5afa8590e28851786582bc1cdcf022725590407af",
+      "target_parent": 2
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 2,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p02-sham-native_no_birth-Radau.npz",
+      "sha256": "ba1b18f957613028f8810707ee498a5189ceb14025f98379bf1b11adb04b1b17",
+      "target_parent": 2
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 3,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p03-pulse-native_no_birth-BDF.npz",
+      "sha256": "93a620fbabb850e0bab332de87940d4e400401e09d8d6b284eb134bfa6c635d6",
+      "target_parent": 3
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 3,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p03-pulse-native_no_birth-Radau.npz",
+      "sha256": "dd8f9ce71f31f260c9397f4bcd5237719f8c10d6121ecfc1dbed5b369ddd3bde",
+      "target_parent": 3
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 3,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p03-sham-native_no_birth-BDF.npz",
+      "sha256": "c12fed29b0a188b159231b7b13867bae4e353004bdfa99e88dc5e2b6543a864d",
+      "target_parent": 3
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 3,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p03-sham-native_no_birth-Radau.npz",
+      "sha256": "a54479ba1b3d78fdd63b7c0f67382f13eb7d0dcf80adffcf5cf9268ca155cace",
+      "target_parent": 3
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 4,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p04-pulse-native_no_birth-BDF.npz",
+      "sha256": "e8a0484844781f6db9abedb07aae86ec4b6daaa8001d3a46ea1ac430ae2d3df3",
+      "target_parent": 1
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 4,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p04-pulse-native_no_birth-Radau.npz",
+      "sha256": "c225d33dafad674346834e82335c5138ffa270d4e2fd70061344f5356996f9be",
+      "target_parent": 1
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 4,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p04-sham-native_no_birth-BDF.npz",
+      "sha256": "f311d19db1e7489c8f8977002f9e49a017b9ed13fa06337e03890aa52bd385c4",
+      "target_parent": 1
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 4,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p04-sham-native_no_birth-Radau.npz",
+      "sha256": "77557f4dbd979c17e6ecc10b694fa5df2f0945a44a521976d7e237330af4a6ab",
+      "target_parent": 1
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 5,
+      "origin": "pulse",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p05-pulse-native_no_birth-BDF.npz",
+      "sha256": "791d48af81609ecf54d74ec0971ad5b254027180ed06c4bdaa0ffc45a28e9217",
+      "target_parent": 6
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 5,
+      "origin": "pulse",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p05-pulse-native_no_birth-Radau.npz",
+      "sha256": "a61965d4cdaab94ee6706fb8ede2a6c1ab92eb45236db1b2663fe511d3151072",
+      "target_parent": 6
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 5,
+      "origin": "sham",
+      "solver": "BDF",
+      "file": "cases/inheritance-shared-r1-p05-sham-native_no_birth-BDF.npz",
+      "sha256": "636d67e82e14f1b33a64dcbbdbcd684f6235fcf062a3b8f192f62bd83ba44db8",
+      "target_parent": 6
+    },
+    {
+      "context": "shared",
+      "source_clock": 1,
+      "pi": 5,
+      "origin": "sham",
+      "solver": "Radau",
+      "file": "cases/inheritance-shared-r1-p05-sham-native_no_birth-Radau.npz",
+      "sha256": "3f7efc1ba23c769c0351f00537edf49a5e588822416f8e03fb920acc780330d4",
+      "target_parent": 6
+    }
+  ],
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "common_signal": 0.05854575468468396,
+  "initial_ligand": 0.05854575468468396,
+  "diffusivity": 0.0825,
+  "division_fractions": [
+    0.45,
+    0.55
+  ],
+  "solvers": {
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    },
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    }
+  },
+  "primary_solver": "Radau",
+  "limits": {
+    "initial_equality": 0.0,
+    "relative_gene_budget": 1e-09,
+    "relative_ligand_budget": 1e-09,
+    "transport_sum": 1e-12,
+    "fine_coarse_band_fraction": 0.03,
+    "fine_coarse_mean_GN": 0.03,
+    "projection_hit_fraction": 0.05,
+    "normalized_projection_rate": 0.005,
+    "retained_fraction_step_difference": 0.125,
+    "independent_sample_update": 1e-11,
+    "window_reconstruction": 1e-10,
+    "event_conservation": 1e-12,
+    "event_mapping": 0.0,
+    "checkpoint_equality": 0.0,
+    "prefix_equality": 0.0,
+    "local_cfl": 1.0,
+    "noiseoff_root_motion": 1e-06,
+    "reference_endpoint": 0.002,
+    "reference_solver_difference": 1e-06,
+    "solver_path": 1e-06,
+    "solver_window": 1e-06,
+    "physical_box": 1e-09,
+    "independent_rhs": 1e-10,
+    "independent_jacobian": 1e-06,
+    "shared_spread": 1e-12,
+    "source_equality": 0.0,
+    "solver_decision_disagreements": 0,
+    "target_decision_disagreements": 0,
+    "paired_effect_decision_disagreements": 0,
+    "response_floor": 0.01,
+    "return_distance": 0.01,
+    "new_production_ratio": 10.0,
+    "evidence_preparations": 6,
+    "effect_floor": 0.25
+  },
+  "contexts": [
+    "shared",
+    "local"
+  ],
+  "source_clocks": [
+    0,
+    1
+  ],
+  "preparations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "origins": [
+    "sham",
+    "pulse"
+  ],
+  "arms": [
+    "native_no_birth",
+    "copy_birth",
+    "biased_birth"
+  ],
+  "segments": [
+    200.0,
+    225.0,
+    300.0
+  ],
+  "readout_times": [
+    225.0,
+    250.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "sample_interval": 1.0,
+  "biased_gene_amount_left": [
+    0.35,
+    0.55,
+    0.45
+  ],
+  "workers": 4,
+  "resources": {
+    "workers": 4,
+    "threads_per_worker": 1,
+    "address_space_per_worker_gib": 8
+  },
+  "maximum_case_paths": 288,
+  "maximum_segments": 576,
+  "new_formation_trajectories": 0,
+  "new_independent_preparations": 0,
+  "new_developmental_histories": 0,
+  "runtime_dependency": {
+    "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-next-v1-relaunch1/runtime_dependency",
+    "module": "threadpoolctl.py",
+    "version": "3.6.0",
+    "sha256": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+  },
+  "registration_paths": {
+    "protocol": "docs/identity_partition_robustness_protocol.json",
+    "method": "docs/identity_partition_robustness.md",
+    "precheck": "docs/identity_partition_robustness_precheck.json"
+  },
+  "stopping": "No partition-amplitude, daughter-role, cue, time, kinetic or seed sweep. Preserve failed numerical and outcome gates. A single fixed biased map is compared with no-birth and copying.",
+  "forecast": "Conditional multistability permits recovery under some signals; finite opposed concentrations and native post-division ligand can also change support. Copying imposes continuity; only later strict profiles and newly synthesized marker test retention. No success count is an acceptance gate.",
+  "state_envelope": "After birth U_i=max(B,x_postbirth_i) for G/N/R, ERK0<=E<=1; no clipping. Original B remains the physical solver/readout normalization. P_j<=k_j B_j gives inward derivatives at U_j>=B_j.",
+  "production_counter_rule": "At birth split all inherited gene amounts, signed stochastic/projection offsets, original stocks, production and loss counters by the same per-gene fractions; split every F amount/counter by capacity. Mark225 only after partition. New production subtracts inherited cumulative origins.",
+  "scope_of_qualification": "Selected-family decisions across inherited source clocks and both adaptive solvers; no exact all-cell stochastic trajectory convergence or biological fate interpretation."
+}

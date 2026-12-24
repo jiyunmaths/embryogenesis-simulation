@@ -1,0 +1,17 @@
+# Can cells returned to double-positive by a 12-unit ligand reduction replenish either marker state?
+
+Registered November 23, 2026 before running these challenges. Include all 23 selected tags from 13 histories in the [timed restoration experiment](progenitor_timed_ligand_restoration_assessment.md). Start the primary test from the four intracellular concentrations after 12 model units at 75% ligand followed by settlement at 100%. Each tag is double-positive at that checkpoint. Retain its native ERK gain.
+
+## Matched starting states and signals
+
+Test the 12-unit checkpoint alongside the same tag's 0-unit (GATA6-high) and 22-unit (NANOG-high) checkpoints. Use two earlier controls from the [paired depletion replays](progenitor_double_positive_rechallenge_assessment.md): the original pre-depletion double-positive state (selected for two-way responsiveness) and the double-positive state previously settled in intact tissue. Reproduce their earlier trajectories and response calls. Also compare the primary response cell by cell with the archived ERK-block-returned double-positive state.
+
+For every start, restart the clock of the same three previously qualified continuous ligand inputs. These are the intact cue from the peer-removed preparation, the cue after its two designated GATA6-high cells were removed, and the cue after its two designated NANOG-high cells were removed. Integrate the source tissue's full ligand dynamics. Each receiver reads its matched donor signal without altering it.
+
+## Outcomes
+
+A tag can replenish either state if it remains double-positive throughout the sampled intact control and reaches the matching single-high class in each depletion copy. Report intact-control eligibility, all final marker triplets, both directional outcomes, and the tag and history counts. Compare membership, gains and losses of the two-way response with the original, prior ERK-block and settled intact controls. Quantify the maximum componentwise normalized difference between the 12-unit start and each earlier double-positive start and the corresponding trajectory differences. Equivalence to 1e-6 in both starting concentrations and full paths indicates return to an already characterized state of the model under these inputs. Score time to the first sustained matching marker on the five-unit observation clock. Single-high comparison starts show whether depletion cues themselves redirect settled cells. This single-cell replay scores acquisition of the missing marker profile.
+
+## Verification
+
+Pin the code, protocols, kinetic parameters, parent manifests and relevant donor inputs. Verify raw checksums, tag identity, gain, exposure and settlement clocks, donor rosters and depletion targets. Reconstruct the donor waveforms using the previous BDF solver, require normalized agreement with the physical donor archive and earlier signal (≤1e-6), and check donor bounds and ligand budget (≤1e-9). Each receptor integration uses independent BDF and Radau paths. Carry their respective timed-restoration checkpoints into the challenge. Require identical response calls and sampled sustained target times, maximum normalized path difference ≤1e-6, bounds within 1e-9, and constant class, span and normalized rate ≤1e-6 in the two established late windows. Run through 2600 additional units and extend to 3400 if needed. Require both replay controls to match their earlier paths to 1e-6 and reproduce the earlier outcomes. Recount the matched groups from the saved concentrations before interpretation.

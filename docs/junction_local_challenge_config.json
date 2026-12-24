@@ -1,0 +1,26 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/junction-local-challenge-20261108",
+  "parent": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-ternary-stable-20261108",
+  "sources": ["dx0.01_seed0_dt2.5e-05", "dx0.01_seed0_dt5e-05", "dx0.02_seed0_dt2.5e-05"],
+  "snapshot": "p0024",
+  "parent_time": 6.0,
+  "amplitudes": [0.0, 1e-8, 1e-7],
+  "clocks": [0.000025, 0.0000125],
+  "end": 0.1,
+  "interval": 0.005,
+  "delta": 0.03,
+  "radius": 0.45,
+  "workers": 4,
+  "limits": {
+    "reference": 1e-10,
+    "simplex": 1e-10,
+    "paired_field": 0.002,
+    "paired_gain_relative": 0.02,
+    "amplitude_gain_relative": 0.05,
+    "response_relative": 0.01,
+    "mp_relative": 1e-8,
+    "mp_absolute": 1e-14
+  },
+  "developmental_integration_allowed": false,
+  "new_developmental_histories": 0
+}

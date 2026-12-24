@@ -1,0 +1,18 @@
+# Does the shared ligand drive delayed recovery after four-change withdrawal?
+
+Use all 48 restored four-change preparations from the 40-hour withdrawal. Branch at +72 h after withdrawal, when none met the mixed-group criterion, and follow through +336 h. Keep each preparation's 16 cellular states, original marker tags, ERK gains, restored parameters, calibrated marker bands, cell IDs and absolute-time noise streams. Continue the fine and paired coarse paths separately. Count histories as independent units.
+
+## Ligand interventions
+
+- **Live control.** Reintegrate the natural ligand and cells starting from the archived +72 h state. Record the ligand before and after every integration step. Require exact agreement with the original archived hourly ligand and all cellular components for every history at both levels.
+- **Fixed at +72 h.** Impose each history's own +72 h ligand concentration for every subsequent step. The receiver cells cannot change this input.
+- **Own-trajectory replay.** Impose the verified live trace from that same history and timestep, using the original left-step ligand at every update. No temporal interpolation. With identical initial conditions and noise the replay should reproduce all natural cell states exactly. This is a positive control for delivering the signal.
+- **Constant, exposure-matched control.** At +72 h step to the per-history constant giving the same time average of the proximal ligand input to ERK, F/(Kd+F), over the full +72 to +336 h live trajectory. With m the average over the integration steps, the control level is Kd*m/(1-m). This control uses the whole reference trace retrospectively and does not match downstream receptor abundance or ERK dynamics.
+
+For forced arms preserve cellular secretion and ligand loss calculations; an external input supplies or removes ligand to impose the desired pool. Check the realized concentration at every saved reading and verify cumulative native production minus degradation plus the external correction against ligand change (scaled error <1e-10). In the exposure-matched arm account for the initial step in this balance. Require finite, physical states. Hash protocols, simulation, scorer, inputs and originating study registrations before execution.
+
+## Readouts
+
+At each hourly reading strictly after +72 h, score the same preregistered rule as the long follow-up: at least two NANOG-high/GATA6-low and two GATA6-high/NANOG-low cells together in one preparation (published 80%/10% bounds). Report any return, first recorded hour (median/range among recoveries), a sustained return of the same two or more cells in each band across 25 consecutive readings, and the endpoint at +336 h. Repeat both allowing any cells and requiring cells to match their original tags assigned at withdrawal. Record all four cell-profile counts and original-tag transitions to show what replaces a missing group. Give the actual ligand trajectories and paired restored-condition comparisons against live recovery. Compare timing within joint recoverers; censored histories contribute to event counts and are never assigned a return time. Record final-24-hour same-cell coexistence and counts at the preceding study's landmarks.
+
+Confirm first and sustained recovery by a separate moving-window recount. Per event, flag if more than two histories change membership between timestep levels; flag >3% endpoint-cell class disagreement. Report sensitivity of first-event timing as well as membership. Horizon and hourly resolution bound temporal claims. Comparisons address a changing ligand versus the specified constants, conditional on this prior history, full intracellular state and stochastic forcing.

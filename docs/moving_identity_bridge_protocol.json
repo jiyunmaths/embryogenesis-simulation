@@ -1,0 +1,359 @@
+{
+  "model": {
+    "sites": [
+      [
+        -0.55,
+        -0.5,
+        -0.2
+      ],
+      [
+        0.5,
+        -0.5,
+        0.12
+      ],
+      [
+        0.55,
+        0.5,
+        -0.1
+      ],
+      [
+        -0.5,
+        0.5,
+        0.23
+      ],
+      [
+        0.89,
+        0.05,
+        0.4
+      ]
+    ],
+    "lower": [
+      -1,
+      -1,
+      -1
+    ],
+    "upper": [
+      1,
+      1,
+      1
+    ],
+    "geometric_tolerance": 2e-11,
+    "surface_tensions": [
+      [
+        0,
+        0.6,
+        0.6,
+        0.6,
+        1.0
+      ],
+      [
+        0.6,
+        0,
+        0.6,
+        0.6,
+        1.0
+      ],
+      [
+        0.6,
+        0.6,
+        0,
+        0.6,
+        1.0
+      ],
+      [
+        0.6,
+        0.6,
+        0.6,
+        0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0
+      ]
+    ],
+    "wall_tensions": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "anchors": [
+      [
+        -0.55,
+        -0.5,
+        -0.2
+      ],
+      [
+        0.5,
+        -0.5,
+        0.12
+      ],
+      [
+        0.55,
+        0.5,
+        -0.1
+      ],
+      [
+        -0.5,
+        0.5,
+        0.23
+      ],
+      [
+        -0.7,
+        0.1,
+        -0.1
+      ]
+    ],
+    "tether_stiffness": [
+      1,
+      1,
+      1,
+      1,
+      12
+    ],
+    "force_epsilon": 2e-05,
+    "mobility": 1.0,
+    "volume_tolerance": 2e-10,
+    "armijo": 0.0001
+  },
+  "arms": {
+    "off": {
+      "law": {
+        "cg": 0.0,
+        "ca": 0.0,
+        "chi": 0.0,
+        "Nref": 0.928,
+        "tau_p": 10.0,
+        "gamma_medium": 1.0,
+        "gamma_contact": 0.6,
+        "wall_tension": 0.2
+      },
+      "polarity_enabled": true,
+      "fixed_chemical_contacts": false
+    },
+    "cgca": {
+      "law": {
+        "cg": 0.25,
+        "ca": 0.35,
+        "chi": 0.0,
+        "Nref": 0.928,
+        "tau_p": 10.0,
+        "gamma_medium": 1.0,
+        "gamma_contact": 0.6,
+        "wall_tension": 0.2
+      },
+      "polarity_enabled": true,
+      "fixed_chemical_contacts": false
+    },
+    "full": {
+      "law": {
+        "cg": 0.25,
+        "ca": 0.35,
+        "chi": 0.35,
+        "Nref": 0.928,
+        "tau_p": 10.0,
+        "gamma_medium": 1.0,
+        "gamma_contact": 0.6,
+        "wall_tension": 0.2
+      },
+      "polarity_enabled": true,
+      "fixed_chemical_contacts": false
+    },
+    "full_fixed_contacts": {
+      "law": {
+        "cg": 0.25,
+        "ca": 0.35,
+        "chi": 0.35,
+        "Nref": 0.928,
+        "tau_p": 10.0,
+        "gamma_medium": 1.0,
+        "gamma_contact": 0.6,
+        "wall_tension": 0.2
+      },
+      "polarity_enabled": true,
+      "fixed_chemical_contacts": true
+    }
+  },
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "clock_factor": 0.002,
+  "permeability": 0.2,
+  "chemical_max_step": 0.25,
+  "maximum_macro_steps": 10000,
+  "thresholds": {
+    "volume": 2e-10,
+    "partition_volume": 1e-10,
+    "reciprocity": 1e-09,
+    "independent_area": 1e-08,
+    "force": 1e-05,
+    "polarity_norm": 1.000000000001,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "work_budget": 0.02,
+    "solver_normalized": 1e-06,
+    "positive_log": 1e-05,
+    "log_eligibility": 1e-08,
+    "coupled_normalized": 0.01,
+    "full_finest_normalized": 0.001,
+    "site_domain": 0.01,
+    "area_relative": 0.03,
+    "clock_ratio": 1.5,
+    "refinement_slack": 1e-09,
+    "effect_floor": 0.01,
+    "effect_uncertainty_multiple": 5.0,
+    "clock_absolute": 1e-12
+  },
+  "force_check_times": [
+    0.0,
+    0.1,
+    0.2
+  ],
+  "mechanical_samples": [
+    0.0,
+    0.025,
+    0.05,
+    0.07500000000000001,
+    0.1,
+    0.125,
+    0.15000000000000002,
+    0.17500000000000002,
+    0.2
+  ],
+  "version": "moving-contact-identity-v1",
+  "date": "2026-11-14",
+  "question": "Do selected established regulatory profiles persist and regenerate while qualified confined contacts move, and do fixed contacts or material/polarity controls change that behavior?",
+  "source_clocks": [
+    0,
+    1
+  ],
+  "preparations": [
+    0
+  ],
+  "source_context": "local",
+  "source_time": 200.0,
+  "source_solver": "Radau",
+  "placement": [
+    "G0",
+    "N0",
+    "G1",
+    "N1"
+  ],
+  "workers": 8,
+  "threads_per_worker": 1,
+  "address_space_per_worker_gib": 8,
+  "maximum_case_seconds": 7200,
+  "levels": [
+    {
+      "cap": 0.0015625,
+      "energy_fraction": 0.005
+    },
+    {
+      "cap": 0.00078125,
+      "energy_fraction": 0.0025
+    }
+  ],
+  "solvers": {
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "chemical_duration": 100.0,
+  "mechanical_duration": 0.2,
+  "readout_windows": [
+    [
+      80.0,
+      90.0
+    ],
+    [
+      90.0,
+      100.0
+    ]
+  ],
+  "new_histories": 0,
+  "new_formation": 0,
+  "paths": 32,
+  "numerical_references": 32,
+  "precheck_path": "docs/moving_identity_bridge_precheck.json",
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/independent-growing-identity-v1",
+    "hashes": {
+      "registration.json": "d2f256db7db6842a7d4014d2f681e529ee947103fc0a49c2e7172c17fc1217a7",
+      "manifest.json": "748920ef0384870e934f2d43cff14d291f563e1f60b424ef94172b9cd1eaa218",
+      "result.json": "5cde74787c1dbec6dbe3e293f01f8208110153cb115a46b0d3d8a8ebeed6093b",
+      "independent_audit.json": "179f209ba066fe10bb98138c55ae4edb44b6047f0ab74397c1020484b2f5cff0",
+      "verification.json": "c23afc21b9a385190d773d9c4785574901da08ae4e46688bbd73cc37c8e34041"
+    },
+    "source_hashes": {
+      "cases/local-growing-r0-p00-sham-Radau.npz": "ceb705de29d59581f94413e6da284ccf2ed3b613d80e5631a9c2945c16929bad",
+      "cases/local-growing-r0-p00-pulse-Radau.npz": "25ff35acabc376d40f08b620ac8aee569f7aaa95aa75420a9d3850e3102aeabd",
+      "cases/local-growing-r1-p00-sham-Radau.npz": "0662ac82c91b5f6c52ac39662275636fcb4b106136a00228d49d7d46b925858d",
+      "cases/local-growing-r1-p00-pulse-Radau.npz": "c4a9197368cc49357c4e1e9ee140d060c964c0e8b9341b9ee46e4df044c7d5c7"
+    }
+  },
+  "qualified_coupling": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/bidirectional-contact-coupling-clock-followup-v1",
+    "joint_assessment_sha256": "4da9b16f08ad4d24c61af6c6f1b7aab1a242aea8d30a9b548b5f467ec6f6c04d",
+    "literal_reader_hashes": {
+      "source/contact_coupling_literal_geometry.py": "e05630aa94bcacef6bf508aa881839b1d1389e736d7d16453bba8a9ee76a004d",
+      "source/contact_coupling_literal_energy.py": "460f383fa17f64f624350c1e594b571d7db8029b364a8c90427c7b3b230a0948"
+    }
+  },
+  "transplant": "Concentration-preserving resized construction; historical selected-cell cumulative amounts allocated in new/old effective capacity ratio. New assay references use actual constructed stocks and subtract inherited counters. Medium starts at arithmetic mean of4selectedsourceF concentrations. No globally conservative whole-cell transplantation, growth or new identity formation.",
+  "scope": "One engineered four-cell-plus-medium confined fixed-volume preparation;2inherited source clocks are nested, not independent histories. Full ligand dynamics, g=P A on actual shared faces, positive gaps have zero direct exchange; fixed-contact branch is explicit counterfactual matrix override.",
+  "stopping": "Fixed32paths and32opposite-solver prescribed-contact references. Scientific loss/mixed profiles remain outcomes. No ligand replenishment/floor, new placement, parameters, duration or source rescue.",
+  "runtime_dependency": {
+    "directory": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-next-v1-relaunch1/runtime_dependency",
+    "module": "threadpoolctl.py",
+    "version": "3.6.0",
+    "sha256": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+  },
+  "paired_gates": "FullcoupledBDF/Radauphysicalpaths<=1e-6; clockcaps<=.01 exceptfull<=.001; zero selectedbanddecision disagreements acrossinheritedsourceclocks/caps/solvers. Effects>=.01 and>5*maximumalternativespread, oneengineeredpreparationonly.",
+  "chemical_contact_interpolation": "Within each accepted mechanical macrostep, interpolate endpoint face areas linearly in chemical time; the explicit fixed-contact arm always uses initial areas. Endpoint gap-zero direct exchange is exact; this schedule does not resolve the exact continuous time of a contact creation or loss."
+}

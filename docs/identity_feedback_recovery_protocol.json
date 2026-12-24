@@ -1,0 +1,389 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "initial_cell": [
+    0.9603980642291029,
+    1.5007110837952593,
+    2.541108470348332,
+    0.21148545980175185
+  ],
+  "common_signal": 0.05854575468468396,
+  "version": "identity-feedback-recovery-v1",
+  "date": "2026-11-14",
+  "question": "Does a cross-preparation temporal signal suffice for formation, and do contact restoration and a second birth independently change recovery after a local challenge?",
+  "scope": "Two fixed tests reuse all24 qualified chemical preparations. Formation comparisons have12 independent pair clusters; recovery contrasts retain24 preparation units. No new zygote history, fitted kinetics, transport tuning or physical movement.",
+  "references": {
+    "fresh": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/fresh-identity-v1",
+      "hashes": {
+        "registration.json": "4dc7b1b8c5a0dba3bea7613170e2a12bf048981713e4a8dcba034298746aba1c",
+        "result.json": "587f16245fc9b4af5eb675a24ed7d08e1bc415f16c02639097d94d0fad78c0c8",
+        "independent_audit.json": "d1d7990e29eaeeae4aab6886984466144fa0d1596fb2ef45b3476f4e8856fee7",
+        "verification.json": "b67dd1b4347c679574d2c16f29928e29369612fa0cdbd5a4a45a85881ee7186d",
+        "manifest.json": "f2dab7831809e895bba025ae78df4674913608f070887e53b6794be25344469f",
+        "formation.npz": "30d45eb2a39e48413ce8163ad49bbe476b24e47ffef19aff052c061296e61205",
+        "initial.npz": "f84ebc11a2f13e7d83de4a00cc03e619c996eeee68bd735f7acf61949756bd6e"
+      }
+    },
+    "endogenous": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/endogenous-identity-v1",
+      "hashes": {
+        "registration.json": "f3a4c4d1d64493ca812f2068087b3ed8d047e8adfac6c4f5cd6659ff69151897",
+        "result.json": "4b64e975c05026afd31817441fef74646743f1d2e4e5852eec400156a8d00edd",
+        "independent_audit.json": "1f0fdbd8a01d2b580a0e92a2ce98b11b73d32fcabfcea89aa96768bfde603f4c",
+        "verification.json": "8f3c3fc6bf4631e180e566c96b9dd20ea706ab8d5828a015d2116ba011ff1b5b",
+        "manifest.json": "4d308b5447d0c00ef7109bb8df9ba84f3f9145c54a20fd669824f9b3f5eb80f6",
+        "initial.npz": "f84ebc11a2f13e7d83de4a00cc03e619c996eeee68bd735f7acf61949756bd6e"
+      }
+    },
+    "communication": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/communication-identity-v1",
+      "hashes": {
+        "registration.json": "188d700f72da736e7c22a7a667c6f654a55f17729a5ffa64fe7595b315a86381",
+        "result.json": "c0863e002fdf02705c175cc60dd660ba05559809804ef887ffd44c614a87d572",
+        "independent_audit.json": "4cad5cd24c7f63e702d7c0214e55fcb415d8e725b9097799bff94725075acb9a",
+        "verification.json": "53d05b28fa5b75090755bc77fdab55d79567ebba43b52394e3050488f4725768",
+        "manifest.json": "da50f59d983bef91d73fcf1d41745af9c24fb80f533549639e7e5c1a6a739836",
+        "formation/common.npz": "013c83aaf139dbb24146e2cd90d155785fcba5208bed5ea6c0c213cef7c52e3a",
+        "formation/result.json": "8b0da23ac252b97c2b30919d25e053fa68dfcd694441d8cbe07d51773e7c7d13",
+        "formation/reference-shared-BDF.npz": "c9cfcb9b85c7dfffd9027a261e1195b77e791f947804e67ec07667c99af327b2",
+        "formation/reference-shared-Radau.npz": "ef4a74273a2ef5cde45bd2139f1fdc863c970ca4f66c619e365822f9d10a6b4a"
+      }
+    }
+  },
+  "history_replay": {
+    "cells": 16,
+    "populations": 24,
+    "workers": 4,
+    "conditions": [
+      "noise_on",
+      "noise_off"
+    ],
+    "omega": 100.0,
+    "fine_step": 0.000625,
+    "coarse_factor": 2,
+    "noise_stop": 100.0,
+    "duration": 200.0,
+    "sample_interval": 1.0,
+    "readout_times": [
+      100.0,
+      150.0,
+      200.0
+    ],
+    "readout_window": 10.0,
+    "initial_ligand": 0.05854575468468396,
+    "batches": [
+      {
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "noise_seed": 20261114101,
+        "bridge_seed": 20261114201
+      },
+      {
+        "ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "noise_seed": 20261114102,
+        "bridge_seed": 20261114202
+      },
+      {
+        "ids": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "noise_seed": 20261114103,
+        "bridge_seed": 20261114203
+      },
+      {
+        "ids": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "noise_seed": 20261114104,
+        "bridge_seed": 20261114204
+      }
+    ],
+    "edge_conductance": 0.0825,
+    "chunk_coarse_steps": 2000,
+    "roles": [
+      "donor_closed_shared",
+      "self_replay",
+      "cross_replay"
+    ],
+    "permutation": [
+      1,
+      0,
+      3,
+      2,
+      5,
+      4,
+      7,
+      6,
+      9,
+      8,
+      11,
+      10,
+      13,
+      12,
+      15,
+      14,
+      17,
+      16,
+      19,
+      18,
+      21,
+      20,
+      23,
+      22
+    ],
+    "pair_ids": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      6,
+      6,
+      7,
+      7,
+      8,
+      8,
+      9,
+      9,
+      10,
+      10,
+      11,
+      11
+    ],
+    "pair_clusters": 12
+  },
+  "recovery": {
+    "cells": 16,
+    "populations": 24,
+    "workers": 4,
+    "solvers": {
+      "BDF": {
+        "method": "BDF",
+        "rtol": 1e-11,
+        "atol": 1e-13
+      },
+      "Radau": {
+        "method": "Radau",
+        "rtol": 1e-11,
+        "atol": 1e-13
+      }
+    },
+    "primary_solver": "Radau",
+    "duration": 200.0,
+    "division_times": [
+      50.0,
+      125.0
+    ],
+    "division_fractions": [
+      0.45,
+      0.55
+    ],
+    "amount_fractions": [
+      0.5,
+      0.5
+    ],
+    "rewire_start": 75.0,
+    "rewire_end": 100.0,
+    "permutation": [
+      3,
+      8,
+      13,
+      2,
+      7,
+      12,
+      1,
+      6,
+      11,
+      0,
+      5,
+      10,
+      15,
+      4,
+      9,
+      14
+    ],
+    "sample_interval": 1.0,
+    "readout_window": 10.0,
+    "diffusivity": 0.0825,
+    "contexts": [
+      "restore_birth",
+      "restore_no_birth",
+      "maintain_birth",
+      "maintain_no_birth",
+      "native_birth",
+      "native_no_birth"
+    ],
+    "segments": [
+      100.0,
+      125.0,
+      200.0
+    ],
+    "readout_times": [
+      100.0,
+      150.0,
+      200.0
+    ],
+    "prechallenge_window": [
+      65.0,
+      75.0
+    ],
+    "prefix_time": 100.0,
+    "second_birth": 125.0,
+    "maximum_case_paths": 576,
+    "maximum_segments": 1152,
+    "prefix_eligible_G_preparations": [
+      1,
+      6,
+      8,
+      10,
+      16,
+      17,
+      23
+    ],
+    "prefix_eligible_G_families": 8,
+    "prefix_eligible_N_preparations": [],
+    "primary_effect_units": "prefix_eligible_preparations"
+  },
+  "history_replay_limits": {
+    "relative_ligand_budget": 1e-10,
+    "shared_spread": 1e-12,
+    "noiseoff_root_motion": 1e-06,
+    "fine_coarse_band_fraction": 0.03,
+    "fine_coarse_mean_GN": 0.03,
+    "projection_hit_fraction": 0.05,
+    "normalized_projection_rate": 0.005,
+    "retained_fraction_step_difference": 0.125,
+    "initial_equality": 0.0,
+    "independent_sample_update": 1e-11,
+    "window_reconstruction": 1e-11,
+    "condition_decision_disagreements": 0,
+    "shared_anchor_state": 1e-06,
+    "shared_anchor_window": 1e-06,
+    "shared_anchor_counter": 1e-08,
+    "relative_gene_budget": 1e-09,
+    "relative_cell_ligand_budget": 1e-09,
+    "transport_sum": 1e-11,
+    "independent_rhs": 1e-11,
+    "independent_jacobian": 1e-06,
+    "deterministic_reference": 1e-05,
+    "deterministic_solver": 1e-06,
+    "paired_effect_decision_disagreements": 0,
+    "pair_effect_decision_disagreements": 0,
+    "self_replay": 1e-11,
+    "donor_signal_mapping": 1e-12
+  },
+  "recovery_limits": {
+    "solver_path": 1e-06,
+    "solver_window": 1e-06,
+    "physical_box": 1e-09,
+    "relative_gene_budget": 1e-09,
+    "relative_ligand_budget": 1e-09,
+    "event_conservation": 1e-12,
+    "event_mapping": 0.0,
+    "prefix_equality": 0.0,
+    "independent_rhs": 1e-10,
+    "independent_window": 1e-11,
+    "independent_jacobian": 1e-06,
+    "shared_spread": 1e-12,
+    "transport_conservation": 1e-12,
+    "transport_spectrum": 1e-12,
+    "reference_replay": 1e-06,
+    "solver_decision_disagreements": 0,
+    "source_equality": 0.0,
+    "division_GN_distance": 0.05,
+    "return_distance": 0.01,
+    "response_floor": 0.01,
+    "new_production_ratio": 10.0,
+    "evidence_preparations": 6,
+    "parent_path": 1e-06,
+    "parent_window": 1e-06,
+    "paired_effect_decision_disagreements": 0,
+    "checkpoint_equality": 0.0
+  },
+  "resources": {
+    "workers": 4,
+    "threads_per_worker": 1,
+    "address_space_per_worker_gib": 8
+  },
+  "readouts": {
+    "formation": "Unchanged strictN/G normalized bands and opposing>=2N+>=2G at windows100/150/200; all24receivers, allC/Other and bothstepdifferences retained. CommonS0 is reused from immutable communication parent. Newlycomputed donor/self are validation only.",
+    "replay": "At each pre-update EM state, donor pool reads its own cells; recipientpi reads donorpi^1. Both directions occur within each fixed pair. Physical receiver ligand secretion/decay/shareddynamics continue, but reception is donor-driven. Same recipient rawPCG64/bridge draws in own and cross arms; state-dependent amplitudes can differ. No sampled-waveform interpolation.",
+    "formation_effects": "Primarycross_replay-minus-closed_shared, secondarycross_replay-minus-common. Reportpairedmeans and SE of12pair-clustermeans, full24recipientIDs and cellprofiles. Resolvedoperationally if absdifference>=.25 and>2pairclusterSE, samedirection/decision acrosssteps. Not significance/equivalence or24 independent crossed outcomes.",
+    "recovery_risk": "Freeze fromprefixonly: stableformationN/G; ALLnative descendants strictoriginal in65to75window and at100; EVERYchallenged descendant GN RMS displacement>=.01fromnativeat100; ANYchallenged descendant losesoriginalstrictbandat100. All-loss issecondary. No selection byfuture sham survival or knownfourrecoveries. List allorigins andexclusions.",
+    "recovery": "At150and200 everydescendant inoriginalstrictband; stricterreturn also requires matchednativebirth/no-birth sham originalband and maxdescendant normalizedGNRE RMS<=.01. Reportbandrecovery, proximity, late-shamfailure and regenerationseparately. ReturndoesNOTrequireprofile retentionduringchallengeat100.",
+    "regeneration": "Subtract inherited production counters to measure actualnewdominantmarkeramounts after100 and125; require>=10correspondingcheckpointactualmarkeramounts for registeredregeneratedreturn. Birth125allocates measurement origins with the unchanged amount law. No counterreset.",
+    "recovery_effects": "PrimaryGpreparationflag: ALLprefixeligibleGfamiliesregeneratedreturn. Primary mechanistic effects use fixed7PREFIX-ELIGIBLE preparationunits(8familiesnested); all24unconditionalcounts/effects secondary with emptyriskfalseandexpliciteligibility. NoeligibleN means N recovery effect not estimable, not zero. Restoration/birth/simpleeffects/interaction use actual7pairedpreparationSE, absdifference>=.25 and>2SE, same bothclocks/solvers; operational not significance/equivalence. Prefix eligibility precedes all new suffix outcomes.",
+    "limitations": "Signalreplay uses an independently generated realized input, not closed receiver support; selfreplay follows uniqueness. Birth changes partition, capacity and transport together. Rewiring is adjacency, not physical motion. No biological identity or new independent history claim."
+  },
+  "forecasts": {
+    "formation": "Crossed shared waveforms may retain formation if a population-generated temporal cue suffices; exactcounts and effect unknown. A deficit versus closedsharing would support recipient-specific feedback/noise-input alignment in this fixed protocol. A match would show closedrecipientfeedback unnecessary under these supplied waveforms, not universal communicationindependence. Donor/self/common matches are numerical forecasts, not new scientific outcomes.",
+    "recovery": "Previous4/8lateGreturns followed restoration100 andbirth125; source evidence doesnotseparatethem. Directionandinteraction unknown. Maintainedrewiringmayallow delayedrecovery, andbirthmayhelp orhinder. Prefix-onlyeligibility can differ fromtheoldfuture-stable8; reportthis transparently. Source-only risk before new suffixes:8Gfamilies in7preparations,0N; conditional7-preparation effects target recovery, while all24 prevalence is separate."
+  },
+  "stopping": "Complete and assess these two bounded comparisons before designing authorized growing-population challenge and robustness studies. No additional dose, seed, waveform permutation, diffusion, kinetic or horizon rescue afteroutcomes. Ifone stage fails, preserveit andassessotherindependently fromqualifiedparents. Freeze scientificsource/precheck beforeproduction; independent saved-state reconstruction and falsified-count detection before claims."
+}

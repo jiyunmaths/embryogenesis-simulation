@@ -1,0 +1,55 @@
+# Does the G-high profile persist through the next division?
+
+On the 144³ moving geometry with interface width 0.070, 45.7% of the matched untreated ligand sustained G-high through t = 48 in 126 of 128 granddaughters across 30 of 32 challenged families. At the same ligand fraction the equal-contact control retained all 128 granddaughters.
+
+## Moving 120³ tissue
+
+Each of the 32 preparations contains one individually pulsed family. From withdrawal at t = 27, each living member of that family senses the tested fraction of the untreated ligand for its own address. Retention requires every member to stay inside the G-high marker band at every chemistry step during its lifetime, including both sides of each division.
+
+| Last observation scored | Living daughters | Living granddaughters | Families retaining G-high at 45.6% | Families retaining G-high at 45.7% |
+|---|---:|---:|---:|---:|
+| Regular sample, t = 38.475 | 58 | 12 | 31/32 | 32/32 |
+| Immediately after seventh division, t = 38.500078125 | 57 | 14 | 31/32 | 32/32 |
+
+Both chemistry timesteps gave the same answer for every tracked cell on this mechanical trajectory. At 45.6%, daughter `100011` of family `minus_10001` first left G-high at t = 36.67125 on the primary chemistry step and at t = 36.66750 on the half step. Both untreated shams reproduced every saved native marker classification at all 34 regular samples. Six families had produced granddaughters when the archive ended. Only `minus_11100` had produced all four. The last regular observation that passed the mechanical checks was t = 38.475. The seventh birth extends the chemistry replay to a geometry where one earlier granddaughter already fails the cell-core check. The common passing dose through t = 48 on moving tissue remains open. [Paired chemistry results](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-saved-window-v1/comparison.json)
+
+### Why the moving run stopped
+
+The GPU replay from t = 36 exactly reproduced the saved measurements at 34 regular observations and on both sides of all seven divisions. The original exception recurred at t = 38.55. Its connectivity check requires each cell outside active cytokinesis to have exactly one face-connected region of grid points with phase field φ ≥ 0.5. One granddaughter, `1101010` (cell 127), had **zero** such regions. Every other checked cell passed. The maximum tissue occupancy on the six box faces was 6.33 × 10⁻⁸, well below the 0.01 boundary limit. [GPU replay and per-cell measurements](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-v1/stop-diagnostic-v1/result.json)
+
+Granddaughter `1101010` was born at t = 37.9003125 and passed the core check at t = 38.475. By the seventh division, in another family, its peak φ had dropped to 0.49830. The original birth check only inspected that new pair of daughters, so the run continued until the next regular observation. At t = 38.55 the older granddaughter's peak was 0.49392 and its integrated volume was 0.016498, within 0.6% of its birth volume of 0.016594. The saved field contains one face-connected region at both φ ≥ 0.49 (2 voxels) and φ ≥ 0.45 (35 voxels). The failure therefore identifies a diffuse cell whose core fell below the registered cutoff. The original cutoff of 0.5 determines the reported stop. [Cell phase field at the stop](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-v1/stop-diagnostic-v1/field-164480-1101010.npz)
+
+### Spatial refinement to 144³
+
+Granddaughter `1101010` lost her resolved core on both grids. The 144³ run started from the same 64-cell state at t = 36, with the same physical box, interface width, mechanical timestep and division schedule. Transfer onto the refined mesh changed individual volumes by at most 2.13 × 10⁻⁹ relative and the conductance matrix by 0.0019% in relative Frobenius norm. The granddaughter was born at t = 37.9003125 on both grids. [Refinement protocol](zygote_granddaughter_144_protocol.md) · [Transfer measurements](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-grid144-v1/transfer.json)
+
+On the 144³ grid the peak phase fell monotonically from 0.60421 at birth to 0.49510 at t = 38.55. We measured all 2,773 mechanical states from birth through the endpoint. The first value below 0.5 was 0.499996 at t = 38.494453125. At t = 38.55, `1101010` was the only cell to fail the core check. It retained 99.42% of its birth volume and one connected region at φ ≥ 0.49. Boundary occupancy was 6.10 × 10⁻⁸. Refinement increased the terminal peak from 0.49392 to 0.49510. Both grids gave the same core classification. [Core trajectory](figures/zygote_granddaughter_core_grid.png) · [Step-by-step trace](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-grid144-v1/gate-trace.json) · [Core and boundary measurements](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-grid144-v1/gate.json)
+
+The predefined stop closed this moving experiment at t = 38.55 after seven of 64 expected divisions. The narrower-interface run below completed the moving-geometry test.
+
+### A narrower interface on the 144³ grid
+
+Changing the interface width from 0.085 to 0.070 at t = 36 preserved granddaughter `1101010`'s core through t = 38.55. Both runs used the same 64-cell starting state and she was born at t = 37.9003125 in both. Her peak phase on the narrower interface was 0.75365 at birth and its lowest value across 2,773 consecutive mechanical states was 0.66790. At the original width the minimum was 0.49510. All 62 cells outside active division passed the connectivity check at t = 38.55. The maximum occupancy on the box boundary was 5.19 × 10⁻⁹. [Protocol](zygote_granddaughter_width_protocol.md) · [Core measurements](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-grid144-width070-v1/gate.json)
+
+The width change also increased initial contact conductances by a factor of 1.2143 at identical cell volumes, fields and chemical amounts, as expected from the inverse-width factor in the transport law. The 45.7% challenge uses each family's untreated ligand from this narrower-width tissue after the switch. Through t = 38.55, all 32 families and all 14 granddaughters born so far retained G-high on both chemistry timesteps. Only one family had produced all four granddaughters by this observation. [Conductance check](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-grid144-width070-v1/width-change.json) · [Paired retention counts at t = 38.55](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-grid144-width070-v1/chemistry-through-034/retention.json)
+
+The narrowed tissue completed all 64 divisions and reached t = 48. All 128 granddaughters retained G-high through t = 44.25, the first saved sample after the last division. Granddaughter `1010110` of family `minus_10101` left G-high at t = 44.43375 on the primary chemistry timestep. Granddaughter `1110010` of family `minus_11100` left at t = 45.78750. The half timestep identified the same two cells and placed both exits 0.001875 earlier. Both cells remained outside the band at t = 48. The other 126 stayed G-high from birth through t = 48, including all four granddaughters in 30 families. The untreated replays agreed with every saved marker classification, and the largest ligand-budget residual was 1.47 × 10⁻¹³. [First sample after all divisions](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-grid144-width070-v1/chemistry-through-110/retention.json) · [Paired t = 48 result](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-grid144-width070-v1/chemistry-comparison.json)
+
+The follow-up used a single moving developmental history, with one independently challenged family per replay. It establishes that 45.7% is insufficient for continuous retention in every family in this tissue. This run measured one ligand fraction. Following a GPU memory stop during division, a restart staged the lossless phase-carry copy in host memory and reproduced all 186 existing records exactly. [Restart comparison](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-grid144-width070-v1/birth-staging/from-42/comparison.json)
+
+## Equal-contact control
+
+| Fraction of matched sham ligand from t = 27 | Families retaining G-high throughout the equal-contact control | Granddaughters G-high from birth through t = 48 |
+|---|---:|---:|
+| 45.6% | 29/32 | 122/128 |
+| 45.7% | 32/32 | 128/128 |
+
+The cutoff in this control lies above 45.6% and at or below 45.7%. Both mechanical source clocks and both chemical integration steps gave the same counts. The study followed the same 32 original addresses, with one challenged family per arm. Each granddaughter received the tested fraction of her own address-matched untreated signal.
+
+At 45.6% the same three families failed on both source clocks. One daughter in the `minus_10001` family lost G-high first, between t = 36.67 and 36.72 across numerical variants, before the planned onset of the new division wave at t = 37. In `plus_00111` a daughter also lost G-high before her own division. In `plus_00011` one pair of granddaughters left G-high after birth. All other granddaughters remained in band.
+
+For this control, daughter contacts, volumes, molecular amounts and source and uptake capacities divide equally. That construction makes sister concentrations identical. A separate undivided 64-cell calculation reproduced the concentrations to within 1.8 × 10⁻¹² in absolute log units across the tested control runs. Additional time at the same contact geometry was sufficient for the three families to fail.
+
+The primary experiment reconstructs the t = 36 phase fields from each t = 33 restart and checks them against the saved t = 36 geometry and chemistry. Every six-bit address gets one opportunity for progressive cytokinesis. The endpoint requires 64 verified abscissions, all 128 granddaughter addresses and follow-up to t = 48. The GPU force implementation matched the reference fields, phase corrections and counters at 64, 65 and 128 cells. A separate 65-cell fixture reproduced the next step after checkpoint reload.
+
+[Protocol](zygote_granddaughter_protocol.md) · [Verified control bracket](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-v1/oblique_refined/equal/primary/summary.json) · [Families at 45.6%](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-v1/oblique_refined/equal/primary/dose-456.json) · [GPU engineering checks](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-v1/tiled-force-check.json) · [Study output](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/zygote-granddaughter-v1)

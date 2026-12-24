@@ -1,0 +1,170 @@
+{
+  "config": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-junction-20261108",
+    "spacings": [
+      0.02,
+      0.01
+    ],
+    "clocks": [
+      5e-05,
+      2.5e-05
+    ],
+    "seeds": [
+      0.0,
+      0.001
+    ],
+    "delta": 0.03,
+    "radius": 0.45,
+    "end": 6.0,
+    "interval": 0.25,
+    "workers": 4,
+    "limits": {
+      "reference": 1e-10,
+      "simplex": 1e-10,
+      "energy_increase": 1e-12,
+      "paired_field": 0.002,
+      "paired_position": 0.002,
+      "paired_angle": 0.5,
+      "mesh_field": 0.03,
+      "mesh_position": 0.015,
+      "mesh_angle": 2.0,
+      "minimum_displacement": 0.05,
+      "sharp_position": 0.03,
+      "position_error_ratio": 0.25,
+      "late_rate": 0.001,
+      "sharp_angle": 5.0,
+      "radial_angle": 2.0,
+      "absent_phase": 1e-12,
+      "seed_growth": 1.01
+    },
+    "developmental_integration_allowed": false,
+    "new_developmental_histories": 0
+  },
+  "jobs": [
+    {
+      "key": "dx0.02_seed0_dt5e-05",
+      "dx": 0.02,
+      "seed": 0.0,
+      "dt": 5e-05
+    },
+    {
+      "key": "dx0.02_seed0_dt2.5e-05",
+      "dx": 0.02,
+      "seed": 0.0,
+      "dt": 2.5e-05
+    },
+    {
+      "key": "dx0.02_seed0.001_dt5e-05",
+      "dx": 0.02,
+      "seed": 0.001,
+      "dt": 5e-05
+    },
+    {
+      "key": "dx0.02_seed0.001_dt2.5e-05",
+      "dx": 0.02,
+      "seed": 0.001,
+      "dt": 2.5e-05
+    },
+    {
+      "key": "dx0.01_seed0_dt5e-05",
+      "dx": 0.01,
+      "seed": 0.0,
+      "dt": 5e-05
+    },
+    {
+      "key": "dx0.01_seed0_dt2.5e-05",
+      "dx": 0.01,
+      "seed": 0.0,
+      "dt": 2.5e-05
+    },
+    {
+      "key": "dx0.01_seed0.001_dt5e-05",
+      "dx": 0.01,
+      "seed": 0.001,
+      "dt": 5e-05
+    },
+    {
+      "key": "dx0.01_seed0.001_dt2.5e-05",
+      "dx": 0.01,
+      "seed": 0.001,
+      "dt": 2.5e-05
+    }
+  ],
+  "pins": {
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-08-moving-junction/run.py": "e3808147d37c63f2107ebf35b926817f3e8d2c30f3e3bb1a84409766366d49bd",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/moving_junction_config.json": "4541342f0f6354a6cd28ede883518bcf2d924a371a277ab17a214a63b9a25a41",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/moving_junction.md": "2ab0c8a9646e5be5b5aa25f2390496f7d2e0364edaad90d7b914029148983a20",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/moving_junction.py": "15e929b59abee8f22da7146761fc7f20209fe440507eeff06302f0079463554d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/interface_contact_reference.py": "56362084b0db7137905dc86538d742ce019c9772012043b3e99e5142ade995fc",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_moving_junction.py": "5f34375b9c2d6c211195dcc48b603c5e66248dab315b73799464b7caf84809d7",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_moving_junction_workflow.py": "31b25ca9cc117326c539626c8dfe9a5f92a7bf23fd7cc06d4b742d908c2a7e52",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-08-moving-junction/qualification.json": "1727c8e7268fb061cb170dc066171d2b93d0b2448c20f9116d68203de2408afd"
+  },
+  "qualification": {
+    "passed": true,
+    "cases": [
+      {
+        "key": "dx0.02_seed0_dt5e-05",
+        "field_error": 7.214056791987524e-15,
+        "restart_error": 0.0,
+        "seconds_per_step": 0.0009597707452485338
+      },
+      {
+        "key": "dx0.02_seed0_dt2.5e-05",
+        "field_error": 1.099698428497285e-14,
+        "restart_error": 0.0,
+        "seconds_per_step": 0.0009839497151551769
+      },
+      {
+        "key": "dx0.02_seed0.001_dt5e-05",
+        "field_error": 1.3821361861000164e-14,
+        "restart_error": 0.0,
+        "seconds_per_step": 0.0009791142801987007
+      },
+      {
+        "key": "dx0.02_seed0.001_dt2.5e-05",
+        "field_error": 6.7205245749403335e-15,
+        "restart_error": 0.0,
+        "seconds_per_step": 0.0009842674154788256
+      },
+      {
+        "key": "dx0.01_seed0_dt5e-05",
+        "field_error": 1.646615955836362e-14,
+        "restart_error": 0.0,
+        "seconds_per_step": 0.0040186303801601755
+      },
+      {
+        "key": "dx0.01_seed0_dt2.5e-05",
+        "field_error": 8.2649887808543e-15,
+        "restart_error": 0.0,
+        "seconds_per_step": 0.004036713920067996
+      },
+      {
+        "key": "dx0.01_seed0.001_dt5e-05",
+        "field_error": 1.8130819010042393e-14,
+        "restart_error": 0.0,
+        "seconds_per_step": 0.004203555310377851
+      },
+      {
+        "key": "dx0.01_seed0.001_dt2.5e-05",
+        "field_error": 7.24105766124715e-15,
+        "restart_error": 0.0,
+        "seconds_per_step": 0.00398484033998102
+      }
+    ],
+    "source_sha256": {
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-08-moving-junction/run.py": "e3808147d37c63f2107ebf35b926817f3e8d2c30f3e3bb1a84409766366d49bd",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/moving_junction_config.json": "4541342f0f6354a6cd28ede883518bcf2d924a371a277ab17a214a63b9a25a41",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/moving_junction.md": "2ab0c8a9646e5be5b5aa25f2390496f7d2e0364edaad90d7b914029148983a20",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/moving_junction.py": "15e929b59abee8f22da7146761fc7f20209fe440507eeff06302f0079463554d",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/interface_contact_reference.py": "56362084b0db7137905dc86538d742ce019c9772012043b3e99e5142ade995fc",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_moving_junction.py": "5f34375b9c2d6c211195dcc48b603c5e66248dab315b73799464b7caf84809d7",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_moving_junction_workflow.py": "31b25ca9cc117326c539626c8dfe9a5f92a7bf23fd7cc06d4b742d908c2a7e52"
+    },
+    "created_utc": "2026-11-08T12:51:01.105244+00:00",
+    "python": "3.12.10",
+    "numpy": "2.4.0",
+    "numba": "0.68.0"
+  },
+  "created_utc": "2026-11-08T12:51:22.281889+00:00"
+}

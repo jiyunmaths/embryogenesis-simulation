@@ -1,0 +1,43 @@
+{
+  "version": "centroid-remesh-release-v3",
+  "registered_by": "Claude session, 20 November 2026, after the user's go-ahead to register once Codex's centroid-remesh-release-v2-corrected runs finished. The forecast is copied unchanged from docs/centroid_remesh_release_v2_protocol_DRAFT.md, written before any v2-corrected outcome existed.",
+  "purpose": "Follow the two centroid-remesh-release-v1 arms that completed without release (F12 to t = 4, F2 to t = 32) to longer horizons with the loop-state remap, to see whether peeling reaches release. Complements v2-corrected (F4, F24); does not overwrite v1 or v2-corrected. Uncalibrated model units; not a biological prediction.",
+  "scope": "Identical shared-shape 16-sector doublet, cohesive energy, volume-centroid load, initial state, projected midpoint method, two-update volume retraction, force ramp and material parameters as centroid-remesh-release-v1.",
+  "runner": "benchmarks/centroid_remesh_release_v3.py, a wrapper that points the unchanged benchmarks/centroid_remesh_release_v2.py (pinned by v2-corrected) at this protocol file",
+  "cases": [
+    {"load": 12.0, "clocks": [1024, 2048], "horizon": 8.0, "wall": 1800.0, "parent": "centroid-remesh-release-v1/F12"},
+    {"load": 2.0, "clocks": [512, 1024], "horizon": 64.0, "wall": 4800.0, "parent": "centroid-remesh-release-v1/F2"}
+  ],
+  "remesh_policy": {
+    "trigger": 0.6,
+    "where": "loop state at the top of every iteration, before candidate step, near-release classification, refinement and bisection; never inside a step or substep",
+    "accept": "no inverted patch triangle and minimum patch quality improves",
+    "reaction_jump": "record reaction before and after every applied remap; |jump| <= 0.01 for the trajectory-quality gate; a positive-to-nonpositive sign change across a remap stops the path as an unresolved remap-induced event, not a release"
+  },
+  "event_policy": "As v1: sampled start/midpoint/end screening, margin 1.0, 16 substeps near the margin (the positive refined chain is reused), bisection step-length tolerance 1e-10; a sign-changing substep gives a discrete-map numerical bracket, never called certified. Open phase uses the same shared shape; closure candidate and guards stop without further resolution.",
+  "primary_endpoint": "release (numerical bracket) within the horizon; the open phase after release is reported but not gated for completion (rim-vertex bunching is a known open-phase limit)",
+  "gates": {
+    "prefix": "match the v1 parent path on the same clock for time, reaction, energy, work, dissipation and area to 1e-12 (absolute, or relative to max(1,|value|)) through the step before the first near-release interval containing an applied remap",
+    "remap": "every applied remap: |energy jump| <= 1e-12*max(1,|E|), |load jump| <= 1e-13, relative volume jump <= 1e-13, no inverted patch triangle, |reaction jump| <= 0.01",
+    "fix_operative": "any path with a near-release interval while patch quality is below 0.6 logs at least one applied remap during a near-release interval",
+    "path": "volume error <= 1e-10; KKT and tangent <= 1e-10; whole-mesh quality >= 0.15 and contact quality >= 0.5; sampled embedding/separation pass; max |E - E0 - W + D| <= 1e-4*max(1, total dissipation); if coarse residual > 1e-9 the coarse/fine ratio >= 3",
+    "clocks": "release yes/no and stop reason match on each pair; if both release |t_coarse - t_fine| <= max(2*dt_coarse, 0.02*t_fine); if neither releases and both complete, end reactions agree within max(0.05, 1%)",
+    "provenance": "pin protocol, wrapper, v2 runner, remesher, transitive local modules, initial data and v1 parent data before launch; recompute after completion"
+  },
+  "resources": "one process per load, both clocks sequentially, single-thread BLAS, nice 19, 6 GiB address space, per-path wall as listed, no GPU; launched only after v2-corrected has finished",
+  "readouts": "per path: stop reason, release bracket, area / 8A - F / speed RMS at release, remap count and reaction jumps, remaps during near-release, minimum whole-mesh, contact and free-rim-triangle quality, energy residual, volume, KKT",
+  "dimensional_note": "8A is the normal gap derivative of the cohesive energy at zero gap (a force); 0.8 is an energy per area; they are not compared directly.",
+  "forecast_probabilities": {
+    "prefix_remap_jump_and_fix_operative_gates_pass_all_paths": 0.9,
+    "F12_released_within_T_both_clocks": 0.75,
+    "if_F12_released_time_in_4.2_to_5.5": 0.55,
+    "F2_released_within_T": 0.5,
+    "every_released_arm_has_8A_minus_F_negative_at_release": 0.9,
+    "every_released_arm_speed_at_release_at_least_half_plateau_start": 0.85,
+    "no_path_stops_on_guard_while_bonded": 0.7,
+    "no_remap_induced_sign_change": 0.9,
+    "energy_gates_pass_all_paths": 0.75,
+    "release_yes_no_and_times_agree_across_clocks": 0.8
+  },
+  "stop": "Run exactly the 4 registered paths once; no load, clock, horizon, trigger or criterion changes after any outcome. Any follow-up is separately registered."
+}

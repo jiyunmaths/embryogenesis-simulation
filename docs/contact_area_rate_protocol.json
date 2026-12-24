@@ -1,0 +1,98 @@
+{
+  "version": "contact-area-rate-diagnostic-v1",
+  "question": "Does late full-velocity failure materially change shared-interface areas and their fixed-permeability transport conductances, or is the velocity predominantly tangential mesh motion?",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1",
+  "output_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/contact-area-rate-diagnostic-v1",
+  "cases": [
+    {
+      "id": "n6_refined",
+      "subdivisions": 6
+    },
+    {
+      "id": "n9_refined",
+      "subdivisions": 9
+    },
+    {
+      "id": "n12_refined",
+      "subdivisions": 12
+    }
+  ],
+  "force_snapshot_times": [
+    170.0,
+    175.0,
+    180.0
+  ],
+  "late_interval": [
+    170.0,
+    180.0
+  ],
+  "saved_fd_widths": [
+    0.25,
+    0.5
+  ],
+  "bounded_work": {
+    "force_velocity_reconstructions": 9,
+    "area_only_saved_times": "169.5,169.75 and all41 observations170:0.25:180 per mesh;129 geometric-area states total",
+    "late_mesh_maps": 1,
+    "area_only_map_states": 2,
+    "new_trajectories": 0,
+    "new_physical_steps": 0,
+    "roots": 0,
+    "chemical_integrations": 0,
+    "directional_fd_static_perturbation_geometries_maximum": 54,
+    "directional_fd_scope": "9 states x3 registered displacement scales x2 signs; area-only first-variation checks, no force evaluations or mechanical steps."
+  },
+  "method": {
+    "forces": "Use only frozen free_complex_independent_reader.mechanics with archived topology, parameters and volume targets; full volume-constrained velocity remains unchanged.",
+    "partition": "Disjoint vertex strata: free-patch and interface-interior tangent/normal; contact-rim and internal-triple chord tangent/transverse; all exterior/central multicurve junction velocity retained in full. Area-weighted normals; two-neighbor current chord tangents.",
+    "area_rates": "For each of six shared interfaces, analytic triangle-area gradient contracted with full velocity and every velocity component. Sum component rates exactly up to floating arithmetic.",
+    "virtual_work": "Report gradE dot v_s, pressure-gradient dot v_s, constrained residual dot v_s and mass-weighted dissipation of each orthogonal component; components need not individually conserve volume.",
+    "maps": "Reconstruct late map signed area jump from archived pre/post geometry, compare with stored delta, subtract cumulative signed jumps before late finite differences and net physical drift. No change to archived states.",
+    "saved_fd": "At170/175 use centered saved-area stencils; at180 use second-order backward stencils; widths0.25/0.5. Report discrepancy from instantaneous physical derivative as a diagnostic, not an equilibrium gate.",
+    "conductance": "P=1 diagnostic convention: g_ij=A_ij, Delta=-diag(target_volumes)^(-1)K. Report relative edge and operator changes. For fixed common P, relative changes do not depend on its value. No biological permeability or chemical response is inferred.",
+    "mesh_trend": "Report raw three-mesh rates, late drift and medium/fine area/rate discrepancies; no fitted convergence order or force qualification."
+  },
+  "numerical_gates": {
+    "identity_relative_tolerance": 1e-08,
+    "geometry_absolute_tolerance": 1e-10,
+    "normalization_floor": 1e-20,
+    "directional_fd_relative_displacements": [
+      0.0001,
+      5e-05,
+      2.5e-05
+    ],
+    "directional_fd_normalized_tolerance": 2e-06
+  },
+  "resources": {
+    "native_threads": 1,
+    "maximum_rss_bytes": 1073741824,
+    "maximum_address_space_bytes": 4294967296,
+    "no_automatic_retries": true
+  },
+  "interpretation": [
+    "A numerical diagnostic pass validates arithmetic and coverage only; every original clock/collision/force/settling/spatial outcome remains unchanged.",
+    "Tangential vertex motion changes a finite polyhedral surface and is not an exact gauge. Retain all junction and transverse boundary motion.",
+    "Relative contact-area drift is not numerically interchangeable with the 0.01 normalized chemical-response floor. No chemical consequence gate is asserted without a sensitivity assay.",
+    "These are nine saved force states and one late mesh jump in one engineered bonded four-cell preparation, zero independent developmental histories.",
+    "Do not infer a unique spatial or constitutive cause from timestep insensitivity. No new free-mechanics or biological qualification follows."
+  ],
+  "inputs_sha256": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/protocol.json": "a1e6c59e603ad93c58ce77bc8f22185c613037871a0ee7a8bdd2d0870b6c25d8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/joint_assessment.json": "1cdf2a0ee685567ac58a3c39dc38054e29238c899c7df552c0772aecb8dc7647",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/final_assessment_2026-11-09/receipt.json": "7b28af30a6261fb44d2655a250d2b7b6eb7bb35f7ba18c228f2a3d6b80304ec2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/free_complex_independent_reader.py": "fb94ad4294c91ddbdb47eaec8af1ceedd2f479591b0f73dc5b49c4fe2356e9ce",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/vertex_doublet_independent_equations.py": "a0b08de72059c08b7ea79856b1322a2733a631a2923cdf558be5a78e7b261e0b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-interface-mesh-execution-followup-v1/analysis/final_assessment_2026-11-09/interface_mesh_gate_diagnostics.py": "3b01d3b81fcdc542467a93a73761a993de25ac7dab36e7bf66e5027786b5deed",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n6_refined.json": "76b09b6280efba738c1a5d57851385b38434754a982c7a440b339833309783b7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n6_refined.npz": "bd57cc9dc108fc326010e3fe05abebc31faef078916ee00c8bd46d4f9bb8d549",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n6_refined_journal/maps/index.jsonl": "d9b7d719fb7e05b1dc42879ff7a8c419b0f2241bce920f854f5a120cf444f62a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n9_refined.json": "9af578de33e838a3781738438689b226c5b849181f6d19d471f6b006d943d471",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n9_refined.npz": "b50a617c0700c5ca40e2a94c3fe285c5e9b51edc003d325a422d0d33446bab9f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n9_refined_journal/maps/index.jsonl": "72533087e441779e615ddbbd42e847c947db19da892a987e33d5af557ec928f1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n12_refined.json": "a1266a4eca11f53897dc9f8ab4d88a617293fd22c722586b5015d3746a89c2cd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n12_refined.npz": "cb86838d271b67c4ac7e109bdd33f8d630d54389704b7766f530130fb52682de",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n12_refined_journal/maps/index.jsonl": "2a7bc3069069b3a40398a636514324500679ba312d46a5dd63977b6e338269b2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n12_refined_journal/maps/map_000012.npz": "f18ddcf5870c3451b33e4c4d31a4fbcaf5135730107664bab80c471a954cc452"
+  },
+  "figure": "From the same results only: T180 RMS relative interface-area rates for full/tangential/transverse-plus-junction components, and separate maxima of absolute170\u2013180 net/physical/map relative conductance changes. No stacked maxima or chemical interpretation."
+}

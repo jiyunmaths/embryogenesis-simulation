@@ -1,0 +1,49 @@
+{
+  "version": "dose-duration-requalify-v1",
+  "registered_by": "Claude session, 21 November 2026, on the user's go-ahead to write the runner and register with the default choices (docs/dose_duration_requalify_protocol_DRAFT.md; rtol 1e-12 and atol 1e-14, feasibility timing before registration, no third integrator).",
+  "question": "Do the dose-duration-clamp-v1 Part D results hold when integrated accurately enough to pass the registered BDF/Radau gate?",
+  "not_blind": "Every outcome of dose-duration-clamp-v1 is known (d* brackets, s_crit about 0.848 and 0.624, folds 0.8472 and 0.6237, slopes -0.69 and -0.66, all-or-none). A qualified result qualifies the numbers; it is not an independent confirmation of the fold-limited picture. Forecasts reflect this knowledge.",
+  "motivation": "dose-duration-clamp-v1 Part D failed one registered gate: max BDF/Radau normalised path difference 1.59e-6 > 1e-6, in one of 264 pairs (Radau upper end of the closest-to-critical bisection, 8:8, s = 0.843875, d = 46.55, about 5 units after release). All other Part D gates passed; box labels agreed in every pair.",
+  "design": "Identical to dose-duration-clamp-v1 Part D (docs/dose_duration_clamp_protocol.json: fixed_elements, starts, part_D grid, duration_bisection, critical_dose, near_critical, radau_ends, fold_continuation) except the integrator tolerances: rtol 1e-12, atol 1e-14 (were 1e-10, 1e-12), max_step 1 unchanged. Part C is not rerun.",
+  "not_changed_deliberately": "The 1e-6 solver gate is not loosened and no near-threshold exemption is added; interpretation rules, grids, deltas and the D5 slope window are carried over unchanged although their v1 outcomes are known.",
+  "readouts": "All Part D readouts of dose-duration-clamp-v1; tolerance effect (max normalised difference between this run's BDF grid paths and dose-duration-clamp-v1's with the same task and sample times); continuation s_f against dose-duration-clamp-v1; the five largest BDF/Radau pairs with time and variable.",
+  "interpretation_fixed_before_outcomes": {
+    "D_items": "D1-D5 and all-or-none exactly as in docs/dose_duration_clamp_protocol.json interpretation_fixed_before_outcomes (implemented in interpret_d, tested to equal the v1 implementation on a synthetic report).",
+    "R1_prior_reproduced": "For every grid s in both starts this run's refined duration bracket intersects dose-duration-clamp-v1's, and the s_crit brackets intersect (intervals [lo or 0, hi or infinity]).",
+    "R2_integration_error": "This run's maximum BDF/Radau normalised difference is <= 1e-6 and <= 0.1 x dose-duration-clamp-v1's (1.59e-6)."
+  },
+  "numerical_gates": {
+    "solver_path": "max |BDF - Radau| over sampled physical state of every pair, normalised by the arm's cell upper bounds and ligand bound (basal+vsf+0.016)/kdf, <= 1e-6 (unchanged)",
+    "labels": "no BDF/Radau disagreement in any reported box",
+    "budget": "relative shared-ligand budget residual <= 1e-9",
+    "physical_box": "slack <= 1e-9",
+    "challenge_end_sampled": "every challenge path samples t = 600 + d exactly",
+    "continuation": "both starts continued without error; full-system residual <= 1e-10 at every accepted point",
+    "tolerance_consistency": "replaces exact replication (impossible at different tolerances): the 48 exposure-threshold-v1 paths (both plus starts and solvers: sham; s = 0 at d in {0.25, 0.5, 1, 2, 5}; s = 0.25 and 0.5 at d in {5, 20, 100}) match with identical sample times, identical boxes in every common readout, and <= 1e-6 normalised state",
+    "consistency": "the s = 0 refined brackets overlap exposure-threshold-v1's for both starts",
+    "success": "all 444 grid paths complete and no path fails"
+  },
+  "forecast_probabilities": {
+    "all_numerical_gates_pass": 0.85,
+    "R1_prior_reproduced": 0.90,
+    "R2_largest_pair_at_most_tenth_of_prior": 0.75,
+    "tolerance_consistency_passes": 0.95,
+    "D1_critical_dose_inside_grid_both_starts": 0.95,
+    "D2_monotone_both_starts": 0.97,
+    "D3_eight_eight_below_at_every_closed_s": 0.95,
+    "D4_ghost_limited_both_starts": 0.90,
+    "D5_slope_in_range_both_starts": 0.10,
+    "all_or_none_every_path": 0.97
+  },
+  "forecast_scoring_notes": "all_numerical_gates_pass = qualified; R1 = interpretation.R1_prior_reproduced.holds; R2 = interpretation.R2_integration_error.holds; tolerance_consistency = gates.tolerance_consistency; D items from interpretation as in dose-duration-clamp-v1.",
+  "pre_registration_disclosures": [
+    "The forecast values were fixed in the draft before any code, timing or smoke run and are unchanged.",
+    "Every outcome of dose-duration-clamp-v1 is known, including the post hoc diagnostics (the single failing pair, next-largest 3.9e-7, post hoc slopes against s_f).",
+    "Feasibility timing at rtol 1e-12, atol 1e-14 on alternating_plus (printing only seconds and success): free sham BDF 1.9 s, Radau 8.2 s; s = 0, d = 5 BDF 4.0 s, Radau 20.4 s; all succeeded. Nothing else from these paths was inspected.",
+    "Tests integrate the alternating_plus parent for 5 units under complete inhibition at both tolerance settings, checking only that the difference is positive and below 1e-6 (its value was not printed).",
+    "Smoke run (--smoke: relaxation 10, follow-up 10, sham end 20, s in {0, 0.5, 0.9}, d in {0.5, 5, 50}, hold 50, delta 0.01) printed only the failure count and gate booleans (no failures; all true, including the solver gate at smoke clocks, which does not include the near-threshold paths of the study). No other smoke readout was inspected."
+  ],
+  "resources": "One process, 2 workers, 1 thread each, nice 19, 6 GiB address space per worker, external hard wall 14400 s, no GPU. About 700 paths; from the timing (BDF about 1.3x and Radau about 2.5x their v1 cost) about 110 worker-minutes, about 55 min wall. New output directory /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/dose-duration-requalify-v1; overwriting refused. Pins: archive/study-launches/2026-11-21-dose-duration-requalify/registration_pins.json, rechecked before launch and after completion.",
+  "limits": "Not blind. One arm; noise-free; uncalibrated. A pass shows the numbers are robust to integration error at the registered gate, not that the model's biology is right. If this run fails the gate again, near-threshold amplification is the likely cause, and any further attempt (e.g. a different gate design) needs its own justification and registration.",
+  "stop": "Run once. No change to tolerances, grids, rules, gates or criteria after any outcome."
+}

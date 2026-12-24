@@ -1,0 +1,15 @@
+# Can a radial bias in contact load move demand-dependent opening to the periphery?
+
+Use the synthetic fixed-supply sphere, measured-range uptake ramps, stress law and hydraulics from the previous study. No images or simulation histories are used. Isolate a change in local separation load. The load fields are mechanical hypotheses and are not derived from a deformable embryo.
+
+## Mechanical windows
+
+At every sampled depth quantify the local load interval for which a contact is stable at morula demand and opens at the endpoint of the ramp. The lower bound is stress-dependent adhesion at the final resource state, and the upper bound is adhesion at the initial state. A zero-width interval indicates no direct opening leverage from rising demand at that depth under the inherited stress thresholds. Screen the complete previous 432-scenario parameter grid at radii 0, 0.4, 0.65, 0.7, 0.77 and 0.85. Record the number and size of nonempty windows. No contact-specific threshold is tuned.
+
+## Regional load comparison
+
+On the four previously named transport conditions, compare uniform load to three radial load fields proportional to radius, squared radius, and a broad peak centered at 0.70 radii with Gaussian width 0.12 radii. Subtract the volume-weighted sphere mean of each shape function and add it to the same reference load 0.78 times an additive amplitude. Use the formula load = 0.78 + amplitude × (shape − mean shape). Sweep the amplitude 0 to 0.45 at step 0.001. Evaluate candidate radii 0 to 0.95 at step 0.01. Radius 0.65 and above counts as peripheral. At each amplitude use the same law and boundary conditions at all candidate depths. Reject any case in which any contact opens at constant morula demand. Hold uptake at its initial value in this control. Also compare constant load and a control with depletion-to-adhesion coupling disabled. Record the first radius to open, the event time and whether any other radius ties it within 0.01 model time. Count a peripheral-first case only if all tied radii are peripheral and opening occurs by time 30. Check finer radius and amplitude scales and whether this outcome survives shifting the hypothesized load peak by ±0.03 radii or a uniform load offset of ±0.005. For the midpoint of each nonempty amplitude range run the full prior osmolyte and water solver with the resource-dependent pump and the finer independent solver audit. Report final added fluid at the first opening site and screen competing depths for steady retention. An annular load explicitly breaks equivalence across depths while preserving equivalence across angular directions.
+
+## Verification
+
+Check stress time evolution against the prior integrator, verify volume-weighted load balance, and reproduce the fixed-demand and constant-load controls. Report ranges as parameter sensitivity under the specified discrete design and do not infer a physiological load gradient from a success. These calculations test where a contact opens and whether it can retain water locally. They do not model competition for water or cells moving in 3D.

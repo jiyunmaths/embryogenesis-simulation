@@ -1,0 +1,80 @@
+{
+  "version": "four-class-attainability-v1",
+  "question": "Does the four-class high/low observable distinguish the current stationary constraint from the three found De Mot roots, and can that rule exactly reconstruct the author classes?",
+  "scope": "One calibration-only structural/observation reconstruction audit, not another response fit or biological model comparison.",
+  "prior_knowledge": "The early cohort's class fractions and ranks were already inspected. Binary label non-identification and inverse stationary ordering are known. Exact four-class rectangular feasibility is newly evaluated here; no empirical outcomes are claimed as independent validation.",
+  "inputs_sha256": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/prepared/calibration_cells.json": "cb64e80c3119a2768b34c91d90b07296a6e1ebf7bd3af57e036d9aeca731f42c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/published-circuit-v1/analysis/summary.json": "1679b4f4b838d5d17df82ef586be66334a43652499c936dc0d055fccac46f326",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/published-circuit-v1/analysis/independent_review.json": "1f8088cf78676c7ac3c4e1949b3f8268cc0be68dfcb2f9e9b1a7d19374b3e9a2"
+  },
+  "calibration": {
+    "allowed_experiments": ["032514_R4", "041114_R5", "051514_R3", "072814_R3P"],
+    "allowed_regimes": ["R3", "R5"],
+    "N_channel": "CH5.ebLogCor",
+    "G_channel": "CH4.ebLogCor",
+    "classes": ["EPI", "PRE", "DP", "DN"],
+    "expected_starting_icm_rows": 190,
+    "expected_endpoint_icm_rows": 941,
+    "expected_starting_embryos": 9,
+    "expected_endpoint_embryos": 26,
+    "expected_exact_duplicate_rows": 1,
+    "expected_reconstruction_groups": {"sp": 14, "ep": 35},
+    "duplicates": "Retain published rows in primary analysis; exact duplicate sensitivity only. Conflicting same embryo/cell IDs stop execution.",
+    "groupings": ["embryo within sampling point and arm", "litter within sampling point and arm", "pooled sampling point"],
+    "starting_endpoint_separate": true,
+    "replication_unit": "Four experimental litters; reconstruction groups and cells are not new independent samples."
+  },
+  "quadrant_rule": {
+    "high": "x > cut",
+    "low": "x <= cut",
+    "EPI": ["high N", "low G"],
+    "PRE": ["low N", "high G"],
+    "DP": ["high N", "high G"],
+    "DN": ["low N", "low G"],
+    "boundary_note": "This declared complete partition includes equality in low. The old binary EPI rule used a strict low-G inequality; no equality equivalence is silently assumed.",
+    "exact_feasibility": "Each channel's cut interval is [max(low-labelled values), min(high-labelled values)). It exists iff the lower bound is strictly smaller than the upper bound; missing sides are unbounded and explicitly reported. No representative cut or best-error classifier is selected.",
+    "failure": "Return fixed-label constraint failure and extremal conflicting rows. Do not optimize approximate accuracy, change labels, drop rare classes, or introduce a noise amplitude."
+  },
+  "stationary_comparison": {
+    "current": "Use the proven universal decreasing stationary locus under common alpha/K, identical signal in both intracellular equations and no growth/dilution. A declared synthetic three-point locus illustration is not an observed cell cohort or a stable-root search.",
+    "current_alpha": 10.0,
+    "current_K": 0.9,
+    "current_N_illustration_fractions": [0.1, 0.5, 0.9],
+    "published": "Only the three verified published-arm Radau_tighter polished roots in the pinned completed source result; not transient endpoints, a complete root enumeration or a global monotonicity theorem.",
+    "published_starts": ["author_zero_genes", "G_dominant", "N_dominant"],
+    "coordinate_order": "Saved published roots are G,N,R,E; convert to N,G explicitly.",
+    "enumeration": "All (unique N+1)*(unique G+1) threshold equivalence regions, including outside-range cuts. No numerical midpoint grid and no fitted threshold.",
+    "observable": "Attainable count/support combinations of the finite points, not population frequencies, basin sizes or developmental accessibility.",
+    "theorem": "An antitone set cannot contain both a DP and a DN point under shared noiseless increasing channel maps and shared rectangular cuts: the DP point would be greater in both coordinates. Either class alone is possible."
+  },
+  "synthetic_identifiability_witness": {
+    "alpha": 10.0,
+    "raw_thresholds": [0.0, 0.0],
+    "positive_widths": [1.0, 1.0],
+    "raw_points": [[-1.0, -1.0], [-1.0, 1.0], [1.0, -1.0], [1.0, 1.0]],
+    "latent_cuts": [[4.5, 4.5], [5.5, 5.5]],
+    "unchanged_latent_point": [5.0, 5.0],
+    "map": "z=alpha*sigmoid(logit(c/alpha)+(x-t)/s); all observed quadrants stay fixed when each map is anchored to its own c, while the unchanged latent point's DP/DN interpretation changes.",
+    "limit": "A mathematical ambiguity witness, not an estimated calibration, a claimed realistic uncertainty, or an actual circuit state."
+  },
+  "execution": {
+    "maximum_input_rows": 5000,
+    "maximum_cut_regions_per_model": 100,
+    "expected_published_roots": 3,
+    "new_integrations": 0,
+    "new_roots": 0,
+    "new_kinetic_or_observation_parameter_fits": 0,
+    "new_classifier_training_or_selection": false,
+    "late_Saiz_opened": false,
+    "reserved_NG_opened": false,
+    "overwrite": false,
+    "automatic_retry": false
+  },
+  "decision": {
+    "all_outcomes": "Preserve blocked_measurement_map; no biological pass/failure, clock fit, kinetic/noise rescue, new dynamics or general-mechanics qualification follows this audit.",
+    "if_rectangular_reconstruction_fails": "A simple high/low extension cannot exactly stand in for these fixed author labels on this scale. The joint author-classifier observation law needs an explicit model-to-marker mapping.",
+    "if_rectangular_reconstruction_passes": "Compatible intervals reconstruct these labels only. They do not identify model units, measurement uncertainty or same-cell transitions.",
+    "stop_rule": "One frozen analysis and one saved-output review, then close this audit. Further circuit comparisons wait for independently justified observation inputs."
+  }
+}

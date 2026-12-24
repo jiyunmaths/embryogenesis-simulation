@@ -1,0 +1,96 @@
+{
+  "version": "noise-removal-v1",
+  "question": "After the N-dominant cells of a noise-formed shared-pool population are removed, do surviving cells convert so that the N-dominant count returns toward its pre-removal fraction?",
+  "scope": "Shared pool, 16 cells, published kinetics, the noise law and seed of noise-formation-v1. No imposed cue, fitted parameter, division, mechanics or experimental outcome. System size uncalibrated.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "noise": {
+    "law": "dX=(p-d)dt+sqrt((p+d)/omega)dW for X in G,N,R with p production and d first-order loss; ERK activity and ligand deterministic; negative values set to zero and counted",
+    "pairing": "identical standard-normal increments across omega levels, contexts and the two step sizes",
+    "choice": "levels fixed from order-of-magnitude reasoning (stationary relative spread roughly 1 to 12 percent) before any stochastic circuit run"
+  },
+  "omega_levels": [
+    1000,
+    300
+  ],
+  "populations": 96,
+  "seed": 20261111,
+  "fine_step": 0.0025,
+  "removal_time": 100.0,
+  "duration": 300.0,
+  "readout_times": [
+    200.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "count_interval": 1.0,
+  "minimum_survivors": 4,
+  "branches": {
+    "untouched": "continue",
+    "remove_N": "remove every cell N-dominant in the window-averaged bands at time 100",
+    "remove_coactive": "remove the same number of coactive cells, lowest index first",
+    "remove_N_noise_off": "as remove_N with noise set to zero after removal"
+  },
+  "removal_law": "Removed cells leave with their share of pool capacity; ligand concentration is continuous; the pool source is the mean production of living cells. Survivor states are untouched. All branches use the same noise increments per cell.",
+  "readouts": "new N-dominant survivors (window-averaged bands) at 200 and 300; the same cells in the untouched branch; recovery ratio = new N count / (survivors x pre-removal fraction); nearest-count pass |count-target|<=0.5",
+  "eligibility": "populations with at least one N-dominant cell at 100, a full coactive match and at least 4 survivors; others counted and excluded",
+  "decision": {
+    "recruitment": "reported if the paired excess of new N-dominant survivors over the same cells in the untouched branch exceeds two standard errors",
+    "restoration": "reported as restored if the mean recovery ratio at 300 is at least 0.8, partial if between 0.2 and 0.8, absent below 0.2; overshoot counted separately",
+    "noise_dependence": "the noise-off branch is the symmetry control; its conversions are reported, with none expected",
+    "coactive": "the matched coactive removal reports whether existing N-dominant cells revert when their fraction is raised"
+  },
+  "forecast": "From noise-formation-v1 only: clamped cells at the uniform ligand level convert at a slow steady rate after time 100 (about 20 points in 200 time units at system size 1,000, faster at 300). Removal returns the ligand to about that level, so I expect partial recovery at 1,000 and near-complete recovery at 300. No removal run preceded registration.",
+  "limits": {
+    "fine_coarse_fraction": 0.03,
+    "preparation_match": 1e-12
+  },
+  "parent": {
+    "arrays": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-formation-v1/arrays.npz",
+    "arrays_sha256": "209dd39916ede3ddcd14cbff870ac9c342e79950b0adaefdf7559204a4aa6bc5"
+  },
+  "stop": "One run. No added level, horizon, branch or criterion after outcomes. Failures are reported."
+}

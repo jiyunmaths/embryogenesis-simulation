@@ -1,0 +1,39 @@
+{
+  "name": "mechanically-generated-dry-contact-events-v1",
+  "parameters": {
+    "k": 4.0,
+    "mu": 2.0,
+    "radii": [0.2, 0.25],
+    "volumes": [0.03351032163829113, 0.06544984694978735],
+    "P": 10.0,
+    "initial_x": -0.002,
+    "initial_concentrations": [1.0, 0.2]
+  },
+  "protocols": [
+    {"id": "cycle", "segments": [{"end": 0.55, "force": 0.008}, {"end": 1.0, "force": -0.004}], "parameter_overrides": {}},
+    {"id": "two_cycles", "segments": [{"end": 0.55, "force": 0.008}, {"end": 1.0, "force": -0.004}, {"end": 1.55, "force": 0.008}, {"end": 2.0, "force": -0.004}], "parameter_overrides": {}},
+    {"id": "zero_release", "segments": [{"end": 0.55, "force": 0.008}, {"end": 2.55, "force": 0.0}], "parameter_overrides": {}},
+    {"id": "no_force_gap", "segments": [{"end": 1.0, "force": 0.0}], "parameter_overrides": {}},
+    {"id": "insufficient_push", "segments": [{"end": 0.0625, "force": 0.008}, {"end": 1.0, "force": 0.0}], "parameter_overrides": {}},
+    {"id": "initially_contacting", "segments": [{"end": 1.0, "force": -0.004}], "parameter_overrides": {"initial_x": 0.001}},
+    {"id": "zero_permeability", "segments": [{"end": 0.55, "force": 0.008}, {"end": 1.0, "force": -0.004}], "parameter_overrides": {"P": 0.0}}
+  ],
+  "dt_divisors": [8, 16, 32],
+  "common_clock_points": 201,
+  "unknown_controls": [
+    {"id": "negative_interval", "x_est": -1e-8, "error_bound": 2e-8},
+    {"id": "positive_interval", "x_est": 1e-8, "error_bound": 2e-8},
+    {"id": "zero_interval", "x_est": 0.0, "error_bound": 1e-8}
+  ],
+  "gates": {
+    "normalized_state": 1e-5,
+    "normalized_event_time": 1e-5,
+    "relative_exposure": 1e-5,
+    "concentration_absolute": 1e-6,
+    "relative_amount": 1e-12,
+    "expm_absolute": 1e-12,
+    "refinement_slack": 1e-12,
+    "energy_slack": 1e-12
+  },
+  "scope": "Reduced dry, nonadhesive, linear-compliance mechanical active set plus passive exchange; not phase-field contact discovery or calibrated embryo mechanics."
+}

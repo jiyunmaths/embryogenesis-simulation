@@ -1,0 +1,15 @@
+# Does movement of the outer fluid edge account for the extra inward shift?
+
+Retrospective geometric accounting using only September 200909_e1 at elapsed hours 3.0, 3.5 and 4.0. The earlier endpoint quantities are known. Fix the comparisons below before computing the new residuals. Keep the independent embryo unopened. Use only the three TIFF/OME pairs allowlisted in the preceding enclosed-cavity study and its locked derivatives. Stop if its input hashes, coverage, volume, tracking, or edge readouts disagree.
+
+## Primary comparison
+
+Work in instantaneous embryo-equivalent radii. Use the original tracked masks and segmentation threshold 1.8, with 1.5 and 2.1 as sensitivities. Reuse the earlier outward edge definition, the 99th percentile of the 3D cavity voxels projected onto the current center-to-cavity radial axis, relative to the tissue centroid. Anchor every model once at 3.0 h. Let O be the observed inward centroid shift, G the increase in relative volume-equivalent cavity radius, and B the inward change in normalized outer edge. The earlier discrepancy is O−G. The moving-edge model predicts G+B, leaving O−G−B. Positive residuals mean farther inward than predicted. A negative residual is an overprediction. Report both signed residual and magnitude after 30 and 60 minutes. Check all three thresholds and whether the previously used 0.10-radius materiality margin is reached. Also shift the previous registered rounded-lens bounds by the same measured edge displacement. Do not re-estimate the starting microscopic size.
+
+## Edge definition and orientation
+
+The earlier growth term uses a sphere’s full radial extent while our measured boundary is a percentile. Report a second, internally matched prediction using kG+B. For a uniform sphere, the axial coordinate of percentile q in radius units is k, defined by (2+3k−k³)/4=q. Use q=0.99 for the comparison. For measurement sensitivity, use q=0.95 and 1.00, each with its own k, and repeat on the radial axis fixed at onset. For the fixed-axis check use projected centroid displacement on that same axis for both predictions and observations. Report the difference in direction between the initial and subsequent radial axes. Do not choose an edge convention by its result or equate the apparent edge with a material wall patch. Both the edge and center derive from the same segmentation, so this analysis cannot independently identify a biological cause. No fit, unknown-edge extrapolation or new embryo.
+
+## Checks
+
+Reconstruct the previous fixed-edge score from raw-mask volumes and first moments. Reproduce saved edge shifts to numerical precision under the original coordinate convention. Independently evaluate the residual as a change in distance from the outer edge to the centroid minus the increase in the modeled radial extent. Verify analytic percentile factors and test synthetic stationary, expanding, translating and combined cases. Record input fingerprints, estimated positions and residuals before updating the notebook.

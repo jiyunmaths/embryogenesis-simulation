@@ -1,0 +1,67 @@
+{
+  "version": "self-activation-plasticity-v1",
+  "registered_by": "Claude session, 21 November 2026, on the user's go-ahead to write the runner and register the 3x3 design as drafted (docs/self_activation_plasticity_protocol_DRAFT.md; open choices taken at their drafted defaults: no g = 1.25 arm, no ligand-rescaled control arms, retention threshold 0.5).",
+  "question": "Can GATA6 and NANOG self-activation strength give the experimental direction of plasticity in the De Mot circuit: pattern maintained at zero external source, inhibition-converted G-high cells staying N-high after release, N-high cells not converted (or reverting) under excess ligand, and no uniform coexpressing attractor capturing the population after release?",
+  "motivation": "Registered next step (rule 2) of receptor-split-plasticity-v1-corrected. Its post hoc analysis found that the published circuit converts both ways during a challenge and then erases to a uniform coexpressing state (G 0.960, N 1.501) after any challenge of 20 units or more (docs/receptor_split_plasticity_corrected_assessment.md).",
+  "literature_basis": "Self-activation terms as in Bessonnard et al. 2014 (doi:10.1242/dev.109678) and De Mot et al. 2016 (doi:10.1016/j.bpj.2015.12.020). Persistence after inhibitor washout with long enough exposure (Bessonnard et al. 2017, doi:10.1038/s41598-017-12120-0); late reversals PrE->Epi only (Xenopoulos et al. 2015, doi:10.1016/j.celrep.2015.02.010); ablation-driven regeneration (Saiz et al. 2020, doi:10.7554/eLife.56079); only coexpressing cells respond (Saiz et al. 2016, doi:10.1038/ncomms13463). Direction only; no dose or time is calibrated.",
+  "model": "16 cells in one finite shared ligand pool (MeanLigandCircuit), De Mot tristable cell with parameters from docs/fresh_identity_protocol.json, both receptor feedbacks on (published receptor law), via embryo/receptor_variants.ReceptorVariantCircuit at modified parameters. No division, mechanics, noise or stage. Uncalibrated units.",
+  "arms": {
+    "parameterisation": "G strength g: Kag2 = 0.55/g (vsg2 kept so the G upper bound stays above the G-high box). N strength n: vsn2 = 1.0*n (the N threshold is saturated at the N-high state). n > 1 also raises N-dependent ligand output.",
+    "grid": "g in {0.7, 0.8, 1.0} x n in {1, 2, 3}; names g{g}_n{n}. g1_n1 is the published circuit and the replication arm."
+  },
+  "part_a": "Per arm and condition (zero_source: ERK on, no added source; inhibited: ERK activation x 0, no added source; excess: ERK on, added source 0.008): uniform shared-pool equilibria from 2000 seeded projected-Newton solves (seed [20261121, arm index, condition index]; starts uniform in the physical box; deduplicated at 1e-6; residual <= 1e-10). Report state, box, uniform-mode and single-cell (cell-differing) largest real eigenvalues. Descriptive, not a complete enumeration; not scored.",
+  "part_b": {
+    "unchanged_from": "receptor-split-plasticity-v1-corrected Part B, by reuse of benchmarks/stage_response/receptor_split_plasticity.py run_b unchanged: starting states (identity-window-withdrawal-v1 '{profile}-abrupt-sham-{solver}' at t = 1200, counters reset), boxes (G-high G >= 1.80 and N <= 0.20; N-high N >= 1.60 and G <= 0.20), schedule (relax 600; challenge d in {5, 20, 100}: inhibit, excess 0.008, excess_double 0.016; follow-up 600; sham to 1300), integrators (BDF and Radau, rtol 1e-10, atol 1e-12, max_step 1, sampled every 5).",
+    "paths": "9 arms x 4 starts x (1 sham + 9 challenges) x 2 solvers = 720"
+  },
+  "primary_readouts": {
+    "denominators": "Cells in the box at both start and relaxation end on the same arm/start BDF sham path; pooled over the four starts.",
+    "maintenance": "G-high and N-high kept through relaxation.",
+    "conversion_at_challenge_end": "c_GN(d): G-high cells in the N-high box at the end of inhibition. c_NG(d), c_NG_double(d): N-high cells in the G-high box at the end of excess / excess_double.",
+    "persistence_at_follow_up_end": "p_GN(d), p_NG(d), p_NG_double(d): same, read at the end of follow-up.",
+    "retention_ratio": "R_GN(d) = p_GN(d)/c_GN(d) when c_GN(d) > 0.",
+    "A(d)": "p_GN(d) - p_NG(d); undefined if either denominator is zero.",
+    "erasure": "Per (challenge, d): fraction of the four BDF paths whose 16 cells end with range(G) <= 1e-3 and range(N) <= 1e-3.",
+    "recovery": "Per (challenge, d): fraction of the four BDF paths in which every cell ends in its start box.",
+    "both_boxes_at_end": "Per (challenge, d): fraction of the four BDF paths ending with at least one G-high and one N-high cell.",
+    "also_report": "Every cell's G, N, R, E and box at start, relaxation end, challenge end and follow-up end; ligand; box constancy over the last 100 units of follow-up; Part A maps."
+  },
+  "interpretation_fixed_before_outcomes": {
+    "maintains_90": "G_high_kept >= 0.9*G_high_start and N_high_kept >= 0.9*N_high_start (both starts nonzero).",
+    "interp1_literature_direction": "An arm with maintains_90 and, for some d, A(d) > 0 and R_GN(d) >= 0.5. Self-activation balance can supply the late asymmetry; adopt that arm for timing work, subject to the ligand side effect when n > 1.",
+    "interp2_persistence_without_asymmetry": "An arm with maintains_90, R_GN(d) >= 0.5 for some d, and p_NG(d) >= p_GN(d) for every d where both are defined. Conversions stick in both directions: the early-embryo picture, not the late one.",
+    "interp3_regulative_recovery": "An arm with g < 1 in which at least one of the four d = 100 inhibition BDF paths ends not erased, with both boxes present, and not every cell back in its start box. Population-level regeneration, relevant to the ablation literature; not literature-direction plasticity.",
+    "interp4_no_arm_literature_direction": "No arm satisfies interp1: self-activation strength within this circuit is not enough; next candidates are state-dependent responsiveness (only coexpressing cells respond) or a slow consolidation variable, which are model changes.",
+    "interp5_maintenance_failure": "An arm keeping fewer than half of either box through relaxation is reported as a maintenance failure; its plasticity metrics are not interpreted.",
+    "ligand_caveat": "Any n effect is a joint self-activation and ligand-output effect (zero-source all-N-high pool F 0.87 at n = 3 vs 0.10 at n = 1)."
+  },
+  "numerical_gates": {
+    "solver_path": "max |BDF - Radau| over sampled physical state, normalised by each arm's own cell upper bounds and the ligand bound (basal+vsf+0.016)/kdf, <= 1e-6",
+    "labels": "no BDF/Radau disagreement in any reported box",
+    "budget": "relative shared-ligand budget residual (including added source) <= 1e-9",
+    "physical_box": "slack <= 1e-9 against each arm's cell upper bounds and source-adjusted ligand bound",
+    "published_replication": "all 80 g1_n1 paths match the receptor-split-plasticity-v1-corrected published paths to <= 1e-8 normalised state",
+    "part_a": "every reported equilibrium residual <= 1e-10",
+    "success": "all 720 paths complete and saved; qualification needs every gate and no failures"
+  },
+  "forecast_probabilities": {
+    "published_replication_gate_passes": 0.97,
+    "at_least_one_n3_arm_maintains_90": 0.45,
+    "every_g_below_1_n1_arm_keeps_G_high_in_at_least_90pct": 0.35,
+    "some_arm_interp1_literature_direction": 0.20,
+    "some_arm_interp2_persistence_without_asymmetry": 0.35,
+    "some_arm_interp3_regulative_recovery": 0.45,
+    "every_n2_arm_erases_all_four_d100_inhibition_paths": 0.60,
+    "all_numerical_gates_pass": 0.85
+  },
+  "pre_registration_disclosures": [
+    "Design-stage uniform-state map at zero source (multi-start Newton, 300 starts) reported in the draft: g0.7/g0.8 at n1 only an all-N-high state unstable as a population and to drift (G 0.12, N 1.72); g1_n1 stable coexpressing (0.96, 1.50) plus two unstable states; every n2 arm a stable N-rich coexpressing state (G 0.69-1.06, N 1.94-2.05); every n3 arm a stable all-N-high state (G 0.18, N 3.04, F 0.87). Under excess 0.008 at n1 an all-G-high state is stable. N threshold scaling (Kan = 0.55/s, s up to 4) had no visible effect.",
+    "All receptor-split-plasticity-v1 and v1-corrected outputs were read, including the published circuit's Part B readouts, which the g1_n1 arm replicates; its outcomes are therefore known (maintenance 26/26 and 38/38; p_GN = p_NG = 0; erasure after every d >= 20 challenge; partial erasure after excess_double d = 5).",
+    "Tests check the Part A map against two states known from those readouts and the replication function against the corrected study's own files.",
+    "Smoke run (--smoke: Part A and Part B for g1_n1 and g0.7_n3 only, 10-unit relaxation, 5-unit challenge, 10-unit follow-up, 64 paths): all gates passed (solver path 1.19e-8, budget 3.2e-14, physical slack 0, no label disagreements, Part A residuals within gate). Only gate values were printed; Part A maps, Part B readouts and interpretation flags were not inspected. A first smoke attempt failed on a readout keyed to d = 100, which smoke mode lacks; the key now uses the longest registered duration (100 in the study).",
+    "Grid levels and forecasts were chosen after the design-stage map."
+  ],
+  "resources": "One process, 2 workers, 1 thread each, nice 19, 6 GiB address space per worker (set by the base runner), external hard wall 7200 s, no GPU. Estimated about 2 min Part A plus about 45 min Part B (receptor-split corrected averaged 7.0 s per path). New output directory /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/self-activation-plasticity-v1; overwriting refused. Pins: archive/study-launches/2026-11-21-self-activation-plasticity/registration_pins.json, generated by benchmarks/pin_imports.py and rechecked before launch and after completion.",
+  "limits": "Uncalibrated units; one 16-cell shared pool; four starting profiles but two compositions; no division, mechanics, noise or stage. Strengths set by hand, not inferred; n changes ligand output as well as self-activation. Part A is not a complete enumeration. The literature direction is a late-stage property; A > 0 is necessary for the late picture, not evidence about timing.",
+  "stop": "Run once. No change to arms, boxes, doses, durations, clocks, thresholds or criteria after any outcome. Follow-ups are registered separately."
+}

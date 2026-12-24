@@ -15,6 +15,15 @@ import numpy as np
 from .tristable import TristableCircuit
 
 
+def _diagonal_matrix(values):
+    # Avoid NumPy 2.4.0's leaking flatiter assignment in np.diag(vector).
+    values = np.asarray(values)
+    result = np.zeros((len(values), len(values)), dtype=values.dtype)
+    indices = np.arange(len(values))
+    result[indices, indices] = values
+    return result
+
+
 def _hill(x, k, power):
     return x**power/(k**power+x**power)
 
@@ -119,7 +128,7 @@ class SpatialLigandCircuit:
         amounts = y[4*self.n_cells:]
         signal = amounts/self.capacities
         intracellular = np.asarray([self.cell.rhs(states[i], signal[i]) for i in range(self.n_cells)])
-        stiffness = np.diag(g.sum(axis=1))-g
+        stiffness = _diagonal_matrix(g.sum(axis=1))-g
         ligand_rate = self.ligand_production(y)-self.ligand_degradation(y)-stiffness@signal
         return np.r_[intracellular.ravel(), ligand_rate]
 
@@ -136,8 +145,8 @@ class SpatialLigandCircuit:
             J[start:start+4, start:start+4] = self.cell.jacobian(cell_state, signal[i])
             J[start:start+4, offset+i] = self.cell.signal_derivative(cell_state, signal[i])/self.capacities[i]
             J[offset+i, start+1] = self.capacities[i]*p['vsf']*_hill_derivative(cell_state[1], p['Kaf'], p['z'])
-        stiffness = np.diag(g.sum(axis=1))-g
-        J[offset:, offset:] = -stiffness/self.capacities[None, :]-np.diag(self.loss_rates)
+        stiffness = _diagonal_matrix(g.sum(axis=1))-g
+        J[offset:, offset:] = -stiffness/self.capacities[None, :]-_diagonal_matrix(self.loss_rates)
         return J
 
     def augmented_rhs(self, time, state, conductances):

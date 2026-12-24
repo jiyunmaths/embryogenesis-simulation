@@ -1,0 +1,5 @@
+# Refine the 28% inheritance test to dt = 0.03125
+
+Repeat the single 28% dose in histories 1311–1315 through t = 7.5. Keep the existing geometry-based apical assignment and marker readout. Require the same daughter addresses and birth times as at dt = 0.0625, pre-intervention equality with a same-step control prefix, and the previous numerical checks.
+
+Keep the primary binary outcome of the partial-inheritance ladder. A daughter must score below 0.5 at an exact-16 sample, remain exposed since birth, and have an exposed sister scoring at least 0.5 at that sample. For each daughter estimate the onset and recovery times and report the longest uninterrupted interval below 0.5 while exposed, both from birth and during the exact-16 stage. Within each step, solve the same exponential YAP update used by the registered readout with recorded polarity held fixed. For the paired exact-16 interval, also require that the sister stays above the cutoff and is exposed at both recorded ends of a move when available. Treat end-of-run or loss-of-exposure truncation as censoring. Compare with the saved 0.0625 traces using the same duration rule and at shared sample times.

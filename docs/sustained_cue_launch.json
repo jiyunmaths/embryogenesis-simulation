@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-11-05T15:02:49.461693+00:00",
+  "unit": "embryo-whole-generation-sustained-cue-h1203-20261105.service",
+  "pid": 1132502,
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/whole-generation-sustained-cue-h1203",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-05-sustained-cue/run.log",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-whole-generation-sustained-cue-h1203-20261105",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-05-sustained-cue/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--property=MemoryAccounting=yes",
+    "--property=MemoryMax=48G",
+    "--property=MemorySwapMax=0",
+    "--property=OOMPolicy=stop",
+    "--property=KillMode=control-group",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-05-sustained-cue/run.py",
+    "run"
+  ],
+  "service": {
+    "MainPID": "1132502",
+    "MemoryMax": "51539607552",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "workers": 8,
+  "cpu_only": true,
+  "integrations": 80,
+  "paired_contexts": 8,
+  "independent_histories": [
+    1203
+  ],
+  "new_histories": 0,
+  "protocol_sha256": "12d85b0504b288feb3f57ba842cdec852827ed079041b277badbe7f0328bcef3",
+  "saved_array_audit_queued": true,
+  "next_history_queued": false
+}

@@ -1,0 +1,49 @@
+{
+  "version": "opposing-input-accuracy-v1",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-control-v1",
+  "new_integrations": 4,
+  "reused_trajectories": 28,
+  "corrected_atol": 1e-15,
+  "solver_overrides": {
+    "bounded_opposing-minus-BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-15
+    },
+    "bounded_opposing-plus-BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-15
+    },
+    "saturated_opposing-minus-BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-15
+    },
+    "saturated_opposing-plus-BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-15
+    }
+  },
+  "parent_pins": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-control-v1/registration.json": "674f3607928b9be5754dcbe9b8c4de049a0c84f7cf2c5506a69b84b849034bd3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-control-v1/result.json": "d5af0e302c0c30dfdc6f13fa3fe988230dffeebc0ea9405ab001c8af605f9753",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-control-v1/completion.json": "329bf84c922fb9874044ddb81a060ccb8c32653de5077cc7224561bc8cee3d54",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-control-v1/independent_audit.json": "9de717d1a5d88854d7b37c91a56484dd45651948e127ef681e409bd76e3fc9e9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-control-v1/verification.json": "d888d10d5c653dd6778899d936a23ac5706a6b07becccf145e726853c73c21e8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-control-v1/artifact_manifest.json": "f28015627a3cc04925b747020e736fb6c60ad8fbd4e7f90c5932b4f07c52f4a6"
+  },
+  "question": "Can absolute-tolerance tightening alone meet the unchanged log-error gate for four near-zero ERK paths?",
+  "allowed_change": "Only BDF absolute tolerance 1e-12 to 1e-15 in the four named cases. Retain relative tolerance 1e-10.",
+  "fixed": "All source states, controls, kinetics, ligand dynamics, target/input definitions, windows, observations, numerical thresholds and classification rules.",
+  "execution": {
+    "workers": 2,
+    "new_prefix_integrations": 0,
+    "root_calls": 0,
+    "fits": 0,
+    "withdrawal": false,
+    "overwrite": false
+  },
+  "stop_rule": "One numerical correction only. No follow-on tolerance, dose, target or horizon sweep; preserve any failed gate."
+}

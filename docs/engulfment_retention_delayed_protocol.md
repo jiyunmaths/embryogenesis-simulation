@@ -1,0 +1,7 @@
+# Delay the engulfment intervention until cavity opening
+
+The strongest combined arm in the stage qualification changes apolar surface tension before the dry 32-cell state. In history 1313 the saved progress readout already shows fewer inside cells at that state, seven versus twelve in the standard run. The stage replay also shows few inside cells partway through the next division wave in both histories. This follow-up tests whether the intervention's effect on the starting configuration accounts for the poor later coverage.
+
+Use the same full-filling protocol, histories 1313 and 1314, timestep 0.125 and endpoint t = 27. Keep the baseline tension and the cap off until the step that starts at the native pump activation, t = 9.125. Then turn on the existing `k = 1.5` and the existing ICM-class polarity cap, in their existing order within a step. Compare against the same-history full-rate controls and the existing early intervention stage replays. The class gate remains unchanged and the intervention does not directly assign a marker identity.
+
+Audit the saved pre-filling time, addresses, inside/ICM-class flags, marker labels and water against the archived standard control. Flag any prefix disagreement before interpreting the onset control. Use the same anatomical, lineage, volume and enclosure gates as the [stage replay](engulfment_retention_qualification_protocol.md). Repeat at the finer step only for a candidate eligible for qualification. Compare this one timing change with its two controls before considering other mechanics.

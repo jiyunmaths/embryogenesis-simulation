@@ -1,0 +1,55 @@
+{
+  "version": "ligand-rescaled-self-activation-v1",
+  "registered_by": "Claude session, 21 November 2026, on the user's go-ahead to write the runner and register the draft as written (docs/ligand_rescaled_self_activation_protocol_DRAFT.md; open choices at drafted defaults: all three g values; seeded-perturbation n = 1 replicate left for a separate study).",
+  "question": "Does the late-embryo plasticity direction seen post hoc in the solver-robust n = 3 arms of self-activation-plasticity-v1 (irreversible conversion to N-high under ERK inhibition; N-high refractory to excess ligand) come from strong NANOG self-activation or from the 7-9-fold rise in N-driven ligand output?",
+  "motivation": "self-activation-plasticity-v1 did not qualify (solver gates failed in g0.7_n1, g0.8_n1, g1_n2); its n = 3 arms were solver-robust but raised the pool to 0.46 (pattern) and 0.87 (all-N-high) against about 0.07 and 0.10 in the published circuit (docs/self_activation_plasticity_assessment.md).",
+  "literature_basis": "As in docs/self_activation_plasticity_protocol.json. Direction only; no dose or time is calibrated.",
+  "model": "16 cells in one finite shared ligand pool (MeanLigandCircuit), De Mot tristable cell with parameters from docs/fresh_identity_protocol.json, published receptor law, via embryo/receptor_variants.ReceptorVariantCircuit at modified parameters. No division, mechanics, noise or stage. Uncalibrated units.",
+  "rescaling_rule": "Ligand production prod = basal + vsf*N^z/(Kaf^z + N^z) with Kaf' = Kaf*Nmax(arm)/Nmax(published), Nmax = (vsn1+vsn2)/kdn. For vsn2 x 3: Kaf' = 5*3.856/1.856 = 10.388. A cell at the same fraction of its N range secretes exactly what a published cell does. vsf, z, kdf, basal unchanged. Applied by assigning a rescaled copy of model.ligand per model.",
+  "arms": {
+    "g0.7_n3_L": "Kag2 = 0.55/0.7, vsn2 = 3, Kaf = 10.388 (rescaled)",
+    "g0.8_n3_L": "Kag2 = 0.55/0.8, vsn2 = 3, Kaf = 10.388 (rescaled)",
+    "g1_n3_L": "Kag2 = 0.55, vsn2 = 3, Kaf = 10.388 (rescaled)",
+    "g1_n3": "Kag2 = 0.55, vsn2 = 3, Kaf = 5 (replication of the self-activation-plasticity-v1 arm)"
+  },
+  "part_a": "As in self-activation-plasticity-v1 (2000 seeded projected-Newton starts per arm and condition: zero_source, inhibited, excess 0.008; seed [20261121, arm index, condition index]), using each arm's ligand law. Descriptive, not a complete enumeration; not scored.",
+  "part_b": {
+    "unchanged_from": "self-activation-plasticity-v1 and receptor-split-plasticity-v1-corrected: starting states (identity-window-withdrawal-v1 '{profile}-abrupt-sham-{solver}' at t = 1200, counters reset), boxes (G-high G >= 1.80 and N <= 0.20; N-high N >= 1.60 and G <= 0.20), schedule (relax 600; inhibit, excess 0.008, excess_double 0.016 for d in {5, 20, 100}; follow-up 600; sham to 1300), integrators (BDF and Radau, rtol 1e-10, atol 1e-12, max_step 1, sampled every 5), readouts (maintenance, c_GN/c_NG/c_NG_double, p_GN/p_NG/p_NG_double, R_GN, A, erasure, recovery, both_boxes_at_end) computed by self_activation_plasticity.assess.",
+    "added_readout": "Pool ligand at relaxation end, mean over the four BDF sham paths per arm, and its ratio to the published reference (mean of the four receptor-split-plasticity-v1-corrected published BDF sham relaxation-end pools).",
+    "paths": "4 arms x 4 starts x (1 sham + 9 challenges) x 2 solvers = 320"
+  },
+  "qualification": {
+    "per_arm": "An arm qualifies if all 80 of its paths complete and over them: max |BDF - Radau| normalised by the arm's own bounds <= 1e-6, 0 BDF/Radau box disagreements, relative ligand budget residual <= 1e-9, physical box slack <= 1e-9. A non-qualifying arm is reported with the earliest divergence time and path.",
+    "study": "All 320 paths complete with no failures; replication gate passes; every rescaled arm qualifies; Part A residuals <= 1e-10.",
+    "replication_gate": "All 80 g1_n3 paths match self-activation-plasticity-v1 g1_n3 paths to <= 1e-8 normalised state.",
+    "rationale": "Per-arm qualification was adopted before any outcome of this study, in response to self-activation-plasticity-v1, where roundoff-seeded re-splits in some arms failed the whole study."
+  },
+  "interpretation_fixed_before_outcomes": {
+    "scope": "Rules apply to qualified rescaled arms only. Flags maintains_90, maintenance_failure_below_half and interp1_literature_direction are as defined in docs/self_activation_plasticity_protocol.json.",
+    "interp1_self_activation_not_ligand": "A qualified rescaled arm with interp1_literature_direction (maintains_90; A(d) > 0 and R_GN(d) >= 0.5 for some d) and pool ratio to published <= 2. Strong NANOG self-activation supplies the direction at a published-like pool.",
+    "interp2_maintenance_needed_ligand": "Every rescaled arm qualifies and every one has maintenance_failure_below_half. The v1 n = 3 pattern depended on the high pool; the direction is not tested.",
+    "interp3_direction_needed_ligand": "A qualified rescaled arm with maintains_90 but no d with A(d) > 0 and R_GN(d) >= 0.5.",
+    "interp4_exposure_threshold": "Descriptive: p_GN(5) in each interp1 arm; p_GN(5) = 1 means the shortest tested pulse is already irreversible (all-or-nothing, unlike the minimum exposure in embryos).",
+    "interp5_mixed": "Outcomes differing across g are reported per arm; no pooling."
+  },
+  "forecast_probabilities": {
+    "replication_gate_passes": 0.97,
+    "every_rescaled_arm_qualifies": 0.80,
+    "at_least_one_rescaled_arm_maintains_90": 0.50,
+    "some_rescaled_arm_interp1_self_activation_not_ligand": 0.45,
+    "every_rescaled_arm_keeps_fewer_than_half_of_G_high": 0.30,
+    "p_GN_5_equals_1_in_every_interp1_arm_if_any": 0.60,
+    "all_three_rescaled_arms_give_identical_per_arm_flags": 0.75
+  },
+  "forecast_scoring_notes": "p_GN_5 item is scored only if at least one interp1 arm exists. 'Identical per-arm flags' compares maintains_90, maintenance_failure_below_half, interp1_literature_direction, interp2_persistence_without_asymmetry and interp3_regulative_recovery across the three rescaled arms, regardless of qualification. 'Keeps fewer than half of G-high' uses G_high_kept < 0.5*G_high_start in every rescaled arm.",
+  "pre_registration_disclosures": [
+    "Design-stage uniform-state map (600 seeded starts per condition) in the draft: rescaled n = 3 arms have a zero-source all-N-high state (G 0.001, N 3.849, F 0.135) stable as a population and to drift; inhibited all-N-high (N 3.855, F 0.135); under excess 0.008, stable all-G-high (G 2.09-2.10, F 0.097), an unstable intermediate, and a stable all-N-high (N 3.823, F 0.228). Identical across g to the shown precision except all-G-high G.",
+    "All self-activation-plasticity-v1 outcomes are known, including the g1_n3 arm this study replicates.",
+    "Tests check the rescaling rule, routing, Part A against the design-stage pool 0.135, the replication function against the v1 files, and the interpretation rules on synthetic inputs.",
+    "Smoke runs (--smoke: g1_n3_L and g1_n3 only, Part A for both, Part B with 10-unit relaxation, 5-unit challenge and 10-unit follow-up, 64 paths): the first attempt crashed in interpretation after Part B because smoke mode lacks two arms (a code bug; only the traceback was seen); after the fix, all gates passed (per-arm solver path 2.7e-10 and 3.7e-10, 0 label disagreements, budget <= 6.9e-14, slack 0). Only gate values were printed.",
+    "The rescaling rule, arms and forecasts were fixed after the design-stage map."
+  ],
+  "resources": "One process, 2 workers, 1 thread each, nice 19, 6 GiB address space per worker (set by the base runner), external hard wall 3600 s, no GPU. Estimated about 1 min Part A plus about 20 min Part B. New output directory /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-rescaled-self-activation-v1; overwriting refused. Pins: archive/study-launches/2026-11-21-ligand-rescaled-self-activation/registration_pins.json, generated by benchmarks/pin_imports.py and rechecked before launch and after completion.",
+  "limits": "Uncalibrated units; one 16-cell shared pool; four starting profiles but two compositions; no division, mechanics, noise or stage. The rescaling is one principled choice, not a measured FGF4-NANOG relation. Part A is not a complete enumeration. The literature direction is a late-stage property; A > 0 is necessary for the late picture, not evidence about timing.",
+  "stop": "Run once. No change to arms, rescaling, boxes, doses, durations, clocks, thresholds or criteria after any outcome. Follow-ups are registered separately."
+}

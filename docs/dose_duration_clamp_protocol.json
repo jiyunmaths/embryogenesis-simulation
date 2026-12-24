@@ -1,0 +1,81 @@
+{
+  "version": "dose-duration-clamp-v1",
+  "registered_by": "Claude session, 21 November 2026, on the user's go-ahead to write the runner and register with the default choices (docs/dose_duration_clamp_protocol_DRAFT.md; one study with per-part qualification, minus starts dropped as exact permutations, Radau on every grid path, near-critical scaling points included).",
+  "question": "Under strong NANOG self-activation with range-rescaled ligand (g1_n3_L): (D) how does the minimum duration of ERK inhibition depend on the inhibition level, is there a critical level above which no duration converts, and does it coincide with the fold of the inhibited G-high state; (C) does the composition dependence of the minimum duration come through the pool level or through the pool's dynamic response?",
+  "motivation": "exposure-threshold-v1 (qualified): finite minimum exposure d* in (0.5703, 0.5781) for 8:8 starts and (0.8906, 0.8984) for 5:11 starts under complete inhibition; ERK x 0.5 and x 0.25 converted every G-high cell by d = 5. See docs/exposure_threshold_assessment.md.",
+  "model": "16 cells in one finite shared ligand pool (dF/dt = mean production - kdf F, no receptor uptake), De Mot tristable cell, parameters from docs/fresh_identity_protocol.json with Kag2 = 0.55, vsn2 = 3, published receptor law, Kaf = 10.388 (range-rescaled). ERK activation x s in all cells during a challenge. No division, mechanics, noise or stage. Uncalibrated units.",
+  "fixed_elements": "Parent states identity-window-withdrawal-v1 '{profile}-abrupt-sham-{solver}' at t = 1200 with counters reset; boxes G-high G >= 1.80 and N <= 0.20, N-high N >= 1.60 and G <= 0.20; relaxation 600 under the arm law, challenge from 600 for d, follow-up 600 after the challenge ends; sham from 600 to 1300; BDF and Radau, rtol 1e-10, atol 1e-12, max_step 1; samples every 5 plus each segment end (as exposure-threshold-v1).",
+  "starts": "alternating_plus (8:8) and long_plus (5:11). The minus starts are exact permutations of these (sorted cell states differ by <= 1.1e-16, identical pools, both solvers), so they are not run.",
+  "part_D": {
+    "grid": "s in {0, 0.25, 0.5, 0.6, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95} x d in {0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 600}, both starts, both solvers, plus one free sham per start and solver: 444 paths. s = 1 (no challenge) counts as p = 0.",
+    "duration_bisection": "For each start and grid s whose BDF grid has a largest d with p = 0 below a smallest d with p = 1: geometric midpoint sqrt(lo hi), BDF; hi moves to the midpoint if p = 1, lo otherwise; until hi/lo <= 1.02 or 8 steps.",
+    "critical_dose": "From p at d = 600 over the grid s (BDF): lo_s = largest s with p = 1, hi_s = smallest larger s with p = 0 (s = 1 counts as 0). Bisect s at d = 600 (BDF), lo moves to the midpoint if p = 1 and hi otherwise, until hi - lo <= 0.002 or 8 steps. The reported s_crit bracket is recomputed by the same rule from all BDF d = 600 paths.",
+    "near_critical": "After the s bisection, at s = lo_s(final) - delta for delta in {0.003, 0.01, 0.03, 0.1} (rounded to 12 decimals, skipped if < 0): the d grid (BDF), then the duration bisection.",
+    "radau_ends": "Radau at the final lo and hi of every bisection (duration and s; s = 1 is never run) unless already run.",
+    "fold_continuation": "Reduced two-group steady-state system: n_G identical G-high cells, n_N identical N-high cells (box membership of the BDF free sham at t = 600; error if any cell is in neither box) and the pool, dF/dt = (n_G prod(x_G) + n_N prod(x_N))/16 - kdf F. Start: Newton from the group means of that state at s = 1. Targets s = 1 - 0.005 k down to 0. A step is accepted only if Newton converges (residual <= 1e-10), the change normalised by the cell upper bounds and pool bound is <= 0.05, and sign(det J_reduced) is unchanged; otherwise the step is halved down to 5e-6. The first unreachable target ends the branch: s_f = the last accepted s (fold located to within 1e-5), with a diagnosed reason. At each accepted point: full 16-cell residual on the expanded state, largest real eigenvalue of the reduced Jacobian and of the full 65-variable Jacobian (flags within-group symmetry breaking before the fold)."
+  },
+  "part_C": {
+    "clamp": "During clamped segments dF/dt = 0 (pool row of rhs and Jacobian zeroed); cells are then decoupled. Production and loss integrals continue to accumulate.",
+    "own": "Each start: free relaxation, then the pool frozen at its own t = 600 value through challenge and follow-up.",
+    "map": "alternating_plus with F set to F_c at t = 0 and clamped throughout, F_c in {0.055, F88, 0.075, 0.080, 0.085, F511, 0.100, 0.110}; F88 = 0.0676149419748146 and F511 = 0.09285577806780534 are the BDF sham pools at t = 600 in exposure-threshold-v1. One clamped sham per level and solver gives the denominators.",
+    "swap": "long_plus clamped throughout at F88 and at F511, with clamped shams.",
+    "grid": "Complete inhibition (s = 0) for d in {0.25, 0.5, 0.75, 1, 1.25, 1.5, 2, 3, 5}, both solvers: 236 paths including shams.",
+    "bisection": "Per configuration with a closed BDF grid bracket: arithmetic midpoint, BDF, until hi - lo <= 0.01 or 8 steps; Radau at the final ends. A level whose clamped sham has no cell G-high at both start and relaxation end has denominator 0 and is reported as having no G-high state."
+  },
+  "readouts": {
+    "denominators": "Cells G-high at start and at relaxation end on the matching BDF sham (free sham for free and own; the configuration's clamped sham otherwise).",
+    "c_and_p": "Fraction of those cells N-high at challenge end (c) and at follow-up end (p). Conversion is read from p; 'too short' is c = 0, p = 0.",
+    "per_path": "Every cell's G, N, R, E and box at start, relaxation end, challenge end and follow-up end; box constancy over the last 100 follow-up units; pool at onset, challenge end and follow-up maximum; challenge-end rate max |rhs|/bounds (pool row zero when clamped); cells in neither box at follow-up end (unresolved).",
+    "persistent_G_high": "A d = 600 path where every denominator cell is G-high at challenge end and the challenge-end rate is <= 1e-8."
+  },
+  "interpretation_fixed_before_outcomes": {
+    "D1_critical_dose_inside_grid": "In both starts hi_s <= 0.95 and the BDF d = 600 path at hi_s is persistent G-high.",
+    "D2_monotone": "Per start, over grid s, no refined duration bracket lies wholly below that of a smaller s (brackets as intervals [lo or 0, hi or infinity]).",
+    "D3_composition_ordering": "At every grid s where both starts have a closed refined bracket (at least one such s), the 8:8 hi <= the 5:11 lo. The s_crit order is reported separately (8:8 lo >= 5:11 hi).",
+    "D4_fold_correspondence": "Per start, with m = midpoint of the s_crit bracket: |m - s_f| <= 0.005 ghost-limited; m > s_f + 0.005, or no fold in [0, 1] with a finite s_crit, separatrix-limited; m < s_f - 0.005 contradiction (flagged as a code or definition problem, not a finding).",
+    "D5_ghost_scaling": "Per start, least-squares slope of log(geometric midpoint of the refined duration bracket) against log(m - s) over the near-critical points with closed brackets (at least 3). Slope in [-0.65, -0.35] is consistent with saddle-node passage.",
+    "C1_level_dependence": "Map levels with a G-high state, ordered by F: no refined bracket lies wholly below that of a lower level.",
+    "C2_static_level_account": "Map brackets at F88 and F511 closed and non-overlapping in the same order as the free s = 0 brackets of the 8:8 and 5:11 starts, and (arithmetic-midpoint difference of the map brackets) >= 0.8 x (that of the free brackets).",
+    "C3_start_independence": "Swap brackets (long_plus) intersect the map brackets (alternating_plus) at both F88 and F511.",
+    "C4_dynamic_feedback": "For at least one start the own-clamp bracket and the free s = 0 bracket do not overlap; direction reported."
+  },
+  "numerical_gates": {
+    "per_part": "Each part (D: free-pool paths; C: own, map and swap paths) qualifies separately.",
+    "solver_path": "max |BDF - Radau| over sampled physical state of every pair, normalised by the arm's cell upper bounds and ligand bound (basal+vsf+0.016)/kdf, <= 1e-6",
+    "labels": "no BDF/Radau disagreement in any reported box",
+    "budget": "relative shared-ligand budget residual <= 1e-9 on every unclamped segment",
+    "clamp": "clamped pool constant to <= 1e-12 relative (Part C)",
+    "physical_box": "slack <= 1e-9",
+    "challenge_end_sampled": "every challenge path samples t = 600 + d exactly",
+    "continuation": "both starts continued without error; full-system residual <= 1e-10 at every accepted point (Part D)",
+    "replication": "48 paths (both plus starts and solvers: sham; s = 0 at d in {0.25, 0.5, 1, 2, 5}; s = 0.25 and 0.5 at d in {5, 20, 100}) match exposure-threshold-v1 with identical sample times and <= 1e-8 normalised state (Part D)",
+    "consistency": "the s = 0 refined brackets overlap exposure-threshold-v1's refined brackets for both starts (Part D)",
+    "success": "all grid paths of the part complete and no path of the part fails"
+  },
+  "forecast_probabilities": {
+    "replication_gate_passes": 0.95,
+    "D1_critical_dose_inside_grid_both_starts": 0.75,
+    "D2_monotone_both_starts": 0.85,
+    "D3_eight_eight_below_at_every_closed_s": 0.75,
+    "s_crit_eight_eight_above_five_eleven_nonoverlapping": 0.65,
+    "D4_ghost_limited_both_starts": 0.45,
+    "D5_slope_in_range_both_starts": 0.35,
+    "all_or_none_every_path": 0.90,
+    "C1_map_monotone_in_F": 0.80,
+    "C2_static_level_accounts_for_composition": 0.60,
+    "C3_swap_overlaps_map_both_levels": 0.90,
+    "C4_dynamic_feedback_some_start": 0.35,
+    "all_numerical_gates_pass_both_parts": 0.80
+  },
+  "forecast_scoring_notes": "Items are scored from result.json interpretation and gates: D1_critical_dose_inside_grid, D2_monotone, D3_eight_eight_below_at_every_s, s_crit_eight_eight_above, D4_ghost_limited_both, D5_slope_in_range_both, all_or_none_every_path (every inhibit path with a non-empty denominator has c and p in {0, 1}), C1_monotone_in_F, C2_static_level_account, C3_swap_overlaps_both, C4_dynamic_feedback_some_start; replication = gates.D.replication; numerical gates = qualified_D and qualified_C.",
+  "pre_registration_disclosures": [
+    "The forecast values were fixed in the draft before any code or smoke run and are unchanged.",
+    "All exposure-threshold-v1 outcomes are known, including its post hoc observations (delayed commitment c = 0, p = 1 at d = 1-3; challenge-end G of about 1.69/1.68 (8:8) and 1.60/1.60 (5:11) either side of the thresholds; recovery to G about 1.98-2.09).",
+    "While drafting: read the v1 sham pools at t = 0 and 600 (giving F88 and F511), the v1 per-path solver times, and checked that the plus and minus parent states are permutations.",
+    "Tests integrate parent states for 20 units under clamp (checking only pool constancy and agreement with a lone-cell integration) and evaluate reduced and full right-hand sides at parent-state group means (checking only agreement); the fold test uses a one-variable toy system. No study outcome was printed.",
+    "Smoke runs (--smoke: relaxation 10, follow-up 10, sham end 20, s in {0, 0.5, 0.9}, d in {0.5, 5, 50}, hold 50, delta 0.01, clamp d in {0.5, 5}, levels F88 and F511 only): both printed only failure count and gate booleans (all true, no failures). The first also printed numpy overflow warnings from the cell Jacobian; Newton was then wrapped in errstate with explicit non-finite rejection and the second smoke run printed no warnings. The continuation in smoke runs at the smoke sham state; its result was not inspected. No other smoke readout was inspected."
+  ],
+  "resources": "One process, 2 workers, 1 thread each, nice 19, 6 GiB address space per worker, external hard wall 10800 s, no GPU. Estimated about 1,190 paths, about 60 min. New output directory /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/dose-duration-clamp-v1; overwriting refused. Pins: archive/study-launches/2026-11-21-dose-duration-clamp/registration_pins.json, generated by benchmarks/pin_imports.py and rechecked before launch and after completion.",
+  "limits": "One arm; noise-free, no space, division or stage; all-or-none conversion is structural. Uncalibrated time; the ERK scale s is a modelling choice, not a measured dose-response. The fold is computed on the exchangeable two-group reduction; the full-Jacobian check only flags symmetry breaking. The clamp is a numerical intervention without a direct experimental counterpart.",
+  "stop": "Run once. No change to the arm, grids, levels, clocks, bisection rules, thresholds or criteria after any outcome. Follow-ups are registered separately."
+}

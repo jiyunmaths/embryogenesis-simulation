@@ -1,0 +1,67 @@
+{
+  "version": "overlap-timescale-check-v1",
+  "registered_by": "Claude session, 23 November 2026, after the user's 'Yes, register both' (answering 'Register Part A as an attainability test, with Part B, using the defaults?'). Not blind. Running needs a separate go-ahead. Pins: archive/study-launches/2026-11-23-overlap-timescale-check/registration_pins.json.",
+  "draft": "docs/overlap_timescale_check_protocol_DRAFT.md",
+  "question": "(A) Is the overlap of double-positive with lineage-high cells in the starting data a reason to prefer a high-both state over the ordinary coactive state, when model and data are classified by the same rule after noise? (B) Could the saved commitment times fit the embryo's decision window if kd is a protein loss rate?",
+  "stop_rule_decision": "docs/coexpression_observation.md blocks scoring circuits until the measurement map is justified and bars a noise-rescue sweep. The user chose to register Part A as an attainability test. It scores no circuit, adopts no noise value, and no outcome lifts that block.",
+  "design": {
+    "integration": "None; saved files only.",
+    "data": "190 starting-littermate ICM cells (sp, Littermate), 9 embryos, 4 litters; log NANOG CH5.ebLogCor, log GATA6 CH4.ebLogCor. Relabelled by fixed cuts at the midpoints of author-label EPI and PRE medians (computed exactly; about 3.68 and 4.24); equality is low. Quadrants EPI, PRE, DP, DN. Author-label statistics reported, not scored.",
+    "latent_states": "M0: N-band, G-band, C cells of progenitor-repair-v1 hetero BDF sham ends. M1: HB-class cells of high-both-requalify-v1 sync shams (both tau, fine level) at sample ceil(tau ln(1/0.6)); N and G cells from those shams' ends. M1_all (sensitivity): every cell at that sample. Latent mixture: cohort author-label counts, EPI to N, PRE to G, DP to C or HB; the 3 DN cells are dropped.",
+    "map": "signal = b + a x concentration, matching EPI and PRE medians per marker with b >= 0; if b < 0 then b = 0 and a matches the high-class median (NANOG). Then independent lognormal noise, SD s_N, s_G in log signal. Anchor map (Part S slopes) is a reported sensitivity for M0 and M1.",
+    "grid": "s_N, s_G in 0 to 1.2 by 0.05 (625 pairs); 200 synthetic cohorts per model; rng [20261126, 1, model, dataset] with common random numbers across pairs; second seed stream 2. A pair unavailable in any cohort (fewer than 10 cells in a scored class) counts as unavailable.",
+    "statistics": "Choosing noise: AUC(EPI > DP on NANOG), AUC(PRE > DP on GATA6). Held-back check: SD of log NANOG and log GATA6 within DP. Reported: the DP SD and noise ranges over matching pairs.",
+    "data_intervals": "95% percentile intervals of 2000 embryo bootstraps within litter (rng [20261126, 9]), widened to include all leave-one-litter-out values. Descriptive.",
+    "part_B": "Per arm and tau of high-both-requalify-v1 (fine-level shams; abrupt, sync, async, wide, gain): mean over 24 histories of the fraction of cells in C or HB; D = first sample <= 0.10 minus first sample <= 0.77, in model units (infinite if never). Sensitivity: O counted as coexpressing. One unit = half-life/ln 2 because kdg = kdn = 1. Half-lives 0.5, 2.3 (primary), 6 h; windows 8 and 24 h."
+  },
+  "interpretation_fixed_before_outcomes": {
+    "A1_M0_attains": "Some grid pair has both mean AUCs and both mean DP SDs inside the data intervals for M0, affine map.",
+    "A2_M1_attains": "The same for M1.",
+    "A3_exactly_one": "Exactly one of A1 and A2 holds.",
+    "part_A_reading": "M0 only: overlap is no reason to add a high-both drive. Both: overlap cannot distinguish the states. M1 only: the overlap motivation survives under this map. Neither: map or noise law inadequate, no conclusion about the state.",
+    "B1_8h_at_primary_half_life": "Some arm has D x 2.3/ln 2 <= 8 h (D <= 2.4 units).",
+    "B2_24h_at_0p5h": "Some arm has D x 0.5/ln 2 <= 24 h (D <= 33.3 units).",
+    "part_B_reading": "B2 failing: at Omega 100 and these release schedules the published kinetics commit too slowly under the lifetime reading of kd. It does not reject the circuit; Omega is uncalibrated and the published time unit is arbitrary."
+  },
+  "checks": "A_counts, A_zero_noise_labels, A_bootstrap_available (each statistic available in >= 80% of replicates), A_monte_carlo (second seed gives the same A1 and A2), B_duration_recomputed (independent loop over raw classes), B_start_residual (homogeneous A = 0 residual <= 1e-10), B_rows (504 rows), inputs (SHA-256 match). All must pass to qualify. AUC and classifier checks are in the unit tests.",
+  "input_sha256": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/prepared/calibration_cells.json": "cb64e80c3119a2768b34c91d90b07296a6e1ebf7bd3af57e036d9aeca731f42c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/progenitor-repair-v1/rows.json": "03a14784a3751e59437bc17a34790b3a94bd57803e2d47b1578881d0c3a08cb7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/rows.json": "cfdd733f7f67f403122e5781dd214f8cf052da5fcfe26bda79c6d945d21eca46",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/cases/abrupt-0-sham.npz": "7e710dd11abcc05b9eae3f8c35933c3590b102b2d7a276c9b901b42d9dfbf0fd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/cases/sync-50-sham.npz": "21c391120e4213845a2db59eebc7947e81d565d938103b83bcd6c1767fb872d0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/cases/sync-200-sham.npz": "43f1f2a034aa720cda175d5c9ef4a5ae6bd6b41d002ade5b0bcab986d3cc22ec",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/cases/async-50-sham.npz": "323de57db5ae513f6e41abc508da704987c9011c5c0833db481b231fcf16c20d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/cases/async-200-sham.npz": "1aaf7d65c56a3d9b4549f6cd4919381bb502be155e5e4af02bcdbe507730c2c1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/cases/wide-50-sham.npz": "3be9b6e4149c29da931609cc84c28e098ea1d08e5d9414977325101dcafdad3a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/cases/wide-200-sham.npz": "2295c7d0006bd22dc95b356a9cc81834ab0844bf7f678f326e875bdf8fbd180a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/cases/gain-50-sham.npz": "399ca1db946b4512aacf64402634f3b09916631ad383549258ae32aea76d3e78",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1/cases/gain-200-sham.npz": "c004e9dc51d6513baba870857fa9c8cefad2ad73f6e1ce54335fb344dece190c"
+  },
+  "forecast_probabilities": {
+    "A1_M0_attains": 0.45,
+    "A2_M1_attains": 0.1,
+    "A3_exactly_one": 0.45,
+    "B1_8h_at_primary_half_life": 0.01,
+    "B2_24h_at_0p5h": 0.07,
+    "checks_pass": 0.9
+  },
+  "forecast_scoring_notes": "Brier over six entries. Scorer archive/study-launches/2026-11-23-overlap-timescale-check/design/score_overlap_timescale.py. Not a blind test.",
+  "literature": {
+    "bessonnard_2017": "PMC5612930: 77% to 10% coexpressing ICM cells in 8 h of vehicle culture from E3.25, hand-counted. Confirmed in the text by a subagent. Earlier in-embryo 72.4%/9.3%/12 h claim dropped.",
+    "abranches_2013": "PMC3602340: NANOG protein half-life 2.3 h in mouse ES lines (cycloheximide); no uncertainty in the text. Confirmed in the text by a subagent; the 2014 correction (PMC4065114) changes no value.",
+    "gata6": "No verified half-life. A search summary of Nakagawa 1997 gives about 6 to 7 h (gastric system); publisher refused access."
+  },
+  "pre_registration_disclosures": [
+    "Seen: starting class counts, medians, SDs, author-label AUCs (0.63, 0.74), Part S results. From medians and model states only, rough required noise: M0 about 0.8 (NANOG) and 0.4 (GATA6), M1 GATA6 about 0.07. Data DP SDs 0.65 and 0.60 (author labels).",
+    "Seen for Part B: median first-commitment times 87-620 units and first 2N+2G times 115-989 units. A negative Part B result is close to foregone. D was not computed.",
+    "Two smoke runs on the real inputs at reduced size printed check results and timing only; nothing written. A unit test found a rounding bug in the duration at exact 10% fractions, fixed before any outcome.",
+    "Kim-Yip 2025 text (NG cohort includes reserved NG-1/3 and quarantined NG-6) was returned by a subagent during drafting; values not used; no arrays opened.",
+    "Literature was read by subagents, not by me directly.",
+    "Data-set uncertainty rests on four litters; intervals are descriptive.",
+    "After the first pin set and before any run: non-finite statistics (for example an unavailable leave-one-litter-out value) would have crashed the result writer. They are now saved as null. Runner, test, scorer and pins updated; no outcome was seen and no rule changed."
+  ],
+  "resources": "CPU only, nice 19, one process, threads 1, no GPU; about 4 minutes expected, timeout 1 h. Output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/overlap-timescale-check-v1.",
+  "limits": "Log-affine map and homoscedastic noise are assumptions; author labels used as latent composition; no late Saiz data, NG-1/3 arrays or NG-6.",
+  "stop": "One run. No change to cuts, map, grid, intervals, half-lives, windows or checks after any outcome."
+}

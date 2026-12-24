@@ -1,0 +1,155 @@
+{
+  "version": "free-multicell-spatial-repair-v1",
+  "date": "2026-11-14",
+  "status": "prospective_static_method_candidate_no_moving_run_authorized",
+  "question": "Can a bounded current-facet ALE remap of previously untouched free-patch interiors reduce the identified spatial sampling residual while preserving the original surface-energy law, all four volumes, every shared interface, rim and triple coordinate?",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1",
+  "output_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-multicell-spatial-repair-v1",
+  "inputs_sha256": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/protocol.json": "a1e6c59e603ad93c58ce77bc8f22185c613037871a0ee7a8bdd2d0870b6c25d8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/joint_assessment.json": "1cdf2a0ee685567ac58a3c39dc38054e29238c899c7df552c0772aecb8dc7647",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/free_complex_independent_reader.py": "fb94ad4294c91ddbdb47eaec8af1ceedd2f479591b0f73dc5b49c4fe2356e9ce",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/vertex_doublet_independent_equations.py": "a0b08de72059c08b7ea79856b1322a2733a631a2923cdf558be5a78e7b261e0b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n6_refined.json": "76b09b6280efba738c1a5d57851385b38434754a982c7a440b339833309783b7",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n6_refined.npz": "bd57cc9dc108fc326010e3fe05abebc31faef078916ee00c8bd46d4f9bb8d549",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n9_refined.json": "9af578de33e838a3781738438689b226c5b849181f6d19d471f6b006d943d471",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n9_refined.npz": "b50a617c0700c5ca40e2a94c3fe285c5e9b51edc003d325a422d0d33446bab9f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n12_refined.json": "a1266a4eca11f53897dc9f8ab4d88a617293fd22c722586b5015d3746a89c2cd",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/analysis/cases/n12_refined.npz": "cb86838d271b67c4ac7e109bdd33f8d630d54389704b7766f530130fb52682de"
+  },
+  "repo_input_sha256": {
+    "embryo/vertex_complex.py": "dfb6494eee35171ccd7a14220061f901886ccd31a3f739c0a4825c127fa94e1f",
+    "embryo/vertex_mechanics_budgeted.py": "ed07fa5b936cb87070275f7eba8f85de18819f6effc85258aab76059c9ad51a3",
+    "embryo/vertex_mechanics_fast.py": "37df06f1ac227c38c3bb62c046d0a3d46ef62da7b4f93d902b395b3910aa0efc",
+    "embryo/vertex_doublet.py": "c85c695ead9a233e1b44f802386f4276f52706f407ab039d4ab4f44a01a2ba87"
+  },
+  "known_preliminary_observations": {
+    "exact_continuum_reference_raw_facet_rms": {
+      "6": 0.31107428054242214,
+      "9": 0.16348960566789456,
+      "12": 0.10829044984225421,
+      "18": 0.06351553732938914,
+      "24": 0.04461132106342204
+    },
+    "interpretation": "All original6/9/12 limits pass on analytic stationary surfaces. Bias alone does not explain the saved failures. These preliminary reference observations were obtained before this method registration; do not call them blind predictions."
+  },
+  "analytic_references": {
+    "subdivisions": [
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "q": 0.6,
+    "cell_volume": 1.0,
+    "gamma_medium": 1.0,
+    "gamma_contact": 1.2,
+    "mobility": 0.05,
+    "stationary_reference_not_assumed_discrete_equilibrium": true
+  },
+  "saved_snapshots": {
+    "case_ids": [
+      "n6_refined",
+      "n9_refined",
+      "n12_refined"
+    ],
+    "times": [
+      170.0,
+      180.0
+    ],
+    "exact_saved_time_required": true
+  },
+  "map": {
+    "strengths": [
+      0.25,
+      0.125,
+      0.0625
+    ],
+    "trust_coefficient": 0.01,
+    "unscaled_radius": "0.01*h_max^2/reference_length",
+    "movable": "only free-patch interior vertices; physical rims, triple curves, junctions and all shared-interface coordinates fixed bitwise before and after projection",
+    "raw": "simultaneous neighbor-centroid proposal capped by the unscaled trust radius, multiplied by strength, then nearest Euclidean point on OLD incident triangles",
+    "projection": "volume-only Newton correction on the same free-interior subset; maximum10iterations,13fixed backtracking candidates, tolerance2e-13, Gramcondition<=1e8",
+    "ordering": "each strength starts from the SAME original snapshot; no iterative strength rescue or remap sequence",
+    "physical_elapsed_time": 0.0,
+    "physical_steps": 0,
+    "energy_interpretation": "finite numerical representation defect; never assigned to physical dissipation",
+    "physical_velocity": "complete original areal-metric volume-constrained vector field, including tangential components, remains active after any accepted map"
+  },
+  "static_gates": {
+    "independent_geometry_absolute": 1e-10,
+    "independent_velocity_absolute": 1e-10,
+    "directional_energy_derivative_absolute": 2e-08,
+    "directional_volume_derivative_absolute": 2e-09,
+    "variational_edge_load_closure_absolute": 1e-10,
+    "maximum_relative_volume_error": 2e-13,
+    "minimum_triangle_quality": 0.05,
+    "no_face_orientation_flips": true,
+    "shared_interface_coordinates_bitwise_fixed": true,
+    "all_boundary_coordinates_bitwise_fixed": true,
+    "maximum_relative_energy_jump": 1e-06,
+    "maximum_free_area_relative_change": 0.0005,
+    "maximum_interface_area_relative_change": 0.0,
+    "maximum_incident_face_normal_displacement_over_L": 0.0005,
+    "maximum_projection_displacement_over_L": 0.0001,
+    "maximum_hausdorff_bound_over_L": 0.001,
+    "hausdorff_certificate": "same-connectivity barycentric point map gives two-sided Hausdorff upper bound maxvertex displacement; report perpatch and global",
+    "minimum_free_tangential_squared_speed_reduction_fraction": 0.01,
+    "maximum_free_normal_squared_speed_increase_fraction": 0.01
+  },
+  "refinement_gates": {
+    "map_strength_geometry_errors_decrease": true,
+    "map_strength_errors": "Hausdorff bound, energy defect and volume-projection movement must not increase as strength halves; tolerance1e-12 absolute normalized",
+    "analytic_mesh_geometry_errors_decrease": true,
+    "analytic_mesh_errors": "Hausdorff bound/reference_length and maximum normal displacement/reference_length must decrease monotonically over all five reference meshes at each strength;1e-12 slack. Report actual errors; no fitted convergence order.",
+    "efficacy_scope": "the fixed strongest map must meet the1% free-tangential reduction and normal non-amplification gates at all four n9/n12 saved170/180 states. Smallerstrength results are consistency observations, not substitute rescue conditions."
+  },
+  "bounded_work": {
+    "saved_force_states": 6,
+    "analytic_reference_states": 5,
+    "candidate_maps": 33,
+    "directional_finite_difference_directions_per_state": 2,
+    "directional_finite_difference_epsilon_over_L": 1e-06,
+    "new_physical_steps": 0,
+    "new_trajectories": 0,
+    "new_chemical_integrations": 0,
+    "physical_preparations": 1,
+    "new_developmental_histories": 0
+  },
+  "future_moving_panel": {
+    "admitted": false,
+    "requires_root_freeze_and_all_static_gates": true,
+    "start": 170.0,
+    "end": 180.0,
+    "cases": [
+      "n9_refined",
+      "n12_refined"
+    ],
+    "arms": [
+      "baseline",
+      "candidate"
+    ],
+    "maximum_paths": 4,
+    "maximum_accepted_steps_per_path": 10000,
+    "maximum_wall_seconds_per_path": 1800,
+    "candidate_strength": 0.25,
+    "map_schedule": "must be prospectively specified after static test; no physical launch in this protocol",
+    "budget_exhaustion": "record incomplete_budget_stop, not physical failure; no automatic extension",
+    "original_failed_gates_remain_failed": true
+  },
+  "readiness": {
+    "general_free_3d_qualified": false,
+    "mechanical_division_ready": false,
+    "fresh_zygote_development_ready": false,
+    "experimental_prediction_ready": false,
+    "confined_contact_model_ready": true,
+    "missing_experimental_inputs": [
+      "shared_readout_and_error_law",
+      "independently_justified_starting_ensemble",
+      "physical_time_conversion",
+      "drug_to_signal_intervention"
+    ]
+  },
+  "stopping": "Preserve all outcomes and existing failed gates. New measurement qualification is not a mechanics repair. No deleting physical tangential motion, altered material energy, loosened gates, new force law, arbitrary observation map, reserved experimental outcome access or automatic developmental launch."
+}

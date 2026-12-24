@@ -1,0 +1,298 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "initial_cell": [
+    0.9603980642291029,
+    1.5007110837952593,
+    2.541108470348332,
+    0.21148545980175185
+  ],
+  "common_signal": 0.05854575468468396,
+  "version": "independent-growing-identity-v1",
+  "date": "2026-11-14",
+  "question": "Do the fixed formation, opposing-instruction and post-withdrawal outcomes reproduce in24 independent simulated chemical preparations under exactly the same model and observation rules?",
+  "scope": "DRAFT ONLY. Twenty-four new independent stochastic chemical preparations start from the same prescribed unprimed16-cell root. These are not new zygote histories or3D developmental simulations. All physics, kinetics, clocks, controls, readouts and numerical limits match growing-identity-challenge-v1. No outcomes are reported; no launch until that study has an interpretable independently qualified assessment and its final archive is pinned.",
+  "cells": 16,
+  "populations": 24,
+  "workers": 4,
+  "contexts": [
+    "shared",
+    "local"
+  ],
+  "counts": [
+    "undivided",
+    "growing"
+  ],
+  "cues": [
+    "sham",
+    "pulse"
+  ],
+  "conditions": [
+    "noise_on",
+    "noise_off"
+  ],
+  "initial_ligand": 0.05854575468468396,
+  "omega": 100.0,
+  "fine_step": 0.000625,
+  "coarse_factor": 2,
+  "noise_stop": 100.0,
+  "prefix_duration": 100.0,
+  "duration": 200.0,
+  "division_times": [
+    50.0,
+    125.0
+  ],
+  "division_fractions": [
+    0.45,
+    0.55
+  ],
+  "pulse_start": 100.0,
+  "pulse_end": 150.0,
+  "pulse_factor": 0.25,
+  "segments": [
+    100.0,
+    125.0,
+    150.0,
+    200.0
+  ],
+  "prefix_readout_times": [
+    90.0,
+    100.0
+  ],
+  "readout_times": [
+    150.0,
+    175.0,
+    200.0
+  ],
+  "readout_window": 10.0,
+  "sample_interval": 1.0,
+  "diffusivity": 0.0825,
+  "solvers": {
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    },
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    }
+  },
+  "primary_solver": "Radau",
+  "maximum_case_paths": 768,
+  "maximum_segments": 2304,
+  "resources": {
+    "workers": 4,
+    "threads_per_worker": 1,
+    "address_space_per_worker_gib": 8
+  },
+  "batches": [
+    {
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "noise_seed": 20261114801,
+      "bridge_seed": 20261114901,
+      "branch_seed": 20261115001,
+      "branch_bridge_seed": 20261115101
+    },
+    {
+      "ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "noise_seed": 20261114802,
+      "bridge_seed": 20261114902,
+      "branch_seed": 20261115002,
+      "branch_bridge_seed": 20261115102
+    },
+    {
+      "ids": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "noise_seed": 20261114803,
+      "bridge_seed": 20261114903,
+      "branch_seed": 20261115003,
+      "branch_bridge_seed": 20261115103
+    },
+    {
+      "ids": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "noise_seed": 20261114804,
+      "bridge_seed": 20261114904,
+      "branch_seed": 20261115004,
+      "branch_bridge_seed": 20261115104
+    }
+  ],
+  "references": {
+    "fresh": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/fresh-identity-v1",
+      "hashes": {
+        "registration.json": "4dc7b1b8c5a0dba3bea7613170e2a12bf048981713e4a8dcba034298746aba1c",
+        "result.json": "587f16245fc9b4af5eb675a24ed7d08e1bc415f16c02639097d94d0fad78c0c8",
+        "independent_audit.json": "d1d7990e29eaeeae4aab6886984466144fa0d1596fb2ef45b3476f4e8856fee7",
+        "verification.json": "b67dd1b4347c679574d2c16f29928e29369612fa0cdbd5a4a45a85881ee7186d",
+        "manifest.json": "f2dab7831809e895bba025ae78df4674913608f070887e53b6794be25344469f",
+        "formation.npz": "30d45eb2a39e48413ce8163ad49bbe476b24e47ffef19aff052c061296e61205",
+        "initial.npz": "f84ebc11a2f13e7d83de4a00cc03e619c996eeee68bd735f7acf61949756bd6e"
+      }
+    },
+    "feedback_recovery": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-feedback-recovery-v1",
+      "hashes": {
+        "registration.json": "5d92bf4006a651a459c3e83ec65b082f489a06f25b7bd7efb48a65d7a18769cc",
+        "result.json": "ec09a725c9d7102fc93e7901ebcf8280ae771a5174a04f53b5dd232c6453dbe6",
+        "independent_audit.json": "2dc88f8fbe9f1b6d624650f236cf61d59a77b13e172f613c2d2e8ce12f952e64",
+        "verification.json": "2b22fc4296cbdb3c63edd03b4356c9b63616faa937be800a2d56fcd37f0086e2",
+        "documentation_review.json": "a22176d4c91983492dda1df2d79197c805f4844d538ac76bd3db8c5f5b2c7d60",
+        "manifest.json": "70c2919a655da847959cd5a3fb0dcfc1fbdd34bba957c9d5a9123ad5992ac9ce"
+      }
+    },
+    "growing_challenge": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/growing-identity-challenge-v1",
+      "hashes": {
+        "registration.json": "460a5390c156fa040040a6d94004eddc47f94908c6db702498e4df5d44504e78",
+        "result.json": "0c7a6e5ff35f67e262b1d2927487970da6c72765d3402961fc73dcf3c77ac792",
+        "independent_audit.json": "d649723ab700f5e2c886e5600f0db678c49111648df64e4d2a81efaa0ebfd7ab",
+        "verification.json": "e6113b870d53b89f9ea67f5da8656698f388071e0f1ecc3526a378a07daffb51",
+        "documentation_review.json": "ce8de7c55a65bbb073da84bb722c27e1daa8ccbcce7da12928a0d34a0b7a87f0",
+        "manifest.json": "e2cf45d638dc25628219b81bf1241929f9a711e25c2977ad3aabd5e6bc424a6e"
+      }
+    }
+  },
+  "numerical_references": {
+    "count": 8,
+    "methods": [
+      "BDF",
+      "Radau"
+    ],
+    "rtol": 1e-11,
+    "atol": 1e-13,
+    "scope": "One fixed analytical checkerboard per context/count, numerical validation only; no pattern interpretation. x_j=initial_cell*(1+.2*(-1)^j), including E in its physical interval. Local F_j=S0*(1+.2*(-1)^j); shared F_j=S0. Integrate0\u2013100 with concentration-copy event50 in growing arm. Compare no-noise Euler prefixes to their own piecewise adaptive references."
+  },
+  "limits": {
+    "initial_equality": 0.0,
+    "relative_gene_budget": 1e-09,
+    "relative_ligand_budget": 1e-09,
+    "transport_sum": 1e-12,
+    "fine_coarse_band_fraction": 0.03,
+    "fine_coarse_mean_GN": 0.03,
+    "projection_hit_fraction": 0.05,
+    "normalized_projection_rate": 0.005,
+    "retained_fraction_step_difference": 0.125,
+    "independent_sample_update": 1e-11,
+    "window_reconstruction": 1e-10,
+    "event_conservation": 1e-12,
+    "event_mapping": 0.0,
+    "checkpoint_equality": 0.0,
+    "prefix_equality": 0.0,
+    "local_cfl": 1.0,
+    "noiseoff_root_motion": 1e-06,
+    "reference_endpoint": 0.002,
+    "reference_solver_difference": 1e-06,
+    "solver_path": 1e-06,
+    "solver_window": 1e-06,
+    "physical_box": 1e-09,
+    "independent_rhs": 1e-10,
+    "independent_jacobian": 1e-06,
+    "shared_spread": 1e-12,
+    "source_equality": 0.0,
+    "solver_decision_disagreements": 0,
+    "target_decision_disagreements": 0,
+    "paired_effect_decision_disagreements": 0,
+    "response_floor": 0.01,
+    "return_distance": 0.01,
+    "new_production_ratio": 10.0,
+    "evidence_preparations": 6,
+    "effect_floor": 0.25
+  },
+  "readouts": {
+    "formation": "Primary opposing-capacity flag requires >=2 of total16 capacity in strictN AND >=2 in strictG at90 and100; report whole trajectory, allC/Other, raw counts and per-family dispersion. Undivided and growing populations start identical at0 and splitat50 only in growing. One cleavage during noisy formation, another during instruction; not two initiation events. All24 denominator.",
+    "target": "At100 select lowest CURRENT cell index whose ten-unit GN mean is strictG at BOTH90 and100 in BOTH fine/coarse prefixes for that context/count. Same target in both solvers and sham/pulse. Selection uses NO future efficacy, sham survival or return. Track current challenge-parent separately from original16 ancestor; the sister bornat50 is NOT pulsed. If no target, run unmodified continuation and retain failure-to-reach-challenge in all24 yields.",
+    "cue": "Receptor S_i=.25*F_i only for selected current cell and descendants during100<=t<150; S_i=F_i otherwise. Physical secretion/decay/exchange always continue. No ligand wash or hidden external ligand source. Cue does not alter intracellular kinetics. Splitat125 gives pulse to both target daughters. Actual opposing instruction requires EVERY targeted descendant strictN in140\u2013150 mean AND GN RMS displacement>=.01from corresponding sham at150, with signed normalized deltaG<=-.01 and deltaN>=.01 in every targeted descendant. Causal cue-induced switching additionally requires ALL matched sham target descendants still strictG at150; sham150 loss is an outcome flag, never an eligibility exclusion. If sham also reachesN, classify acceleration/opposing-state response rather than cue-induced switching. Ineffective instruction is not evidence of resistance or autonomy.",
+    "recovery": "For prefix-selected G target, require effective opposing instruction at150, ALL descendants strictG at165\u2013175 and190\u2013200, and instantaneous normalizedGNRE RMS<=.01 to matched same-count sham at175/200, whose target descendants must themselves remain strictG at both late windows. Late sham failure is an outcome, never an exclusion. Regeneration criterion below. Keep band-only return separate.",
+    "persistent_instruction": "Effective opposing instruction at150 followed by every target descendant strictN at175/200 and regenerated N; native sham must remainG at both late windows. This is persistent instruction afterwithdrawal, not automatically adoption of surroundings.",
+    "regeneration": "Preserve actual marker amounts and cumulativeproduction originsat100,125(post-event),150 with conservative child allocation. Report newlyproducedG/N after125 and150, ratios to actualcorrespondingstocks, and absolute amounts. PrimaryG recovery requires post150Gproduction >=10*max(actualG150,allocatedG100); persistentN requires post150Nproduction >=10*max(actualN150,allocatedN100), perdescendant. Also require post125dominant-markerproduction >=10*actual125stock. Never count inheritedproduction as new. Apply every primary regeneration inequality at BOTH late observations175and200; report ratiosandabsoluteamounts separately at each.",
+    "context_adoption": "Secondary context-alignment only, not causal neighbor adoption. Freeze external CURRENT material-ring neighbor CELL INDICES at100, excluding target original16ancestry/sisters. Track ONLY those currentneighbors andtheir challenge_parent_index descendants after125; do notexpand to their entireoriginal16families. Require ALL fixedneighborlineage descendants strictN at90/100 and175/200, targetpersistentN, and targetinstantaneousGNRE closerby>=.01RMS to capacityweightedfixedneighborprofile than to originalGsham. Shared hasno unique localneighborhood. Contextchangeisreported, notexclusion. Alignmentdoesnotseparateinternalinstructionmemory fromcausalneighborsupport.",
+    "primary": "Unconditional all24 yields: capacity-opposing formation, targetavailability, actualopposinginstruction, regeneratedrecovery, persistentinstruction, mixed/unresolved. Conditional rates explicitlydenominated; no efficacy or future-sham filtering from all24 armcontrasts. Same-cellprefixintersection may be a secondary matched analysis; differing risksets do not give pure division/context effects.",
+    "contrasts": "Fixed all24 paired contrasts for recovered and persistent-instruction yields: growing-minus-undivided inshared/local; local-minus-shared withinundivided/growing; interaction. Absmean>=.25 and>2pairedSE operationallyresolved, samebothsourceclocks/solvers. Never cells/sisters/solvers asreplicates. Emptyeligibilitynotestimable, notzeroautonomy. Targetcategoricalresponses mustagreeacrosssourceclocks/solvers; fullpopulationstochasticpathconvergence isnotassumed."
+  },
+  "bookkeeping": {
+    "prefix": "Euler\u2013Maruyama0\u2013100 forGNR only with sqrt(dt*(production+loss)/(Omega*V)); ERK and physicalF deterministic. Fine/coarse Brownian bridge and single daughterrotationat50 share currentfreshmaternal/temporalstreams. StopallRNGdraws100. Save signedgene noise/projection amounts separately from trueinitial origins; cumulativeP/D neverreset.",
+    "division": "Concentration-copyGNRE/F andGNconcentrationquadratures, amounts/counters/noise/projection/origins splitbycapacities .45/.55. Totalcapacity16. At125 repeatcopydeterministically, so no second stochastic bridge. Differsfromearlier matureequal-amountpartition; cannotpooldivisioneffects.",
+    "suffix": "Exactfull16n time100checkpoint. GNRE4n,F1n,GNquadrature2n,GNRP3n/GNRD3n,FP1n/FD1n/T1n. Preserveeveryphysicalstate andcounter; updateonlydeclaredreception/graph/event metadata. PiecewiseBDF/Radau through100\u2013125\u2013150\u2013200 with exactevent boundaries andtenunitquadratures."
+  },
+  "stopping": "One bounded8arm comparison; no postoutcome dose, time, targetrule, seed, kinetics, noiseamplitude ortransport rescue. Qualificationbeforeclaims; preservefailures/no-target/ineffectivecue/shamfailures andallC/Other. Item4 independentcohort begins only afterthiscomparisonhas aninterpretable qualifiedassessment. No3Dmechanics/zygote/biologicalidentity claim.",
+  "registration_paths": {
+    "protocol": "docs/independent_growing_identity_protocol.json",
+    "precheck": "docs/independent_growing_identity_precheck.json",
+    "method": "docs/independent_growing_identity.md"
+  },
+  "cohort": {
+    "kind": "independent",
+    "new_independent_preparations": 24,
+    "seed_bases": {
+      "noise_seed": 20261114801,
+      "bridge_seed": 20261114901,
+      "branch_seed": 20261115001,
+      "branch_bridge_seed": 20261115101
+    },
+    "scope": "Twenty-four independent stochastic chemical preparations use four new disjoint stream families. Each starts from the same prescribed unprimed root; no new zygote or3D mechanical history is generated. IDs0\u201323 are local to this cohort and must be paired with the cohort version."
+  }
+}

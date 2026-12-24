@@ -1,0 +1,21 @@
+# Why cavity growth rarely changes marker identity
+
+This study reuses the qualified 0.0625-step control and half-supply histories from `cavity-growth-rescue-v1`. The pump treatment runs from $t=9.125$ to $20$, the same as in the parent study. There is no new mechanics run. The dense normal-growth ligand tape in 1313 is available from `cavity-growth-dense-replay-v1`. All outputs use the native NANOG-high, GATA6-high, and unresolved classifier. Histories are the units of replication.
+
+## Saved development
+
+Check the matching saved times, lineage addresses, division events, and original qualification flags in 1311–1315. Compare the water volume, lumen concentration, extracellular signal at cell sites, total signal seen by the regulator, and NANOG/GATA6 labels. Reconstruct the instantaneous total FGF4 source as the sum of per-cell NANOG multiplied by the secretion capacity inherited at each cleavage. That capacity starts at the same value in the two arms and halves at each cut, so $\sum_i 2^{-d_i}N_i$ is proportional to the total secretion rate at a saved sample, where $d_i$ is the lineage depth. Compare at aligned samples, with sustained resolution in ancestor-descendant chains where the archive permits it. Treat chronology as observational within the coupled runs.
+
+## Intracellular replay on saved trajectories
+
+Use the responsive history 1313 and history 1311, selected as a qualified nonresponder before comparing replay outcomes. Retain the native kinetic parameters, commitment-memory update, starting markers and division schedule. Feed extracellular signal separately from the recipient's simulated memory contribution. Use the dense control tape where available and compare interpolants where only interval-end readings were saved. Check each unpulsed replay against its own recorded trajectory before interpreting an intervention and compare integration methods. Score continuous marker levels as well as changes in endpoint classes relative to replay sham. Retain any failed sham or solver control in the report.
+
+The timing comparison adds the same level of extracellular input for 1.5 model units on the two different developmental windows starting at $t=9.125$ and $16.5$. Levels of 0.1, 0.5 and 3 ligand units bracket the early observed changes in the saved pair and include a direct input challenge. All runs then receive their archived signal. The additional input is prescribed to the regulatory equation, so these comparisons address input sensitivity at fixed kinetics and exposure rather than simulated secretion or transport.
+
+An exploratory segmentation in 1313 compares the observed slow-minus-control extracellular difference applied over $[9.125,10.75)$, over $[10.75,20)$, and over both intervals. The split point was chosen after observing the approximate reversal of the ligand difference. Require a qualified full-input comparison and reproduction of the relevant switch directions to attribute the native response to either segment. A qualified intervention can still quantify the effect of that prescribed waveform if the endpoint tape cannot reproduce all native slow-arm labels.
+
+At the same exploratory split point, use the saved NANOG, GATA6 and commitment memory as a restart. Compare the full-growth and slow-growth intracellular states under an identical full-growth ligand trajectory through $t=34.5$. This tests what the already accumulated state can carry through later divisions. The two conditions preserve the original lineage addresses and do not require interpolation of the early slow-growth signal. The sham must recover all 128 native control labels, with both integrators agreeing at the endpoint and a maximum marker discrepancy below $10^{-4}$.
+
+## Limits on routing
+
+The reference cavity exchanges ligand with cell sites. Direct lumen secretion and direct sensing are zero by default. The saved runs store the signal a cell reads and the fluid compartment's ligand amount and concentration. They omit the time-dependent cell and cavity interface conductances, capacities, and remaps required for a conservative change of route at matched secretion. An input replay estimates how the intracellular circuit responds to delivered ligand. Establishing where that signal would travel after a change of route requires a geometry and transport tape with those operators.

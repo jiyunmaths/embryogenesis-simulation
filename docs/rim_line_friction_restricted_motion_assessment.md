@@ -1,0 +1,17 @@
+# Restricted-motion comparison
+
+This numerical diagnostic follows the [registered protocol](rim_line_friction_restricted_motion_protocol.md). The test uses the same exact-subdivision faceted starting surfaces, fixed contacts and fixed line-friction length 0.20 as the earlier comparison. That friction length is not experimentally calibrated. No chemistry, division, developmental or biological claims follow.
+
+The table shows S, the fractional contact-area change of the distorted doublet minus its matched control. The fine-mesh trajectories begin with the same physical surface and use the same fine-mesh friction law; the original coarse-lumped reference begins on the same surface with a different metric. The restricted trajectory keeps each fine vertex equal to its coarse interpolation throughout the step and volume retraction. The unrestricted fine trajectory can move every fine vertex independently.
+
+| Representation | 1/2048 | 1/4096 |
+| --- | ---: | ---: |
+| Original coarse mesh and lumped metric | −5.86724 × 10⁻⁵ | −5.86671 × 10⁻⁵ |
+| Fine metric, motion restricted to coarse subspace | −7.90794 × 10⁻⁵ | −7.90691 × 10⁻⁵ |
+| Fine metric, unrestricted fine-vertex motion | −9.25955 × 10⁻⁵ | −9.25860 × 10⁻⁵ |
+
+At 1/4096, the change from the coarse metric to the pulled-back fine metric is −2.04020 × 10⁻⁵. The additional change when the fine vertices are allowed independent motion is −1.35169 × 10⁻⁵. Both are above the preregistered 25% screening floor and the classifications are stable at both clocks. These numbers compare two sequential interventions along one specified path: the response is nonlinear and this is not a unique, order-independent attribution of the earlier discrepancy. The difference in restricted dynamics includes both the pulled-back metric and its use in volume retraction. The full-fine trajectory moves off the original coarse subspace, so its later geometry differs even though the initial physical surface is identical.
+
+All four new trajectories reached the horizon with exactly the requested distinct timesteps. The restricted response differed by 0.0131% between clocks; area and energy-loss branch checks also passed their unchanged tolerances. The producer reports all saved frames satisfying the subspace, positive metric, projected KKT, volume, energy, quality and sampled intersection checks. An [independent audit](../archive/study-reviews/2026-11-15-rim-restricted-motion/independent-audit.json) reconstructed all four trajectories and 96 accepted steps, and reproduced the comparison. A separately saved [enhanced audit](../archive/study-reviews/2026-11-15-rim-restricted-motion/independent-audit-v2.json) independently assembled the volume gradients and reproduced the checks. Tests passed: 28 focused regressions. Framewise intersection checks cannot exclude intersections between saved frames.
+
+The result supports the conclusion that **both the discrete friction metric and the availability of fine-vertex motions matter in this manufactured short-time test**. It does not establish spatial convergence, identify a physical contact-line drag, or remove the earlier 16-to-32 mesh-screen failure. Matching two timesteps is not a bound on remaining time error. The result and trajectory files are saved under `output/benchmarks/rim-line-friction-restricted-motion-v1` on the designated data4 drive; `result.json` SHA-256 is `9e611df37c5c075e33df64c0d34ecced59b55d4a161c87caea6a35f6e26477a8`.

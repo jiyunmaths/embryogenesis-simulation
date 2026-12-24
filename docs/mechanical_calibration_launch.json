@@ -1,0 +1,761 @@
+{
+  "started_utc": "2026-11-07T03:38:47.493693+00:00",
+  "unit": "embryo-mechanical-calibration-20261107.service",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/mechanical-calibration-20261107",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-07-mechanical-calibration/run.log",
+  "protocol_sha256": "3574ea60edd2a2a1052bb7768ad09c1feb97732e7341b1316bf8aa55cd6bb002",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-mechanical-calibration-20261107",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-07-mechanical-calibration/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--property=MemoryAccounting=yes",
+    "--property=MemoryMax=8G",
+    "--property=MemorySwapMax=0",
+    "--property=OOMPolicy=stop",
+    "--property=KillMode=control-group",
+    "--property=Nice=10",
+    "--property=CPUAccounting=yes",
+    "--property=CPUQuota=200%",
+    "--property=CPUWeight=20",
+    "--property=IOWeight=20",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=",
+    "--setenv=PYTHONPATH=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-07-mechanical-calibration/run.py",
+    "run",
+    "--root",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/mechanical-calibration-20261107"
+  ],
+  "service": {
+    "MainPID": "1609191",
+    "CPUQuotaPerSecUSec": "2s",
+    "MemoryMax": "8589934592",
+    "Nice": "10",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "previous_service_before": {
+    "MainPID": "1569614",
+    "CPUQuotaPerSecUSec": "infinity",
+    "MemoryMax": "51539607552",
+    "Nice": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "previous_service_after": {
+    "MainPID": "1569614",
+    "CPUQuotaPerSecUSec": "infinity",
+    "MemoryMax": "51539607552",
+    "Nice": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "cpu_workers": 2,
+  "new_gpu_jobs": 0,
+  "expected_paths": 24,
+  "focused_tests_passed": 73,
+  "engineering_probes": {
+    "passed": true,
+    "probes": [
+      {
+        "key": "single_isolated_r040_g120_coarse",
+        "steps": 8,
+        "seconds": 1.008882723050192,
+        "seconds_per_step": 0.126110340381274,
+        "setup_seconds": 0.7887551439926028,
+        "initial_checks": {
+          "volume": true,
+          "connected_core": true,
+          "finite_volumes": true
+        },
+        "initial": {
+          "time": 0.0,
+          "volumes": [
+            0.26808257310632905
+          ],
+          "centers": [
+            [
+              1.5501583071721574e-17,
+              3.115032199327243e-17,
+              2.983883647068177e-17
+            ]
+          ],
+          "target": [
+            0.26808257310632905
+          ],
+          "max_volume_error": 0.0,
+          "peak_phi": [
+            0.9973311521498253
+          ],
+          "min_phi": [
+            1.0127389986891696e-25
+          ],
+          "raw_phi_min": 1.0127389986891696e-25,
+          "raw_phi_max": 0.9973311521498253,
+          "sum_phi_max": 0.9973311521498253,
+          "occupancy_sum_max": 0.9999786697725238,
+          "min_radius_voxels": 10.714285714285714,
+          "epsilon_over_radius": [
+            0.2125
+          ],
+          "nearest_center_distance": [
+            null
+          ],
+          "nearest_distance_over_equivalent_diameter": [
+            null
+          ],
+          "boundary_occupancy": 9.676378795753091e-27,
+          "clipped_fraction": 0.0,
+          "components": [
+            1
+          ],
+          "core_voxels": [
+            4680
+          ],
+          "shell_overlap": [
+            [
+              0.0
+            ]
+          ],
+          "energy": {
+            "gradient": 0.019475944871490812,
+            "potential": 0.019571916772037273,
+            "volume": 0.0,
+            "overlap": 0.0,
+            "attraction": 0.0,
+            "total": 0.03904786164352808
+          },
+          "visible_effective_volume_relative": 1.0008611717182703e-09,
+          "axial_contour_geometry": {
+            "resolved": true,
+            "gap": null,
+            "reason": null,
+            "axis": 0,
+            "interpolation": "linear interpolation to y=z=0, then piecewise-linear x crossings",
+            "crossings": [
+              [
+                -0.38735923574138204,
+                0.38735923574138204
+              ]
+            ],
+            "cell_order": [
+              0
+            ],
+            "center_separation": null
+          },
+          "doublet_geometry": {
+            "resolved": false,
+            "angle_degrees": null,
+            "reason": "An isolated cell has no doublet contact angle"
+          },
+          "contact_geometry": {
+            "occupancy_overlap_volume": null,
+            "phi05_overlap_volume": null,
+            "interface_crest": null
+          },
+          "force_effective": {
+            "max_abs": 0.15415126658905523,
+            "rms": 0.00895692370232618,
+            "interface_mask": [
+              0.05,
+              0.95
+            ],
+            "interface_voxels": 13872,
+            "interface_rms": 0.09926780741642795,
+            "discrete_directional_dissipation": 0.007213595596629566,
+            "per_cell": [
+              {
+                "max_abs": 0.15415126658905523,
+                "rms": 0.00895692370232618,
+                "interface_voxels": 13872,
+                "interface_rms": 0.09926780741642795,
+                "discrete_directional_dissipation": 0.007213595596629566
+              }
+            ],
+            "interpretation": "Independent float64 baseline force; not the exact mixed-arithmetic update residual"
+          },
+          "force_visible": {
+            "max_abs": 0.15415165539467154,
+            "rms": 0.008956924721752513,
+            "interface_mask": [
+              0.05,
+              0.95
+            ],
+            "interface_voxels": 13872,
+            "interface_rms": 0.09926781847500499,
+            "discrete_directional_dissipation": 0.00721359723865086,
+            "per_cell": [
+              {
+                "max_abs": 0.15415165539467154,
+                "rms": 0.008956924721752513,
+                "interface_voxels": 13872,
+                "interface_rms": 0.09926781847500499,
+                "discrete_directional_dissipation": 0.00721359723865086
+              }
+            ],
+            "interpretation": "Independent float64 baseline force; not the exact mixed-arithmetic update residual"
+          },
+          "force_effective_visible_discrepancy": {
+            "max_abs": 1.51410830365184e-06,
+            "rms": 3.083023603310735e-08,
+            "field_max_abs": 2.9176289495502772e-08
+          },
+          "force_evaluation": "Independent float64 baseline RHS on effective and visible fields separately"
+        },
+        "endpoint": {
+          "time": 0.015,
+          "volumes": [
+            0.2672211773310316
+          ],
+          "centers": [
+            [
+              2.4110254171839175e-17,
+              3.1196351566180626e-17,
+              2.926891767487924e-17
+            ]
+          ],
+          "target": [
+            0.26808257310632905
+          ],
+          "max_volume_error": 0.003213173334306152,
+          "peak_phi": [
+            0.9970299896368148
+          ],
+          "min_phi": [
+            1.0840988692375457e-25
+          ],
+          "raw_phi_min": 1.0840988692375457e-25,
+          "raw_phi_max": 0.9970299896368148,
+          "sum_phi_max": 0.9970299896368148,
+          "occupancy_sum_max": 0.9999735895120222,
+          "min_radius_voxels": 10.702797782195757,
+          "epsilon_over_radius": [
+            0.2127280885445838
+          ],
+          "nearest_center_distance": [
+            null
+          ],
+          "nearest_distance_over_equivalent_diameter": [
+            null
+          ],
+          "boundary_occupancy": 1.0373060319612237e-26,
+          "clipped_fraction": 0.0,
+          "components": [
+            1
+          ],
+          "core_voxels": [
+            4680
+          ],
+          "shell_overlap": [
+            [
+              0.0
+            ]
+          ],
+          "energy": {
+            "gradient": 0.019408305359562943,
+            "potential": 0.019550780140466212,
+            "volume": 1.6606883612817724e-05,
+            "overlap": 0.0,
+            "attraction": 0.0,
+            "total": 0.03897569238364197
+          },
+          "visible_effective_volume_relative": 1.1761911444807538e-09,
+          "axial_contour_geometry": {
+            "resolved": true,
+            "gap": null,
+            "reason": null,
+            "axis": 0,
+            "interpolation": "linear interpolation to y=z=0, then piecewise-linear x crossings",
+            "crossings": [
+              [
+                -0.38689468873893856,
+                0.38689468873893856
+              ]
+            ],
+            "cell_order": [
+              0
+            ],
+            "center_separation": null
+          },
+          "doublet_geometry": {
+            "resolved": false,
+            "angle_degrees": null,
+            "reason": "An isolated cell has no doublet contact angle"
+          },
+          "contact_geometry": {
+            "occupancy_overlap_volume": null,
+            "phi05_overlap_volume": null,
+            "interface_crest": null
+          },
+          "force_effective": {
+            "max_abs": 0.09787368435284335,
+            "rms": 0.0056123278966440015,
+            "interface_mask": [
+              0.05,
+              0.95
+            ],
+            "interface_voxels": 13872,
+            "interface_rms": 0.062146772965241924,
+            "discrete_directional_dissipation": 0.002832175195978683,
+            "per_cell": [
+              {
+                "max_abs": 0.09787368435284335,
+                "rms": 0.0056123278966440015,
+                "interface_voxels": 13872,
+                "interface_rms": 0.062146772965241924,
+                "discrete_directional_dissipation": 0.002832175195978683
+              }
+            ],
+            "interpretation": "Independent float64 baseline force; not the exact mixed-arithmetic update residual"
+          },
+          "force_visible": {
+            "max_abs": 0.09787297550484919,
+            "rms": 0.005612329113625766,
+            "interface_mask": [
+              0.05,
+              0.95
+            ],
+            "interface_voxels": 13872,
+            "interface_rms": 0.06214678732535496,
+            "discrete_directional_dissipation": 0.0028321764242411817,
+            "per_cell": [
+              {
+                "max_abs": 0.09787297550484919,
+                "rms": 0.005612329113625766,
+                "interface_voxels": 13872,
+                "interface_rms": 0.06214678732535496,
+                "discrete_directional_dissipation": 0.0028321764242411817
+              }
+            ],
+            "interpretation": "Independent float64 baseline force; not the exact mixed-arithmetic update residual"
+          },
+          "force_effective_visible_discrepancy": {
+            "max_abs": 1.3183928198184924e-06,
+            "rms": 3.1381823815056106e-08,
+            "field_max_abs": 2.9766131448560884e-08
+          },
+          "force_evaluation": "Independent float64 baseline RHS on effective and visible fields separately"
+        },
+        "max_rss_kib": 716156
+      },
+      {
+        "key": "doublet_overlap_r020_g160_coarse",
+        "steps": 8,
+        "seconds": 4.749232158996165,
+        "seconds_per_step": 0.5936540198745206,
+        "setup_seconds": 11.697716734022833,
+        "initial_checks": {
+          "volume": true,
+          "supplied_contact_gap": true,
+          "connected_core": true,
+          "finite_volumes": true
+        },
+        "initial": {
+          "time": 0.0,
+          "volumes": [
+            0.03351032163829113,
+            0.03351032163829113
+          ],
+          "centers": [
+            [
+              -0.150714128603305,
+              1.0592265240869398e-16,
+              1.0632409756522775e-16
+            ],
+            [
+              0.15071412860323838,
+              1.0448063368487287e-16,
+              1.06388250088242e-16
+            ]
+          ],
+          "target": [
+            0.03351032163829113,
+            0.03351032163829113
+          ],
+          "max_volume_error": 0.0,
+          "peak_phi": [
+            0.931359598059091,
+            0.931359598059091
+          ],
+          "min_phi": [
+            5.968941977419472e-28,
+            5.968941977419472e-28
+          ],
+          "raw_phi_min": 5.968941977419472e-28,
+          "raw_phi_max": 0.931359598059091,
+          "sum_phi_max": 1.200749799901026,
+          "occupancy_sum_max": 1.2934185843340842,
+          "min_radius_voxels": 7.142857142857142,
+          "epsilon_over_radius": [
+            0.425,
+            0.425
+          ],
+          "nearest_center_distance": [
+            0.30142825720654337,
+            0.30142825720654337
+          ],
+          "nearest_distance_over_equivalent_diameter": [
+            0.7535706430163583,
+            0.7535706430163583
+          ],
+          "boundary_occupancy": 1.0966547903837084e-27,
+          "clipped_fraction": 0.0,
+          "components": [
+            1,
+            1
+          ],
+          "core_voxels": [
+            1040,
+            1040
+          ],
+          "shell_overlap": [
+            [
+              0.0,
+              0.002134043662993038
+            ],
+            [
+              0.002134043662993038,
+              0.0
+            ]
+          ],
+          "energy": {
+            "gradient": 0.00899686559051464,
+            "potential": 0.009039865119874514,
+            "volume": 0.0,
+            "overlap": 0.0011341423381060719,
+            "attraction": -0.0002307464857205824,
+            "total": 0.018940126562774644
+          },
+          "visible_effective_volume_relative": 1.3195327053239225e-09,
+          "axial_contour_geometry": {
+            "resolved": true,
+            "gap": -0.05,
+            "reason": null,
+            "axis": 0,
+            "interpolation": "linear interpolation to y=z=0, then piecewise-linear x crossings",
+            "crossings": [
+              [
+                -0.3264510404650236,
+                0.025000000000000223
+              ],
+              [
+                -0.02499999999999978,
+                0.3264510404650238
+              ]
+            ],
+            "cell_order": [
+              0,
+              1
+            ],
+            "center_separation": 0.3014510404650237
+          },
+          "doublet_geometry": {
+            "resolved": true,
+            "angle_degrees": 62.1183208369039,
+            "method": "phi05_midplane_meridional_normals",
+            "interpretation": "Geometric isosurface proxy; not a measured cortical tension/contact angle",
+            "interface_crest": 0.6003748999505121,
+            "projected_overlap_area": 0.025088000000000006,
+            "rim_radius": 0.09041785059279166,
+            "normal_angles": [
+              62.11832083690389,
+              62.118320836903905
+            ],
+            "reason": null
+          },
+          "contact_geometry": {
+            "occupancy_overlap_volume": 0.006007915049102523,
+            "phi05_overlap_volume": 0.0007024640000000003,
+            "interface_crest": 0.5452441086216175
+          },
+          "force_effective": {
+            "max_abs": 1.067754817105316,
+            "rms": 0.011420303233250422,
+            "interface_mask": [
+              0.05,
+              0.95
+            ],
+            "interface_voxels": 16864,
+            "interface_rms": 0.25093854596293713,
+            "discrete_directional_dissipation": 0.02345412895556806,
+            "per_cell": [
+              {
+                "max_abs": 1.067754817105316,
+                "rms": 0.011420303233250424,
+                "interface_voxels": 8432,
+                "interface_rms": 0.25093854596293713,
+                "discrete_directional_dissipation": 0.011727064477784032
+              },
+              {
+                "max_abs": 1.067754817105316,
+                "rms": 0.011420303233250422,
+                "interface_voxels": 8432,
+                "interface_rms": 0.25093854596293713,
+                "discrete_directional_dissipation": 0.01172706447778403
+              }
+            ],
+            "interpretation": "Independent float64 baseline force; not the exact mixed-arithmetic update residual"
+          },
+          "force_visible": {
+            "max_abs": 1.0677537875577183,
+            "rms": 0.011420303835166007,
+            "interface_mask": [
+              0.05,
+              0.95
+            ],
+            "interface_voxels": 16864,
+            "interface_rms": 0.2509385590842395,
+            "discrete_directional_dissipation": 0.023454131427902782,
+            "per_cell": [
+              {
+                "max_abs": 1.0677537875577183,
+                "rms": 0.011420303835166007,
+                "interface_voxels": 8432,
+                "interface_rms": 0.2509385590842395,
+                "discrete_directional_dissipation": 0.011727065713951391
+              },
+              {
+                "max_abs": 1.0677537875577183,
+                "rms": 0.011420303835166006,
+                "interface_voxels": 8432,
+                "interface_rms": 0.2509385590842395,
+                "discrete_directional_dissipation": 0.01172706571395139
+              }
+            ],
+            "interpretation": "Independent float64 baseline force; not the exact mixed-arithmetic update residual"
+          },
+          "force_effective_visible_discrepancy": {
+            "max_abs": 2.222863785539264e-06,
+            "rms": 2.0180772934973566e-08,
+            "field_max_abs": 2.9471932116997834e-08
+          },
+          "force_evaluation": "Independent float64 baseline RHS on effective and visible fields separately"
+        },
+        "endpoint": {
+          "time": 0.015,
+          "volumes": [
+            0.033112085954443746,
+            0.03311208595444373
+          ],
+          "centers": [
+            [
+              -0.15119522300071417,
+              1.0360571128530833e-16,
+              1.0586994832416781e-16
+            ],
+            [
+              0.1511952230006449,
+              1.0677543622954803e-16,
+              1.0528132116222678e-16
+            ]
+          ],
+          "target": [
+            0.03351032163829113,
+            0.03351032163829113
+          ],
+          "max_volume_error": 0.01188397079998027,
+          "peak_phi": [
+            0.9206428422705851,
+            0.9206428422705851
+          ],
+          "min_phi": [
+            6.572209742001323e-28,
+            6.572209742001321e-28
+          ],
+          "raw_phi_min": 6.572209742001321e-28,
+          "raw_phi_max": 0.9206428422705851,
+          "sum_phi_max": 1.1736608483633497,
+          "occupancy_sum_max": 1.2546634110344996,
+          "min_radius_voxels": 7.114449142035301,
+          "epsilon_over_radius": [
+            0.42669702532244513,
+            0.42669702532244524
+          ],
+          "nearest_center_distance": [
+            0.30239044600135906,
+            0.30239044600135906
+          ],
+          "nearest_distance_over_equivalent_diameter": [
+            0.758994728204161,
+            0.7589947282041611
+          ],
+          "boundary_occupancy": 1.2172868640025334e-27,
+          "clipped_fraction": 0.0,
+          "components": [
+            1,
+            1
+          ],
+          "core_voxels": [
+            1032,
+            1032
+          ],
+          "shell_overlap": [
+            [
+              0.0,
+              0.002121494484901151
+            ],
+            [
+              0.002121494484901151,
+              0.0
+            ]
+          ],
+          "energy": {
+            "gradient": 0.008842360802442974,
+            "potential": 0.009009051491294495,
+            "volume": 5.6791454860230053e-05,
+            "overlap": 0.0010561159200985822,
+            "attraction": -0.00022842199907248772,
+            "total": 0.018735897669623792
+          },
+          "visible_effective_volume_relative": 1.6717534023769076e-09,
+          "axial_contour_geometry": {
+            "resolved": true,
+            "gap": -0.043320782603011476,
+            "reason": null,
+            "axis": 0,
+            "interpolation": "linear interpolation to y=z=0, then piecewise-linear x crossings",
+            "crossings": [
+              [
+                -0.32561099481548067,
+                0.021660391301505964
+              ],
+              [
+                -0.021660391301505513,
+                0.3256109948154809
+              ]
+            ],
+            "cell_order": [
+              0,
+              1
+            ],
+            "center_separation": 0.30395060351397507
+          },
+          "doublet_geometry": {
+            "resolved": true,
+            "angle_degrees": 57.3175642845635,
+            "method": "phi05_midplane_meridional_normals",
+            "interpretation": "Geometric isosurface proxy; not a measured cortical tension/contact angle",
+            "interface_crest": 0.586830424181674,
+            "projected_overlap_area": 0.025088000000000006,
+            "rim_radius": 0.08580945153874696,
+            "normal_angles": [
+              57.317564284563375,
+              57.31756428456363
+            ],
+            "reason": null
+          },
+          "contact_geometry": {
+            "occupancy_overlap_volume": 0.005830110714821606,
+            "phi05_overlap_volume": 0.0005268480000000002,
+            "interface_crest": 0.53133294224426
+          },
+          "force_effective": {
+            "max_abs": 0.7870556042862398,
+            "rms": 0.006396259693464148,
+            "interface_mask": [
+              0.05,
+              0.95
+            ],
+            "interface_voxels": 16824,
+            "interface_rms": 0.1408753584998002,
+            "discrete_directional_dissipation": 0.007357261863567121,
+            "per_cell": [
+              {
+                "max_abs": 0.7870556042862398,
+                "rms": 0.006396259693464213,
+                "interface_voxels": 8412,
+                "interface_rms": 0.14087535849980168,
+                "discrete_directional_dissipation": 0.003678630931783635
+              },
+              {
+                "max_abs": 0.7870556042862327,
+                "rms": 0.0063962596934640835,
+                "interface_voxels": 8412,
+                "interface_rms": 0.14087535849979876,
+                "discrete_directional_dissipation": 0.003678630931783486
+              }
+            ],
+            "interpretation": "Independent float64 baseline force; not the exact mixed-arithmetic update residual"
+          },
+          "force_visible": {
+            "max_abs": 0.7870569339467348,
+            "rms": 0.006396260268086309,
+            "interface_mask": [
+              0.05,
+              0.95
+            ],
+            "interface_voxels": 16824,
+            "interface_rms": 0.1408753713471728,
+            "discrete_directional_dissipation": 0.007357263185479021,
+            "per_cell": [
+              {
+                "max_abs": 0.7870569339467348,
+                "rms": 0.006396260268086309,
+                "interface_voxels": 8412,
+                "interface_rms": 0.14087537134717282,
+                "discrete_directional_dissipation": 0.0036786315927395106
+              },
+              {
+                "max_abs": 0.7870569339467348,
+                "rms": 0.006396260268086309,
+                "interface_voxels": 8412,
+                "interface_rms": 0.1408753713471728,
+                "discrete_directional_dissipation": 0.0036786315927395106
+              }
+            ],
+            "interpretation": "Independent float64 baseline force; not the exact mixed-arithmetic update residual"
+          },
+          "force_effective_visible_discrepancy": {
+            "max_abs": 1.9526996704599675e-06,
+            "rms": 1.919043211869491e-08,
+            "field_max_abs": 2.9661786582479976e-08
+          },
+          "force_evaluation": "Independent float64 baseline RHS on effective and visible fields separately"
+        },
+        "max_rss_kib": 1701096
+      }
+    ],
+    "updated_utc": "2026-11-07T03:39:10.810283+00:00"
+  },
+  "observed_status": {
+    "state": "running",
+    "completed": [],
+    "failed": [],
+    "total": 24,
+    "updated_utc": "2026-11-07T03:39:11.079083+00:00"
+  },
+  "observed_progress": {
+    "single_isolated_r040_g120_coarse": {
+      "state": "running",
+      "time": 0.001875,
+      "end": 1.5,
+      "step": 1,
+      "total_steps": 800,
+      "seconds": 1.642200964037329,
+      "eta_seconds": 1312.1185702658258,
+      "updated_utc": "2026-11-07T03:39:14.137044+00:00"
+    },
+    "single_isolated_r040_g120_fine": {
+      "state": "running",
+      "time": 0.0009375,
+      "end": 1.5,
+      "step": 1,
+      "total_steps": 1600,
+      "seconds": 1.6613748029340059,
+      "eta_seconds": 2656.5383098914754,
+      "updated_utc": "2026-11-07T03:39:14.156057+00:00"
+    }
+  },
+  "verified_utc": "2026-11-07T03:39:32.715907+00:00",
+  "previous_repository_pins_unchanged": 278
+}

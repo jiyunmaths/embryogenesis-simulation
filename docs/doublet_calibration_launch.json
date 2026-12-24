@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-11-08T04:17:03.686447+00:00",
+  "service": "embryo-doublet-calibration-20261108.service",
+  "invocation_id": "236bf6db28704656976ccb62ad5ca3f7",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/doublet-calibration-20261108",
+  "protocol_sha256": "a998da00045867ae331af0c738d930645f8780a9161e8c1eac317ce33465ef22",
+  "qualification_sha256": "f70570f93816a6df371be1d6c8511fc87dc8d289dde45b46e0996422597a4b0f",
+  "experimental_target_sha256": "e44a472d0153708197a83e3308c8c47266af70e9e7c7fa88a49cac3960558ffa",
+  "contact_preflight_sha256": "632bf71dec8a70f7cf27270e5720fda2a24216922c2733c42cec36090c4533a2",
+  "status": {
+    "state": "running",
+    "stage": "mechanics",
+    "active": "target_dx0.014_coarse",
+    "completed": [],
+    "total": 4,
+    "updated_utc": "2026-11-08T04:16:11.859598+00:00"
+  },
+  "progress": {
+    "target_dx0.014_coarse": {
+      "time": 16.5,
+      "end": 30.0,
+      "seconds": 47.7688047849806,
+      "updated_utc": "2026-11-08T04:17:03.273787+00:00",
+      "stage": "integration"
+    }
+  },
+  "tests": "106 passed in 2.96s",
+  "estimated_total_minutes": [
+    15,
+    25
+  ],
+  "estimate_basis": "Actual-grid preflight benchmarks and first saved progress, allowing observation, compression and both final audits.",
+  "maximum_preflight_error": 3.3306690738754696e-16,
+  "source_pin_count": 86,
+  "production_backend_changed": false
+}

@@ -1,0 +1,15 @@
+# Do receptor and NANOG play the same roles in the other seven recipients?
+
+Of the seven additional recipients, **four recovered NANOG only with both donor 1041’s higher starting NANOG and its lower starting receptor**. The other three stayed double-positive under every donor combination. All four recoveries reached lasting NANOG dominance at simulated hour 200. None of the seven reproduced recipient 1022’s response, in which the receptor swap determined the endpoint at either starting NANOG level. [Outcomes for individual histories and donor assignments](../archive/study-reviews/2026-11-26-seven-recipient-donor-swaps/outcomes.csv)
+
+| Recipient histories | NANOG 1025, receptor 1025 | NANOG 1025, receptor 1041 | NANOG 1041, receptor 1025 | NANOG 1041, receptor 1041 |
+|---|---|---|---|---|
+| 1003, 1032, 1042, 1044 | Double-positive | Double-positive | Double-positive | NANOG from hour 200 |
+| 1008, 1028, 1030 | Double-positive | Double-positive | Double-positive | Double-positive |
+| 1022, replay of earlier result | Double-positive | NANOG from hour 221 | Double-positive | NANOG from hour 178 |
+
+At donor 1041’s lower receptor, changing only NANOG changed the endpoint in four of seven recipients. At donor 1041’s higher NANOG, changing only the receptor changed the endpoint in the same four. With either component at the corresponding 1025 value, changing the other component alone from the 1025 starting combination produced zero recoveries. Every double-positive entry stayed in band at every hourly reading through hour 1111. There was no fixed-receptor comparison in the seven new histories in which both NANOG assignments recovered, so a paired difference in recovery time cannot be estimated for them. The earlier 43-hour timing difference reproduced in 1022. [Original 1022 swap](recipient_1022_donor_swaps_assessment.md)
+
+Each arm used starting GATA6 0.724500, fixed extracellular ligand 0.05790566688642863, and the same two donors' full-precision starting NANOG and receptor levels. The remaining recipient-specific input was its starting active ERK. On fine inputs, ERK was about 0.187169 in 1022, 0.187451 in the four recipients requiring the 1041 combination, and 0.187800 in the three with persistent double positivity throughout. These are three sampled ranges in the fixed circuit. All four intracellular concentrations then evolved freely. Only the seven additional histories count toward the new result. [Registered design](../archive/study-launches/2026-11-26-seven-recipient-donor-swaps/registration.json)
+
+DOP853 and RK45 on fine formation inputs and DOP853 on coarser formation inputs agreed on every hourly marker label in all 28 new arms. Each run reproduced the earlier matched 1041 donor outcomes and the complete four-arm 1022 replay. Every endpoint passed the final 25-reading and normalized terminal drift criteria. [Hourly trajectories and run manifest](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/seven-recipient-donor-swaps-v1/run.json)

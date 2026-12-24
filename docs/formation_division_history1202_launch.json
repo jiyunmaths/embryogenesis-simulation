@@ -1,0 +1,56 @@
+{
+  "started_utc": "2026-11-03T22:33:13.462094+00:00",
+  "unit": "embryo-formation-division-h1202-20261103.service",
+  "pid": 666021,
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/formation-during-division-h1202",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-03-formation-division-1202/run.log",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-formation-division-h1202-20261103",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-03-formation-division-1202/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--property=MemoryAccounting=yes",
+    "--property=MemoryMax=48G",
+    "--property=MemorySwapMax=0",
+    "--property=OOMPolicy=stop",
+    "--property=KillMode=control-group",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-03-formation-division-1202/run.py",
+    "run"
+  ],
+  "service": {
+    "MainPID": "666021",
+    "MemoryMax": "51539607552",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "independent_histories": [
+    1202
+  ],
+  "new_histories": 0,
+  "source_preparations": 2,
+  "new_gpu_paths": 4,
+  "new_cpu_references": 16,
+  "cpu_workers": 2,
+  "concurrent_gpu_paths": 1,
+  "protocol_sha256": "851a8eda220deae80be1221f999f40f26ffba20ec41a05687fdbb807260d07e7",
+  "queued_actual_source_validation": true,
+  "queued_saved_data_review": true,
+  "next_history_queued": false,
+  "division_due": {
+    "00000": 17.55,
+    "00010": 18.6
+  },
+  "baseline_primary_onset": 18.3,
+  "source_cell_specific_claims_qualified": false
+}

@@ -1,0 +1,48 @@
+{
+  "version": "formation-refinement-v1",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/random-heterogeneity-formation-v1",
+  "context": "well_mixed",
+  "sigma": 0.025,
+  "seed": 11005,
+  "overrides": {
+    "well_mixed-a0250-s11005-BDF-prefix": {
+      "method": "BDF",
+      "rtol": 1e-13,
+      "atol": 1e-16
+    },
+    "well_mixed-a0250-s11005-BDF-suffix": {
+      "method": "BDF",
+      "rtol": 1e-13,
+      "atol": 1e-16
+    },
+    "well_mixed-a0250-s11005-Radau-prefix": {
+      "method": "Radau",
+      "rtol": 1e-13,
+      "atol": 1e-16
+    },
+    "well_mixed-a0250-s11005-Radau-suffix": {
+      "method": "Radau",
+      "rtol": 1e-13,
+      "atol": 1e-16
+    }
+  },
+  "parent_pins": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/random-heterogeneity-formation-v1/registration.json": "ff52c528e8450c4db47d000e468ee1d9e2e4f3d2fa4122277936d253daa5e1b8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/random-heterogeneity-formation-v1/result.json": "1676ea4e60f3f4fec218511e132382a86cf6bc2a8b7253da19ad24b7ea543ad0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/random-heterogeneity-formation-v1/completion.json": "503bc6424abb3b531e0f2150b6e1f8fec3297a148eac342288df389925e68a09",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/random-heterogeneity-formation-v1/independent_audit.json": "2f5c742b703cf0b9090549254731da56e3e6b58147c0f18086ef4756d41ca8c8",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/random-heterogeneity-formation-v1/verification.json": "fc31d60afa9655f879a0aa1f254dd4c42a8cb47f103962647556adc652375686",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/random-heterogeneity-formation-v1/artifact_manifest.json": "924ee1d2a35d4d8b59b8c03fd195a1f0dc42973c27fa4cf8a4d17a916e9a3d90"
+  },
+  "new_segment_integrations": 4,
+  "evaluated_segments": 584,
+  "reused_segments": 580,
+  "evaluated_trajectories": 292,
+  "new_trajectories": 2,
+  "reused_trajectories": 290,
+  "workers": 2,
+  "question": "Do tightened BDF and Radau converge within unchanged path/log gates for the one discrepant shared 2.5% seed-11005 condition?",
+  "fixed": "Exact original initial state, saved random cue, coefficients, 0-10/10-100 fork, 0.25 maximum step/observations, 80-100 readouts, thresholds and all other 290 trajectories.",
+  "interpretation": "Neither original solver is exact truth. Compare refined methods to each other and each original method to its refined path. Preserve original failure; outcome changes, if any, must be reported.",
+  "stop_rule": "One tolerance refinement at both methods only. No extra tolerance, step, amplitude, seed, horizon, size or kinetic sweep, roots or fits."
+}

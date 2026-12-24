@@ -1,0 +1,3 @@
+# Short clock diagnostic on the original middle mesh
+
+Registered after finding the independent chamber discrepancy on the original clocks, before these three runs. The original study and its acceptance rules stand. Restart exactly the same middle-mesh 0.025 s loaded shape and inventories three times. Change only the release clock to 0.00625, 0.003125 and 0.0015625 s. Stop at 7.5 s. Compare the maximum independent port discrepancy over every step against the original 2% gate and report first contact and frozen conductance at 7.5 s. A passing short run can show that the early gate is attainable by refinement on one spatial mesh. It does not qualify later, nearly occluded flow or the original full-window runs. Retain all three results.

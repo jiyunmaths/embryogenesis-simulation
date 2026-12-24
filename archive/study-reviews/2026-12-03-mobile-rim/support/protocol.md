@@ -1,0 +1,7 @@
+# Conditional dry-support diagnostic
+
+Added after seeing the unrestricted rim reach outside the available support and the donor inventory go negative. Preserve the original runs, decisions and thresholds unchanged. This is a new diagnostic, not an independent biological prediction.
+
+Place rigid lateral contact stops at |z| = 1.0 µm, using the wet-support limit of the previously qualified one-mode neck, before the outer boundary at 1.5 µm. Project the pressure-driven advance of individual rim vertices at this obstacle. Do not change pressure, head, time window, stiffness, adhesion, drag, chamber storage, starting inventories or hydraulic scoring. Do not clamp chamber volumes or count water loss at the boundary. Reuse all controls, meshes, clock tests and analytic benchmarks. Compare all original numerical gates. A stopped rim can have equal left and right peak excursions by construction. To evaluate displacement symmetry, also report the two trajectories before the rims reach the stops and how their histories interchange under a reflected load.
+
+Expect the wet neck to remain contained and the chambers to remain positive without an auxiliary water source. The exact wall or hydraulic accuracy in this modified system is an outcome. The stop supplies an external support reaction and cannot establish how an embryo maintains its seal. This comparison diagnoses a missing physical constraint without repairing the primary unrestricted result. The pressure drive is still externally set.

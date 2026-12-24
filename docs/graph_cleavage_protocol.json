@@ -1,0 +1,148 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "edge_conductance": 0.0825,
+  "initial_ligand_concentration": 0.066,
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "primary_variant": "Radau_tighter",
+  "limits": {
+    "normalized_path": 1e-07,
+    "positive_log_path": 1e-05,
+    "log_floor": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "uniformity": 1e-08,
+    "rotation": 1e-07,
+    "uniform_reference": 1e-07,
+    "jacobian": 1e-08,
+    "opposing_range": 0.001,
+    "source_replay": 1e-07,
+    "initial_equality": 0.0,
+    "partition": 1e-12,
+    "lifted_path": 1e-07,
+    "spectrum": 1e-12
+  },
+  "version": "graph-cleavage-pilot-v1",
+  "question": "Does a cue-established regulatory profile persist through one conservative 16-to-32 graph cleavage, and can inherited ligand reconstruct it after intracellular contrast is erased?",
+  "scope": "Cleavage-only theoretical graph pilot at fixed total effective capacity. Not 3D growth, fresh development or autonomous identity validation.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1",
+  "source_template": "C-well_mixed-F-well_mixed-{sign}-{variant}",
+  "signs": [
+    "plus",
+    "minus"
+  ],
+  "arms": [
+    "undivided",
+    "lifted",
+    "ring_inherit",
+    "ring_erased"
+  ],
+  "start_time": 100.0,
+  "duration": 190.0,
+  "late_window": 20.0,
+  "max_step": 0.25,
+  "observation_interval": 0.25,
+  "samples": 361,
+  "parent_capacity": 1.0,
+  "daughter_fraction": 0.5,
+  "post_cue_reception": "Equal reception; no cue or division noise after source time 10. Full secretion/loss/exchange dynamics remain active.",
+  "division": "All 16 source compartments split once at time 100 into adjacent pairs. Daughter capacities and ligand amounts are halved; G/N/R/E activities copy the parent. Cumulative total production/loss budgets are unchanged. No net growth or dilution term is introduced.",
+  "erasure": "Only ring_erased replaces all daughter G/N/R/E activities by the capacity-weighted population mean. Inherited ligand pools, capacities, ancestry and budgets are unchanged. This conserves capacity-weighted activity totals; these are not calibrated molecular amounts.",
+  "graphs": {
+    "undivided": "16-node ring, capacity 1, edge g=0.0825.",
+    "lifted": "Each parent edge g becomes all four inter-family daughter edges g/4; add sister edge 2g. Capacity 0.5. Family-identical subspace has exactly the parent transport law. This is a numerical control, not a physical contact prediction.",
+    "ring_inherit": "32-node ordered ring, capacity/length 0.5, edge conductance 2g. Fixed total one-dimensional length/capacity 16; finite-volume g=D/center_distance with unit cross-section.",
+    "ring_erased": "Same 32-node ring as ring_inherit; initial intracellular contrast erased, ligand inherited."
+  },
+  "spectral_interpretation": "Report M^-1 K spectrum. The inherited parent-alternating motif has lambda=4g=0.33 in parent/lifted and lambda=8g=0.66 in the refined ring. Lowest spatial modes approach the same fixed-domain diffusion law, but the near-Nyquist parent motif is not spatially converged. This pilot separates transport remapping from copying; it is not a resolution-independent inheritance result.",
+  "outcome": {
+    "rule": "Both G/N ranges divided by invariant upper bounds exceed 0.001 and centered covariance is negative at all observations in [170,190].",
+    "inherited": "For undivided/lifted/ring_inherit, retention also requires the late family-level alternating G/N projections to retain their source-time-100 signs. Reversed or other resolved profiles are reported separately.",
+    "erased": "No retention claim is eligible after erasure. Classify sustained reappearance as donor-aligned reconstruction, donor-reversed reconstruction or other reconstruction; absence is no resolved reconstruction.",
+    "limits": "Inheriting activities at division is imposed. Native daughter retention cannot separate inherited chemistry from ligand context or constitute autonomous identity; the erasure arm only tests reconstruction from the preserved context in this symmetric preparation."
+  },
+  "execution": {
+    "workers": 2,
+    "maximum_total_integrations": 32,
+    "new_prefix_integrations": 0,
+    "root_calls": 0,
+    "fits": 0,
+    "new_developmental_histories": 0,
+    "overwrite": false,
+    "stop_rule": "One simultaneous cleavage, one time, one graph/capacity law, two orientations and four solver variants. No repeated division, noise, changed division time, transport, cue or horizon sweep follows automatically. Preserve failed gates."
+  },
+  "parent_receipts": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/registration.json": "b9d4f202d1cc059c748ad8e22cae4d17af330e2f66382e0197d7d71e799eede5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/result.json": "02fe528d07796f2f4cc5079ab13c593b168d38da6f112df5220ebac769572c2e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/completion.json": "c4e56f425ba29f162c2a6d859c355c6308541e7774c5032eda82b8fe72807e5e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/independent_audit.json": "38b956068689957a2fc95582330aa69748f2c0ccbd86bd483034478f215216bf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/verification.json": "542c9ada64a01e90fe7f0d7a18cef6b59f083e458b607e6abbe9565e7f05dd81"
+  },
+  "source_files": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/cases/C-well_mixed-F-well_mixed-plus-Radau_original.npz": "60b813457c6515c5e08ee3634e3a68f1bdaad4dcd55abf0876a32de9ef113152",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/cases/C-well_mixed-F-well_mixed-plus-Radau_tighter.npz": "06dd8bfb7ae566d52e67ec87e2840080443449507ad7fa6faf70789fc59e19b4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/cases/C-well_mixed-F-well_mixed-plus-BDF_original.npz": "96549b214f15edec1cfca68da3c8e2fd142ca1486a6d02bc27818b5bd33cd172",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/cases/C-well_mixed-F-well_mixed-plus-BDF_tighter.npz": "f4293b41e38e7aa2fd8521712ee21dc6d553d6d4788116c6e2aee35e43ca56a1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/cases/C-well_mixed-F-well_mixed-minus-Radau_original.npz": "460da00c013a1ba25be8acf63ce10608ec92edcb3f44949733a4d36c12e93e7d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/cases/C-well_mixed-F-well_mixed-minus-Radau_tighter.npz": "275abf65dba1a5ffa59732b9b5b7ac8153bac7dedbab562e61200f092f488938",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/cases/C-well_mixed-F-well_mixed-minus-BDF_original.npz": "b3485cec2935b1fbd7f78960d0870de7b53963225cae47e309f75e5d96a4a082",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/ligand-state-transfer-v1/cases/C-well_mixed-F-well_mixed-minus-BDF_tighter.npz": "a8b9c9b54cacd80db3ef0fc4f9ae6105b3cc4bf5b65c720e8f03c0048d2034ab"
+  }
+}

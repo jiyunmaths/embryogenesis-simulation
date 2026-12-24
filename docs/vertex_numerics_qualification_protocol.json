@@ -1,0 +1,65 @@
+{
+  "version": "vertex-clock-collision-qualification-v1",
+  "question": "Can exact accumulated physical time and an exact shared-simplex intersection predicate resolve the diagnosed bookkeeping and collision errors without changing mechanical forces or short trajectories?",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1",
+  "parent_protocol_sha256": "a1e6c59e603ad93c58ce77bc8f22185c613037871a0ee7a8bdd2d0870b6c25d8",
+  "scope": "Component qualification only: one reused engineered fixed-topology four-cell preparation, zero developmental histories, no full T180 repeat or experimental prediction. All older failed gates and original artifacts remain unchanged.",
+  "conditions": [
+    {"id": "n6_prepared", "subdivisions": 6, "donor_time": 0.0, "duration": 3.0, "dt": 0.016},
+    {"id": "n6_mature", "subdivisions": 6, "donor_time": 170.0, "duration": 2.0, "dt": 0.016},
+    {"id": "n9_prepared", "subdivisions": 9, "donor_time": 0.0, "duration": 3.0, "dt": 0.004},
+    {"id": "n9_mature", "subdivisions": 9, "donor_time": 170.0, "duration": 2.0, "dt": 0.004},
+    {"id": "n12_prepared", "subdivisions": 12, "donor_time": 0.0, "duration": 3.0, "dt": 0.0025},
+    {"id": "n12_mature", "subdivisions": 12, "donor_time": 170.0, "duration": 2.0, "dt": 0.0025}
+  ],
+  "matched_paths": ["native frozen stream", "clock-only derivative of that stream"],
+  "physical_paths": 12,
+  "local_clock_origin": 0.0,
+  "sample_interval": 0.25,
+  "energy_accounting_fraction": 0.005,
+  "maximum_steps_per_path": 8000,
+  "maximum_maps_per_path": 128,
+  "mechanics": "Frozen parent model.step, mesh map and every physical and representation guard. Only stream clock setup, request, accumulation and diagnostic metadata may differ.",
+  "clock_gates": {
+    "accepted_h_is_solver_returned_h": true,
+    "no_observation_rebase_or_h_rewrite": true,
+    "native_and_accumulated_display_strictly_advance": true,
+    "no_displayed_observation_crossing": true,
+    "absolute_sum_h_minus_duration_maximum": 1e-10,
+    "lossless_clock_only_serialization": true,
+    "rejected_or_invalid_trial_does_not_mutate_clock": true,
+    "long_synthetic_schedule_minimum_steps": 72664,
+    "long_synthetic_schedule_duration": 180.0,
+    "long_synthetic_schedule_observations": 721
+  },
+  "matched_trajectory_gates": {
+    "first_requested_h_candidate_and_physical_record_bitwise_equal": true,
+    "maximum_corresponding_vertex_displacement_over_L": 1e-9,
+    "maximum_energy_difference_over_fixed_reference": 1e-10,
+    "maximum_free_area_difference_over_fixed_reference": 1e-10,
+    "maximum_interface_area_difference_over_fixed_reference": 1e-10,
+    "maximum_volume_difference_over_fixed_target": 1e-10,
+    "identical_connectivity_and_volume_targets": true,
+    "all_h_attempt_and_map_differences_reported": true
+  },
+  "intersection_gates": {
+    "all_35_previously_flagged_pairs_exactly_classified": true,
+    "true_crossings_and_coplanar_overlaps_detected": true,
+    "positive_gaps_not_intersections": true,
+    "shared_simplex_allowed_only_when_entire_exact_intersection_is_contained": true,
+    "degenerate_and_invalid_inputs_fail_closed": true,
+    "independent_oracle_and_vertex_permutation_checks": true,
+    "broadphase_candidate_completeness_against_small_exhaustive_fixtures": true,
+    "all_candidate_saved_observations_and_map_triplets_checked": true,
+    "continuous_between_observation_safety_claim": false
+  },
+  "resources": {
+    "workers": 1,
+    "native_threads": 1,
+    "worker_rss_bytes": 1073741824,
+    "worker_address_space_bytes": 4294967296,
+    "host_memory_reserve_bytes": 17179869184,
+    "no_automatic_retry": true
+  },
+  "decision": "Report clock and collision component results separately. A component pass never promotes general mechanics: original rim-force, late settling and spatial convergence failures remain open. Preserve any failed first attempt without changing thresholds."
+}

@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "draft_protocol_sha256": "4aadf11893a2f44a9da08c55cab67c6211ba2a973d6472207c5bebd5ed1c579b",
+  "final_protocol_sha256": "d2f256db7db6842a7d4014d2f681e529ee947103fc0a49c2e7172c17fc1217a7",
+  "parent_manifest_sha256": "e2cf45d638dc25628219b81bf1241929f9a711e25c2977ad3aabd5e6bc424a6e",
+  "reference_pins": {
+    "registration.json": "460a5390c156fa040040a6d94004eddc47f94908c6db702498e4df5d44504e78",
+    "result.json": "0c7a6e5ff35f67e262b1d2927487970da6c72765d3402961fc73dcf3c77ac792",
+    "independent_audit.json": "d649723ab700f5e2c886e5600f0db678c49111648df64e4d2a81efaa0ebfd7ab",
+    "verification.json": "e6113b870d53b89f9ea67f5da8656698f388071e0f1ecc3526a378a07daffb51",
+    "documentation_review.json": "ce8de7c55a65bbb073da84bb722c27e1daa8ccbcce7da12928a0d34a0b7a87f0",
+    "manifest.json": "e2cf45d638dc25628219b81bf1241929f9a711e25c2977ad3aabd5e6bc424a6e"
+  },
+  "prospective_seed_table": [
+    {
+      "noise_seed": 20261114801,
+      "bridge_seed": 20261114901,
+      "branch_seed": 20261115001,
+      "branch_bridge_seed": 20261115101
+    },
+    {
+      "noise_seed": 20261114802,
+      "bridge_seed": 20261114902,
+      "branch_seed": 20261115002,
+      "branch_bridge_seed": 20261115102
+    },
+    {
+      "noise_seed": 20261114803,
+      "bridge_seed": 20261114903,
+      "branch_seed": 20261115003,
+      "branch_bridge_seed": 20261115103
+    },
+    {
+      "noise_seed": 20261114804,
+      "bridge_seed": 20261114904,
+      "branch_seed": 20261115004,
+      "branch_bridge_seed": 20261115104
+    }
+  ],
+  "protocol_differences": {
+    "allowed": true,
+    "differences": [
+      "batches/0/branch_bridge_seed",
+      "batches/0/branch_seed",
+      "batches/0/bridge_seed",
+      "batches/0/noise_seed",
+      "batches/1/branch_bridge_seed",
+      "batches/1/branch_seed",
+      "batches/1/bridge_seed",
+      "batches/1/noise_seed",
+      "batches/2/branch_bridge_seed",
+      "batches/2/branch_seed",
+      "batches/2/bridge_seed",
+      "batches/2/noise_seed",
+      "batches/3/branch_bridge_seed",
+      "batches/3/branch_seed",
+      "batches/3/bridge_seed",
+      "batches/3/noise_seed",
+      "cohort/kind",
+      "cohort/new_independent_preparations",
+      "cohort/scope",
+      "cohort/seed_bases/branch_bridge_seed",
+      "cohort/seed_bases/branch_seed",
+      "cohort/seed_bases/bridge_seed",
+      "cohort/seed_bases/noise_seed",
+      "question",
+      "references/growing_challenge",
+      "registration_paths/method",
+      "registration_paths/precheck",
+      "registration_paths/protocol",
+      "scope",
+      "version"
+    ],
+    "forbidden": []
+  },
+  "frozen_parent_sources": 27,
+  "method_sha256": "800f067d84fd536d0ea5ce88e326fd72c0bb96be0e2ff820cd50086d72957d29",
+  "new_integrations": 0,
+  "new_root_searches": 0,
+  "decision": "Repeat formation opportunity and rewritable/persistent state choice with independent chemical streams. Preserve missing targets, sham failures, zero G recovery in the parent and every new cohort outcome; no model, dose, target, threshold or horizon rescue."
+}

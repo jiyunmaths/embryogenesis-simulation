@@ -1,0 +1,11 @@
+# How much of the untreated signal sustains G-high through division?
+
+Use each of the 32 N-high mothers that entered the G-high band during the individual t = 24–27 pulse. There are 16 under each sign of the 0.05 entry cue at mixing index 8. Keep the same rotated 120³ developmental geometry, two mechanical clocks, kinetics, pulse, marker classifier and end time.
+
+At t = 27 the mother begins sensing a fixed fraction of her own time-varying ligand concentration in the same-sign untreated sham. At division each daughter senses that fraction of her corresponding sham daughter's ligand. Multiply the input before applying either marker reaction. Each target family has its own continuation. Other cells sense their own evolving ligand, and secretion, uptake and exchange continue everywhere.
+
+Test common fractions from 0 to 1 in steps of 0.1. For each family refine its first failure-to-success interval in steps of 0.01 and then 0.001. Check the tested fractions for ordered outcomes. With fixed geometry and positive transfer at birth, increasing sensed ligand favors G production and lowers N production. Both regulatory interactions reinforce that ordering. If the measured outcomes violate it, suspend interval refinement and report the affected families.
+
+Require G-high at withdrawal, every completed chemistry step through the mother's division, on both sides of abscission, and in each daughter through t = 36. A transient exit fails even if the endpoint is G-high. Record the first failing cell and time, endpoint marker concentrations, and each family's highest failing and lowest passing tested fraction. Report separately the first successful family and the smallest fraction sufficient for all 32.
+
+Repeat on both recorded mechanical clocks, at half the chemistry step and with doubled spacing of regular geometry samples while preserving the event geometries. Check the full- and zero-sensing endpoints against their archived controls, agreement at withdrawal and the ligand balance. Confirm the proposed common fraction and one grid increment below it in every family on every numerical variant. Report any clock-dependent bracket near the cutoff. The reported resolution is 0.001 of the sham input. The biological unit is one simulated tissue with paired lineage addresses.

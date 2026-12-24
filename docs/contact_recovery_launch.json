@@ -1,0 +1,117 @@
+{
+  "unit": "embryo-contact-recovery-20261107.service",
+  "invocation_id": "084d6ef736fd44079c3198c80355a5e2",
+  "verified_utc": "2026-11-07T22:32:37.709693+00:00",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-recovery-20261107",
+  "protocol_sha256": "bb513a8579cf089fb3d71b5bdad20d90ad57766891121fee72e2885d4352412f",
+  "pinned_inputs": 386,
+  "expected_paths": 14,
+  "baseline_paths": 6,
+  "recovery_paths": 8,
+  "workers": 2,
+  "numba_threads_per_worker": 2,
+  "resources": {
+    "cpu_quota_percent": 400,
+    "memory_limit_gib": 12,
+    "swap_limit": 0,
+    "nice": 10
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.4.0",
+    "numba": "0.68.0",
+    "scipy": "1.16.3"
+  },
+  "tests": {
+    "passed": true,
+    "passed_tests": 67,
+    "exit_code": 0,
+    "seconds": 6.191464407951571,
+    "command": [
+      "/home/sji/miniforge3/envs/deeplearning/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_contact_recovery_state.py",
+      "tests/test_contact_recovery_workflow.py",
+      "tests/test_contact_recovery_audit.py"
+    ],
+    "executed_pinned_sha256": {
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-07-contact-recovery/state.py": "be432cbc8d0efa21720dcfe0cfdbc758ae671da9362936217ea6d8ef818a4ec7",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-07-contact-recovery/run.py": "3faecec48d1ea30e36e728086cb6c09c4977ae2ecfc67921ac3a1432c9d76818",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-07-contact-recovery/assess.py": "6413ba3c8e3b6526fc301f8b2bae3650095110429700b617fd4a77288cf79ecf",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_contact_recovery_audit.py": "4bde3301caa29b23737161e87c92da9b35f06f704735c87a5a95e610210e9867",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_contact_recovery_state.py": "bbee0739d12787018ba1573e880e0d0dc8b24438b75cc472109dbfd606a6e02e",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/tests/test_contact_recovery_workflow.py": "f424230417060c486f5b9bf428f2c9f916a083bcd39413ade16f5441a3153b78",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/contact_recovery_config.json": "d543fc216343cb0be71259fb99c95d6dff813b2a547c2a7197db40f20b44aa1a",
+      "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/contact_recovery.md": "0681ede83d39933b80bb25db50809af4d0229b6b06a10e7cbfabbd87f1005d52"
+    },
+    "completed_utc": "2026-11-07T22:29:04.086228+00:00"
+  },
+  "engineering": {
+    "passed": true,
+    "seconds": 229.02151929598767,
+    "report": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-07-contact-recovery/engineering.json",
+    "sha256": "509583366860411502834afd1697aba47aba0ddce68f922dbd1bf7e6b9fa420a"
+  },
+  "status": {
+    "state": "running",
+    "phase": "baseline",
+    "completed": [],
+    "failed": [],
+    "total": 14,
+    "updated_utc": "2026-11-07T22:31:00.747274+00:00"
+  },
+  "worker_observations": [
+    {
+      "key": "baseline_single_isolated_g160_coarse",
+      "progress": {
+        "state": "running",
+        "phase": "baseline",
+        "time": 3.5999999999999996,
+        "start": 3.0,
+        "end": 21.0,
+        "step": 320,
+        "total_steps": 9600,
+        "seconds": 66.14856597001199,
+        "eta_seconds": 1918.3084131303476,
+        "updated_utc": "2026-11-07T22:32:09.162944+00:00"
+      },
+      "initial_checks": {
+        "finite": true,
+        "volume": true,
+        "boundary": true,
+        "radius": true,
+        "clipping": true,
+        "connectivity": true,
+        "interface": true
+      }
+    },
+    {
+      "key": "baseline_single_isolated_g160_fine",
+      "progress": {
+        "state": "running",
+        "phase": "baseline",
+        "time": 3.3853125,
+        "start": 3.0,
+        "end": 21.0,
+        "step": 411,
+        "total_steps": 19200,
+        "seconds": 64.6128167900024,
+        "eta_seconds": 2953.7961427429564,
+        "updated_utc": "2026-11-07T22:32:07.627134+00:00"
+      },
+      "initial_checks": {
+        "finite": true,
+        "volume": true,
+        "boundary": true,
+        "radius": true,
+        "clipping": true,
+        "connectivity": true,
+        "interface": true
+      }
+    }
+  ],
+  "log": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-recovery-20261107/coordinator.log",
+  "scientific_outcome_not_yet_assessed": true
+}

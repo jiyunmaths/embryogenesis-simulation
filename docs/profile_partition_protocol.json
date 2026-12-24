@@ -1,0 +1,140 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_ligand": 0.05854575468468396,
+  "populations": 24,
+  "workers": 4,
+  "version": "profile-partition-v1",
+  "date": "2026-11-14",
+  "question": "Does one declared conservative unequal division perturb already formed partial N/G/coactive profiles, compared with undivided continuation?",
+  "arms": [
+    "undivided",
+    "copied",
+    "partitioned"
+  ],
+  "methods": [
+    "BDF",
+    "Radau"
+  ],
+  "duration": 100.0,
+  "sample_interval": 1.0,
+  "readout_times": [
+    50.0,
+    100.0
+  ],
+  "readout_window": 10.0,
+  "daughter_capacities": [
+    0.45,
+    0.55
+  ],
+  "intracellular_amount_fractions": [
+    0.5,
+    0.5
+  ],
+  "parent_capacity": 1.0,
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/progenitor-formation-v1",
+    "hashes": {
+      "registration.json": "8011c64a0176850860a00f743151e6686d8f8deed181a784792232f8d5e20dd8",
+      "initial.npz": "fa7fd7879a61857cab37e36bee641556bc4c1f83c2cafac23d0f9fefc9b9ef55",
+      "arrays.npz": "8f35c923cc9e1efe04eac02d7bd021335377e166db701e52cbb767ea886bc2ff",
+      "result.json": "3705a9d1b0c2d5c67790299f9979f0cdad4e359acceb271594c2fb6c8db12005",
+      "independent_audit.json": "1f1a0684aee9f3f7861433809212d5a7e8a774137f6f6d4b0681d1301cc38314",
+      "verification.json": "fabd6e7d19522a79b2b6516ac5b55e01ad8f69f59fc6daabda6ba026e90c3d59"
+    }
+  },
+  "source": {
+    "timestep_index": 0,
+    "sample_index": 199,
+    "amplitude_index": 0,
+    "noise_index": 2,
+    "context_index": 0,
+    "readout_index": 3,
+    "absolute_time": 200.0
+  },
+  "scope": "All24 reused original homogeneous-start/Omega100/shared preparations at200, before any challenge. Zero new histories. Mature-profile partition sensitivity, not division during formation, 3D mechanics, actual cytokinesis, autonomous memory or biological inheritance.",
+  "initialization": "Exact parent rawGNRE/F, cumulativeP/D,190-200donorGNmeans and IDs; origin fromparentinitial.F[amplitude0].sum(-1), not currentQ. Every arm starts with identicalQ and physicalbudgetcounters. New GN quadratures startzero.",
+  "capacity_interpretation": "V is effective bookkeeping capacity, not calibrated cell/cytoplasmicFGF volume. Weighting intracellularGNRamount proxies by the sameV is an explicit model assumption. TotalV=16 remainsfixed; no growth/dilution.",
+  "mapping": {
+    "undivided": "16 capacities1, unchangedGNRE.",
+    "copied": "Eachmother\u21922daughters withV=.45/.55, copyallGNRE. Bothfamilies and fullfinitepool dynamics reproduceundivided algebraically.",
+    "partitioned": "SameV, eachdaughter receiveshalfG/N/Ramountproxy: x0=.5/.45*xmother,x1=.5/.55*xmother forGNR; Eactivityfractioncopied. No clippingatdeterministicGNRproductionbounds."
+  },
+  "ligand": "ScalarfiniteQtotal withF=Q/Vsum; dQ=sum_i Vi*q(Ni)-kF*Q. FullGNRE dynamicsreadF. dP=sumViq(Ni),dD=kFQ; inheritedP/D/originunchanged. No ligand clamp/reset/copydoubling or change oftransportcontext.",
+  "solvers": {
+    "rtol": 1e-09,
+    "atol": 1e-11,
+    "max_step": 1.0
+  },
+  "readouts": {
+    "bands": "Original10-unit means: N n>=.8,g<=.1;G g>=.8,n<=.1;coactive g,n>=.25;Other complement. Sameoriginalproductionboundsnormalizeallarms, not physicalceilings.",
+    "cell": "At50/100 report allG/Nmeans/codes and RMSnormalizedGN/GNRE differences from correspondingundividedmother. A daughter retains the definedsourceprofile criterion onlyifsourceband atbothmarks AND GN RMSdistance<=.05 fromundivided atbothmarks. This is a declaredcoordinate threshold, not memory calibration.",
+    "family": "All16 originalmaternal families asfixeddenominator. Report per-family0/1/2daughters meetingcriterion separatelyfrom capacityweightedfamilyGNmeans and both/one/neitherdaughter sourcebandretention. Undividedfamilies haveonecell. No sistermatchinganalysis.",
+    "opposing": "Count maternal families withALLdaughtersN orALLdaughtersG, requiring>=2ofeach. Retainedopposingrequires sourceopposing from190-200 AND opposingat50/100. Sourceeligibilityreconstructed, expected20/24 (not historical17retained). All24 remainsprimarydenominator.",
+    "replication": "Preparations are units; daughters/families, arms and methods are nested observations. Continuous values andpartial/Cprofiles remainvisible. No forcedtwofateinterpretation."
+  },
+  "limits": {
+    "partition": 1e-12,
+    "initial_equality": 0.0,
+    "source_uniform_ligand": 1e-12,
+    "source_budget": 1e-10,
+    "physical_negativity": 1e-10,
+    "erk_box": 1e-10,
+    "budget": 1e-09,
+    "independent_rhs": 1e-10,
+    "copy_path": 1e-07,
+    "copy_windows": 1e-07,
+    "copy_budget": 1e-07,
+    "solver_path": 1e-06,
+    "solver_windows": 1e-06,
+    "solver_budget": 1e-06,
+    "solver_cell_code_disagreements": 0.0,
+    "solver_family_outcome_disagreements": 0.0,
+    "profile_GN_distance": 0.05
+  },
+  "execution": {
+    "maximum_integrations": 144,
+    "new_prefix_integrations": 0,
+    "root_calls": 0,
+    "fits": 0,
+    "new_developmental_histories": 0
+  },
+  "stop": "One3arm cohort144continuations,1synchronouscleavage,declaredf/p/time/methods only. No noisydivision, localgraphswap,sistermatching,mechanics,extraamplitude/horizon/round/cohortorautomaticfollowup. Preservefailedgates andnulleffects; noretuningtogetdesiredprofileallocation.",
+  "qualification_details": "Check GNRamountpartition separately for every mother plusglobaltotal. Copyequivalence compares EVERYdaughterGNRE/window to its undividedmother, plusfamilymeans/Q/budgets. Cross-methodoutcomes require identicalcellcodes, retained_cell, family_retained_counts, family_band_counts and retained_opposing; sameexistinglimits apply."
+}

@@ -1,0 +1,5 @@
+# Swap one sister pair at a time
+
+Repeat the polarity crossover separately for each of the 78 eligible pairs from the batch-swap study. Both daughters were exposed at birth and the native low-polarity daughter was placed farther inward. Keep histories 1311–1315, both tilt strengths, both birth batches, dt = 0.03125 and the t = 9.5 endpoint. Each run swaps only its selected newborn pair. Reproduce the matched archived birth geometry, polarity values and daughter sites before exchanging the two values. Verify that no other newborn or neighbor receives a changed value at the intervention. Subsequent dynamics are self-consistent.
+
+Compare whether the inward sister has any inside descendants at 32 cells against her own archived no-swap result. Report gains, losses, net change, descendant counts, and whether the outward sister ever supplies an inside descendant. Compare these same-pair results against the earlier simultaneous swaps. Count histories as independent developmental replicates and report per-history effects and the split by tilt and birth batch.

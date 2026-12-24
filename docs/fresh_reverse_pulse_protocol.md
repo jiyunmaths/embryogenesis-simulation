@@ -1,0 +1,19 @@
+# Can a newly formed NANOG state recover after a verified switch to GATA6?
+
+## Cohort and exposures
+
+Use the intact-feedback arm of the [fresh formation study](fresh_feedback_pulse_assessment.md). Include all 40 preparations that formed both marker groups on both formation timesteps. Use each timestep's own complete time-200 checkpoint and same-cell tags from the final 11 formation readings. The primary cohort comprises the 235 fine-clock NANOG origins. The GATA6 origins supply within-preparation controls. The unit of replication is the preparation. These are paired extensions of an existing cohort.
+
+Replay high perceived ligand 0.200 for 24 hours as an anchor, **48 hours as the primary exposure**, and 72 hours as a duration sensitivity check. Hold the tissue together. In each branch the real extracellular pool continues secretion and loss. Restore perception of the endogenous pool after withdrawal. In matched control copies, supply 0.09375 after the pulse. Use age-matched, environment-specific shams. Include the reciprocal 24-hour zero-ligand challenge on the same preparations to score recovery in both directions. Keep kinetics, reception gains, volume, cell count and source tags fixed. Do not add stochastic forcing or search for further doses or durations.
+
+## Outcomes
+
+Observe hourly. GATA6 dominance requires normalized GATA6 ≥0.80 and NANOG ≤0.10. Exchange the markers for NANOG dominance. Tag eligibility requires the matched sham to preserve the original band from formation through the measurement age, with endpoint normalized intracellular drift below 1e-6 per model unit. A qualifying crossing enters the opposite band at least once during exposure. Record the first observed entry hour. Also count cells holding the opposite band throughout the final five hourly pulse readings.
+
+Score outcomes at +480, +960 and **+1440 hours after withdrawal**. The last is the primary settling horizon. Report original, opposite, double-positive, other and still-drifting outcomes separately. A settled band requires the same class at all final 25 hourly readings and endpoint drift below 1e-6. Record the number of histories with at least one recovered origin and the number with reciprocal recovery in both matched branches. Show all cell denominators, including unchanged shams and failed crossings. A zero switching denominator leaves the recovery question open. The long horizons measure model relaxation.
+
+To check for origin specificity, compare the two tagged origin classes **within the same preparation and same high pulse**. Include cells with stable matched shams and strict GATA6 dominance throughout the final five hourly pulse readings. For each history with both origins represented, subtract the fraction of GATA6 origins settling NANOG from the fraction of NANOG origins settling NANOG. Report supporting histories and the equal-preparation-weighted mean difference at +1440. A population-wide return to a common profile carries different evidence from selective return by original class.
+
+## Numerical checks and files
+
+Verify the parent registration and file hashes. Reconstruct source tags and match the first 24 exposure hours and the first 480 recovery hours in the 24-hour reference branches against saved parent trajectories. Require agreement of strict-band labels and normalized state errors below 1e-5 for these anchors. Run all conditions from both archived formation clocks with DOP853 and RK45. Compare the named cell outcomes and per-preparation decisions within each clock. Report endpoint and threshold disagreements as numerical uncertainty and restrict interpretation to findings supported across computations. Save hourly classes and ligand, full states at withdrawal and scoring horizons, and per-cell drifts. Report a bivariate or long-term fate only within what the matched outcomes establish.

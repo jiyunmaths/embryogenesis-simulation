@@ -1,0 +1,59 @@
+{
+  "recorded_utc": "2026-11-08T16:22:36.520571+00:00",
+  "service": "embryo-junction-defect-recovery-20261108.service",
+  "invocation_id": "072eaf4587dd4150bc203742c6357acc",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/junction-defect-recovery-20261108",
+  "protocol_sha256": "fb1aa50d5e4808cabdec5b295696af0be31b44bf13b40ea024b2abc8e487836b",
+  "pins_verified": 129,
+  "preflight_passed": true,
+  "maximum_force_error": 2.8428648324307915e-14,
+  "maximum_field_error": 1.1102230246251565e-16,
+  "tests": "........................................................................ [ 82%]\n...............                                                          [100%]\n87 passed in 2.78s\n",
+  "status": {
+    "state": "running",
+    "completed": [],
+    "failed": [],
+    "total": 24,
+    "seconds": 0.00014465802814811468,
+    "updated_utc": "2026-11-08T16:22:14.373706+00:00"
+  },
+  "progress": {
+    "dx0.01_seed0_dt2.5e-05_original_eta0_dt1.25e-05": {
+      "state": "running",
+      "time": 0.025,
+      "end": 0.1,
+      "seconds": 21.22540973802097,
+      "updated_utc": "2026-11-08T16:22:35.620479+00:00"
+    },
+    "dx0.01_seed0_dt2.5e-05_original_eta0_dt2.5e-05": {
+      "state": "running",
+      "time": 0.05,
+      "end": 0.1,
+      "seconds": 21.676007195026614,
+      "updated_utc": "2026-11-08T16:22:36.069701+00:00"
+    },
+    "dx0.01_seed0_dt2.5e-05_original_eta1e-08_dt1.25e-05": {
+      "state": "running",
+      "time": 0.025,
+      "end": 0.1,
+      "seconds": 21.27334522397723,
+      "updated_utc": "2026-11-08T16:22:35.669199+00:00"
+    },
+    "dx0.01_seed0_dt2.5e-05_original_eta1e-08_dt2.5e-05": {
+      "state": "running",
+      "time": 0.05,
+      "end": 0.1,
+      "seconds": 21.41955653799232,
+      "updated_utc": "2026-11-08T16:22:35.813155+00:00"
+    }
+  },
+  "failure_files": [],
+  "workers": 4,
+  "memory_gib": 4,
+  "estimated_total_minutes": [
+    7,
+    10
+  ],
+  "estimate_basis": "Registered-source 40-step timing scheduled over four workers: 398 seconds, plus observations, compression and final audit.",
+  "production_backend_changed": false
+}

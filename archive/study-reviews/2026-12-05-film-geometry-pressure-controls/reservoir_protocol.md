@@ -1,0 +1,3 @@
+# Matched short reservoir diagnostic
+
+From the exact history 1314 switch state, freeze geometry and the extra film heads for one time unit. Compare finite pocket volumes to bulk volumes and salt amounts restored after each hydraulic step. Both versions charge film water and salt, and report recirculated flow through drained sites. In the replenished version a separately counted external reservoir supplies the water that maintains the reference bulk state and takes up excess water. This artificial reservoir is a diagnostic for interpreting the previous fixed-head fixture, separate from the finite-water live panel. It fixes bulk inventory as well as sustaining wet pressure boundaries.

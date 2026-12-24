@@ -1,0 +1,42 @@
+{
+  "version": "centroid-remesh-release-v1",
+  "registered_by": "Claude session, 20 November 2026, after the user's go-ahead to register; no loaded path with remeshing has been run",
+  "supersedes_draft": "docs/centroid_remesh_release_protocol_DRAFT.md (design unchanged; forecast fixed here)",
+  "scope": "Same 16-sector shared-shape scalar-gap doublet, volume-centroid load, consistent P1 surface+rim drag (friction length 0.2, mobility 0.05), gamma_medium 1, gamma_contact 1.2, cohesive depth 0.1, two-update retraction, projected midpoint integrator, start control_n16_dt16384 frame 0, event policy and gates as centroid-load-release-v1. Added: planar contact-patch remapping (embryo/interface_remesh.py, docs/interface_remesh.md). Uncalibrated model units; not a biological detachment prediction.",
+  "question": "With the interface-mesh limit removed, does peeling continue until the bond reaction reaches zero (release)? At what contact area, and what stops paths next?",
+  "remesh_policy": {
+    "trigger": 0.6,
+    "where": "start of each regular grid step only (step length equal to the clock and start time on the grid); not inside near-release refinement, bisection or the post-release partial step, which re-integrate from the unremapped state so a pending remap is deferred",
+    "accept": "remap kept only if no patch triangle inverts and minimum patch quality improves",
+    "phases": "both bonded and open",
+    "after_remap": "state re-solved at the remapped vertices; integrator is one-step with no velocity history"
+  },
+  "load": "F(t) = F_plateau * min(t/(1/128), 1); applied as F*q with q = zbar_0 - zbar_1 + g; work = F_mid * exact delta q",
+  "cases": [
+    {"load": 1.0, "clocks": [512, 1024], "horizon": 32.0, "parent": "centroid-small-load-v1/F1"},
+    {"load": 2.0, "clocks": [512, 1024], "horizon": 32.0, "parent": "centroid-small-load-v1/F2"},
+    {"load": 4.0, "clocks": [512, 1024], "horizon": 32.0, "parent": "centroid-small-load-v1/F4"},
+    {"load": 12.0, "clocks": [1024, 2048], "horizon": 4.0, "parent": "centroid-load-release-v1/F12"},
+    {"load": 24.0, "clocks": [1024, 2048], "horizon": 4.0, "parent": "centroid-load-release-v1/F24"}
+  ],
+  "integrator_event_policy_and_gates": "Unchanged from centroid-load-release-v1: near margin 1.0, 16 substeps, bisection 1e-10, open phase with closure-candidate stop, volume 1e-10, KKT 1e-10, whole-mesh triangle quality 0.15, interface quality 0.5, sampled embedding and separation audits, energy <= 1e-4*max(1, D) with coarse/fine residual ratio >= 3 when the coarse residual exceeds 1e-9, 'certified' never used.",
+  "added_gates": {
+    "prefix_reproduction": "for every row before the first applied remap, time, reaction, energy, work, dissipation and area equal the parent path on the same clock within 1e-12 (absolute, or relative for values above 1)",
+    "remap_jumps": "at every applied remap |energy jump| <= 1e-12*max(1,|E|), |load jump| <= 1e-13, relative volume jump <= 1e-13, and no inverted patch triangle"
+  },
+  "clock_agreement": "release yes/no identical on both clocks; if released |t_coarse - t_fine| <= max(2*dt_coarse, 0.02*t_fine); if unreleased and both complete, end reactions agree within max(0.05, 1%); stop reason identical on both clocks",
+  "small_load_rest_rule": "as centroid-small-load-v1, for F1 only: |qv_ex(32)| <= 0.05*qv_ex(plateau start), with qv_ex relative to the centroid-small-load-v1 F0 path on the same clock (no remap ever fires at F0, whose patch quality stays above 0.64)",
+  "readouts": "as centroid-load-release-v1 per step, plus per path: remap count and times, reaction jump at each remap, area deficit relative to the start, rim radius, minimum quality of free triangles touching the rim, minimum whole-mesh quality, and the stop reason (which guard, or release, or completion); at release: bracket, area, 8A-F, speed RMS",
+  "resources": "one process per load (both clocks in sequence), single-thread BLAS, nice 19, 6 GiB address space, wall 2400 s per path for F <= 4 and 900 s for F >= 12, no GPU",
+  "forecast_probabilities": {
+    "prefix_reproduction_and_remap_jump_gates_pass_all_paths": 0.9,
+    "F24_released_within_T_both_clocks": 0.65,
+    "F12_released_within_T": 0.25,
+    "F2_or_F4_released_within_T": 0.1,
+    "at_least_one_path_exceeds_area_deficit_0.6": 0.6,
+    "guard_stopped_paths_stop_on_whole_mesh_guard_not_interface_guard": 0.6,
+    "F1_meets_small_load_rest_rule": 0.3,
+    "energy_gates_pass_all_paths": 0.75
+  },
+  "stop": "Run exactly the 10 registered paths once; no load, clock, horizon, trigger, margin, tolerance or criterion changes after any outcome. Any follow-up is separately registered."
+}

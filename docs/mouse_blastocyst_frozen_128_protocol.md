@@ -1,0 +1,11 @@
+# Extend the frozen fresh histories through 128 cells
+
+Registered on 14 December 2026 before the extension. Repeat the native faster-clock and live ERK branches in histories 1401 and 1402. Use the executable source snapshot, numerical qualification gates and complete 32-cell checkpoints from the [frozen fresh-zygote test](mouse_blastocyst_fresh_erk_assessment.md). The saved 88-cell readouts lack the full mechanical and hydraulic restart state. Recompute the overlap from the 32-cell checkpoint, compare it with the previous readouts, and save a complete new restart at time 20.0. Keep the original runs and manifest.
+
+The model parameters and mechanical step of 0.125 stay fixed. Extend the stop to time 25.625. The first saved 128-cell frame is at 24.625, so every division in the final wave has at least one model time unit of sampled daughter follow-up. Save cavity volume and exposure, anatomical and ICM masks, connected inside counts, marker concentrations, labels and ligand curves. Score time 20, the first 128-cell frame and the endpoint to show what happens as the cavity fills.
+
+Define original inner founders as cells with no exterior face at the common 32-cell frame at time 9.125. Count their descendants with no exterior face at each scored time. Report how many families are fully covered at a time and how many retain full coverage at every saved frame from the common origin. Record the first sampled exposure, including transient exposure even if a family is again covered at the endpoint.
+
+For divisions from 64 to 128 cells, use the mother's last saved marker label before her address splits. Score both daughters at the first saved frame after the split, every saved frame over the following full model time unit, and the endpoint. Report preservation of NANOG-high and GATA6-high separately for resolved mothers, with denominators, and keep unresolved mothers separate. Score the original inner lineages separately from all dividing cells. This measures persistence of simulated marker profiles in a live signaling environment.
+
+Distinguish cavity dominance, exterior cavity exposure and wet-lens crossings. Report numerical qualification and overlap differences per arm. Changes in the re-evaluated trajectory through time 20 are numerical replay differences to quantify, even when the initial state and parameters match.

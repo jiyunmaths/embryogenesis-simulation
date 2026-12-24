@@ -1,0 +1,81 @@
+{
+  "utc": "2026-11-26T13:35:29.225289+00:00",
+  "arms": [
+    [
+      1025,
+      1025
+    ],
+    [
+      1041,
+      1025
+    ]
+  ],
+  "panels": {
+    "fine": {
+      "base": [
+        [
+          0.7245,
+          1.6133092845815757,
+          2.32180409024944
+        ],
+        [
+          0.7245,
+          1.6141067576421229,
+          2.32180409024944
+        ]
+      ],
+      "ceiling": 0.18716917280934775
+    },
+    "fine_rk45": {
+      "base": [
+        [
+          0.7245,
+          1.6133092845815757,
+          2.3218040902494397
+        ],
+        [
+          0.7245,
+          1.614106757642123,
+          2.3218040902494397
+        ]
+      ],
+      "ceiling": 0.18716917280934775
+    },
+    "coarse": {
+      "base": [
+        [
+          0.7245,
+          1.6133092841758798,
+          2.321804091331042
+        ],
+        [
+          0.7245,
+          1.6141067603050405,
+          2.321804091331042
+        ]
+      ],
+      "ceiling": 0.18716917271913736
+    }
+  },
+  "ligand": 0.05790566688642863,
+  "hours": 1111,
+  "scales": [
+    10000,
+    1000000,
+    100000000
+  ],
+  "sampling": "From zero through the observed minimum. At each refinement, fill every interval with different endpoint classes at either NANOG value. Retain all observed transitions.",
+  "scoring": "Use the previous hourly persistence, final 25 readings and terminal drift criteria. Reproduce both archived upper controls, and compare solvers and coarser formation inputs.",
+  "hashes": {
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/benchmarks/stage_response/below_range_erk_recovery.py": "3ae50c4697303a5fa4fad02cdfefc537fa5381461583eb63384edeaa1234fd0d",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/benchmarks/stage_response/starting_erk_donor_cross.py": "b15cc7ac18d5038754f6c467f95aec75ea5859611f77149d6fddc771a664feb6",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-launches/2026-11-26-starting-erk-donor-cross/registration.json": "cfd6ef09a4d6980752d2bac1e31653d47d63e4bd3207c42d10ad611f11962695",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/starting-erk-donor-cross-v1/run.json": "6a15578c163555e6c29a4b0e2ca7d0a67cf3232184118639758774e71143c557",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/benchmarks/stage_response/withdrawal_ligand_swap.py": "9e749d467f851e292be0b0af93c147b6ad2aeb4c410fb125ab213844af4b1908",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/benchmarks/stage_response/clamped_gata6_self_activation.py": "bb56c02993faeedf9e0e97fde19996e2a8354291a579bd40cbf48b9d615d9038",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/benchmarks/stage_response/fresh_reverse_pulse_score.py": "99da3616c218ea0a8db3ecc3a8b6bc8a6368f98a2b9bd1723202f4c8aed02185",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/starting-erk-donor-cross-v1/fine.npz": "3aa39bde8a63c0f9fd55bc62cb57c7e4a4dfef64726d0a7597f8517d05eda0b6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/starting-erk-donor-cross-v1/fine_rk45.npz": "ecab0aac5dac951ed4b8100af91f589d8e5c6be74d8c75af73853e0dc7a78e5f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/starting-erk-donor-cross-v1/coarse.npz": "64a8c6d1f51f0c14acf0b04c278f8e7229c5a45f47b48daaab13c41907ee5cce"
+  }
+}

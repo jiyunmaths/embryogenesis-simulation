@@ -1,0 +1,78 @@
+{
+  "version": "heterogeneity-noise-plasticity-v1",
+  "registered_by": "Claude session, 21 November 2026, on the user's go-ahead to write the runner and register with the default choices (docs/heterogeneity_noise_plasticity_protocol_DRAFT.md; both parts, CV 0.05/0.10/0.20, omega 1000/300/100, 16 draws and 64 noise populations). One gate was revised before registration (see pre_registration_disclosures).",
+  "question": "In the g1_n3_L arm, does cell-to-cell difference make G-to-N plasticity graded, and does the single-cell fold in effective ERK input predict which cells convert? (H) static per-cell ERK-gain heterogeneity; (N) intrinsic chemical-Langevin expression noise.",
+  "motivation": "dose-duration-requalify-v1 and dose-duration-clamp-v1 Part C (qualified): one cell-level fold sets the minimum exposure and the critical inhibition level; the composition acts only through the pool level. All cells were identical and noise-free, so conversion was all-or-none by construction.",
+  "u_rule": "The cell reads inhibition e and pool F only through ERK activation proportional to u = e F/(F + Kd), Kd = 2 (embryo/tristable.py, embryo/receptor_variants.py). The qualified folds give u_f = 0.847218 x 0.067637/2.067637 = 0.623721 x 0.093000/2.093000 = 0.027714. With per-cell gain g_i, cell i has u_i = g_i s F/(F + Kd) and can be G-high at steady state only if u_i > u_f.",
+  "shared": {
+    "model": "g1_n3_L arm (Kag2 = 0.55, vsn2 = 3, Kaf = 10.388), published receptor law, 16-cell shared pool dF/dt = mean production - kdf F. Uncalibrated units.",
+    "starts": "Parent states alternating_plus (8:8) and long_plus (5:11) from identity-window-withdrawal-v1 (abrupt sham at t = 1200, counters reset).",
+    "boxes": "G-high G >= 1.80 and N <= 0.20; N-high N >= 1.60 and G <= 0.20.",
+    "conversion": "Denominator per population: cells G-high at relaxation end (and, in Part H, at start) on the matching sham. p = fraction of those N-high at follow-up end; c = at challenge end."
+  },
+  "part_H": {
+    "gains": "g_i = exp(sigma z_i - sigma^2/2), z_i standard normal from numpy default_rng([20261121, draw]), sigma = sqrt(ln(1 + CV^2)); CV in {0.05, 0.10, 0.20}; draws 0-15; the same z at every CV and in both starts.",
+    "implementation": "HeterogeneousPool: one ReceptorVariantCircuit per cell with ERK scale g_i s, the same pool equation and analytic Jacobian; reduces exactly to the shared model when all g_i = 1.",
+    "schedule": "Relaxation 0-600 at s = 1; sham to 1300; sustained holds at s in {0.5, 0.7, 0.8, 0.85, 0.9, 0.95} for d = 600; complete inhibition (s = 0) for d in {0.25, 0.5, 0.75, 1, 1.5, 2}; follow-up 600 after the challenge.",
+    "paths": "2 starts x 3 CV x 16 draws x 13 challenges = 1,248 BDF; Radau for draws 0-3 (312); plus 4 zero-heterogeneity BDF paths (all g_i = 1: sham and s = 0, d = 1, both starts).",
+    "integrators": "BDF and Radau, rtol 1e-12, atol 1e-14, max_step 1, sampled every 5 plus segment ends.",
+    "single_cell_fold": "Fold-aware continuation (accept rule as dose-duration-clamp-v1: Newton residual <= 1e-10, normalised change <= 0.05, det sign unchanged; halving to 5e-9) of the single-cell G-high state in u at fixed F = Kd, from the G-high group mean of the dose-duration-requalify-v1 8:8 BDF sham at t = 600, downward in steps of 1e-4. u_f = last accepted u.",
+    "readouts": "Per cell: g_i, u_i at relaxation end (e = 1) and at challenge end (e = s, using that time's F); G, N, R, E and box at start, relaxation end, challenge end and follow-up end; pool; challenge-end rate."
+  },
+  "part_N": {
+    "noise_law": "dX = (p - d) dt + sqrt((p + d)/omega) dW for X in {G, N, R}; ERK activity and pool deterministic; arm drift terms (verified equal to ReceptorVariantCircuit.rhs); values below zero set to zero and counted, E kept in [0, 1] and counted.",
+    "levels_and_populations": "omega in {1000, 300, 100}; 64 populations of 16 identical cells per (start, omega), all starting at the BDF parent state.",
+    "increments": "numpy PCG64([20261121, start index]): identical increments across omega levels and across branches (common random numbers); coarse step 0.005 uses (xi1 + xi2)/sqrt(2) of the two fine 0.0025 increments.",
+    "schedule": "Relaxation 0-600 at s = 1, once per (start, omega); then 10 branches from the same relaxed state over 700 units: sham; complete inhibition for d in {0.25, 0.5, 0.75, 1, 1.5, 2, 5}; sustained partial holds for d = 100 at s in {0.80, 0.90} (8:8) or {0.57, 0.67} (5:11), i.e. s_f - 0.05 and s_f + 0.05. Follow-up 600 after each challenge end (sham readout at t = 1200).",
+    "readouts": "Window-averaged G and N over the 10 units before relaxation end and before follow-up end, then boxes (denominators from the relaxation window, p from the follow-up window); instantaneous G and N at challenge end for c. Pooled p per (start, omega, branch) = converted / denominators summed over populations, with population-bootstrap 95% intervals (seed 7, 1000 resamples); clip counts per component."
+  },
+  "interpretation_fixed_before_outcomes": {
+    "H1_per_cell_fold_rule": "Over all BDF sustained-hold paths (CV > 0), among denominator cells with |ln(u_i/u_f)| >= 0.005 at challenge end, prediction 'G-high iff u_i > u_f' matches the challenge-end box (G-high vs not) with accuracy >= 0.98.",
+    "H2_graded_response": "At CV 0.10, in both starts, pooled p (over draws) of the sustained holds takes at least two values strictly between 0 and 1 over the s grid.",
+    "H3_pool_feedback_limits_conversion": "In at least one hold path, fewer denominator cells are N-high at follow-up end than have g_i s F_relaxed/(F_relaxed + Kd) <= u_f.",
+    "H4_lowest_gain_first": "Among complete-inhibition (population, d) cases with 0 < converted < denominator, the converted set equals the k lowest-gain denominator cells in >= 95% of cases (false if there are no such cases).",
+    "H5_identity_erosion": "At CV 0.20, at least one population has a start-G-high cell that is not G-high at relaxation end.",
+    "N1_spontaneous_switching": "Sham pooled p is 0 at omega 1000 and non-decreasing as omega falls (1000, 300, 100), in both starts.",
+    "N2_soft_critical_dose": "At s = s_f + 0.05 and omega 100, pooled p > 0 in at least one start.",
+    "N3_graded_minimum_exposure": "At omega 300, in both starts, pooled p under complete inhibition takes at least one value strictly between 0 and 1 over the d grid.",
+    "N4_sharper_with_less_noise": "Width d(p = 0.9) - d(p = 0.1) by linear interpolation over the complete-inhibition d grid is defined at every omega and satisfies width(1000) <= width(300) <= width(100), in both starts.",
+    "N5_noise_shortens_minimum_exposure": "At omega 300, interpolated d(p = 0.5) is below the deterministic bracket midpoint (0.5725 for 8:8, 0.8925 for 5:11), in both starts (false if not interpolable)."
+  },
+  "numerical_gates": {
+    "per_part": "Part H and Part N qualify separately.",
+    "H_solver_path": "max |BDF - Radau| over the Radau subset, normalised by the arm's cell upper bounds and ligand bound (basal+vsf+0.016)/kdf, <= 1e-6; 0 box disagreements",
+    "H_budget_slack_sampling": "ligand budget <= 1e-9; physical slack <= 1e-9; every challenge end sampled",
+    "H_continuation": "single-cell fold found, residual <= 1e-10, |u_f - 0.027714| <= 1e-5",
+    "H_zero_heterogeneity": "the 4 all-g_i = 1 paths match dose-duration-requalify-v1 with identical times and <= 1e-8 normalised state",
+    "N_step_convergence": "for every (start, omega, branch), |pooled p fine - pooled p coarse| <= 0.05, and follow-up-end boxes agree between fine and coarse for >= 99% of cells over all branches",
+    "N_clipping_near_zero_only": "no clipped update of G, N or R from a value >= 0.01 (box cuts are 0.2), and no E clip; clip fractions per component reported",
+    "N_deterministic_limit": "with the noise term off, Euler at 0.0025 reproduces the dose-duration-requalify-v1 BDF sham state at t = 600 to <= 1e-3 normalised, both starts",
+    "success": "all paths and jobs of the part complete, no failures"
+  },
+  "forecast_probabilities": {
+    "H1_fold_rule_accuracy_at_least_0.98": 0.80,
+    "H2_graded_response_cv0.10_both_starts": 0.85,
+    "H3_pool_feedback_limits_conversion": 0.75,
+    "H4_lowest_gain_first_95pct": 0.70,
+    "H5_identity_erosion_cv0.20": 0.80,
+    "N1_spontaneous_switching_monotone_zero_at_1000": 0.55,
+    "N2_noise_converts_above_fold_omega100": 0.70,
+    "N3_graded_minimum_exposure_omega300": 0.75,
+    "N4_width_nonincreasing_in_omega": 0.55,
+    "N5_noise_shortens_minimum_exposure_omega300": 0.65,
+    "part_H_gates_pass": 0.85,
+    "part_N_gates_pass": 0.75
+  },
+  "forecast_scoring_notes": "Scored from result.json: part_H.H1.holds, part_H.H2_holds, part_H.H3.holds, part_H.H4.holds, part_H.H5.holds, interpretation_N.N1_holds ... N5_holds, qualified_H, qualified_N.",
+  "pre_registration_disclosures": [
+    "The forecast values were fixed in the draft before any code, timing or smoke run and are unchanged.",
+    "All earlier outcomes are known. While drafting, u_f was computed from the dose-duration-requalify-v1 continuation endpoints, and the noise-formation-v1 code, protocol and earlier omega/step choices were read.",
+    "Tests caught a bug before any study run: the noise pool's ligand parameters were range-rescaled twice (the installed shared model already carries Kaf = 10.388). Fixed with a checked helper (arm_noise_parameters) that refuses a non-arm Kaf.",
+    "Feasibility timing (cost only): Euler-Maruyama step at full size 0.32 ms (1 branch) and 1.83 ms (10 branches) x 64 populations; about 15 min per noise job.",
+    "GATE REVISED BEFORE REGISTRATION: the draft's Part N gate 'clipped values <= 1e-6 of all updates' failed in the first smoke run (fraction 0.013 at every omega). Diagnosis by noise-free and per-component counts (no study readout inspected): noise-free Euler never clips; with noise, clipping is almost entirely G in cells whose G is near zero (N-high cells, more so under inhibition), the known zero-boundary limitation of the chemical Langevin equation; N and R rarely or never clip. The gate was replaced, before registration, by 'no clip of G, N or R from a value >= 0.01, and no E clip', with per-component clip fractions reported; the fine/coarse convergence gate guards the readouts against the boundary treatment.",
+    "Smoke runs (--smoke: relaxation 10, follow-up 10, sham end 20, CV {0.10, 0.20}, 2 draws, 1 Radau draw, hold s 0.8 for 20, complete d 0.5; omega 1000/300/100, 4 populations, complete d {0.5, 5}, partial d 4, horizon 20) printed only failure counts, gate booleans, noise-job seconds and (second run) the clipping diagnostics (1.33e6 clips of 1.01e8 updates; by component G 1,330,255, N 1,941, R 0, E 0; 0 from >= 0.01). Both had no failures; the second passed every gate. The zero-heterogeneity and deterministic-limit gates (skipped in smoke) were exercised separately at full clocks, printing only pass/fail (both pass). No other smoke readout was inspected."
+  ],
+  "resources": "One process, 2 workers, 1 thread each, nice 19, 6 GiB address space per worker, external hard wall 21600 s, no GPU. Estimated about 280 worker-minutes (Part H about 190, Part N about 90), about 2.3 h wall. New output directory /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/heterogeneity-noise-plasticity-v1; overwriting refused. Pins: archive/study-launches/2026-11-21-heterogeneity-noise-plasticity/registration_pins.json, rechecked before launch and after completion.",
+  "limits": "One arm. Heterogeneity in ERK gain only; other sources would order conversion differently. omega uncalibrated; ERK and pool deterministic in Part N; chemical-Langevin breakdown near zero handled by clipping. No space, division or stage. Uncalibrated time. The two sources of variability are not combined.",
+  "stop": "Run once. No change to draws, seeds, levels, grids, clocks, rules, gates or criteria after any outcome."
+}

@@ -1,0 +1,33 @@
+{
+  "version": "identity-sampling-v1",
+  "question": "Does the threshold-free marker response depend on one embryo, and what do embryo-level versus litter-level randomization diagnostics support?",
+  "date": "2026-11-11",
+  "prior_exposure": "The four calibration litters and primary/raw marker superiority statistics are already known. Deletion and randomization results have not been calculated for this design. This remains exploratory reuse, not prospective experimental validation.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-ordinal-observation-v1",
+  "parent_result_sha256": "190b53c1f709c4c513d39ea51c67538d95169f26a0eeff106e8fe5305384f1c7",
+  "input_sha256": "cb64e80c3119a2768b34c91d90b07296a6e1ebf7bd3af57e036d9aeca731f42c",
+  "analysis": {
+    "representations": ["primary_corrected", "raw_sensitivity", "deduplicated_corrected", "deduplicated_raw"],
+    "markers": ["N", "G"],
+    "primary": "Delete each of the 26 embryos once, without changing its litter or marker values. Recompute the affected litter and equal-litter mean. Report all cases, including any nonpositive direction or unavailable comparison.",
+    "secondary": "Within each litter enumerate every assignment of intact embryos to treatment preserving the observed arm sizes. Recompute each marker's equal-litter statistic. Count exact inclusive one-sided tails with rational weights and integer arithmetic. Do not permute cells, markers independently or individual cell pairs.",
+    "litter_sensitivity": "Enumerate the 16 sign reversals of the four litter-centered response vectors, reversing both markers together. Report inclusive one-sided and two-sided marginal tails. Symmetry/exchangeability is an assumption, not a consequence of four positive effects.",
+    "assumptions": "Embryo-label tails are exact under within-litter label exchangeability/sharp no-treatment-effect hypotheses, not automatically causal p-values. Verified random assignment is not supplied by the prepared export. Litter-level sign reversal additionally assumes a symmetric null for centered litter effects. Four litters remain the units for across-litter generalization.",
+    "no_composite_or_selected_winner": true,
+    "no_alpha_based_scientific_gate": true,
+    "interpretation": "Sampling robustness is not a technical-noise calibration, latent activity map, biological identity result or a circuit-validation pass. Preserve all previous comparison blocks."
+  },
+  "execution": {
+    "maximum_litters": 4,
+    "maximum_embryos": 26,
+    "maximum_assignments_per_litter": 100,
+    "maximum_global_assignments": 1000000,
+    "maximum_embryo_deletions_per_representation": 26,
+    "new_integrations": 0,
+    "fits": 0,
+    "late_outcomes_opened": false,
+    "reserved_reporter_outcomes_opened": false,
+    "overwrite": false,
+    "stop_rule": "One analysis and saved-data reconstruction. Do not expand into further analyses of these four litters or fit circuits without new justified observation inputs."
+  }
+}

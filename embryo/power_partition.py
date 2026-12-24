@@ -18,6 +18,19 @@ import numpy as np
 from scipy.linalg import expm
 from scipy.spatial import ConvexHull, QhullError
 
+_CARTESIAN_BASIS = np.asarray(((1., 0., 0.), (0., 1., 0.), (0., 0., 1.)))
+_CARTESIAN_BASIS.setflags(write=False)
+
+
+def _diagonal_matrix(values):
+    # NumPy 2.4.0's np.diag(vector) retains flatiter references on every call.
+    # Indexed assignment constructs the identical diagonal without that leak.
+    values = np.asarray(values)
+    result = np.zeros((len(values), len(values)), dtype=values.dtype)
+    indices = np.arange(len(values))
+    result[indices, indices] = values
+    return result
+
 
 def _positive(value, name):
     if isinstance(value, (bool, np.bool_)) or not isinstance(value, Real) or not math.isfinite(value) or value <= 0:
@@ -48,7 +61,7 @@ def polygon_area(vertices, normal):
     if len(vertices) < 3:
         return 0., vertices
     normal = normal/np.linalg.norm(normal)
-    u = np.cross(normal, np.eye(3)[np.argmin(np.abs(normal))])
+    u = np.cross(normal, _CARTESIAN_BASIS[np.argmin(np.abs(normal))])
     u /= np.linalg.norm(u)
     v = np.cross(normal, u)
     center = vertices.mean(axis=0)
@@ -157,7 +170,7 @@ class PowerPartition:
         sites = _finite_array(sites, (self.n_cells, 3), "sites")
         weights = np.zeros(self.n_cells) if weights is None else _finite_array(weights, (self.n_cells,), "weights")
         distances = np.linalg.norm(sites[:, None]-sites[None, :], axis=2)
-        np.fill_diagonal(distances, np.inf)
+        distances[np.diag_indices(self.n_cells)] = np.inf
         if np.min(distances) <= self.geometric_tolerance*self.reference_length:
             raise ValueError("power sites must be distinct at geometric resolution")
         return sites, weights
@@ -171,7 +184,7 @@ class PowerPartition:
         normals = 2*(sites[others]-sites[owner])
         offsets = np.sum(sites[others]**2, axis=1)-sites[owner]@sites[owner]-weights[others]+weights[owner]
         lengths = np.linalg.norm(normals, axis=1)
-        normals = np.vstack((normals/lengths[:, None], np.eye(3), -np.eye(3)))
+        normals = np.vstack((normals/lengths[:, None], _CARTESIAN_BASIS, -_CARTESIAN_BASIS))
         offsets = np.r_[offsets/lengths, self.upper, -self.lower]
         return normals, offsets, np.r_[others, np.full(6, -1, dtype=int)]
 
@@ -260,10 +273,10 @@ class PowerPartition:
         require_resolved_contacts(geometry)
         sites = _finite_array(sites, (self.n_cells, 3), "sites")
         distances = np.linalg.norm(sites[:, None]-sites[None, :], axis=2)
-        np.fill_diagonal(distances, 1.)
+        distances[np.diag_indices(self.n_cells)] = 1.
         conductance = np.asarray(geometry["areas"])/(2*distances)
-        np.fill_diagonal(conductance, 0.)
-        return np.diag(conductance.sum(axis=1))-conductance
+        conductance[np.diag_indices(self.n_cells)] = 0.
+        return _diagonal_matrix(conductance.sum(axis=1))-conductance
 
     def constrain_volumes(self, sites, target_volumes, weights=None, relative_tolerance=2e-10, maximum_iterations=30):
         sites, weights = self._sites_weights(sites, weights)
@@ -380,7 +393,7 @@ def amount_generator(volumes, conductances):
     conductances = _finite_array(conductances, (len(volumes), len(volumes)), "conductances")
     if np.any(conductances < 0) or not np.array_equal(conductances, conductances.T) or np.any(np.diag(conductances) != 0):
         raise ValueError("conductances must be exactly symmetric, nonnegative, with zero diagonal")
-    stiffness = np.diag(conductances.sum(axis=1))-conductances
+    stiffness = _diagonal_matrix(conductances.sum(axis=1))-conductances
     return -stiffness/volumes[None, :]
 
 
@@ -399,7 +412,7 @@ def four_cell_medium_fixture(force_epsilon=2e-5):
     sites = np.asarray([[-.55, -.5, -.2], [.5, -.5, .12], [.55, .5, -.1], [-.5, .5, .23], [.89, .05, .4]])
     tensions = np.full((5, 5), .6)
     tensions[4, :], tensions[:, 4] = 1., 1.
-    np.fill_diagonal(tensions, 0.)
+    tensions[np.diag_indices(5)] = 0.
     anchors = sites.copy()
     anchors[4] = [-.7, .1, -.1]
     return PowerPartitionMechanics(PowerPartition(5), sites, tensions, np.full(5, .2), anchors,
@@ -421,7 +434,7 @@ def exchange_amounts_with_flux(amounts, volumes, conductances, dt):
     n = len(amounts)
     block = np.zeros((2*n, 2*n))
     block[:n, :n] = generator
-    block[n:, :n] = np.diag(1/np.asarray(volumes))
+    block[n:, :n] = _diagonal_matrix(1/np.asarray(volumes))
     result = expm(dt*block)@np.r_[amounts, np.zeros(n)]
     concentrations_integrated = result[n:]
     transfers = np.asarray(conductances)*(concentrations_integrated[:, None]-concentrations_integrated[None, :])

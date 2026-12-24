@@ -1,0 +1,1 @@
+Caught a metadata preflight error: common.digest expects a pathlib.Path, not __file__ as a string. Stopped only the independent audit and its finalizer before completion and repeated them with Path(__file__). The frozen replay source, completed BDF arrays, numerical methods and gates are unchanged.

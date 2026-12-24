@@ -1,0 +1,24 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/junction-profile-refinement-20261108",
+  "parent": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/junction-local-challenge-20261108",
+  "sources": ["dx0.01_seed0_dt2.5e-05", "dx0.01_seed0_dt5e-05"],
+  "profiles": ["planar", "dx0.01_seed0_dt2.5e-05", "dx0.01_seed0_dt5e-05"],
+  "spacings": [0.02, 0.01, 0.005, 0.0025],
+  "radii": [0.03, 0.06],
+  "side": 0.24,
+  "delta": 0.03,
+  "alpha": 1.0,
+  "reference_spacing": 0.00125,
+  "quadrature_spacing": 0.000625,
+  "limits": {
+    "force_reconstruction": 1e-10,
+    "energy_reconstruction": 1e-11,
+    "simplex": 1e-10,
+    "relative": 0.02,
+    "absolute": 0.000001,
+    "sign_floor": 0.000001,
+    "analytic_reference": 1e-10
+  },
+  "developmental_integration_allowed": false,
+  "new_developmental_histories": 0
+}

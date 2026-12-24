@@ -1,0 +1,100 @@
+{
+  "version": "noise-ring-addition-v1",
+  "question": "On the local ring, does an N-dominant cell leave the N-dominant band when another N-dominant cell is placed beside it, more often than when the same cell is placed away from N-dominant cells?",
+  "scope": "Local ring, 16 cells plus one inserted cell, published kinetics, the noise law and host seed of noise-formation-v1. No imposed cue, fitted parameter, division, mechanics or experimental outcome. System size uncalibrated.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "noise": {
+    "law": "dX=(p-d)dt+sqrt((p+d)/omega)dW for X in G,N,R with p production and d first-order loss; ERK activity and ligand deterministic; negative values set to zero and counted",
+    "pairing": "identical standard-normal increments across omega levels, contexts and the two step sizes",
+    "choice": "levels fixed from order-of-magnitude reasoning (stationary relative spread roughly 1 to 12 percent) before any stochastic circuit run"
+  },
+  "omega_levels": [
+    300,
+    100
+  ],
+  "populations": 96,
+  "seed": 20261111,
+  "fine_step": 0.0025,
+  "duration": 300.0,
+  "readout_times": [
+    200.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "count_interval": 1.0,
+  "limits": {
+    "fine_coarse_fraction": 0.05,
+    "preparation_match": 1e-12,
+    "site_mismatches": 0
+  },
+  "parent": {
+    "arrays": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-formation-v1/arrays.npz",
+    "arrays_sha256": "209dd39916ede3ddcd14cbff870ac9c342e79950b0adaefdf7559204a4aa6bc5"
+  },
+  "stop": "One run. No added level, horizon, branch or criterion after outcomes. Failures are reported.",
+  "edge_conductance": 0.0825,
+  "insertion_time": 100.0,
+  "added_seed": 20261113,
+  "motivation": "Post hoc finding of noise-ring-removal-v1: N-dominant cells that gained an N-dominant neighbour when the ring closed reverted (21 of 95 at system size 300, 75 of 207 at 100). This run tests that prospectively with a different manipulation.",
+  "sites": "Per population at time 100, from window-averaged bands. Host: lowest-index N-dominant cell with neither neighbour N-dominant. Apart site: lowest-index edge whose two cells are both not N-dominant (cells two steps away may be N-dominant). Coactive donor: lowest-index coactive cell. Populations lacking any of the three are counted and excluded (parent run gives 93 and 95 eligible).",
+  "branches": {
+    "untouched": "continue",
+    "N_beside_N": "insert a copy of the host (state and ligand) between the host and its right neighbour",
+    "N_apart": "insert the same copy at the apart site",
+    "coactive_beside_N": "insert a copy of the coactive donor between the host and its right neighbour",
+    "coactive_apart": "insert a copy of the coactive donor at the apart site"
+  },
+  "insertion_law": "The inserted cell has unit ligand capacity and starts with its donor state and ligand. The edge it splits is replaced by two edges of conductance 0.0825. Host cells keep the parent noise increments; the inserted cell draws from added_seed, identically across branches and levels.",
+  "readouts": "Window-averaged bands at 200 and 300. Members lost = (host not N-dominant) + (inserted cell not N-dominant), per population, for the two N-insertion branches; which member is lost and its band; host loss in the untouched and coactive branches; band of inserted coactive cells; new N-dominant and G-dominant cells among flanking hosts against the same cells untouched; host-population N-dominant count against untouched.",
+  "decision": {
+    "reversion_on_contact": "supported if members lost in N_beside_N minus members lost in N_apart, paired by population, exceeds two standard errors at time 300",
+    "graph_control": "host loss in coactive_beside_N is reported against untouched; contact-specific reversion requires it to stay near the untouched value",
+    "compensation": "the change in host-population N-dominant count against untouched is reported for every insertion branch"
+  },
+  "forecast": "From the post hoc per-cell reversion rates in noise-ring-removal-v1 (22% and 36%) and no insertion run: I expect a beside-N pair to lose a member in roughly 35 to 45% of populations at system size 300 and 55 to 70% at 100, rarely both members; the apart-inserted cell to stay N-dominant in at least 90% of populations at 300, with its flanking cells held out of the N-dominant band; host loss beside an inserted coactive cell close to untouched. At system size 100 the apart site usually has an N-dominant cell two steps away, so the contrast may be weaker there.",
+  "limits_note": "The step-size gate compares the per-cell loss fraction of the two N-insertion branches (about 190 cells each), so the limit is 0.05 rather than the 0.03 used for whole-population fractions. Site choice must be identical at both step sizes."
+}

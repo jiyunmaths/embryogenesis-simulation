@@ -1,0 +1,95 @@
+{
+  "analysis": "retrospective physical-input and geometry-to-rupture diagnostic",
+  "existing_alpha": 0.3388778397904557,
+  "sources": [
+    {
+      "key": "human_ED1",
+      "name": "41586_2024_7351_MOESM13_ESM.xlsx",
+      "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/calibration-inputs/firmin2024/41586_2024_7351_MOESM13_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07351-x/MediaObjects/41586_2024_7351_MOESM13_ESM.xlsx",
+      "sha256": "31ad4d3d5a3fc0ceb851450a7cff462d72321950ec175749eef8b29ab30395b2",
+      "bytes": 103826
+    },
+    {
+      "key": "human_ED2",
+      "name": "41586_2024_7351_MOESM14_ESM.xlsx",
+      "path": "/tmp/doublet-contact-closure-inputs/41586_2024_7351_MOESM14_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07351-x/MediaObjects/41586_2024_7351_MOESM14_ESM.xlsx",
+      "sha256": "f3d141042aa5981c103c01222ea8ef3402b6a12176d6df565083af05e26109bb",
+      "bytes": 11388
+    },
+    {
+      "key": "human_ED3",
+      "name": "41586_2024_7351_MOESM15_ESM.xlsx",
+      "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/calibration-inputs/firmin2024/41586_2024_7351_MOESM15_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07351-x/MediaObjects/41586_2024_7351_MOESM15_ESM.xlsx",
+      "sha256": "517629932f64e33db21e10c73ac498b90a464d636a504fad6de6f24aa2e5b1f2",
+      "bytes": 61390
+    },
+    {
+      "key": "human_ED4",
+      "name": "41586_2024_7351_MOESM16_ESM.xlsx",
+      "path": "/tmp/doublet-contact-closure-inputs/41586_2024_7351_MOESM16_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07351-x/MediaObjects/41586_2024_7351_MOESM16_ESM.xlsx",
+      "sha256": "c7b859550f51c6d05b15449369f37979b8576867ab089399360faceb9f5bd3cc",
+      "bytes": 18886
+    },
+    {
+      "key": "human_F1",
+      "name": "41586_2024_7351_MOESM10_ESM.xlsx",
+      "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/calibration-inputs/firmin2024/41586_2024_7351_MOESM10_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07351-x/MediaObjects/41586_2024_7351_MOESM10_ESM.xlsx",
+      "sha256": "a5b1aa80eccb7c5bb75f16dbe7c4b1e210ed69ed675f75018c15c82a3d4f7f7f",
+      "bytes": 73211
+    },
+    {
+      "key": "human_F2",
+      "name": "41586_2024_7351_MOESM11_ESM.xlsx",
+      "path": "/tmp/doublet-contact-closure-inputs/41586_2024_7351_MOESM11_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07351-x/MediaObjects/41586_2024_7351_MOESM11_ESM.xlsx",
+      "sha256": "9b79fc8cda0649ee19037a5254ebdc0269d3499ce7f98c5a1be101c1f86ceabd",
+      "bytes": 53410
+    },
+    {
+      "key": "human_F3",
+      "name": "41586_2024_7351_MOESM12_ESM.xlsx",
+      "path": "/tmp/doublet-contact-closure-inputs/41586_2024_7351_MOESM12_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-07351-x/MediaObjects/41586_2024_7351_MOESM12_ESM.xlsx",
+      "sha256": "472e3112d4231e7b3968214851935f17ab7f88af3c6967860eab91cd7495797a",
+      "bytes": 99231
+    },
+    {
+      "key": "mouse_F1",
+      "name": "F1.xlsx",
+      "path": "/tmp/doublet-contact-closure-inputs/F1.xlsx",
+      "url": "https://www.ebi.ac.uk/biostudies/files/S-BIAD1057/dePlaterF1/F1.xlsx",
+      "sha256": "67e19dc935e48d224bc3b976878219889e4670ad9929e78b81118d6e3952b343",
+      "bytes": 34382
+    },
+    {
+      "key": "mouse_F2",
+      "name": "F2.xlsx",
+      "path": "/tmp/doublet-contact-closure-inputs/F2.xlsx",
+      "url": "https://www.ebi.ac.uk/biostudies/files/S-BIAD1057/dePlaterF2/F2.xlsx",
+      "sha256": "280ab87f3ab15374df6ccbb33698f4c16d950aaf844ab02d55c1c76ce6c83bee",
+      "bytes": 23400
+    }
+  ],
+  "policy": {
+    "all_raw_rupture_rows": true,
+    "group_regex": "DPA[0-9]+",
+    "training_weight": "inverse group size",
+    "models": [
+      "constant",
+      "radius",
+      "area"
+    ],
+    "no_intercept": true,
+    "metrics": [
+      "mean group MAE",
+      "sqrt mean group MSE"
+    ],
+    "prospective_validation": false,
+    "physical_closure_qualified": false
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.9603980642291029,
+    1.5007110837952593,
+    2.541108470348332,
+    0.21148545980175185
+  ],
+  "initial_ligand": 0.05854575468468396,
+  "populations": 24,
+  "workers": 4,
+  "noise_stop": 100.0,
+  "duration": 200.0,
+  "readout_window": 10.0,
+  "sample_interval": 1.0,
+  "bands": "Original G/N activity bands on 10-unit means: N n>=.8,g<=.1; G g>=.8,n<=.1; coactive g,n>=.25; Other complement. Report continuous profiles; these are not calibrated lineages.",
+  "context": "local",
+  "omega": 100.0,
+  "fine_step": 0.000625,
+  "coarse_factor": 2,
+  "readout_times": [
+    100.0,
+    150.0,
+    200.0
+  ],
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/progenitor-formation-v1",
+    "hashes": {
+      "registration.json": "8011c64a0176850860a00f743151e6686d8f8deed181a784792232f8d5e20dd8",
+      "initial.npz": "fa7fd7879a61857cab37e36bee641556bc4c1f83c2cafac23d0f9fefc9b9ef55",
+      "arrays.npz": "8f35c923cc9e1efe04eac02d7bd021335377e166db701e52cbb767ea886bc2ff",
+      "result.json": "3705a9d1b0c2d5c67790299f9979f0cdad4e359acceb271594c2fb6c8db12005",
+      "independent_audit.json": "1f1a0684aee9f3f7861433809212d5a7e8a774137f6f6d4b0681d1301cc38314",
+      "verification.json": "fabd6e7d19522a79b2b6516ac5b55e01ad8f69f59fc6daabda6ba026e90c3d59"
+    }
+  },
+  "version": "division-mechanism-v1",
+  "date": "2026-11-14",
+  "arms": [
+    "geo_capacity",
+    "geo_fixed",
+    "parent_capacity",
+    "parent_fixed"
+  ],
+  "division_time": 50.0,
+  "daughter_fractions": [
+    0.45,
+    0.55
+  ],
+  "batches": [
+    {
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "noise_seed": 2026112301,
+      "bridge_seed": 2026114301,
+      "branch_seed": 2026116301,
+      "branch_bridge_seed": 2026117301
+    },
+    {
+      "ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "noise_seed": 2026112302,
+      "bridge_seed": 2026114302,
+      "branch_seed": 2026116302,
+      "branch_bridge_seed": 2026117302
+    },
+    {
+      "ids": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "noise_seed": 2026112303,
+      "bridge_seed": 2026114303,
+      "branch_seed": 2026116303,
+      "branch_bridge_seed": 2026117303
+    },
+    {
+      "ids": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "noise_seed": 2026112304,
+      "bridge_seed": 2026114304,
+      "branch_seed": 2026116304,
+      "branch_bridge_seed": 2026117304
+    }
+  ],
+  "question": "Does the local division-associated gain in retained opposing profiles depend on daughter concentration-noise strength, geometric transport remeshing, or their interaction?",
+  "scope": "All4arms prescribe16-to32 at50, fixed24reused chemical preparations and full endogenous ligand dynamics. Reuse qualified geo_capacity byhash; integrate only3new continuations after exactlocal50prefix. No freshzygotes, mechanicalcytokinesis or calibratedidentity claim.",
+  "initialization": "Resume exact stored local prefix after step ending50. Restore before16state,F,integralGN,P,D,originalbudgetorigin,counters/opportunities andprewindow; apply same .45/.55 concentration-copy event. Never reintegrate0-50, restart advanced maternal streams or draw branchnoise before50.",
+  "division": "After completing the step ending50, each mother is replaced by two daughters of capacities .45/.55 with identical GNRE concentrations copied from that mother. Thus GNR amounts split .45/.55 and are conserved per mother; E is an activity fraction. Total capacity stays16. All cells split once regardless of pre-event chemistry.",
+  "ligand": "Dynamic local source q(N_i), kdf loss and conservative transport Delta=-M^-1K, physicalcapacities .45/.55 total16. No bath, gaps, ligandclamp or sourcerefitting. Both operators preserve Q=sumV_iF_i and cumulative P/D ledger.",
+  "quadratures": "RestoreexactlocalprefixGNconcentration-timequadratures startingat0; copyeachmother to2daughters asancestralbookkeepingat50, capacityweightedvaluesconserved. Primary100/150/200windowsdonotstraddleevent. Validate geometriccontinuationsagainst4pinnedolddividedBDF/Radaupaths; parentcontrolagainst4exactliftedold undividedBDF/Radaupaths, includingaugmentedRHS/amount/quadidentities. No newadaptiveintegrations.",
+  "noise": "Same Euler-Maruyama drift and fixedOmega100; noiseonlyGNR through100 thenchase200. capacity amplitude sqrt((p+d)/(OmegaVi));unit amplitude sqrt((p+d)/Omega) independentphysicalV. No massrenormalization. Existing daughterorthogonal Gaussian coupling retained. At copiedstates capacitynoise preserves old familyamountvariance;unitnoise familyvariance=.45^2+.55^2=.505 ofmother. These are uncalibrated intensity controls.",
+  "brownian_pairing": "Original exact fourbatches/advancedmaternalstreams from qualifiedparent. Resume maternalnoise_seed and temporalbridge_seed afterall0-50draws (or restoreverifiedRNGstates); newbranch_seed andbranch_bridge_seed begin only after50. Fine xi uses(xi+zeta)/sqrt2 then(xi-zeta)/sqrt2; coarseusesxi DIRECTLY. Daughterdraws sqrt(.45)xi+sqrt(.55)eta andsqrt(.55)xi-sqrt(.45)eta; sameunitsamplesacrossall4arms.",
+  "references": {
+    "population_ids": [
+      0,
+      1
+    ],
+    "methods": [
+      "BDF",
+      "Radau"
+    ],
+    "count": 8,
+    "source_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/growing-local-formation-v1",
+    "source_file": "references.json",
+    "source_sha256": "5fc9c6e87f1a799884ee7a15861bc2af9160ab4873b97f8a2813bf42ed8ee3d6",
+    "reuse": {
+      "geometric": "4old divided BDF/Radau paths",
+      "parent_rate": "4old undivided BDF/Radau paths lifted after50 tocopied32daughters"
+    },
+    "scope": "Numericalonly.No newadaptiveintegrations or rootsearch. Reuse oldoffroot first2amplitude.75preparations andexact referenceprefixes. Independent augmentedRHS identitiesvalidate parentlift inclGNquadratures/P/D. Noise-free Euler resumes validate bothdriftlaws; parentcontrol additionally equalsliftedold undividedEuler to1e-8. Noisechoices share deterministicrefs.",
+    "initial_amplitude_index": 2,
+    "rtol": 1e-09,
+    "atol": 1e-11
+  },
+  "readouts": {
+    "primary": "10-unit means at100,150,200 classified by fixed N/G/coactive/Other bands. Report capacity-weighted AND raw cell fractions and normalized continuous weighted/unweighted GN; keep coactive fraction visible. Total capacity16.",
+    "opposing": "Primary N-capacity>=2 AND G-capacity>=2 (12.5% each of total16). Retained capacity-opposing requires all100/150/200 windows. Raw >=2N/>=2G cells and >=2wholeN/>=2wholeG mother families are descriptive only; mixed daughters can validly differentiate.",
+    "event": "Exactcommonlocal40-50window preexistingflag for all4arms; instantaneous50 descriptive. All24primary; maintenance/newformation retain expliciteligible denominators. FirstOBSERVED50/100/150/200 not exactonset; coexpression/Other andindividualcrossstepsensitivityreported.",
+    "contrasts": "5formal preparationpaired retained-capacity contrasts:geo_capacity-geo_fixed,parent_capacity-parent_fixed,geo_capacity-parent_capacity,geo_fixed-parent_fixed,(geo_capacity-geo_fixed)-(parent_capacity-parent_fixed). Absolute mean>=.25 and>2pairedSE; all5decisionsagree bothsteps. All4versuspinnedundivided16 descriptiveonly; no newinferential contrasts.",
+    "mismatches": "List every cross-step individual band, opposing-preparation and retention mismatch; aggregate qualification never implies identical stochastic cell trajectories."
+  },
+  "projection": "All4formaldividedarms havefulltrajectorycell_time=16*50+32*150=5600 andnoise_cell_time=16*50+32*50=2400; actualcell_steps=cell_time/dt for2steps. Primaryunweightedrawhits/actualcell_steps andrawcorrection/(actualcell_time*B). Prefixcounters/opportunities inheritedonce,neverduplicated. Oldundivided3200cell_time onlypinneddescriptivepriorreference,notformaldenominator. Prefix/post,noise-only,capacityweighted,.45/.55classsummarieswithactualdenominators descriptive; no extraselectiongates.",
+  "limits": {
+    "initial_mean": 1e-12,
+    "relative_ligand_budget": 1e-10,
+    "transport_sum": 1e-12,
+    "fine_coarse_band_fraction": 0.03,
+    "fine_coarse_mean_GN": 0.03,
+    "reference_endpoint": 0.002,
+    "reference_solver_difference": 1e-06,
+    "projection_hit_fraction": 0.05,
+    "normalized_projection_rate": 0.005,
+    "independent_sample_update": 1e-11,
+    "window_reconstruction": 1e-11,
+    "initial_opposing_band_cells": 0,
+    "retained_fraction_step_difference": 0.125,
+    "paired_decision_disagreements": 0.0,
+    "event_conservation": 1e-12,
+    "event_copy": 0.0,
+    "integral_window_reconstruction": 1e-08,
+    "projection_accounting_relative": 1e-10,
+    "local_cfl": 1.0,
+    "geometry_symmetry": 1e-12,
+    "geometry_nullspace": 1e-12,
+    "geometry_negative_eigenvalue": 1e-12,
+    "reference_remap": 1e-12,
+    "exact_lift": 1e-08,
+    "restore": 0.0,
+    "operator_identity": 1e-12
+  },
+  "stop": "Onefixed2x2, all4armsdividingat50, .45/.55 capacities, same24preps/fixedkinetics/fullF/Omega100/noise0-100/chase200/twosteps. Reusequalifiedgeo_capacitybyhash,only3newpost50continuations. No0-50reintegration, newsweeps/seeds/diffusivities/sistercouplings/noiselevels/horizons/divisiontimes or failed-gaterescue. Oldqualificationlimitsunchanged; stopandreportallfailures.",
+  "diffusivity": 0.0825,
+  "transport": "Geometric: periodic1D length16 area1, g=D/((Vi+Vj)/2),D=.0825, all daughterfaces.165. Parent-rate control: across every old face g_parent=.0825, all4 daughterpairs conductance f_a*f_b*g_parent; retain sisterconductance.165. Symmetric K andsamephysicalM. This is a deliberately nongeometric conservative lumping control, not physicalcontactremodeling.",
+  "new_arms": [
+    "geo_fixed",
+    "parent_capacity",
+    "parent_fixed"
+  ],
+  "arm_settings": {
+    "geo_capacity": {
+      "transport": "geometric",
+      "noise": "capacity"
+    },
+    "geo_fixed": {
+      "transport": "geometric",
+      "noise": "unit"
+    },
+    "parent_capacity": {
+      "transport": "parent_rate",
+      "noise": "capacity"
+    },
+    "parent_fixed": {
+      "transport": "parent_rate",
+      "noise": "unit"
+    }
+  },
+  "source": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/growing-local-formation-v1",
+    "hashes": {
+      "registration.json": "eb22b39836e859cacf14a1a30c2c88e9da4569f5925860afcdd47030fbc7a985",
+      "arrays.npz": "b58273f1e73902e9150512e9a9aa16d40633aa7663a2170a6734964b1a9a4b15",
+      "result.json": "dd16c61b6b6e421b0632c532f44a348e2550c78141dda5fcf0d7cd49d8142e19",
+      "independent_audit.json": "b220a016f86c5885de8bf84e37f798adcdfb4a2e450a4ba2affc6a4780049d08",
+      "verification.json": "655cd9d8ed960e9685f6d90d5d0f85b172fb47f318b11d51f27e2d3fc16889e9",
+      "manifest.json": "b51ece84de40cb2f7e6f8aaffffc0785b5a23b0d655f1ee37293505460782b09",
+      "initial.npz": "bad190ca6b18251663f3f2d207a049888a07010e7c04ff2545771a4afd92be24",
+      "deterministic.npz": "e787fef79d36f4ecf04af3bd59d694a45e43af62f790565dc7007eebd5923a67",
+      "deterministic_initial.npz": "f8c4fb0929c4109002e35fb4d4833c6002743bcae480d5aa2abb3200aacfc2f5",
+      "references.json": "5fc9c6e87f1a799884ee7a15861bc2af9160ab4873b97f8a2813bf42ed8ee3d6"
+    }
+  },
+  "operator_identities": "Let Pcopy mothers->daughters and Rcapacityweighted daughter->familymean,RP=I. Parent control LdP=PLp and RLd=LpR; Ld=PLpR-eta(I-PR),eta=2*.0825+.165/(.45*.55)=.8316666666666667. Full nonlinear lifted copied trajectory exact only when sisters equal; heterogeneous sister reaction averages do not close.",
+  "baseline_reuse": "Exact geo_capacity dividedresult andarrays from pinnedsource; exactundivided16 source descriptiveonly. Sourcefiles/verification/manifest pinnedbeforelaunch. No baseline stochastic rerun.",
+  "contrast_pairs": {
+    "geo_capacity_minus_fixed": [
+      "geo_capacity",
+      "geo_fixed"
+    ],
+    "parent_capacity_minus_fixed": [
+      "parent_capacity",
+      "parent_fixed"
+    ],
+    "capacity_geo_minus_parent": [
+      "geo_capacity",
+      "parent_capacity"
+    ],
+    "fixed_geo_minus_parent": [
+      "geo_fixed",
+      "parent_fixed"
+    ]
+  },
+  "interaction_key": "noise_by_transport_interaction",
+  "operator_preflight": {
+    "receipt": "docs/division_mechanism_operator_preflight.json",
+    "reproducer": "benchmarks/stage_response/division_mechanism_preflight.py",
+    "scope": "Pre-outcome linear algebra/uniformroot only,no stochasticoutcomes. Identityerrors<6e-17,bothphysicalrootspectrastable; productionoperator_identity1e-12 unchanged. Auxiliary.2/.8 engineeringtest row-sum1.11e-16 initiallyexceeded1e-16; beforeoutcomes tolerancechangedto32eps*operatornorm, recordedwithout alteringproductiongates."
+  }
+}

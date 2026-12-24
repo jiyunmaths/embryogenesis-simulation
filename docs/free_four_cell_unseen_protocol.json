@@ -1,0 +1,139 @@
+{
+ "version": "free-four-cell-unseen-v1",
+ "date": "2026-11-14",
+ "registered_before_dynamics": true,
+ "question": "Does the free four-cell fixed-topology mechanics pass every original gate, with the raw facet rim and full late-speed gates replaced by their corrected versions, on a preparation none of the earlier panels used?",
+ "scope": "Six numerical paths of one new engineered preparation (three meshes, two clocks). Fixed bonded topology; no contact creation or loss, division, remeshing of topology or biological claim. Zero developmental histories, experimental datasets or fits.",
+ "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1",
+ "clock_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/vertex-clock-collision-qualification-v1",
+ "basis": "rim-force-balance-v1 (docs/rim_force_balance_assessment.md) showed the raw facet rim and full late-speed failures of free-four-cell-full-clock-refinement-v1 to be measurement artifacts. Rerunning that preparation would reproduce its deterministic paths, so this panel changes the preparation.",
+ "preparation": {
+  "gamma_contact": 1.0,
+  "q_reference": 0.5,
+  "q_init": 0.3,
+  "affine_epsilon": -0.06,
+  "interface_pair": [
+   2,
+   3
+  ],
+  "interface_shift_scaled": 0.025,
+  "interface_width_scaled": 0.45,
+  "interface_center_radius_scaled": 0.3,
+  "central_shift_scaled": 0.02,
+  "central_width_scaled": 0.4,
+  "central_direction": [
+   -0.5,
+   0.7,
+   0.5
+  ],
+  "differences_from_parent": "Contact tension 1.0 instead of 1.2 (q=0.5, reference Young angle 120 deg instead of 106.3 deg); initializer q 0.3 instead of 0.4; affine sign reversed; interface bump on pair (2,3) instead of (0,1); different central direction.",
+  "reference": {
+   "radius": 0.7102038328223528,
+   "free_area_per_cell": 3.2663090983882004,
+   "interface_area_per_pair": 0.6385535416772223,
+   "total_energy": 16.896557643616138,
+   "common_pressure": 2.816092940602689,
+   "young_angle": 2.0943951023931957
+  },
+  "required_initial_conditions": {
+   "volume_relative_max": 1e-10,
+   "minimum_triangle_quality": 0.05,
+   "envelope_axis_ratio_minimum": 1.05,
+   "initial_young_angle_error_minimum_radians": 0.3,
+   "central_junction_displacement_over_L_minimum": 0.005
+  },
+  "static_feasibility": "Checked before registration (no time step): axis ratio 1.106, Young-angle error 0.495-0.505 rad, central displacement 0.022 L, quality >= 0.498 on meshes 6/9/12."
+ },
+ "subdivisions": [
+  6,
+  9,
+  12
+ ],
+ "requested_caps": {
+  "6": [
+   0.032,
+   0.016
+  ],
+  "9": [
+   0.008,
+   0.004
+  ],
+  "12": [
+   0.005,
+   0.0025
+  ]
+ },
+ "energy_fractions": [
+  0.01,
+  0.005
+ ],
+ "caps_note": "Caps from the passing clock pilot at q=0.6. They were derived from q=0.6 endpoint stiffness; at q=0.5 the actual-step ratio is measured, not assumed.",
+ "horizon": 180.0,
+ "late_window": [
+  170.0,
+  180.0
+ ],
+ "quadratic_ring_depth": 2,
+ "substitutions": {
+  "stream": "Qualified exact-clock stream (vertex-clock-collision-qualification-v1 candidate_stream.py), a clock-only derivative of the frozen stream; forces, controller and mesh maps unchanged.",
+  "preparation": "prepare_unseen in benchmarks/free_four_cell_unseen.py, the frozen harness construction with the declared pair, sign and direction."
+ },
+ "kept_gates": "Every case check, paired-clock check and mesh check of the frozen harness at its original thresholds, including the fitted Young-angle monotone trend (allowance 1e-4) and the actual mean-step ratio >= 1.5. Gates referencing the continuum target use the q=0.5 reference.",
+ "replacement_gates": {
+  "replaces": "raw_facet_rim_force_rms_scaled -> quadratic rim residual; late_rms_speed_scaled -> remaining speed. The originals are computed and reported but do not gate.",
+  "quadratic_rim_limits": {
+   "6": 0.4,
+   "9": 0.25,
+   "12": 0.18
+  },
+  "quadratic_definition": "rim_force_balance.snapshot quadratic_rim_rms_max at every late snapshot (170-180, 41 frames), maximum; also must decrease 6>9>12 on the refined clock.",
+  "remaining_speed_max": 0.0001,
+  "remaining_definition": "rim_force_balance.snapshot remaining_rms_speed_over_L at every late snapshot, maximum.",
+  "exact_embedding": "Exact shared-simplex predicate (qualified) on every AABB-overlapping pair of physical triangles at every saved frame; zero nonlocal intersections required.",
+  "exact_clock_absolute": 1e-10,
+  "exact_clock_definition": "Exact rational sum of saved accepted intervals minus 180.",
+  "reconstruction_relative": 1e-12,
+  "reconstruction_definition": "Energy and four volumes rebuilt independently (rim_force_balance) at every saved frame against the harness arrays."
+ },
+ "qualification_rule": "Qualified only if all six paths complete; every kept case check passes; all five replacement checks pass on every path; all three paired-clock comparisons pass; every harness mesh check passes; quadratic residual decreases with mesh. Otherwise not qualified; failures are reported by name and preserved.",
+ "independence_limit": "The parent full independent auditor is not rerun. The reduced independent checks are the exact embedding, exact clock sum, energy/volume reconstruction and the rim_force_balance observables.",
+ "forecast": {
+  "written": "2026-11-14, before any time step of this preparation.",
+  "complete": 0.85,
+  "paired_clock_ratio": 0.75,
+  "quadratic_rim": 0.75,
+  "remaining_speed": 0.9,
+  "raw_facet_would_fail": 0.85,
+  "full_speed_would_fail_on_9_or_12": 0.7,
+  "angle_trend": 0.5,
+  "exact_embedding_and_clock": 0.9,
+  "qualified": 0.3,
+  "note": "The main risks are the actual-step ratio (caps not re-derived for q=0.5) and the unchanged angle-trend gate, which failed by 1.1e-4 last time."
+ },
+ "resources": {
+  "workers": 4,
+  "threads_per_worker": 1,
+  "priority": "nice 19",
+  "expected_minutes": "10-30"
+ },
+ "stop": "One execution. No retry, cap change, horizon change, preparation change or gate change after outcomes. Failures preserved.",
+ "frozen_inputs": {
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/protocol.json": "a1e6c59e603ad93c58ce77bc8f22185c613037871a0ee7a8bdd2d0870b6c25d8",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/run_free_complex_mesh_qualification_v2.py": "0429cc6661d4b9a087328e5ec4cbbe802c2fa970f20ef6a35bc9c8d37dd04a70",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/free_complex_mesh_stream_v2.py": "935d3788942a75342c39b2e8070c11b48524445317bcf48f1615943d6e4742bf",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/embryo/vertex_complex.py": "dfb6494eee35171ccd7a14220061f901886ccd31a3f739c0a4825c127fa94e1f",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/embryo/vertex_mechanics_budgeted.py": "ed07fa5b936cb87070275f7eba8f85de18819f6effc85258aab76059c9ad51a3",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/embryo/vertex_mechanics_fast.py": "37df06f1ac227c38c3bb62c046d0a3d46ef62da7b4f93d902b395b3910aa0efc",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/embryo/vertex_doublet.py": "c85c695ead9a233e1b44f802386f4276f52706f407ab039d4ab4f44a01a2ba87",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/embryo/vertex_mesh.py": "ac50ac6eb8aa96760706a7de97aceba1da01c8bfecee78a5fed0e4b6efeec820",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/vertex-clock-collision-qualification-v1/source/candidate_stream.py": "d4ba66bb6a860107a22cf6b494c44101acc6d0a0c73f0da39233ad53d3ff3afa",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/vertex-clock-collision-qualification-v1/source/vertex_clock.py": "be11777d405bff39b8804badf69498f5f0f9a1453354d1a093e7cea8c1cc3607",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/vertex-clock-collision-qualification-v1/analysis/final_assessment_2026-11-09/receipt.json": "348dcb07f4cb12a55df48e47af1a035cd4e631eec79e59695ab293a7ec225e6f"
+ },
+ "sources": {
+  "benchmarks/free_four_cell_unseen.py": "cb4c2477548d6d15014dd074df0b754f55f9a4755039ebf5a8177df76c4a9218",
+  "tests/test_free_four_cell_unseen.py": "8900df27ff291fd7f1890f05965eb0707cd4df22ce048e5aa2c1050406e0e938",
+  "embryo/rim_force_balance.py": "1bab1d9ef05cf225379779653f6b4e041bbedc4c5796c262f561f9a1e9300f70",
+  "embryo/vertex_intersection.py": "620904940c62a9d1967dc70c5561437f945baf77c3b4788ff25b8b959ac6f52f"
+ }
+}

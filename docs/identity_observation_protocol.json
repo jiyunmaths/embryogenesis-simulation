@@ -1,0 +1,64 @@
+{
+  "version": "identity-ordinal-observation-v1",
+  "question": "Can an endpoint, threshold-free treatment-response observable support an interpretable fixed-kinetic circuit comparison?",
+  "registration_date": "2026-11-11",
+  "prior_exposure": "The four early calibration litters, class fractions and joint ranks have been adaptively reused. This is an exploratory observable-design analysis, not an unseen experimental prediction or a replacement pass for previous failures.",
+  "input": {
+    "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/prepared/calibration_cells.json",
+    "sha256": "cb64e80c3119a2768b34c91d90b07296a6e1ebf7bd3af57e036d9aeca731f42c",
+    "allowed_experiments": ["032514_R4", "041114_R5", "051514_R3", "072814_R3P"],
+    "allowed_regimes": ["R3", "R5"],
+    "expected_endpoint_embryos": 26,
+    "expected_endpoint_icm_rows": 941,
+    "expected_exact_duplicate_rows": 1,
+    "maximum_input_rows": 5000
+  },
+  "selection": {"Xpoint": "ep", "TE_ICM": "ICM", "control": "Control", "treated": "PD03_1"},
+  "observable": {
+    "name": "two-marker ordinal treatment response",
+    "N": {"corrected": "CH5.ebLogCor", "raw": "CH5.Avg", "direction": "treated_higher"},
+    "G": {"corrected": "CH4.ebLogCor", "raw": "CH4.Avg", "direction": "treated_lower"},
+    "ties": "half credit, with exact comparisons on the saved numbers",
+    "within_litter": "Average superiority probabilities equally across all treated/control embryo pairs; average cells equally within each embryo pair.",
+    "across_litters": "Equal mean of four litter values; report every litter, the range and all leave-one-litter-out means. These ranges are descriptive, not confidence intervals.",
+    "no_shift_reference": 0.5,
+    "no_composite_scalar": true,
+    "no_fate_labels_used_in_score": true,
+    "sensitivity": "Repeat on raw mean intensity and exact-duplicate-removed rows; neither sensitivity can rescue the primary. Report exact half-mass intervals of oriented corrected-log pair differences as additive-offset sensitivity, not estimated measurement error."
+  },
+  "observation_model": {
+    "conditional_law": "Y_l,e,c,m = f_l,m(X_l,e,c,m) + delta_l,e,m + epsilon_l,e,c,m, with increasing f shared across treatment arms within litter and marker.",
+    "identified_without_activity_units": "Ordinal superiority is invariant under one common strictly increasing transformation when delta and epsilon are absent. Different transformations may be used for N and G and different litters.",
+    "not_identified": ["residual embryo/arm offsets delta", "measurement-error distribution epsilon", "initial model-state distribution", "hours-to-model-time conversion", "effective ERK blockade at PD03_1"],
+    "preprocessing": "The pinned author code subtracts an embryo-specific empirical-Bayes depth slope times Z from log(raw intensity + 0.0001); it does not center each embryo. Shared biological readout comparability remains an assumption, not a result of this code audit."
+  },
+  "author_sources": {
+    "commit": "7d97303703c40fa754c37990fab3049690e57cff",
+    "empirical_bayes.R": "18bfd7050fcb8c577b94847358e6da8bb5a0e890c313b2ec09c5af3bf381423f",
+    "Transformations.R": "d45b8f170abbda208868712a2101a7a3d5c39d3665c87faa681bc285e8ef8f38"
+  },
+  "comparison": {
+    "status_before_outcomes": "blocked_observation_and_initialization",
+    "models": ["current N/G circuit with dynamic endogenous ligand", "published De Mot circuit with dynamic endogenous ligand"],
+    "kinetics": "Retain source coefficients; compare complete model packages rather than attributing any difference solely to self-activation.",
+    "maximum_integrations_if_eligible": 16,
+    "design_if_eligible": "Two circuits, two matched intervention arms, BDF/Radau each at two tolerances. One justified starting ensemble and one justified physical duration per circuit. Explicit finite ligand production/loss; no ligand clamp, quasi-steady substitution, growth or division.",
+    "parameter_fits": 0,
+    "prerequisites": {
+      "shared_readout_and_error_law": null,
+      "independently_justified_starting_ensemble": null,
+      "physical_time_conversion": null,
+      "drug_to_signal_intervention": null
+    },
+    "missing_prerequisite_action": "Save the measured observable and a concrete missing-input report, then stop before integrations or circuit scoring. A numerical toy with unrelated native initial states would not compare the experimental preparations.",
+    "limits": "No identity/commitment/inheritance claim or circuit ranking follows from agreement with an ordinal treatment shift alone. No growth/division gate is passed by this analysis."
+  },
+  "execution": {
+    "maximum_new_integrations_in_this_analysis": 0,
+    "new_fits": 0,
+    "late_outcomes_opened": false,
+    "reserved_reporter_outcomes_opened": false,
+    "overwrite": false,
+    "automatic_retry_or_target_change": false
+  }
+}

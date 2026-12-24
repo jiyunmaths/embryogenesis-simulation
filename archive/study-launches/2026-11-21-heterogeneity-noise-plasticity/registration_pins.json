@@ -1,0 +1,52 @@
+{
+ "generated_by": "benchmarks/pin_imports.py",
+ "modules": [
+  "benchmarks.stage_response.heterogeneity_noise_plasticity"
+ ],
+ "python": "3.12.10",
+ "packages": {
+  "numpy": "2.4.0",
+  "scipy": "1.16.3"
+ },
+ "files": {
+  "benchmarks/pin_imports.py": "48de628d2b9509a8fb540b3df8dc7f8c401c3fc9500a01fe33ce8369f994ac10",
+  "benchmarks/stage_response/dose_duration_clamp.py": "845e5910b252a212d1afb761dbe95798a300b63d03431dc01c1bbbc5c4bc9457",
+  "benchmarks/stage_response/exposure_threshold.py": "b34b516d186dfb8c7f7552997252a35af7c93daa2ae8f610ebe4f8b8978b28ff",
+  "benchmarks/stage_response/heterogeneity_noise_plasticity.py": "4b7d0311c67570deae870e1325962e1e9df2d138322890dcf5589bff605dc8b6",
+  "benchmarks/stage_response/ligand_rescaled_self_activation.py": "8323236149d02177a237b25023e1643677d1dfdda25b3514d88897297e123360",
+  "benchmarks/stage_response/receptor_split_plasticity.py": "c61a55254e7441241c60f05421475169c8bcaae823fe7d4396fd610f9f4b52f7",
+  "benchmarks/stage_response/self_activation_plasticity.py": "9569e9547f260c730c0a11764945dd5dbb6321efbb316fad8b6f822b302a708e",
+  "embryo/__init__.py": "a2c94073ce2fe137055065fe28ccad14d531aa75ad7056a13774a6e6f9fa50bf",
+  "embryo/identity_mode_ramp.py": "e90e62f466841d413e5026a590fb43bf9049c3877f51ffd14cabd103bcfa4418",
+  "embryo/model.py": "0c0e5d8b43ec58bb99198b36d4f83a7fe1702640025cb1228ffa06c34c73039f",
+  "embryo/network_formation.py": "28e628c9531f4a4574a9d739c3bb07c475411214b110b9c3f4b24c84bef1b747",
+  "embryo/noise_formation.py": "596286404696615d27fb78fca18dbbb165e407813264f8298e8dc410c34e8e7f",
+  "embryo/polarity.py": "80fcc4a88f4801fd68ac0c3d4f9da9a39c4b09f0e811209dc30ce86fdcabf590",
+  "embryo/receptor_variants.py": "36c148d96886a233e680c8c07657a5f8a9cd3cd3edf9faabf3e6615f63903a84",
+  "embryo/reporting.py": "83249bd90e62d1647344331104f56afca8a42577df10937f2397c824b8651c8c",
+  "embryo/signaling.py": "fd7ed395c602eabf84cc145e52b6c364d12db4581d567ca07f69f3af7772fb31",
+  "embryo/spatial_ligand.py": "6303ca3d69c452b3ed51057e4ac189d1c0dc1c9393ab98bf18c67dc2342458ca",
+  "embryo/transport.py": "ec6fbf0b38327a170f05c93cefa86060295538ecd84cb04eb1ab6d4fa144131e",
+  "embryo/tristable.py": "c6e1c880145e7f178837c1333c2477a87e4ac85da87456241cf826846f254260",
+  "docs/heterogeneity_noise_plasticity_protocol.json": "a75b513d3f0c7a45a56217144fdff6b1dd8e71c95ad676220f6918e0cecabc3c",
+  "docs/heterogeneity_noise_plasticity_protocol_DRAFT.md": "4099fdec0b8f02d609f906a4380d4bbd1f49192767e3470697d68df0c8d02147",
+  "docs/dose_duration_requalify_protocol.json": "d262ba9c8b3ea81c9a51a98564697af6253e0fb7c9d3dd28b0b628b76ef576fe",
+  "docs/dose_duration_requalify_assessment.md": "2e7d2321a3ae3cd12823cf0da045ff5c259552a7e74af3d50b2bf3f76071b6f4",
+  "docs/fresh_identity_protocol.json": "4dc7b1b8c5a0dba3bea7613170e2a12bf048981713e4a8dcba034298746aba1c",
+  "tests/test_heterogeneity_noise_plasticity.py": "f2280574ced463b6a95c520d8cf387f2611c262e18d26b8f0a85fd852423e18a",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-window-hold-v1/cases.json": "515051ed7ebcfad3714465f847abbc411694595a55c376781e0ef97a76856ffa",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-window-withdrawal-v1/cases.json": "12f1eccffd6458ee35c6cd986a7a8142743f4788cd5b938777ef4f3e6f531469",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-window-withdrawal-v1/result.json": "4051a9dbbf1911e31fbcec75a8baf210a89700740853927e79989bbe81bf15ef",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-window-withdrawal-v1/provenance.json": "64f94b6914cf9fbf54fe16170fbfbb79482571935442843724ffd04a7f987b1e",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/dose-duration-requalify-v1/result.json": "82815c519f47fb6645884effe3ea28e4590d01f03a29c46e39ce43f4841171ad",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/dose-duration-requalify-v1/registration.json": "8be99cdadc9baef712c3293c6de8e970bf9bd36e607b41c14ece91f7c990411f",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-window-withdrawal-v1/cases/alternating_plus-abrupt-sham-BDF.npz": "613a94767e863c3fd49494ca8aac297102bfa50b5ef27e863d26b6f19591046d",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-window-withdrawal-v1/cases/alternating_plus-abrupt-sham-Radau.npz": "c8d5d40ed04b676b0c0b67d6cb93b9d65eaa37aeedb32b4b3f9efda94313662a",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/dose-duration-requalify-v1/cases/free-alternating_plus-sham-1.0-0-BDF.npz": "8b3e7b105293e0b50078cc30ed38ead48d24befe5d7647f382d24acd9a335636",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/dose-duration-requalify-v1/cases/free-alternating_plus-inhibit-0.0-1-BDF.npz": "42534075d0f26a0b0bb4e78334fc38f8e5c2b10aae40ce1dcf74dae8131ced55",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-window-withdrawal-v1/cases/long_plus-abrupt-sham-BDF.npz": "f60604050bf1dc988eaf150cea3342d73609e5b29f80c51f6ae4393fff209f1c",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-window-withdrawal-v1/cases/long_plus-abrupt-sham-Radau.npz": "942e41b8847de4509beb11650757dbf5ca278ee65589f874883c74b891e52d2a",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/dose-duration-requalify-v1/cases/free-long_plus-sham-1.0-0-BDF.npz": "cc9bd2e78c3b1a125860eb2830772c0d3f2eadca7545b6181e04cc4a36463029",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/dose-duration-requalify-v1/cases/free-long_plus-inhibit-0.0-1-BDF.npz": "7ecde10e59da491e229d46b92414f130512377272dce7cd9839df33d5f435c61"
+ }
+}

@@ -1,0 +1,174 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "edge_conductance": 0.0825,
+  "initial_ligand_concentration": 0.066,
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "primary_variant": "Radau_tighter",
+  "limits": {
+    "normalized_path": 1e-07,
+    "positive_log_path": 1e-05,
+    "log_floor": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "uniformity": 1e-08,
+    "rotation": 1e-07,
+    "uniform_reference": 1e-07,
+    "jacobian": 1e-08,
+    "opposing_range": 0.001,
+    "source_replay": 1e-07,
+    "initial_equality": 0.0,
+    "partition": 1e-12,
+    "lifted_path": 1e-07,
+    "spectrum": 1e-12,
+    "nearness_margin": 0.01,
+    "reference_separation": 0.05,
+    "opposite_neighborhood": 0.05,
+    "reference_interpolation": 1e-08,
+    "sham_exact": 0.0,
+    "marker_margin": 0.01,
+    "profile_margin": 0.01,
+    "opposing_drive": 1e-06
+  },
+  "cells": 32,
+  "parent_families": 16,
+  "targets_plus": [
+    1,
+    2
+  ],
+  "minus_rotation": 2,
+  "start_time": 190.0,
+  "duration": 280.0,
+  "late_window": 20.0,
+  "max_step": 0.25,
+  "observation_interval": 0.25,
+  "samples": 361,
+  "signs": [
+    "plus",
+    "minus"
+  ],
+  "version": "opposing-input-control-v1",
+  "question": "Can fixed-kinetics pathway inputs demonstrably reverse both daughter marker profiles before an identity challenge is interpreted?",
+  "scope": "Held-input positive-control qualification. No withdrawal/recovery, calibrated dose, autonomous identity or experimental validation.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1",
+  "source_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1",
+  "source_template": "ring_inherit-{sign}-{variant}",
+  "reference_template": "native-{sign}-{variant}",
+  "arms": [
+    "native",
+    "sham",
+    "bounded_opposing",
+    "saturated_opposing"
+  ],
+  "input_law": "u=S/(Kd+S), dE/dt=va*R*u*(1-E)/(Ka+1-E)-vin*E/(Ki+E). Only targeted ERK activation is overridden; all G/N/R kinetics, actual ligand production/loss/exchange and budget equations remain unchanged.",
+  "selection": "Use original boundary daughters, without state exchange. At source time 190 the selected daughter with larger G gets u=0 and the other gets the high input. Require opposite N ordering.",
+  "controls": {
+    "native": "Natural u=F/(Kd+F) throughout.",
+    "sham": "Same natural input and state as native; no receptor-input override.",
+    "bounded_opposing": "High input u=F_bound/(Kd+F_bound), where F_bound=max(source initial F, maximum bounded secretion/kdf). This is a closed-model concentration bound, not a demonstrated reachable concentration or physical ligand delivery.",
+    "saturated_opposing": "High input u=1, the ideal S->infinity receptor-occupancy limit at current receptor R. This is a pathway ceiling, not a finite measured ligand dose."
+  },
+  "timing": "Hold both opposed target inputs from 190 through 280; assess 260-280. No withdrawal occurs in this qualification test.",
+  "outcome": {
+    "marker_rule": "Each G and N activity must cross the dynamic midpoint between native original and opposite-reference profiles by >0.01 of its invariant upper bound toward the opposite profile at every observation in [260,280].",
+    "profile_rule": "Four-variable normalized RMS original-reference distance minus opposite-reference distance must exceed 0.01 at every late observation.",
+    "qualification": "Qualified switching requires both marker inversion and opposite-nearer four-variable profile throughout the late window. Report marker-only, profile-only, or neither separately; do not force success.",
+    "limits": "Relative reversal is not a categorical biological fate or exact reproduction of the opposite profile. A saturation-limit success does not qualify a finite attainable cue. Failures do not prove impossibility for all time-varying inputs."
+  },
+  "execution": {
+    "workers": 2,
+    "maximum_total_integrations": 32,
+    "new_prefix_integrations": 0,
+    "root_calls": 0,
+    "fits": 0,
+    "new_developmental_histories": 0,
+    "overwrite": false,
+    "stop_rule": "One predefined bound and one saturation limit, both orientations and four solvers. No dose search, longer exposure, changed targets, altered kinetics or withdrawal follows automatically. Preserve absent switching and numerical failures."
+  },
+  "parent_receipts": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/registration.json": "92dcb0b1b157bfee8bfb03eb9f83a69ac41568363262f42be35e36cca3fd5b29",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/result.json": "995e7eeac7ca31d20cdb993347c0057d28e7a296e7059b090382a4032c60a1ad",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/completion.json": "600f21dc0fb25a920dde08efaae1a760f80102df9ba204f0df8aa62d7499f305",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/independent_audit.json": "145ff5f2dfa7c2aa975b87d1d12190b772a19ed3f70999bb2ef1a66a2f22a6eb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/verification.json": "8a7434615adb2f86b420c170d79e75d7d78e4fb4e0e6c375a5a749a50e0d0a35",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/registration.json": "1baefa602c1773f1005d9e772628bc68dc6c7d4ccc60e834a95bd687d0d4dcaf",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/result.json": "1eb9ae0dab8626f1b037a9a70c60f5bd376d5f8478ae0a4cc668540dd980cc6d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/completion.json": "cb83574a7e7978a913d8105d1ae97d18429bf93f78a123226a0c5606bf260119",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/independent_audit.json": "258922a76ed06c687f676f5cf625f023a2cfa1a0711e84eb9397a536c16bbaee",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/verification.json": "7ec37894d8728c0f116e323bd8b7edebc6bc4f0f0089b6a0b774bf1e353c3175"
+  },
+  "source_files": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-plus-Radau_original.npz": "250034f7ce789881d8fb3106bda1f0399623f40bab8972311697f908ed4955d9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/cases/native-plus-Radau_original.npz": "9de1a97309b41ab3ba458a958fa861638cb7bcd2691644bafa9edf51ca84c136",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-plus-Radau_tighter.npz": "4ab9c1c436fd9dcfa967202b97202b1992b607b5caa36fdab8fc28500bdaa430",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/cases/native-plus-Radau_tighter.npz": "a5f36b634373aa299208486d5254ffb6bccd323bf260556696d71d00b1b47023",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-plus-BDF_original.npz": "e98b65aa45ed4727fc97ab280d62c9a646d70e3e10444a9e1033b1ed742f1eab",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/cases/native-plus-BDF_original.npz": "d8bef03520218a743d7bb8d9f4f987c60646a2962ce795c9edc1341dfb35a3d3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-plus-BDF_tighter.npz": "0de3ecff1fc6e2f68a475464b5c7aa39ce69b6da89eb08aaa24d3217cff9bf7b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/cases/native-plus-BDF_tighter.npz": "904e11c6c1bd3c2c1a3c8fcb9c66df3a90d7d7305aa3bce2eb06abe8c07ff2ba",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-minus-Radau_original.npz": "2c3d7e03f337cd3ed1a13e1d591b5431abd134bab69609266d1168ab3a07fe91",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/cases/native-minus-Radau_original.npz": "6154be2beedbe92df48b447c25ce8a41c9d2bb24c769f90faaafbc484168bb9e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-minus-Radau_tighter.npz": "8840c83b93bcf6b483b6ea7327cd2414e1875c06a837fef2e7302af1e75a0eb1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/cases/native-minus-Radau_tighter.npz": "4b4299d36c2555f82c34fb3c13cea9bdc0989abc20079cddcc16c2659806e078",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-minus-BDF_original.npz": "14325b9d5f8f2dbe4955bac46a4164f6a5e73c8a9a3cb2edc50a824ef2435322",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/cases/native-minus-BDF_original.npz": "23b6e6eb863db085054a5462e53019ca39b309ae545a32549175d868a1f617b2",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-cleavage-pilot-v1/cases/ring_inherit-minus-BDF_tighter.npz": "4af518742eb2f66c2ed94563efd7aebb290efbe53f577d906723cce051f91a37",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/graph-daughter-exchange-v1/cases/native-minus-BDF_tighter.npz": "a3ee893a43df7d686e4ceb4f84fa7b6c77e0ae94d8e00da16a2c755d6a246859"
+  }
+}

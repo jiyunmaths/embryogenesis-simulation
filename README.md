@@ -1,345 +1,210 @@
 # Embryogenesis in 3D
 
-[Current scientific decisions](docs/current_state.md). The
-[completed regulatory constraint check](docs/regulatory_constraint_assessment.md)
-shows that spatial ligand alone cannot remove stationary inverse N/G ordering
-in the current circuit, even when local signals differ between cells.
+A mechanistic simulation of the preimplantation mouse embryo, from the zygote to 128 cells. The project asks how much of early development one model can reproduce when **cell identity**, **signalling** and **shape symmetry breaking** run in the same simulation and can act on one another.
+
+**Status, 16 December 2026.** One configuration shows the three outcomes together at embryo scale, first in five exploratory histories and now in a registered confirmation on five histories it was never tuned on (20 of 24 forecast items true). It is **not yet a unified model**, and its shape readings are **not converged in the time step**: halving the step adds 8–10 strictly inside cells. Details are in [where the project stands](#where-the-project-stands) and in the [manuscript draft](manuscript/introduction_methods.md) ([PDF](manuscript/main.pdf)).
+
+![The current best configuration at 128 cells in five histories: a cavity on one side, an inner mass on the other, NANOG-high cells deep and GATA6-high cells lining the cavity.](manuscript/figures/coupled-embryo-map.png)
+
+*The current best configuration at 128 cells (exploratory). Discs are cell centroids near a plane through the cavity and the inner mass; they do not show cell shape.*
+
+[Objective](#scientific-objective) · [Model](#the-model) · [Established results](#what-registered-studies-have-established) · [Best configuration](#the-current-best-configuration-exploratory) · [Gaps](#open-failures-and-gaps) · [Running](#running) · [Earlier work](#earlier-work-september-to-november-2026)
 
 ## Scientific objective
 
-**How much developmental organization can a small set of mathematical rules explain?** This project studies whether activator–inhibitor chemistry, communication between cells, and polarity-dependent mechanics can turn small fluctuations into persistent differences during development from a single zygote.
+The target is a **mouse blastocyst**: a fluid cavity to one side, an inner cell mass (ICM) on the other, trophectoderm (TE) around both, and within the ICM two fates, epiblast (NANOG-high) and primitive endoderm (GATA6-high), in about equal numbers, with the primitive endoderm lining the cavity.
 
-Three outcomes are evaluated separately: **cell identity differentiation**, **signaling symmetry breaking**, and **geometry/shape symmetry breaking**. A chemical pattern does not by itself establish a cell identity or explain a new tissue axis. The model is generic and dimensionless; it does not reconstruct a particular species or derive living cells, metabolism, or division rules from first principles.
+Three outcomes are tested, each with the other two switched on:
 
-The central scientific finding so far is **conditional collective chemical organization**. Small inherited chemical differences grow into sustained patterns in three qualified developmental histories, without fixed identity labels. Mature-tissue assays show that the opportunity to initiate a pattern differs from the ability to maintain one, and that persistent chemistry and responses remain sensitive to the surrounding network. The fresh-history cohort retains developed chemical contrast through the qualified long maintenance window, including after polarity-associated networks lose their growing uniform-state modes. Frozen endpoint assays now support local coexistence of uniform and patterned states in all three histories under both polarity-associated contexts. Cellwise tracking shows mostly persistent relative chemical roles, with one reproducible role switch; autonomous memory and biological identity remain unestablished.
-
-[Current claims](#current-claims) · [Model](#method-and-mathematical-model) · [Open failures](#open-failures-and-missing-evidence) · [Lab notebook](docs/lab_notebook.md)
-
-New simulation histories, arrays and checkpoints are saved under `/mnt/data4/Documents/Python/embryogenesis-simulation/output`; historical data remain at their original paths. See [data storage](docs/data_storage.md).
-
-## Definitions and interpretation
-
-| Term | Meaning in this study |
+| Objective | What the model must produce |
 | --- | --- |
-| Cell | A deformable 3D region with well-mixed intracellular activator and inhibitor. Integer cell/parent IDs track individuals and ancestry, not types. |
-| Chemical state | Positive activities $(a_i,b_i)$ in cell $i$. Amounts are $V_i a_i$ and $V_i b_i$; neither chemical is an identity label or an identified gene. |
-| Cell attributes | Measured chemical activities, polarity magnitude, cell shape and response to specified perturbations. Activity-derived tension/adhesion are constitutive outputs, not independent evidence of differentiation. |
-| Cell identity | A distinguishable, relatively persistent profile of attributes and reproducible responses under declared conditions. Chemical contrast, coloring or clustering alone does not establish identity. No number of identities is prescribed. |
-| Differentiation | Lasting differences arising between initially similar cells. Chemical differentiation is a narrower claim than biological identity differentiation, function or commitment. |
-| Apical–basal polarity | Local directional organization, represented by $\mathbf p_i$. Its direction selects the modeled apical side and its magnitude, capped at one, measures orientation strength. Zero magnitude has no direction. It is not a tissue axis, molecular apical domain or planar polarity. |
-| Context and memory | Context includes neighboring chemistry, contacts, position, volume and exposed cortex. A lasting effect of prior conditions may be maintained collectively; persistence in one context does not establish autonomy. |
-| Commitment and inheritance | Retention after a defined change in instructive conditions, and transmission through later divisions, respectively. Neither follows from a parent ID, copied variable or mature-state persistence. |
-| Symmetry breaking | Emergence of differences from an initially equivalent configuration. Chemical heterogeneity, local polarity and tissue anisotropy are separate measurements; an imposed cue or cleavage axis must be identified as an input. |
+| Cell identity | TE against ICM; within the ICM, NANOG-high against GATA6-high, at the embryo's stages and proportions |
+| Signalling | Fates set through FGF4 exchange between cells, with the embryo's stage-dependent response when the signal is blocked or added |
+| Shape symmetry breaking | One cavity of embryo volume, off-centre; an inner mass of embryo number on the opposite side, in two layers |
 
-## Method and mathematical model
+A model counts as **unified** when it meets five conditions:
 
-[Detailed methods diagram and caption](docs/study_methods_diagram.md) · [Editable SVG](docs/images/study-methods-overview.svg) · [PDF](output/pdf/study-methods-overview.pdf)
+- **A. One model.** One parameter set and one clock from the zygote, with no hand-set switches.
+- **B. Outcomes together.** Each outcome arises with the others switched on, on histories it was not tuned on.
+- **C. Couplings.** Each coupling known in the embryo is present with the right sign.
+- **D. Perturbations.** Perturbations it was not fitted to come out right.
+- **E. Numerics.** Results survive a finer step, repeat runs and conservation checks.
 
-Each cell has a diffuse shape field $\phi_i(\mathbf x,t)$, chemical activities $(a_i,b_i)$, polarity $\mathbf p_i$, and a target volume $V_i^\star$. Shape fields share a 3D computational box; the tissue boundary changes as cells deform, move and divide.
+## Where the project stands
+
+| Condition | Status |
+| --- | --- |
+| A. One model | **No.** Thirteen elements of the best configuration are hand-set or fitted; five were fitted to the data they are scored against. |
+| B. Outcomes together | **Partly.** Five of five histories in exploratory runs (two were tuned on), and the registered confirmation on five new histories holds on identity timing, the late inhibitor response, the one-sided inner mass and layering. It fails on lineage independence and on the inside count at 64 cells. |
+| C. Couplings | **Partly.** Of seven links, three are present (one through fitted rules), one is present by construction, three are missing. |
+| D. Perturbations | **Untested** on the best configuration. The one cavity-size test on the reference model came out wrong-signed. |
+| E. Numerics | **Partly.** Water and ligand are conserved and fates survive a repeat run and half the step. Shape does not: half the step moves the strict inside count by 8–10 cells (confirmation item K24, false). Trajectories are chaotic after 32 cells (2–6 inside cells of run-to-run noise). |
+
+The fullest account is the [deep review of 15 December](reviews/2026-12-15-claude-unified-model-deep-review.md).
+
+## The model
+
+Each run starts from one cell with a single early fluctuation and follows seven rounds of division. One time unit is 1.6 h, which gives a doubling time of 12–13 h from 32 cells on.
 
 ```mermaid
 flowchart LR
-    G[Cell geometry and volumes] -->|Contacts and exposed cortex| C[Chemical transport and polarity]
-    C -->|Material properties| M[Mechanics and progressive cleavage]
-    M -->|Deformation and division| G
-    G -->|Dilution and chemical partition| C
+    S[Signalling: FGF4-like ligand, conserved, exchanged through contacts] -->|ligand reading| I[Identity: NANOG / GATA6 network with commitment memory]
+    I -->|NANOG-high cells secrete| S
+    G[Shape: cells, contacts, cavity] -->|contact areas and cavity compartment| S
+    I -->|fitted tension rules| G
+    G -.->|position sets TE or ICM class, read but not yet used| I
 ```
 
-The research model has **no integrated fate switch or A/B classification**. Initial conditions and perturbations are declared per experiment: a spherical zygote with spatially uniform chemistry, small amount-preserving daughter fluctuations, or explicitly prepared mature states. These preparations answer different questions.
+| Part | What it is | Code |
+| --- | --- | --- |
+| Cells | Compartments of a power diagram inside a sphere, with a tension on every face and prescribed volumes. Cells are convex and the embryo outline is a sphere by construction. | `embryo/live_cavity.py`, `embryo/power_cell_batch.py` |
+| Water and cavity | Pumped fluid opens a pocket on one contact (lens law); the pocket becomes its own compartment and inflates against the Laplace pressure of the outer surface. Inflow is capped by a pump capacity (17.33 pL/h). | `embryo/lens_hydraulics.py`, `embryo/pocket_body.py` |
+| Gene network | NANOG and GATA6 in each cell, after Saiz et al. 2020, coupled through a ligand that is tracked as an amount. | `embryo/regulation.py`, `embryo/extracellular_amount.py` |
+| Commitment memory | A per-cell memory of GATA6 that keeps a cell's fate when the signal is blocked. | `embryo/live_cavity.py` |
+| TE/ICM switch | A position-driven switch read from polarity. It labels cells but does not yet gate anything. | `benchmarks/trophectoderm_layer.py` |
+| Frozen reference | The settings fixed on 9 December for identity work. | `embryo/reference_model.py`, [notes](docs/reference_model.md) |
 
-### Deformable cells and mechanical interactions
+Equations and parameter values are in the [manuscript methods](manuscript/introduction_methods.md).
 
-A phase field is approximately one inside a cell and zero outside. Define
+## What registered studies have established
 
-$$
-h(\phi)=\phi^2(3-2\phi),\qquad
-q(\phi)=\phi^2(1-\phi)^2,\qquad
-V_i=\int_\Omega h(\phi_i)\,\mathrm d\mathbf x.
-$$
+The studies below registered their comparisons before inspecting outcomes. The protocols and assessments are in `docs/`.
 
-**Occupancy $h$ counts volume smoothly**, with fractional contributions at the diffuse boundary. It has $h(0)=0$, $h(1)=1$ and zero slope at both endpoints, so its volume-restoring force mainly acts at interfaces. **The potential $q$ favors inside/outside values** through equal minima at zero and one. Together with the gradient penalty, it produces a finite-width boundary. These polynomials are modeling choices, not identity probabilities or unique biological laws.
+**Shape**
 
-With chemical and polarity-dependent coefficients held fixed during a mechanical update, the baseline energy is
+- **One cavity forms without coarsening** when the intercellular gap is 50 nm and the pump ramps over an hour or more. Its position is decided by sub-percent differences between contacts and is not a prediction. [Nucleation race](docs/blastocyst_nucleation_race_assessment.md), [pocket body](docs/blastocyst_pocket_body_assessment.md)
+- **A shell law for the outer surface gives one cavity to one side** in nine of ten histories, five of them unseen. [Shell cavity](docs/blastocyst_shell_cavity_assessment.md)
+- **Cavity growth is pump-limited.** A fixed pump capacity with the measured membrane permeability fills the cavity at 17.33 pL/h on the embryo's clock. [Inflow limit](docs/inflow_limit_assessment.md), [pump capacity](docs/pump_capacity_assessment.md)
+- **Earlier tension tests struggled to retain an inner mass.** Fewer inner cells stayed covered as cavity volume increased in those models. In a separate deflation test, some original inner lineages regained durable coverage, and most stayed exposed. [Inner cells](docs/inner_cells_assessment.md), [oriented division](docs/oriented_division_assessment.md), [sealed outer layer](docs/sealed_outer_layer_assessment.md), [volume comparison](docs/inner_retention_volume_assessment.md), [deflation](docs/inner_expulsion_deflation_assessment.md)
+- **Cavity volume affects how long inner descendants stay exposed.** All 16 runs passed in a matched test of the earlier faster-clock controls in histories 1401 and 1402. Each history started both timesteps from the same saved 64-cell state. At about 199 pL, zero of four holds produced sustained exposure through 128 cells. At 350 pL, three of four developed new sustained exposure after the hold began, immediately after division. Continued filling gave first onsets around 292–335 pL, with variation between identical repeats. An episode required at least 1 µm² of exterior face area on the same descendant for one model time unit at saved observations. Both holds improved strict anatomical coverage at the endpoint in every matched comparison. [Cavity-volume and exposure assessment](docs/mouse_blastocyst_exposure_volume_assessment.md)
 
-$$
-\begin{aligned}
-E={}&\sum_i\int_\Omega\gamma_i(\mathbf x)
-\left[\frac{\epsilon^2}{2}\lVert\nabla\phi_i\rVert^2+q(\phi_i)\right]\,\mathrm d\mathbf x\\
-&+\sum_i\frac{K_V}{2V_i^\star}(V_i-V_i^\star)^2\\
-&+\frac R2\sum_{i<j}\int_\Omega\phi_i^2\phi_j^2\,\mathrm d\mathbf x
--\sum_{i<j}A_{ij}\int_\Omega q(\phi_i)q(\phi_j)\,\mathrm d\mathbf x.
-\end{aligned}
-$$
+**Identity and signalling**
 
-| Term | Purpose and reason for its form |
+- **Two fates need only ligand exchange.** Block it and every cell turns NANOG-high in two time units; restore it and two fates form again. [Scorecard](docs/coupled_objectives_scorecard_assessment.md), [fate response](docs/fate_response_assessment.md)
+- **A commitment memory with a spread between cells gives the embryo's graded inhibitor response.** The frozen reference scores 7.2 points of effect error on the four open Saiz litters. The noise floor of those litters is about 7 points and an exposure-hours baseline scores 13.8. [Graded commitment](docs/commitment_graded_assessment.md), [noise floor](reviews/2026-12-09-claude-benchmark-noise-floor.md)
+- **Fates are inherited through division to 128 cells** (320 of 320). [Division to 128](docs/division_128_assessment.md)
+- **The TE/ICM class can be read from polarity** with a lag of 3–4 time units. [Trophectoderm layer](docs/trophectoderm_layer_v2_assessment.md)
+
+**Coupling**
+
+- **In the reference model the objectives are only loosely coupled.** Fates settle before the cavity opens, and an early cavity leaves them unchanged in four of five histories. [One clock](docs/one_clock_assessment.md)
+- **The cavity does not act on fate.** Where it shifts expression at all, the sign is opposite to the embryo's. [Lumen sign](docs/lumen_sign_assessment.md)
+
+## The current best configuration (exploratory)
+
+Since 13 December the work has been an unregistered search: about 35 batches of model variants, tuned on histories 1313 and 1314 and then run on 1311, 1312 and 1315. The best configuration is arm `layer_combo` of batch `k2` in [`benchmarks/explore_retention.py`](benchmarks/explore_retention.py).
+
+| Target | Embryo | Model, five histories | Verdict |
+| --- | --- | --- | --- |
+| Strictly inside cells at 32 cells | 11 | 8.5–10.0 | Close |
+| Strictly inside cells at 64 cells | 22 | 14.8–16.2 | **Fail** |
+| Cavity volume at 64 cells | 149 and 244 pL (two examples) | 198–209 pL | In range |
+| Cavity volume at 128 cells | 335 and 525 pL (two examples) | 468–486 pL | In range |
+| Inner-mass number near 128 cells | 23–46, median 39 | 32–35 inside; 36–44 by class | Pass |
+| Inner mass on one side | yes | cosine against the cavity −0.98 to −1.00 | Pass |
+| Two layers | complete later in the embryo | deep cells all NANOG-high; lining 80–100% GATA6-high | Pass, too early |
+| NANOG / GATA6 / undecided at 32–63 cells (%) | 15 / 1 / 84 | 4 / 2 / 95 | Pass |
+| Same at 64–89 cells | 17 / 35 / 48 | 29 / 34 / 37 | **NANOG excess** |
+| Same at 90–119 cells | 38 / 50 / 12 | 43 / 49 / 7 | Pass |
+| Same at 120 cells and over | 48 / 47 / 5 | 48 / 50 / 1 | Pass on average; 32–58% NANOG between histories |
+| Late inhibitor block, litter 032514_R4 | +0.16 | +0.19 (0.11 to 0.27) | Pass on average |
+| Late inhibitor block, litter 051514_R3 | +0.23 | +0.28 (0.16 to 0.38) | Loose |
+
+Embryo values come from the open Saiz calibration subset, Niwayama et al. 2019 and Ryan et al. 2019. The table and its figures are regenerated from saved runs by [`manuscript/make_figures.py`](manuscript/make_figures.py).
+
+**Confirmation (registered, finished 16 December).** `coupled-lead-confirmation-v1` ran the configuration unchanged on histories 1501–1505, which no earlier run had used, against 24 forecast items ([protocol](docs/coupled_lead_confirmation_protocol.md), [assessment](docs/coupled_lead_confirmation_assessment.md)). All 23 runs were clean, 20 items were true and 4 false, the Brier score was 0.142, and an independent recount script agrees with the study's own score.
+
+| Reading | Embryo | Confirmation, five new histories | Item |
+| --- | --- | --- | --- |
+| NANOG / GATA6 / undecided at 32–63 cells (%) | 15 / 1 / 84 | 3 / 2 / 95 | true |
+| Same at 64–89 cells | 17 / 35 / 48 | 23 / 30 / 47 | true (forecast 0.15) |
+| Same at 90–119 cells | 38 / 50 / 12 | 41 / 44 / 15 | true |
+| Same at 120 cells and over | 48 / 47 / 5 | 49 / 47 / 4 | true |
+| Late inhibitor block, litter 032514_R4 | +0.16 | +0.20 (0.13 to 0.27) | true |
+| Late inhibitor block, litter 051514_R3 | +0.23 | +0.29 (0.25 to 0.36) | true, narrowly |
+| Four-litter inhibitor error (points) | noise floor about 7 | 9.9 (limit 10) | true, narrowly |
+| Fates independent of the 32-cell ancestor | yes | 1 of 5 histories | **false** |
+| Strictly inside cells at 64 cells | 22 | 13.5–17.5 | **false** (expected) |
+| Strictly inside cells at 128 cells | — | 18.1, 19.7, 26.2, 21.6, 26.3 (limit 20 in four of five) | **false** |
+| Inside cells at 128 cells | 23–46 | 25–40 | true |
+| Inner mass opposite the cavity | yes | four of five (cosine −0.98 to −1.00; one at −0.87) | true |
+| Cavity volume at 128 cells | 335–525 pL | 475–486 pL | true |
+| Deep cells NANOG-high, lining GATA6-high | — | four of five on each | true |
+| Repeat run and half step: fates | — | NANOG share moves by at most 0.016 | true |
+| Half step: strictly inside cells at 128 cells | — | 27.9 and 27.6 against 18.1 and 19.7 | **false** |
+
+What it means:
+
+- **Carried over to unseen histories:** identity timing, the late inhibitor response, the one-sided inner mass and the layering.
+- **Not converged:** the inside counts depend on the time step. The protocol fixed in advance that no claim from this configuration is settled until that is resolved, so the shape numbers above are provisional.
+- **Fates are partly clonal** on the new histories. The random draw at each division that was meant to prevent this does not do so reliably.
+- **Read after the outcome (not scored):** the number of ICM-class cells never changes under a block, and an early block empties the interior of the inner mass. Both are opposite to the open embryo data, where the inner mass is larger under the inhibitor.
+
+## Open failures and gaps
+
+1. **Identity ignores position.** About two thirds of the cells that take a NANOG or GATA6 label are TE-class cells, and every cell secretes and reads the ligand. A position gate is being built in [`benchmarks/explore_gate.py`](benchmarks/explore_gate.py); from here on fates are scored on ICM-class cells only.
+2. **The cavity does not act on fate.** In the embryo, cavity expansion promotes primitive endoderm (Ryan et al. 2019).
+3. **Signalling does not act on the size of the inner mass.** In the four open inhibitor litters the inner-mass share rises by 10 to 20 points under the block at equal total cell number. The model shows no change.
+4. **Too few inside cells at 64 cells** (15–16 against 22).
+5. **Layering is a fitted rule.** A tension keyed to the fate label sorts cells at once; the embryo sorts over about a day.
+6. **Timing rests on two devices with no mechanism**: a slower reaction clock near balance and a step in ligand sensitivity at 64 cells.
+7. **Fates are clonal unless a random draw is added** at each division, which is in tension with deriving identity from one early fluctuation.
+8. **No blind test against embryo data.** Every target comes from one open calibration set. The late Saiz litters are held out and unopened.
+9. **Numerics.** Identical runs diverge after 32 cells; layering needs four relaxation sweeps per step; the cavity pressure is about twice the embryo's by a desk estimate.
+10. **Missing biology**: cell death, unequal cycle lengths, growth past 128 cells, microlumina that coarsen, cavity collapse cycles.
+11. **Code and records.** The best configuration is a chain of study subclasses, not one module. Work since 9 November is not committed. [`docs/current_state.md`](docs/current_state.md) and [`docs/plan.md`](docs/plan.md) still describe the earlier model.
+
+## How evidence is produced
+
+- **Histories.** One run from the zygote with one seed is one developmental history, and histories are the units of replication.
+- **Registered studies** fix the runner, readouts, pass rules and any probability forecasts before outcomes, pin source files by hash, preserve failures, and use an independent recount.
+- **Exploratory screens** are labelled as such and live under `output/benchmarks/explore-*`. A variant that matches needs a registered confirmation on histories it was not tuned on.
+- **Held-out data.** Only the calibration part of the Saiz data is read ([benchmark notes](benchmarks/stage_response/README.md)). The late litters and the FGF4-addition data stay closed until the model is frozen.
+
+## Running
+
+Install with Python 3.10 or newer; the live model also needs PyTorch, and a CUDA GPU for the batched energy gradient.
+
+```bash
+python -m pip install -e '.[test]'
+```
+
+Run the frozen reference model on one history (CPU, slow):
+
+```bash
+PYTHONPATH=. python -c "from embryo import reference_model as rm; r = rm.model(1313).run(); print(r['snapshots'][-1]['labels'])"
+```
+
+Run the current best configuration on one history (about two hours on a GTX 1080 Ti):
+
+```bash
+PYTHONPATH=. python -m benchmarks.explore_retention run --batch k2 --arms layer_combo --seeds 1313 --end 27 --workers 1 --max-wall 9000
+```
+
+Regenerate the manuscript figures and numbers from saved runs:
+
+```bash
+PYTHONPATH=. CUDA_VISIBLE_DEVICES= python manuscript/make_figures.py
+```
+
+Simulation output is written under `/mnt/data4/Documents/Python/embryogenesis-simulation/output` ([data storage](docs/data_storage.md)).
+
+## Repository map
+
+| Path | Contents |
 | --- | --- |
-| Interface cost | The gradient term resists abrupt changes; $q$ resists intermediate phase. Their competition creates a smooth surface with a mechanical cost. |
-| Volume penalty | A square penalizes both swelling and shrinkage. Division by $V_i^\star$ makes the restoring force depend on fractional volume error. This is a soft constraint. |
-| Overlap repulsion | Positive interior overlap costs energy, resisting cell interpenetration. |
-| Interface attraction | The negative boundary-overlap term favors contact, competing with repulsion and surface cost. It does not specify an aggregate shape. |
+| `embryo/` | Model code |
+| `benchmarks/` | Study runners, one per study, and the exploratory runners |
+| `docs/` | Protocols and assessments of every study, design notes |
+| `reviews/` | Independent recount scripts and dated reviews |
+| `manuscript/` | Draft paper, figures and build scripts ([guide](manuscript/README.md)) |
+| `tests/` | Unit and reproduction tests |
+| `archive/` | Earlier snapshots, including the [previous README](archive/readme/README-2026-12-06.md) |
 
-Here $\epsilon$ controls interface width, $\gamma_i$ the surface-cost coefficient, $K_V$ volume stiffness, $R$ repulsion, and $A_{ij}$ attraction. The sum $i<j$ counts pairs once. “Energy” is an instantaneous mechanical cost, not ATP consumption or a fixed objective minimized throughout development.
+## Earlier work (September to November 2026)
 
-Mechanical evolution is overdamped:
+The project began with a different model: phase-field cells with abstract activator–inhibitor chemistry on the changing contact network, followed by studies of a regulatory circuit on reduced cell graphs. That work established conditional chemical pattern formation and maintenance in three developmental histories, a difference between starting and keeping a pattern, and conditional memory of regulatory state through prescribed divisions. It did not establish biological identity or a shape axis, and the live model above replaced it for the blastocyst target.
 
-$$
-\frac{\partial\phi_i}{\partial t}=-\frac{\delta E}{\delta\phi_i}+F_{\mathrm{furrow},i}.
-$$
-
-The functional derivative turns local energy changes into shape-restoring forces; mobility is absorbed into the time unit. Active furrow forcing and evolving material properties make the complete model more than passive relaxation. [Force derivation and parameter meanings](docs/model.md#baseline-energy-four-competing-costs).
-
-### Activator–inhibitor signaling on the changing contact graph
-
-Cell contacts provide exchange conductances. With interface shell $s_i=\phi_i(1-\phi_i)$,
-
-$$
-W_{ij}=\int_\Omega s_i s_j\,\mathrm d\mathbf x,\qquad
-\widehat{\mathcal A}_{ij}=\frac{6\sqrt2}{\epsilon}W_{ij},\qquad
-g_{ij}=\frac{\widehat{\mathcal A}_{ij}}{\lVert\mathbf c_j-\mathbf c_i\rVert}.
-$$
-
-$W_{ij}$ measures diffuse boundary overlap; its conversion to area is calibrated for complementary flat interfaces. Larger area increases exchange and greater center distance reduces it. Small contacts are removed symmetrically using the protocol's cutoff. This is an approximate geometric closure whose general accuracy remains unresolved.
-
-Let $G=(g_{ij})$, $M=\operatorname{diag}(V_i)$ and $K=\operatorname{diag}(G\mathbf1)-G$. The live chemical operator is
-
-$$
-\Delta_V=-M^{-1}K,\qquad
-(\Delta_V c)_i=\frac1{V_i}\sum_jg_{ij}(c_j-c_i).
-$$
-
-This exchanges equal and opposite amounts, preserves uniform concentration, and conserves volume-weighted amount on frozen geometry. It replaces the historical random-walk chemical operator; conservation alone does not prove continuum accuracy.
-
-Gierer–Meinhardt reactions and moving-volume dilution give
-
-$$
-\begin{aligned}
-\dot a_i&=\frac{a_i^2}{b_i}-a_i+D_a(\Delta_V a)_i-a_i\frac{\dot V_i}{V_i},\\
-\dot b_i&=\beta(a_i^2-b_i)+D_b(\Delta_V b)_i-b_i\frac{\dot V_i}{V_i}.
-\end{aligned}
-$$
-
-$a_i^2/b_i$ supplies self-amplification opposed by inhibition; $-a_i$ supplies turnover. Activation also produces inhibitor through $\beta a_i^2$, closing the negative feedback loop. $\beta$ sets the inhibitor reaction timescale; $D_a,D_b$ set exchange strengths. Faster inhibitor transport can enable spatial patterning, but the available graph modes determine whether it does. Dilution changes concentration when volume changes without creating chemical amount. Reactions still produce and remove chemicals: the full chemical system is not amount-conserving.
-
-The separate CPU kinetics screen replaces the activator reaction with
-$\rho+a^2/[b(1+\kappa a^2)]-a$: $\rho$ supplies basal production and $\kappa$
-limits autocatalysis. Both are zero in the historical/live GPU model. These
-sensitivity variants are specified in the [frozen assay protocol](docs/kinetics_robustness.md);
-changing them also changes the uniform equilibrium and stability calculation.
-
-### Discrete linear stability before 3D simulation
-
-Uniform chemistry has equilibrium $(a,b)=(1,1)$ and reaction Jacobian
-
-$$
-J=\begin{pmatrix}1&-1\\2\beta&-\beta\end{pmatrix},\qquad
-r_k=\max\operatorname{Re}\operatorname{eig}
-\left[J-\lambda_k\operatorname{diag}(D_a,D_b)\right].
-$$
-
-$\lambda_k$ are eigenvalues of the symmetric volume-weighted operator $M^{-1/2}KM^{-1/2}$. For $\beta>1$, local uniform kinetics are stable; a diffusion-driven instability additionally requires a supported nonzero mode with $r_k>0$. A continuous instability band may contain no eigenvalue on a small cell graph. Cleavage changes capacities, modes and the time available for growth.
-
-These frozen snapshots analyze chemical initiation near uniformity. They do not establish maintenance of a developed nonlinear pattern or stability of chemistry, polarity and mechanics together. [Transport and stability analysis](docs/live_transport.md).
-
-### Apical–basal polarity and directional mechanics
-
-Activity modulates baseline tension and attraction through a bounded response:
-
-$$
-r_i=\tanh(a_i-1),\qquad
-\gamma_i^0=\gamma_0(1+c_\gamma r_i),\qquad
-A_{ij}=A_0(1+c_A r_i r_j).
-$$
-
-The reference value one makes uniform equilibrium chemistry mechanically unbiased; tanh bounds the coefficients. This law has no stored fate, threshold or independent memory.
-
-Let $\mathbf u_i$ be the surface-averaged outward cue from exposed cortex. Polarity evolves as
-
-$$
-\dot{\mathbf p}_i=
-\alpha\frac{2a_i}{1+a_i}\mathbf u_i
-+\eta(\Delta_{\mathrm{orient}}\mathbf p)_i
--(\mu+\lVert\mathbf p_i\rVert^2)\mathbf p_i.
-$$
-
-$\alpha$ sets cue response, $\eta$ neighbor orientation averaging, and $\mu$ decay. Activity modulates the cue through a bounded factor; the cubic term limits large polarity. Orientation averaging uses a normalized graph separately from conservative molecular transport. An isolated sphere has no net cue; contacts can establish local polarity even with uniform chemistry.
-
-Directional tension is
-
-$$
-\gamma_i(\mathbf x)=\gamma_i^0
-\left[1-\chi\mathbf p_i\cdot
-\frac{\mathbf x-\mathbf c_i}{\sqrt{\lVert\mathbf x-\mathbf c_i\rVert^2+\epsilon^2}}\right].
-$$
-
-Positive $\chi$ lowers the surface-cost coefficient toward the apical side and raises it toward the basal side. It is a constitutive hypothesis, not a resolved polarity-protein mechanism. The mechanical force includes spatial variation in tension. Controls separate activity-dependent tension/adhesion, polarity tension, their combination and baseline mechanics. [Polarity definitions and assumptions](docs/graph_signaling.md#apicalbasal-polarity-and-mechanics).
-
-### Progressive cleavage and numerical method
-
-A prescribed cell-cycle timer initiates division. The spindle follows the longest occupancy-weighted cell axis, with unbiased sampling in nearly degenerate axis subspaces. A smooth contracting-ring surrogate forms an equatorial furrow while retaining the mother field. Abscission waits for elapsed constriction time, a resolved thin neck, small daughter overlap and two connected lobes. Daughter occupancy, target volume and chemical amounts are partitioned conservatively. These are supplied division rules, not a model of spindle machinery or actomyosin biochemistry. [Cleavage model](docs/cytokinesis.md).
-
-Chemical contrast is the across-cell standard deviation of $\log a_i$; its screening threshold is protocol-specific, not an identity definition. Tissue shape is measured from capped aggregate occupancy: the square root of the largest/smallest spatial covariance eigenvalue is one for a sphere and increases with anisotropy. The live studies described here stop at sixteen chemical compartments; a finer voxel grid resolves their shapes, not a many-cell chemical continuum.
-
-The coupled update advances reactions/exchange, polarity, mechanics, volume-induced concentration conversion and division bookkeeping. It is **first-order operator splitting**; second-order frozen chemical substeps do not make the full moving solver second order. Qualified paths retain small phase increments and chemical rounding corrections. PyTorch keeps GPU arrays/matrices resident; custom CUDA computes mechanics, geometry, polarity and furrows. CPU references and independent frozen ODE solvers support numerical checks. [Backend scope](docs/backends.md). A [versioned opt-in optimization](docs/optimized_mature_backend.md) reduces measured mature-step time by 24.4% on the production GPU; its qualification is limited to the tested six-unit, 16-cell constant-adhesion cases.
-
-Representative tested coefficients are $\epsilon=0.085$, $\gamma_0=1$, $K_V=12$, $R=3$, $A_0=4$, $\beta=2$, $D_a=0.02$, $D_b=0.55$, $c_\gamma=0.25$, $c_A=0.35$ and $\chi=0.35$. They are dimensionless, exploratory values; controls, timesteps, grids and observation windows belong to individual frozen protocols, not universal accuracy settings.
-
-**Resource availability is assumed permissive.** Oxygen, nutrient supply, ATP and biomass synthesis are not simulated. Cleavage partitions existing target volume rather than producing tissue growth. Cell-cycle timing, reactions and active mechanics do not respond to resource limitation.
-
-## Current claims
-
-The primary developmental evidence comes from **three fresh-origin histories,
-1101–1103**. The mature-reset mechanism studies use **three older histories,
-7–9**, reported separately. Cells, branches, source clocks and interventions
-are nested measurements, not additional independent histories or population
-success probabilities. All claims are conditional on the tested equations,
-parameters, preparations and observation windows.
-
-1. **Chemical differences can emerge during development.** In all three fresh
-   histories, inherited post-cleavage chemistry develops sustained contrast in
-   all four mechanical branches, including feedback off. Polarity is not
-   necessary for formation in this cohort. This demonstrates chemical
-   organization, not the emergence of biological cell types.
-   [Fresh formation](docs/fresh_zygote_formation_assessment.md).
-   An exploratory analysis finds that initial chemistry propagated through the
-   contact graph predicts later relative roles across held-out histories;
-   individual size, exposure and polarity measurements have little predictive
-   value in the tested linear models. This does not establish causal selection.
-   [Early predictors](docs/cell_role_predictors_assessment.md).
-2. **Starting a pattern and keeping it are different problems.** Under the current
-   area/distance transport law, fresh patterns
-   persist through 240 post-cleavage time units. Polarity/full-feedback branches
-   lose their growing frozen-uniform modes in all three histories while retaining
-   contrast. Their frozen endpoints support stable uniform and patterned
-   outcomes, depending on the start. This is finite-window maintenance and local
-   frozen-network coexistence, not stability of the whole moving tissue.
-   [Maintenance](docs/fresh_zygote_maintenance_assessment.md),
-   [endpoint coexistence](docs/fresh_zygote_endpoint_coexistence_assessment.md).
-   A matched membrane-transport screen preserves frozen early formation and
-   mature retention, but restores growing modes in history 1103's two
-   polarity-associated endpoints. Frozen mature initiation is therefore sensitive to
-   the transport assumption.
-   [Transport comparison](docs/contact_law_comparison_assessment.md).
-   In the selected history 1103 moving comparison, both laws retain inherited
-   patterns but neither permits the specified near-uniform probe to form a
-   pattern in 240 time units. Membrane transport loses its last growing mode
-   at elapsed 40.5, before its matched frozen onset at 137.5. This supports an
-   initiation/maintenance distinction during continued mechanics in this
-   preparation; it does not isolate passive, polarity or dilution effects.
-   Development from a zygote under the alternative law remains untested.
-   [Moving transport assessment](docs/moving_contact_law_assessment.md).
-3. **Chemical history affects behavior within a surrounding tissue.** Selected
-   native and exchanged states respond differently to challenges and adapt to
-   context. Late developmental states retain distinct responses after a moving
-   wait in early tissue in all three histories. Neighbors also change, so these
-   results support coupled-tissue history dependence, not autonomous identity
-   or inheritance through division.
-   [Native responses](docs/native_development_response_assessment.md),
-   [exchange](docs/fresh_cell_response_assessment.md),
-   [moving delayed response](docs/moving_delayed_crossed_age_response_assessment.md).
-4. **Remodeling chemical contacts can close the opportunity for onset.** In the
-   separate mature-reset cohort, preserving initial conductances restores
-   formation in all three histories. Polarity-specific suppression occurs in
-   only history 9; histories 7/8 fail at both tested polarity settings. These
-   reset experiments identify a conductance-mediated contribution and do not
-   establish the same initiation failure during uninterrupted fresh development.
-   [Conductance intervention](docs/polarity_conductance_controls_assessment.md).
-5. **Network organization has kinetic and coupling limits, but can reorganize.**
-   With every cell free and basal production rho=0.01, inherited and exchanged
-   patterns remain stable in all twelve refined endpoint contexts. Their tracked
-   branches end at finite basal-production or coupling thresholds. Withdrawal
-   beyond a branch fold usually yields uniform chemistry, but exchanged starts
-   reach alternative stable patterns in three contexts within two histories.
-   These alternatives pass source-clock and local perturbation checks. A finite-
-   network argument nevertheless excludes nonuniform positive steady states at
-   sufficiently weak coupling when basal production is positive. Neither result
-   establishes autonomous memory or identity inheritance.
-   [Full-network assessment](docs/network_continuation_assessment.md),
-   [weak-coupling argument](docs/network_weak_coupling.md),
-   [earlier held-neighbor kinetics screen](docs/kinetics_robustness_assessment.md).
-
-Older no-carry findings remain **historical, method-specific observations** until
-separately revalidated. They are not used to extend the current claims beyond
-accepted scopes. The [original-method ledger and precision audit](docs/results_ledger.md)
-and [lab notebook](docs/lab_notebook.md) preserve detailed results and failures.
-Autonomous biological identity, lineage inheritance and a chemically selected
-persistent tissue axis remain unestablished.
-
-## Open failures and missing evidence
-
-1. **General geometric transport closure fails its accuracy screens.** The overlap-to-area/center-distance approximation passes flat orthogonal references but fails tested curved, separated and nonorthogonal contacts. Conservative bookkeeping and voxel refinement do not remove this modeling error. General tissue-continuum interpretation remains unsupported. [Closure tests](docs/geometric_transport.md).
-2. **General developmental convergence remains unestablished.** Historical coarse-grid and timestep failures are retained. All twelve matched preparations across fresh histories 1101–1103 pass their registered short-window timestep screens: 0.00046875/0.000234375 for histories 1101/1102, and 0.000234375/0.0001171875 for history 1103. The latter's original coarse spectral failure remains failed; its finer control study is separately accepted. The actual endpoints also pass dt=0.00375/0.001875 through the separately audited 60-unit formation window, physical t=18–78, at grid 120³. The largest reconstructed native-field and dense-spectrum discrepancies are 0.01891% and 0.10018%, within unchanged 1% gates. Five sampled contact-support mismatches remain visible. These comparisons do not establish an asymptotic convergence order or qualify other histories, spatial resolutions or horizons. The separately audited t=78–258 continuation also passes all twelve timestep comparisons, with maximum native-field/spectral discrepancies of 0.00084%/0.09969% and two retained contact-support mismatches. Together these windows cover 240 elapsed post-cleavage units, while general spatial/temporal convergence and individual-cell identity remain unestablished. [Maintenance acceptance](docs/fresh_zygote_maintenance_assessment.md). A finer shape grid does not add chemical compartments. [Retained fresh-zygote failure](docs/fresh_zygote_pilot_assessment.md), [scoped matched-control acceptance](docs/fresh_zygote_control_completion_assessment.md), [formation acceptance](docs/fresh_zygote_formation_assessment.md), [retained refinement failures](docs/repeated_development_gpu_assessment.md), [earlier spatial/time qualification](docs/development_control_qualification_assessment.md).
-3. **Older no-carry measurements are not retroactively accepted.** Original-method timing, response amplitudes and spectral trajectories require their own correction-aware rederivation. Later passes apply only to their tested windows and preparations. [Claim/dependency audit](docs/results_ledger.md#phase-update-precision-audit).
-4. **The initiation mechanism is not fully isolated.** Conductance interventions identify a contribution; necessity across fresh histories and parameters, chemical modulation of polarity versus geometric cues, and complete coupled stability remain unestablished. [Mechanistic limits](docs/polarity_conductance_controls_assessment.md).
-5. **Identity requires further behavioral and developmental evidence.** Native developmental states now show distinct responses in selected cells from three histories, with a coarse temporal comparison now supporting stronger short-window distinctions at t78/t258 than t18. Exact onset and prevalence remain unmeasured. Persistence and context sensitivity do not establish autonomous memory, commitment, inheritance through later divisions or distinct biological function. The [frozen population assay](docs/population_regulation_assessment.md) retains chemical contrast but finds no composition recovery after selected high/low cell removals in three mature histories, at either zero or positive basal production. Some high-cell additions compensate only in history 1101 under the declared graph-attachment rule. Reliable population regulation, larger independent cohorts and biological calibration remain missing.
-6. **Activator–inhibitor-specific shape organization is unproven.** Cleavage and packing produce anisotropy, including in controls. The [completed moving-mechanics comparison](docs/moving_mechanics_assessment.md) tests activity-dependent adhesion, polarity and their combination on three mature histories for sixty time units. Adhesion makes conductance-weighted Moran's I less negative, but no history passes the sorting or additional-shape screen. The largest final axis-ratio excess over passive is 0.0071, below the required 0.05. One reproducible threshold-defined contact loss occurs without a gained contact. Chemical heterogeneity persists, so chemical organization and contact remodeling do not establish large spatial organization at these settings. Other parameters, developmental interventions and inheritance remain untested. [Historical shape controls](docs/shape_persistence.md).
-7. **Cavitation and metabolism are absent.** Geometric gaps do not model a blastocoel. Cavitation would require solute/water transport, barrier permeability and pressure coupled to mechanics; resource limitation would require additional metabolic balances.
-
-8. **Development under modified kinetics remains untested.** Two full-network
-   frozen parameter slices now pass continuation and selected integration checks;
-   they do not validate formation during cleavage, moving mechanical feedback
-   under basal production, full-network saturation, or every attractor and basin.
-   [Scope of the accepted kinetics result](docs/network_continuation_assessment.md).
-
-   A separate [intracellular regulatory comparator](docs/regulatory_comparator_assessment.md)
-   produces contrasting expression profiles and some early population
-   compensation, but recovery depends on the signal-sensing rule and the
-   profiles can reverse under opposing input. The
-   [extracellular-removal control](docs/retained_space_assessment.md) shows that
-   earlier mature recovery under broader transport depends on deleting the
-   extracellular compartments along with cells. Retaining the space removes
-   that recovery; early recovery remains conditional on history and timing.
-   Continuous expression distributions can change substantially while high/low
-   counts remain unchanged. Residual extracellular signal also selects different
-   locally stable endpoints in some early contexts. The matched
-   [mechanism controls](docs/extracellular_mechanism_assessment.md) separate
-   clearance from transport routes: switching off decay in empty spaces restores
-   selected mature recoveries in history 1101, whereas indirect routes alone
-   remove the recoveries in history 1103. Thus neither a universal clearance-only
-   explanation nor general proportion regulation follows. Separate
-   [extracellular degradation and cellular uptake terms](docs/extracellular_clearance.md)
-   now expose an identification limit: different loss splits give exactly the
-   same intact frozen-tissue equations. The [intermediate-split controls](docs/clearance_split_assessment.md)
-   substantially restrict removal-induced recovery, so the split must remain
-   explicit model uncertainty. A separate [amount-based kernel](docs/extracellular_amount_assessment.md)
-   now reproduces the frozen equations and conserves ligand through prescribed
-   volume changes, remapping and division. A [recorded 16-to-32 geometry replay](docs/extracellular_geometry_replay_assessment.md)
-   preserves those budgets but fails patterned-start timestep and snapshot-spacing
-   screens. Its [event-resolved follow-up](docs/extracellular_geometry_refinement_assessment.md)
-   passes the registered numerical checks on one reused history: near-uniform
-   chemistry develops contrasting profiles, and all 32 daughters from the
-   patterned start retain their maternal N/G profile class over twelve units.
-   This is an offline replay on prescribed division geometry; it does not test
-   regulatory feedback onto mechanics or validate physical extracellular routes.
-   An [independent amount-reference audit](docs/online_amount_reference_review.md)
-   now qualifies the online chemistry over this same twelve-unit division
-   window: both near-uniform and patterned preparations pass, with matching
-   formation and maternal-profile retention outcomes. Agreement holds between
-   two solvers and the separate concentration formulation. The earlier
-   [reference-method failures](docs/online_reference_check_review.md) remain
-   preserved; this bounded numerical acceptance does not establish regulatory
-   feedback onto mechanics or physical extracellular accuracy.
-   The subsequent [regulatory-mechanics comparison](docs/regulatory_mechanics_review.md)
-   passes twelve GPU paths, six timestep pairs and independent chemistry checks
-   over the same division window. Continuous N-dependent tension/adhesion changes
-   contact organization even after excluding sister contacts, but endpoint
-   profile assignments are identical across feedback/polarity controls:
-   near-uniform starts yield 16 N-high/16 G-high cells, and all 32 patterned-start
-   daughters retain their maternal profile. Family-level association remains
-   alternating and all branches become less elongated; sorting and an additional
-   tissue axis are not established. This opt-in regulatory model still uses one
-   mature starting history and phenomenological coupling. It does not establish
-   autonomous identity, development from a zygote under these equations or
-   physical extracellular accuracy. Prior numerical exclusions remain explicit.
-
-## Reading and reproduction
-
-| Purpose | Entry point |
-| --- | --- |
-| Equations, derivations, parameter meanings and literature motivations | [Detailed model](docs/model.md) |
-| Run status, dated observations and report catalog | [Lab notebook](docs/lab_notebook.md) |
-| Audited claims, histories, source hashes and retained failures | [Results ledger](docs/results_ledger.md) |
-| Priorities and experimental decision rules | [Research plan](docs/plan.md) |
-| Installation, demonstrations, checkpoints and scientific reproduction | [Running the project](docs/running.md) |
-| Research draft and build/evidence notes | [Manuscript](manuscript/introduction_methods.md), [manuscript guide](manuscript/README.md) |
-
-The README changes when the model, supported claims or open failures change. Launches, progress checks, runtimes, storage operations and interim results belong in the lab notebook. Protocols and numerical acceptance determine scientific claims; completion status and visual resemblance do not.
+- The [previous README](archive/readme/README-2026-12-06.md) gives those claims and their limits in full.
+- The [signalling-only manuscript of 9 November](manuscript/archive/before-coupled-model-2026-12-15/introduction_methods.md) is archived with its evidence.
+- The [results ledger](docs/results_ledger.md) and [lab notebook](docs/lab_notebook.md) keep the detailed record. The [earlier model description](docs/model.md) and [running notes](docs/running.md) apply to that model.

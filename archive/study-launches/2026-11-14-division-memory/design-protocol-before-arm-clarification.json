@@ -1,0 +1,200 @@
+{
+  "version": "division-memory-v1",
+  "date": "2026-11-14",
+  "question": "Do formed cell-intrinsic profiles regenerate through a conservative32-to64 division and recover after bounded adverse reception while full local ligand evolves?",
+  "scope": "Conditional heritable regulatory memory in a prescribed material ring. Same24 reused chemical preparations, two inherited source clocks, no new zygotes/3Dmechanics/physicalcellmotion/experimentalfit. Do not rename positive conditional memory as ligand independence or autonomous biological lineage.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "source": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/local-profile-challenge-accuracy-v1",
+    "hashes": {
+      "registration.json": "18348b1d844800254b09849516ef23671bf1b3e26dace1d0129e42209ec9e5eb",
+      "result.json": "ae881b112dba6abab6b7f9862b37f8a8a4409da42873541c2271ae991a47a8bc",
+      "independent_audit.json": "f3fd1fbf5045f344f4090cf385d821288ce3dd6cd5d97185fdd9ddb0c723d2c9",
+      "verification.json": "231318f688618bd81358a9e16d45261099d4ccadcf3975bd72ced66bf38b6dbe",
+      "manifest.json": "85af842fecf2e95bcad35ef4b5bcb52a3eaf4926d87684521fb0cdcffaafa0db",
+      "initial.npz": "620224bdf920a8cc6ec1ab1482809bd6a93de435ae05b7b1aa6450eb21c091cd"
+    },
+    "fields": "Pinned fullraw initial.npz x,F,targets,donor_GN,source_codes,source_dt,ids,capacities,production,degradation,initial_total. Ownwhole32-cellstatesfromeachinheritedclock,originallowestcommonG/Ntargets; no wash/reselection. OriginalpopulationQorigin/P/Dcontinueasglobalbudgets, notsinglecellbudgets."
+  },
+  "memory_reference": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/intrinsic-memory-v1",
+    "hashes": {
+      "registration.json": "b97e02f71518c748c240ed470e58ba4fb01bc80c7ca22771ab4078e833f3f11e",
+      "result.json": "344a19f55a7572007307bd4daa0a20a91952977f8c66e99b374616603cc7cf0e",
+      "independent_audit.json": "52788f23b946a635f4a1af227baad00236426dbc17660eac360c1d41038912a4",
+      "verification.json": "214d797e21ab15a8724be1eb1cb6d07d149b07a530ab609c478ba6fcbaeb6d56",
+      "manifest.json": "ca9c5866d60be04e394d6cf0ba5f5b92db67c43dc1d5eda1eff42dcdc71e3c71",
+      "initial.npz": "739b0d4c79e6114910e2ecfb600d50788d4fef209dff721bd3dcc7f72ffe0e68",
+      "mechanistic_review.json": "26b6c99f14a7fb85a2740f76e505c345e5c99c3d9063da9418d80527a0cb1caa"
+    },
+    "use": "Reuse independently certified common-input4D G/N roots and intracellular spectra only; new local-network attractors are not certified by these roots."
+  },
+  "populations": 24,
+  "cells": 32,
+  "capacities": [
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55
+  ],
+  "profiles": [
+    "G",
+    "N"
+  ],
+  "contexts": [
+    "common",
+    "local"
+  ],
+  "counts": [
+    "undivided",
+    "divided"
+  ],
+  "interventions": [
+    "sham",
+    "pulse"
+  ],
+  "common_signal": 0.05854575468468396,
+  "initial_ligand": 0.05854575468468396,
+  "diffusivity": 0.0825,
+  "division_time": 50.0,
+  "division_fractions": [
+    0.45,
+    0.55
+  ],
+  "duration": 200.0,
+  "segments": [
+    0.0,
+    50.0,
+    100.0,
+    110.0,
+    200.0
+  ],
+  "sample_interval": 1.0,
+  "readout_times": [
+    100.0,
+    110.0,
+    150.0,
+    200.0
+  ],
+  "readout_window": 10.0,
+  "pulse": {
+    "start": 100.0,
+    "end": 110.0,
+    "G_gain": 0.95,
+    "N_gain": 1.05,
+    "description": "Only selected original G and N family descendants receive multiplicative receptor gain; physicalF is not clamped/added/removed. CommonbaseS0,localbaseownF(t). Othersgain1. Sourcefamilytag is used only in this declared intervention, never constitutive rates."
+  },
+  "solvers": {
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    },
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    }
+  },
+  "primary_solver": "Radau",
+  "workers": 4,
+  "maximum_integrations": 768,
+  "maximum_segments": 3072,
+  "initialization": "Own raw32-cell source x/F, originaltargets/GNwindows/capacities/ids/source_dt, originalglobalQorigin/P/D. NOwash. Fresh selected-family regulatory counters0 and currentVxorigin. Exactsourcepins; do notchoosefinestsource or average. Common overridesreceptiononly; localreadsownF withconservativeexchanges. No noise.",
+  "division": "At50 allmothers split0.45/0.55capacities; allocate equalG/N/R amountsto unequalcapacities:childx=.5/f*xmother; E andF copiedasconcentrations/fractions. EverymotherGNR,VFamount andglobalcapacitypreserved. E activityfractionnotproteinconservation. ActualchildVrepeatmotherV*[.45,.55], so64widthsinclude.2025/.2475/.3025. Rebuildringg=D/((Vi+Vnext)/2). Eventindependentofprofile. No clipping. Geneanalysiscountersreset0at50inBOTHcountarms withcurrentposteventselectedVxorigin; explicitmeasurementepoch,notphysicalsource/loss. LigandQoriginandglobalP/Dneverreset. GNconcentrationquadscontinue/copymaternal; windowsafter50cancelprefix.",
+  "readouts": {
+    "bands": "Same g=G/2.202,n=N/1.856;strictGg>=.8,n<=.1;strictNn>=.8,g<=.1;Cboth>=.25;Othercomplement. No fate lock.",
+    "ancestry": "Everyselected G/Norigin retainsparentid;2cells before50/undivided,4selecteddaughtersafter50. Everydaughterreportedseparately. Preparationcountrequiresallrelevantdaughters/families, notfamilymeanalone.",
+    "retention": "Originalstrictbands atBOTH150/200 plusdominantmarkernewproduction>=10timespost50initialamount; passiveinheritedG/N/Rfractionexp(-k*150)reported. Thisaloneisstateprofileregenerativeretention,notcontext-independentidentity.",
+    "division_inheritance": "Additionally everydaughterGN10-unitwindowRMSdistance<=.05frommatched undivided same-context sham maternalprofile at150and200, AND undividedsham maternalstrictbandstable100/150/200. Reportbandonlyretentionandcontinuousmother/daughterdistanceswhenstrongerfails.",
+    "recovery": "Pulse/sham fullinstantaneousGNRE normalizedmaxdistance<=.01at150and200; shamstrictbandstable100/150/200; pulseoriginalbandretainedbothlatewindows;post50dominantproduction>=10. Reporteverydaughterefficacy separately; pulsecanremoveanexistingGbranchatlocalinputs,sofailuretoreturnisnotgeneraldisproofintrinsicmemory.",
+    "pulse_response": "Ending11010-unitGNwindowpulse-minus-shamvectorsforeachdescendant. Per-cellmaxabs>=.01isresolveddisplacement. Capacity-weightedfamilyresponsevectorG-versusNmaxabscontrast>=.01definesresolvedoriginresponsecontrast. Do notclaimbothprofileswereresolvablyperturbedwhenonlyoneis. RecordfullGNRE/signals/ERKpathsandwindowexposure.",
+    "common_root": "At200 eachselected descendantGNRE normalizedmaxdistance<=1e-5fromownsourceprofilecertified4Dcommonroot, allroot4Deigenvaluesstable inreference. Do notcompareFtoisolatedreferenceF; networkFstaysdynamicunperceived. Localretentiondoesnotcertifyanewgloballystableattractor.",
+    "hierarchy": "Reportnativebandretention,regeneratedretention,divisioninheritance,pulseefficacy,shamstability,recovery,originresponsecontrast,commonrootmatch separately. Strongcommondividedcriterion requiresbothG/Nfamilies alldaughters divisioninheritance+recovery+reference4Drootmatch andresolvedpairresponsecontrast; localanalog omitsinapplicablecommonrootmatch andisfinitewindowcoupledretention/recovery,notautonomy.",
+    "norms": "GNRE normalize[2.202,1.856,5.6,1],FbyS0;allpath/GNRErecoverymaxabs,GNmotherdistanceRMS,pairresponsecontrastmaxabs. Turnoveronpost50markeramounts only,ERKcounteractivityfluxonly.",
+    "replication": "24reusedpreparations, allincludedprimarydenominator. Sources,solvers,profiles,daughters,armsnested. Primaryflagsintersectbothinheritedsources; source-sensitivecell/aggregateflagskeptseparatefromwithinsourcesolvergate."
+  },
+  "limits": {
+    "normalized_solver_path": 1e-06,
+    "solver_window": 1e-06,
+    "physical_box": 1e-09,
+    "relative_budget": 1e-09,
+    "source_equality": 0.0,
+    "prefix_equality": 0.0,
+    "independent_rhs": 1e-10,
+    "independent_window": 1e-11,
+    "solver_decision_disagreements": 0,
+    "conservation": 1e-12,
+    "perturbed_recovery": 0.01,
+    "division_GN_distance": 0.05,
+    "response_floor": 0.01,
+    "dominant_production_turnover": 10.0,
+    "common_root_match": 1e-05
+  },
+  "forecast": "Common-input daughters should recover selectedG/Nbranches after partition, regenerate and respond differently. Localdivision changesligandreach andmaymaintainormodifyGsupport;adversepulsecanrewriteprofilesnearfolds. Thisisforecast,notguaranteedpositiveautonomy.",
+  "stop": "Onefixed768case/3072segmentbattery. No post-outcomeextraamplitudes,targets,seeds,kinetics,horizons,divisionroundsorbasalrescue. Preserveallfailures. Scientificnull/localcontextdependence/unresolvedpulse isnotanODEfailure. Positiveconditionalheritablememorydoesnotestablishligandindependence,autonomousbiologicallineage,moving3Ddevelopmentornewmultistabilitytheory."
+}

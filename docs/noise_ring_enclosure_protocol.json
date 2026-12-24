@@ -1,0 +1,98 @@
+{
+  "version": "noise-ring-enclosure-v1",
+  "scope": "Local ring, 16 cells plus one inserted cell, published kinetics, the noise law and host seed of noise-formation-v1. No imposed cue, fitted parameter, division, mechanics or experimental outcome. System size uncalibrated.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "noise": {
+    "law": "dX=(p-d)dt+sqrt((p+d)/omega)dW for X in G,N,R with p production and d first-order loss; ERK activity and ligand deterministic; negative values set to zero and counted",
+    "pairing": "identical standard-normal increments across omega levels, contexts and the two step sizes",
+    "choice": "levels fixed from order-of-magnitude reasoning (stationary relative spread roughly 1 to 12 percent) before any stochastic circuit run"
+  },
+  "omega_levels": [
+    300,
+    100
+  ],
+  "populations": 96,
+  "seed": 20261111,
+  "fine_step": 0.0025,
+  "duration": 300.0,
+  "readout_times": [
+    200.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "count_interval": 1.0,
+  "parent": {
+    "arrays": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-formation-v1/arrays.npz",
+    "arrays_sha256": "209dd39916ede3ddcd14cbff870ac9c342e79950b0adaefdf7559204a4aa6bc5"
+  },
+  "stop": "One run. No added level, horizon, branch or criterion after outcomes. Failures are reported.",
+  "edge_conductance": 0.0825,
+  "insertion_time": 100.0,
+  "added_seed": 20261114,
+  "question": "On the local ring, does an N-dominant cell leave the N-dominant band when it has N-dominant cells on both sides, more often than when it has one?",
+  "motivation": "noise-ring-addition-v1 found a pair of N-dominant neighbours stable. Post hoc reanalysis of noise-ring-removal-v1 found that reverting N-dominant cells had N-dominant cells on both sides after closing (25 of 44 at system size 300, 76 of 124 at 100) against 0 of 112 and 3 of 124 with one. This run tests that prospectively.",
+  "sites": "As noise-ring-addition-v1 (isolated N-dominant host, lowest index; apart edge between two cells that are not N-dominant, lowest index; coactive donor, lowest index), chosen once from the fine-step window-averaged bands at time 100 and reused unchanged at the coarse step. Populations lacking any of the three are excluded (93 and 95 eligible in the previous run).",
+  "branches": {
+    "untouched": "continue",
+    "enclosed": "insert a copy of the host (state and ligand) on each side of the host, making a run of three with the host in the middle",
+    "one_side": "insert one copy between the host and its right neighbour and the other at the apart site",
+    "coactive_both_sides": "insert a copy of the coactive donor on each side of the host"
+  },
+  "insertion_law": "Each inserted cell has unit ligand capacity and starts with its donor state and ligand. Each split edge is replaced by two edges of conductance 0.0825. Host cells keep the parent noise increments; the two inserted cells draw from added_seed, identically across branches and levels.",
+  "readouts": "Window-averaged bands at 200 and 300: host not N-dominant in every branch; number of N-dominant members of the enclosed run of three and which member is lost; band of lost hosts; inserted cells not N-dominant in the one-side branch; band of inserted coactive cells; new N-dominant and G-dominant cells among the two original neighbours of the host against the same cells untouched; host-population N-dominant count against untouched.",
+  "decision": {
+    "reversion_when_enclosed": "supported if (host not N-dominant, enclosed) minus (host not N-dominant, one side), paired by population, exceeds two standard errors at time 300",
+    "graph_control": "host loss with coactive cells on both sides is reported; it should stay near the untouched value",
+    "which_member": "the member of the run of three that is lost is reported; the post hoc reading predicts the middle one"
+  },
+  "forecast": "From the post hoc removal reanalysis only, no enclosure run: I expect 40 to 60% of enclosed hosts to leave the N-dominant band by time 300 at both system sizes, the end cells to stay N-dominant in at least 90% of cases, and the one-side host to be lost in under 5%. I hold this loosely: in the removal data enclosed cells often sat in runs longer than three and next to long-established cells, whereas here the three cells are identical copies, so the middle cell has no initial disadvantage and an end cell or none may be lost instead.",
+  "limits": {
+    "fine_coarse_fraction": 0.05,
+    "preparation_match": 1e-12
+  },
+  "limits_note": "The step-size gate compares the fraction of hosts lost in the enclosed and one-side branches (about 95 populations each). Because sites are fixed from the fine step, band disagreements between step sizes at time 100 are reported but are not a gate; the failed site gate of noise-ring-addition-v1 is not repeated in that form."
+}

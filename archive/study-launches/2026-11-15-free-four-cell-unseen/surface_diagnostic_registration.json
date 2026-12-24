@@ -1,0 +1,31 @@
+{
+  "version": "free-four-cell-unseen-surface-supplement-v1",
+  "prepared_before_outcomes": true,
+  "utc": "2026-11-15T13:24:19.983740+00:00",
+  "scope": "Supplementary solve-free surface comparison on the six saved unseen paths. Does not change registered qualification; no new dynamics. Sampled quadrature is not a Hausdorff certificate.",
+  "surface_reader": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/free_complex_mesh_independent.py",
+  "source_hashes": {
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-launches/2026-11-15-free-four-cell-unseen/surface_diagnostic.py": "188880036905dce9427752f4f1163d20d52c43f22cbdaf88e81775b8e2614f2e",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-launches/2026-11-15-free-four-cell-unseen/test_surface_diagnostic.py": "98a2882425f3477ce3950ddffffcf0ad4bbaa492ea1c655fe28af4043be45403",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/free_complex_mesh_independent.py": "cbabefa9b29e5b08e6592d05e068cf98bf043ef9164512d53ae615d74fbf9098",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/free_complex_independent_reader.py": "fb94ad4294c91ddbdb47eaec8af1ceedd2f479591b0f73dc5b49c4fe2356e9ce",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/vertex_doublet_independent_equations.py": "a0b08de72059c08b7ea79856b1322a2733a631a2923cdf558be5a78e7b261e0b",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1/source/audit_free_complex_mesh_bounded.py": "677a24fb08e574f36ad8d469fdd02a1109c71005940d1692e164b14bdb23e7f7",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/free_four_cell_mesh_protocol.json": "0fac21450e161e8535fd080669ae299797173e7ba7be896bbe1c6c93387af22a",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/free_four_cell_unseen_protocol.json": "c6fad2c5b9a89ae4be477e1b9c34e0758bb69e1add2ec455cdac2e9d055e89d3"
+  },
+  "unseen_protocol_sha256": "c6fad2c5b9a89ae4be477e1b9c34e0758bb69e1add2ec455cdac2e9d055e89d3",
+  "frames": 721,
+  "sample_interval": 0.25,
+  "meshes": [
+    6,
+    9,
+    12
+  ],
+  "prior_maximum": 0.005,
+  "prior_endpoint": 0.002,
+  "prior_comparators": "Original pair-surface comparators from docs/free_four_cell_mesh_protocol.json:415, retained here only as supplementary comparators; not a new unseen qualification rule.",
+  "comparison": "Maximum over 4 free and 6 shared patches of symmetric degree-2 area quadrature RMS nearest triangle distance divided by L, after proper rigid alignment on four cell volume centroids.",
+  "checks": "Complete paired archives with identical initial vertices, cell faces, reference lengths, finite states and 721 common registered times; no data or source changes during reading.",
+  "all_registered_cases_must_exist": true
+}

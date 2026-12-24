@@ -1,0 +1,16 @@
+# Which starting pockets can restore delayed cavity dominance in 1303?
+
+Use only the sealed 333-pocket hydraulic network from history 1303 and its paired 16 archived permutations of the matched initial volumes. Take the fully area-ranked matched assignment as the reference for delay. Contact 73–98 was initially rank 1 and contact 77–97 was rank 4.
+
+Before running any new dynamics, define three conditional placements for every archived permutation. Restore the original matched volume to 73–98 alone, to 77–97 alone, or to both in that order. Swap the displaced value to the previous location of the restored volume. This samples the original permutation conditional on the specified ranks returning to their contacts and changes at most two locations per restored rank. Keep all 333 volumes, including incidental matches. Fix only the initial assignment. All volumes evolve freely after time zero. Keep the hydraulic matrix, tension and pump law fixed. Use the archived fully shuffled placement of the same seed as its paired control. Repeat an area-ranked reference as an implementation check.
+
+Use the preceding shuffle ladder (0.100, 0.150, 0.175, 0.200, 0.275, 0.350, 0.425, 0.525, 0.550, 0.700, 1.000 × original). For each deadline, test every setting up to its first sustained pass. Retain common observation points at 0.525× by 36, 0.200× by 360 and 1× by both deadlines. Require a single pocket to hold 80% of retained water at three consecutive readings 0.2 model units apart, all within the deadline with at least half the original water remaining.
+
+## Restoration criteria
+
+- **At 36**, restoration means missing the deadline at every tested setting through 1×, as the area-ranked tissue did.
+- **At 360**, a delay at least as large as the reference means no tested setting below 0.550× passes. Report separately exact matches (first pass at 0.550×), stronger delays and any right-censoring.
+- Count both criteria in the same seed. Report paired gains and losses against the unrestricted shuffle at each deadline. Compare both contacts together with each single-contact arm. Include median sampled conductance thresholds and median first sustained onset at 1×. Keep censored observations visible.
+- At 1× and time 36, recover the two specified pocket shares and the identities of the two largest pockets. Report when the original pair actually leads and whether it coincides with restored delay. The 16 placements are within one history.
+
+Use the archived LSODA/coarse-BDF pair for all new ladder settings, with the registered 0.005 endpoint-share gate, positive finite volumes, concordant deadline calls and relative water-budget residual below 1e-7. Independently adjudicate disagreements with extra-fine BDF and the separate LSODA implementation. Verify the first permutation's boundary at each deadline in all three arms with fine BDF (first pass and preceding failure, or the highest endpoint share if none passed). Replay the 1× endpoint to get the complete volume vector at 36. Check it against the time-36 prefix of the long run; verify the top two and both specified shares against another solver, recording discrepancies. Reproduce the reference 1× onset (71.6) and the 0.525×/0.550× late bracket. Retain any unresolved classifications.

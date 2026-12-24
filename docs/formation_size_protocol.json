@@ -1,0 +1,51 @@
+{
+  "version": "formation-cell-number-v1",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-refinement-v1",
+  "cell_counts": [
+    8,
+    16,
+    32
+  ],
+  "amplitudes": [
+    0.03,
+    0.1
+  ],
+  "seeds": [
+    11001,
+    11002,
+    11003,
+    11004,
+    11005,
+    11006,
+    11007,
+    11008,
+    11009,
+    11010,
+    11011,
+    11012
+  ],
+  "workers": 2,
+  "question": "At fixed kinetics and per-cell capacity, how do cue-triggered opposing-profile formation and final population composition change with cell number under local versus shared transport?",
+  "scope": "Three fixed-size theoretical populations, not growing embryos or spatial-grid refinement. Twelve previously declared random seed families, not independent developmental histories. No lineage, size-invariant proportion regulation or experimental validation claim.",
+  "cue_law": "For each seed generate 32 standard normals with PCG64; use the first n and recenter separately at each n: w=1+sigma*(z-mean(z)). No realized-SD normalization, clipping, redraw or selected cell labels. Prefix draw pairing does not imply identical centered gains across sizes. The finite-n variance after centering is sigma^2*(1-1/n).",
+  "fixed": "Published GNRE kinetics, full ligand dynamics, per-cell capacity one, local ring conductance 0.0825, shared capacity n, uniform initial GNRE/F, cue 0-10, withdrawal 10-100, late 80-100, 0.25 maximum step and observations, BDF/Radau tolerances and acceptance limits from the qualified parent.",
+  "choice": "3% distinguishes transport contexts at n16; 10% tests the stronger-cue regime where both contexts formed. Sizes and these two amplitudes chosen before opening any new n8/n32 outcome; n16 is reused known evidence, not a fresh confirmation.",
+  "design": "Two transport contexts, two numerical methods, twelve seed families at each of two amplitudes, plus one zero control per context/method. 100 trajectories and 200 segments per size. Both methods for every condition; no extra tolerance or solver sweep.",
+  "evaluated_trajectories": 300,
+  "new_trajectories": 200,
+  "reused_trajectories": 100,
+  "evaluated_segments": 600,
+  "new_segments": 400,
+  "reused_segments": 200,
+  "inference": "Report formation counts/Wilson intervals per random preparation, all final G/N values, per-draw descriptive-band fractions, and paired differences from n16. Cells and solver methods are not independent replicates. Report the full four-band mixture, including coactive cells; do not treat ranges or bands as biological fates.",
+  "interpretation_limits": "More cells change extreme gains and discrete fractions as well as the graph size/spectrum. Local neighbor degree and edge conductance stay fixed; shared pool capacity scales with n. Similar composition would be descriptive size robustness, not restoration of regulated proportions. There is no movement, division, per-cell volume change, continuum limit or new biological observation model.",
+  "stop_rule": "Execute only this registered three-size two-amplitude matrix, reuse n16 exactly, retain any numerical/outcome failures. No added amplitudes, seeds, sizes, horizon extensions, roots, fits or automatic follow-up.",
+  "parent_pins": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-refinement-v1/registration.json": "54486cd1b964a9168bfafba26cb1f49050346fe144c0c71e9b6fc198cc799bff",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-refinement-v1/result.json": "f78112982e4c0d0344679d1083d61137bea47bb80695f96311cc0c08083e8eac",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-refinement-v1/completion.json": "35a3648da3ab7e7dc7c4a04df426f8489c8d898197cd4eef833219f34be2c33a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-refinement-v1/independent_audit.json": "639e94495177be41b64d970903db38db6df14762b6ab2c895665439b65eb8dd5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-refinement-v1/verification.json": "3b5004fdea44cf5c02f702e591b4d434a951879d3c72d99f88b1fb3596841942",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-refinement-v1/artifact_manifest.json": "76bb9b7c9b1dd857894f7eb5b4fab11952b788324492a0366d0271340a763cb1"
+  }
+}

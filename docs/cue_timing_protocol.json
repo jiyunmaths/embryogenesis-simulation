@@ -1,0 +1,68 @@
+{
+  "version": "cue-timing-v1",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16",
+  "cells": 16,
+  "start_times": {
+    "early": 0.0,
+    "delayed": 100.0
+  },
+  "amplitudes": [
+    0.03,
+    0.1
+  ],
+  "seeds": [
+    11001,
+    11002,
+    11003,
+    11004,
+    11005,
+    11006,
+    11007,
+    11008,
+    11009,
+    11010,
+    11011,
+    11012
+  ],
+  "pulse_duration": 10.0,
+  "post_pulse_duration": 90.0,
+  "late_window": 20.0,
+  "workers": 2,
+  "new_variants": {
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-13,
+      "atol": 1e-16
+    },
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-13,
+      "atol": 1e-16
+    }
+  },
+  "question": "At fixed kinetics, draw, amplitude, ten-unit pulse and ninety-unit post-pulse exposure, does cue-triggered G/N formation depend on applying the cue during the initial rise versus after uniform preconditioning?",
+  "scope": "Fixed 16-cell theoretical circuits with full dynamic ligand and matched local/shared transport. No division, mechanics, new developmental history, fate fitting, proportion-restoration claim or experimental validation.",
+  "preparation": "Early: saved original uniform GNRE/F at time0. Delayed: exact time100 endpoint of the matching context/method early zero-cue trajectory, including ligand and cumulative production/loss budgets. Do not reset budgets, round/reinitialize state, or solve conditioning separately for each seed. Time100 is a preconditioned near-stationary state, not an assumed exact steady state.",
+  "clock": "Early pulse0-10, post-pulse10-100, readout80-100. Delayed pulse100-110, post-pulse110-200, readout180-200. Identical time since cue onset/withdrawal; no equal-absolute-end-time comparison.",
+  "fixed": "Parent GNRE/ligand coefficients, initial capacity and ring law, amplitudes/draws, positive gains, normalized ranges>0.001/opposing covariance at every late observation, four disjoint descriptive activity regions,0.25 maxstep/spacing and all existing numerical limits. Zero controls at each context/method/timing.",
+  "numerical_policy": "Keep qualified early paths with their recorded original BDF/Radau settings. Every new delayed segment uses rtol1e-13/atol1e-16 in both methods, selected before delayed outcomes, without changing physical equations or acceptance limits. This is a global prospective accuracy choice, not selective per-outcome refinement.",
+  "prior_exposure": "The external evening review explored delayed shared-pool seeds11001-11003 with one BDF setting and reported no 3% formation and weaker 10% responses. These forecasts are known; this is a registered two-method twelve-draw extension with local controls, not an entirely unseen confirmatory study. Early outcomes and post-hoc gain rules are already known.",
+  "design": "100 trajectories per timing:2contexts*2methods*(1zero+2amplitudes*12draws). Reuse all100early trajectories/200segments; compute100delayed trajectories/200segments. Four reused zero endpoints supply shared preparations; no extra conditioning or continuous-noise simulation.",
+  "new_segments": 200,
+  "reused_segments": 200,
+  "evaluated_segments": 400,
+  "represented_trajectories": 200,
+  "root_calls": 0,
+  "fits": 0,
+  "new_developmental_histories": 0,
+  "inference": "Primary BDF formation counts/Wilson intervals and full GNRE/F endpoints; Radau must agree on paths and formation/final/late activity bands. Paired early/delayed formation differences and band fractions use each of twelve seed families once. No threshold fitting or universal sensitivity ratio is inferred from two amplitudes.",
+  "stop_rule": "Only this fixed timing/amplitude/context/seed comparison. Preserve all failures. No additional delays, durations, amplitudes, seeds, tolerances, maintained-cue/removal arms, roots or fits after inspection.",
+  "parent_pins": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16/registration.json": "bf7d4b99fb3c8bb4f9dcf6a2f5cc917879faf449fb8c7ba7707b5e061b2085e0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16/result.json": "99ccf7a6ec268f738cf7459a6c868a6e6b8bd1f9c345d1ee4d968fe63cfa89a6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/independent_audit.json": "6330c3622940a851c6109626d43c30f0fdd76f27741ec5ed6a65ddbba2f6c24f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/verification.json": "671076817f80bba3a890dba233bb99d83c67040407e7fa7862b37231500a7f4e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/artifact_manifest.json": "8cd9d727c5910e02786f1cde5dfa03ba6b171612269907a1d56ee210f1b1037c",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16/independent_audit.json": "44fb928554e1c853bd45b426056942c4b191ec84562d920e48bb0dc6ccc8e44d"
+  }
+}

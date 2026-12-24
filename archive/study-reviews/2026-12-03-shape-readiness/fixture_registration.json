@@ -1,0 +1,50 @@
+{
+ "files": {
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-shape-readiness/fixture.py": "7ab76845cf64b6b5b282e09c25cf0d78190b98a482031fd72f431bb98168315d",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/vertex_doublet.py": "c85c695ead9a233e1b44f802386f4276f52706f407ab039d4ab4f44a01a2ba87",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-shape-readiness/protocol.md": "7ed9ae2b065d2d0575f4410f04066bb50d0415bf877af12d7e5b32a519cacecc",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-shape-readiness/common.py": "12b3f45bf786f6dd24a5831a2ebd7c26affe87e580c9512b4be6cccc444b86d9"
+ },
+ "settings": {
+  "levels": [
+   [
+    4,
+    24,
+    0.04
+   ],
+   [
+    8,
+    48,
+    0.02
+   ],
+   [
+    16,
+    96,
+    0.01
+   ]
+  ],
+  "arms": [
+   "closed",
+   "subthreshold",
+   "zero_head",
+   "pulse",
+   "minus",
+   "reverse",
+   "fixed_release"
+  ],
+  "normal_pressure": [
+   3,
+   24
+  ],
+  "adhesion_pressure": 6.0,
+  "spring": 40.0,
+  "drag": 24.0,
+  "fluid_viscosity": 0.02,
+  "hydraulic_head": 1,
+  "window": [
+   1,
+   7
+  ],
+  "units": "um, Pa, s"
+ }
+}

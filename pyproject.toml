@@ -7,10 +7,11 @@ name = "embryogenesis-simulation"
 version = "0.1.0"
 description = "A minimal three-dimensional deformable-cell embryogenesis model"
 requires-python = ">=3.10"
-dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.6", "scikit-image>=0.25,<0.27"]
+dependencies = ["numpy>=1.24,!=2.4.0", "scipy>=1.10", "matplotlib>=3.6", "scikit-image>=0.25,<0.27"]
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
+mechanics = ["numba>=0.60"]
 
 [project.scripts]
 embryo = "embryo.__main__:main"

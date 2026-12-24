@@ -1,0 +1,218 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 32,
+  "populations": 24,
+  "initial_ligand": 0.05854575468468396,
+  "version": "local-profile-challenge-accuracy-v1",
+  "date": "2026-11-14",
+  "question": "Does the same complete localized challenge pass the unchanged numerical gates when both adaptive solvers use stricter tolerances?",
+  "scope": "Numerical confirmation of all480 unchanged physical cases from the preserved original failed study; no new preparations, dose, target, horizon, noise, mechanics or division.",
+  "source": {
+    "sample_index": -1,
+    "time": 200.0,
+    "source_window": [
+      190.0,
+      200.0
+    ],
+    "arm": "divided",
+    "fields": {
+      "state": "divided_state",
+      "ligand": "divided_ligand",
+      "production": "divided_production",
+      "degradation": "divided_degradation",
+      "window_GN": "divided_window_GN"
+    },
+    "timestep_indices": [
+      0,
+      1
+    ],
+    "readout_index": -1
+  },
+  "initialization": "Eachsourceclock preservesitsown rawG/N/R/E/F atparent200,source P/D and originaltime0ligandorigin. No statesaveraged, no sourcecoefficientreset orligandclamp. Source190-200means definetags only. Everyarm/solver withinclockstartsfromsameexactcopiedaugmentedstate. Newconcentration-timequadraturesstart0 forchallengewindows; inheritedP/D/origin retained.",
+  "arms": [
+    "sham",
+    "low_withdraw",
+    "high_withdraw",
+    "low_hold",
+    "high_hold"
+  ],
+  "low_gain": 0.25,
+  "high_offset": 0.12,
+  "pulse_end": 50.0,
+  "duration": 150.0,
+  "readout_times": [
+    50.0,
+    100.0,
+    150.0
+  ],
+  "readout_window": 10.0,
+  "sample_interval": 1.0,
+  "workers": 4,
+  "reception": "Onlyselectedtarget receives S=.25F(low) orS=F+.12(high);allothercellsalwaysS=F. WithdrawrestoreStarget=F atelapsed50;holdmaintainscue through150. This is imposedreceptorinput,notligand addedtoendogenousmass. FullF_i,q(N_i),turnover,G/N/R/E evolve. Stimuliuncalibrated;effectivenessmustbemeasured.",
+  "schedule": "Everycasehas2segments0-50and50-150 including sham/hold. Pulseprefix50 matchesholdbitwise forsameclock/direction/preparation/solver. Rightcontinuouscueat50 forsampledS/RHS;firstsegment usesactivecue throughitsending50. Boundaryaugmentedstate/P/D continuous; no statejump.",
+  "fold_rationale": {
+    "G_lower_fold": 0.053321745620202844,
+    "coactive_lower_fold": 0.05751182011042498,
+    "N_upper_fold": 0.10315576357094308,
+    "rationale": "Thesepriorfixed-signal cell-circuit foldvaluesmotivateunchangedcandidateinstructions .25F andF+.12;theyarenotcouplednetworkbifurcationproofs. EndogenouslocalF remainsdynamicandnotassumeduniform. Actualselectedtargetsignal andheldcontrolswitchingaremeasured;nofold-basedefficacyassumptionoroutcome-baseddosechange."
+  },
+  "solvers": {
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    },
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    }
+  },
+  "primary_solver": "Radau",
+  "readouts": {
+    "normalization": "G,N,R by deterministic production bounds; E by1; endogenous F by original progenitor concentration. No correspondence to fluorescence assumed.",
+    "bands": "Unchanged N n>=.8,g<=.1; G g>=.8,n<=.1; C g,n>=.25; Other complement. Source tags from parent190-200 means; readouts exact continuous10-unit GN means.",
+    "primary": "All24preparations primary. Onefixedtargetpereligibledirection, neverpoolcellsasreplicates. Main normalizedtargetGNchangesvs matchedsameclock/solver sham at50/100/150; allcellcapacity/rawN/G/C/Other fractions+continuousprofiles. Unchallengedneighbors endogenousF/statechanges reported,separatefromdirecttarget.",
+    "effective": "Perdirection/clock/solver eligibilityfixedcommonsourcetag. At50targetmustreachoppositestrictband AND BOTHdirectednormalizedGNchanges vs matchedsham>.1. Low(G->N)directions[-1,+1],high(N->G)[+1,-1]. Bandexit/coexpressionalone isnot switching. Heldarms efficacyat50andsustainedopposite+directed>.1 atall3windowsreported separately.",
+    "recovery": "Perclock effective target isrestored onlyif matchedsham targetretainsoriginalstrictsourceband atALL50/100/150readouts, challengedtargetreturnsoriginalstrictsourceband atBOTH100/150,andnormalizedGN RMSdistancetosham<=.05 atBOTH100/150. Reportsham/sourceinstability separately. Persistedopposite requires effective andoppositestrictband atBOTH100/150,withshamstabilityflagreported. Remainingeffective aremixed/unresolved;ineffective/ineligible cannotcountmemory. Sourceprofiledistance separatefromshamdistance;networkrestorationnotautonomy.",
+    "maintained": "Matchedlocalizedholdcontrols stayactive through150. A cueisnotassumedeffective fromearlierglobalresults; targetoppositeband+directeddelta criteria arechecked. Comparewithdrawaltohold/shamcontinuously,andmeasureunchallengednetworkresponse.",
+    "interpretation": "Restoration is anobserved regulatory-profile responseunderanintactlocalnetwork. It cannotseparateintracellularmemoryfromneighbor-supportedrepair,establishirreversibility,orvalidatebiologicallineage. Everyarmretainsall32realcompartments,coexpression/OtherandcontinuousGNRE/F.",
+    "source_clock": "No sourceclock isuniquelytrueorselectedasprimary. Bothpreservetheirowninheritedstates. PRIMARY robustpreparationflags areINTERSECTIONacrossbothsourceclocks:effective_both,sham_stable_both,recovered_both,persisted_both,held_effective_both,held_sustained_both. Samecommon targetforboth. All24primary,eligible/effective/shamstableconditionaldenominators explicit. Listallperclockcategoricalandcontinuousdifferences;source-sensitive meansanyregisteredtargetresponseflagdiffersacrossclocks. Source sensitivityisascientificlimitation,notanODEsolverfailure,andthereisnosource-clockfractiongate.",
+    "numerical": "Numericalqualification comparesBDF/RadauwithinEACHsourceclock,withnormalizedpath/window<=1e-6 andzerocategoricaldisagreements. Primarydisplay usesRadauforBOTHclocks plusintersectionflags;BDFisindependentnumericalcheck,notadditionalpreparation.",
+    "prior_comparison": "Oldglobalcueassay used16sharedpoolendpoints; newlocalcueuses32localringendpoints. Oldglobalresultsaremotivation,notamatchedlocalizationcontrol. Aresponsecontrastcannotbe attributedtolocaldeliveryalone."
+  },
+  "limits": {
+    "normalized_solver_path": 1e-06,
+    "solver_window": 1e-06,
+    "physical_box": 1e-09,
+    "relative_budget": 1e-09,
+    "source_equality": 0.0,
+    "prefix_equality": 0.0,
+    "independent_rhs": 1e-10,
+    "independent_window": 1e-11,
+    "solver_decision_disagreements": 0,
+    "transport_sum": 1e-12,
+    "operator_identity": 1e-12
+  },
+  "maximum_integrations": 480,
+  "gate_before_launch": "Freeze this separate numerical follow-up after preflight; retain original failed run and its complete manifest. Every physical setting and observation definition remains identical. Only adaptive tolerances change.",
+  "stop": "One complete480-case confirmation at rtol1e-11/atol1e-13 with all original acceptance limits unchanged. No further tolerance, dose, horizon, target or condition expansion after this confirmation. Original failure is never overwritten or retrospectively passed.",
+  "mothers": 16,
+  "capacities": [
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55,
+    0.45,
+    0.55
+  ],
+  "diffusivity": 0.0825,
+  "provenance": {
+    "division_mechanism": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/division-mechanism-v1",
+      "hashes": {
+        "registration.json": "6425386b484d4da04c5f3c247c89a4f79c79b9de12f6f7e570fd3ad3f5a1c946",
+        "result.json": "8f2878d07c48d36468a3b305d9f49c5d63f38ca3b92d35ab1db798532bd0b5bb",
+        "independent_audit.json": "150ee0bf2a993f0e21530f8c4454c5fb47d297bc7e3e516bb69816ef7231cc9c",
+        "verification.json": "de23ed64290612193409877693a6119f0186f0306b0f18efcedd0c6f6b9b1296",
+        "manifest.json": "a8e5f965eb2a230fbf816e659fce3515dd7f61f4e8200b2b859c79b5106eedf5"
+      },
+      "scope": "Provenanceonly:no endpointmixing or newsource selection. Allscientificstarts come fromqualifiedgrowing-local geometric-capacity arm."
+    }
+  },
+  "target_selection": "For eachpreparation/direction choose lowest-indexcell that hascommon strictsourceG(low) orstrictsourceN(high) band in BOTHsourceclocks from190-200meanGN. Samecelltargetforbothclocks/solvers,withdraw/hold pair. No successful-preparationselection. Ifnone target=-1,remainall24/reportineligible,no receptorintervention.",
+  "transport": "Fixedqualified32compartmentgeometricring,capacities.45/.55,total16,D=.0825,allg=.165. Fdot=q(N)-kdfF+DeltaVF,Delta=-M^-1K. OnlyFdiffuses;cellstateslocal. No transportremeshing, free-surfaceexchange,gapsorbath. Q=sumViFi,Pdot=sumViq,Ddot=kdfQ.",
+  "maximum_segments": 960,
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/growing-local-formation-v1",
+    "hashes": {
+      "registration.json": "eb22b39836e859cacf14a1a30c2c88e9da4569f5925860afcdd47030fbc7a985",
+      "arrays.npz": "b58273f1e73902e9150512e9a9aa16d40633aa7663a2170a6734964b1a9a4b15",
+      "initial.npz": "bad190ca6b18251663f3f2d207a049888a07010e7c04ff2545771a4afd92be24",
+      "result.json": "dd16c61b6b6e421b0632c532f44a348e2550c78141dda5fcf0d7cd49d8142e19",
+      "independent_audit.json": "b220a016f86c5885de8bf84e37f798adcdfb4a2e450a4ba2affc6a4780049d08",
+      "verification.json": "655cd9d8ed960e9685f6d90d5d0f85b172fb47f318b11d51f27e2d3fc16889e9",
+      "manifest.json": "b51ece84de40cb2f7e6f8aaffffc0785b5a23b0d655f1ee37293505460782b09"
+    }
+  },
+  "accuracy_original": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/local-profile-challenge-v1",
+    "hashes": {
+      "registration.json": "a14c35d2672c0aafe14c6737d9564b6d85ef926810c1d2765a6f2de18f9efffd",
+      "result.json": "0c65b5e185289646bc4a28b2d1d9903b034588b9e0e2d4ca2aac2063b98c358c",
+      "independent_audit.json": "0e084a8d1d9c149a14e1a069360ddcdcf70f10bc0c0190ec0bce07b709e496ee",
+      "verification.json": "2872664c8addb233626352d39f92585c08f7ecf1d51837469557dd230de27f29",
+      "initial.npz": "620224bdf920a8cc6ec1ab1482809bd6a93de435ae05b7b1aa6450eb21c091cd",
+      "sources.json": "4ee775c5c27205403bda75aaeab05d6ea920d1e6861d9b6bb8bb7ebbecf6df55",
+      "source_preflight.json": "13d167e8bedb66a905b6f86b4fe6671dfbb0297c23f4e52d50feb5c8f4220595",
+      "failure_assessment.json": "c124e18a907174311e72d038351cbb4c4960509e9de746acfa307492513fbc59",
+      "manifest.json": "4db63ee3546ed9a760f4d36ab8bae10ea40cb9b364891111a2d35a153dc8637d"
+    },
+    "expected_failure": "solver_path",
+    "original_value": 2.2278734422934324e-06,
+    "original_limit": 1e-06,
+    "why": "Only both-source prep18/high_hold delayed unchallenged-neighbor transitions exceed the original path gate. Full-matrix confirmation avoids selectively replacing failed cases; all old-vs-new differences remain explicit. Not a new scientific intervention."
+  }
+}

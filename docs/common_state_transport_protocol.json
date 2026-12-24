@@ -1,0 +1,157 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "capacity_per_cell": 1.0,
+  "graph": "undirected periodic ring; identical capacities; no source-free medium",
+  "edge_conductance": 0.0825,
+  "contexts": [
+    "local",
+    "well_mixed"
+  ],
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "duration": 100.0,
+  "samples": 401,
+  "late_window": 20.0,
+  "max_step": 0.25,
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_original": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "primary_variant": "Radau_tighter",
+  "limits": {
+    "normalized_path": 1e-07,
+    "positive_log_path": 1e-05,
+    "log_floor": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "uniformity": 1e-08,
+    "rotation": 1e-07,
+    "uniform_reference": 1e-07,
+    "jacobian": 1e-08,
+    "opposing_range": 0.001,
+    "source_replay": 1e-07,
+    "initial_equality": 0.0
+  },
+  "version": "common-state-transport-v1",
+  "question": "Does ligand transport change retention from exactly the same cue-established intracellular state and initially uniform ligand concentration?",
+  "scope": "Theoretical post-cue transport intervention at time 10. Not a developmental cohort or biological identity validation.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/regulatory-ligand-pulse-v1",
+  "parent_protocol": "docs/regulatory_ligand_pulse_protocol.json",
+  "parent_protocol_sha256": "fe017f63c5faa45094c968deb7b2671b91041981b9444fc9420d52917727d019",
+  "parent_result_sha256": "318ad76ae71a3fa6588f282da86d56776641a8aabecbcb107fe7653b877c09a0",
+  "parent_registration_sha256": "7c15e58cca49d7767a65e0ca99eb42170269ea771fc8df224a6981f48bfab5d7",
+  "parent_audit_sha256": "55b39c7b37c88e9a860cbc47cefc3313c6192137519faac21172d1ec87fb8dfd",
+  "parent_verification_sha256": "af7aa1d6869b2576f4a24e8114fc5458b3b94bf916909d2933aff593965f8e9a",
+  "starts": [
+    "zero",
+    "plus",
+    "minus"
+  ],
+  "start_time": 10.0,
+  "observation_interval": 0.25,
+  "source_context": "well_mixed",
+  "mapping": "For each solver variant, use its own saved shared-pool prefix at time 10. Preserve every G/N/R/E entry and both cumulative total budgets. Copy the shared F into every unit-capacity local pool (total amount 16*F); leave the shared state unchanged. No pooling of heterogeneous local F is performed.",
+  "reception": "All coefficients equal one throughout time 10-100; no external cue or ongoing noise.",
+  "outcome": {
+    "rule": "Both box-normalized G/N ranges exceed 0.001 and centered G/N covariance is negative at every saved time in [80,100]. At t=10 use the same single-time rule.",
+    "retained": "Withdrawn arm is resolved at t=10 and throughout [80,100], with both alternating gene projections retaining their t=10 signs at every late observation.",
+    "delayed": "Withdrawn arm is unresolved at t=10 but has sustained late opposing contrast. This is delayed cue-triggered formation, not retention of an established split.",
+    "limitations": "Finite-window profile retention is not autonomous identity, commitment or division inheritance. The imposed alternating cue does not predict proportions. Equal coefficients after withdrawal do not guarantee equal local ligand signals."
+  },
+  "execution": {
+    "workers": 2,
+    "maximum_total_integrations": 24,
+    "root_calls": 0,
+    "fits": 0,
+    "new_developmental_histories": 0,
+    "new_prefix_integrations": 0,
+    "overwrite": false,
+    "stop_rule": "Run this single common-start transport contrast once. No new starts, larger cue, exchange or horizon sweep, root search, growth, division or mechanistic rescue follows automatically."
+  },
+  "source_files": {
+    "cases/well_mixed-zero-Radau_original-prefix.npz": "1a64c34276a7c2af44e7f3f3ee78b4f2d829f838496c69c1d27582ad222f6258",
+    "cases/well_mixed-no_cue-Radau_original-suffix.npz": "45abade4a0d315e037a8e709ee2c49fd0a11d35982a4daaca5eef715994220df",
+    "cases/well_mixed-plus-Radau_original-prefix.npz": "bfcd7931bdb06f1fa0c365cb16b884cc09c02dba92c0c49c752ee49c12e1d8ca",
+    "cases/well_mixed-withdrawn_plus-Radau_original-suffix.npz": "9e493211086992b7010b9629e1594149f64518fc8044b0b27d7e7a76519d8f48",
+    "cases/well_mixed-minus-Radau_original-prefix.npz": "2122ae0a0cbcbc9237a7ddda8ccfe4f14a8576809dc6c17d72e19c04b0b7de46",
+    "cases/well_mixed-withdrawn_minus-Radau_original-suffix.npz": "5bbd2b0ab9fb60d0cccd4299c6e2ebf2edc864a7e8f5838d75916e2efcfefc21",
+    "cases/well_mixed-zero-Radau_tighter-prefix.npz": "d8a8ddecf91f7d33dc834a67fde068fc918cadbbfed1b9fb5c7693df04b0273e",
+    "cases/well_mixed-no_cue-Radau_tighter-suffix.npz": "f83ad88ff05480047cd1bd556d95b4f951df3afc874cd0589211ddabf0611b5e",
+    "cases/well_mixed-plus-Radau_tighter-prefix.npz": "4cf9a320258c56937f946aaef9eaff925e8754ed89b7393c2e96abc73842ceab",
+    "cases/well_mixed-withdrawn_plus-Radau_tighter-suffix.npz": "845e7533dc8e7bccf35d0cc0adfe787a9296db21e1f37a62c949044e8a4f833a",
+    "cases/well_mixed-minus-Radau_tighter-prefix.npz": "39a7fa1feb5700d0d35aa41e7685bcdb831465a3413c24b08060cd27eeee2917",
+    "cases/well_mixed-withdrawn_minus-Radau_tighter-suffix.npz": "11984500472332bc46c715e8bb1b87b4e4ff2659548c057a4ef82164d9ba01d6",
+    "cases/well_mixed-zero-BDF_original-prefix.npz": "e83d2870c372225188ac4c31a1bcbd8f10cc9a0ae13c7129fe7538a2bdb33550",
+    "cases/well_mixed-no_cue-BDF_original-suffix.npz": "64692c76be2f9c238e3e0f2ad6cbc81be4157493b51d6b1a43df0110996fbe99",
+    "cases/well_mixed-plus-BDF_original-prefix.npz": "2d47919bf3250b88582e4850033dd2ebe055ee03dfc4f19dd50f441c143cb59e",
+    "cases/well_mixed-withdrawn_plus-BDF_original-suffix.npz": "d651fd4048d83826de482d7fd01e82927b4c186ff1164f7d07618774ed6f81c9",
+    "cases/well_mixed-minus-BDF_original-prefix.npz": "d09202e9d87bf22ab4b02ac84726f8fe721adb2b1aaf980d32a72a11de19b59e",
+    "cases/well_mixed-withdrawn_minus-BDF_original-suffix.npz": "58952ac66e031280a3fb7a43f03cc726324ad2f371433fc73c739b5c152159f0",
+    "cases/well_mixed-zero-BDF_tighter-prefix.npz": "5304be33792463e051f33921e6d534cff31d48ef777748c5599dd6dc23827d0b",
+    "cases/well_mixed-no_cue-BDF_tighter-suffix.npz": "7dba970e0be14561fc1b382a11afe5a389adb0657878aa056c52c136bad84d27",
+    "cases/well_mixed-plus-BDF_tighter-prefix.npz": "f9a51a8a7173e73f02390f64d9da9e841262b0f43e7ae33141b9ec2ba419011b",
+    "cases/well_mixed-withdrawn_plus-BDF_tighter-suffix.npz": "4e8c56a47d5a7d287ba932de1b151104dfbf07730e3304acaa3ce0ff1d83eb42",
+    "cases/well_mixed-minus-BDF_tighter-prefix.npz": "7f67c8d70e125bcd3092fe02477508b56e3f0b2c4cd3e55595c54319f65f2ce2",
+    "cases/well_mixed-withdrawn_minus-BDF_tighter-suffix.npz": "94a2ffdd32802afaf241ded36052b0a3da3ea6bc8fd125587d4cae79abc035ba"
+  }
+}

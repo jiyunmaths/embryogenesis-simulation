@@ -1,0 +1,72 @@
+{
+ "version": "heterogeneity-noise-corrected-v1",
+ "registered_by": "Claude session, 21 November 2026, on the user's go-ahead to register docs/heterogeneity_noise_corrected_protocol_DRAFT.md as drafted (H2r kept). One rule was made precise before registration: the race predictor removes predicted-rescued cells from the pool's production switch (see pre_registration_disclosures).",
+ "question": "With the per-cell fold rule evaluated at the pre-challenge pool level, and the noisy minimum exposure measured on a fine grid against the qualified deterministic bracket, do the corrected forms of heterogeneity-noise-plasticity-v1's failed H1 and N5 hold on fresh draws and fresh noise?",
+ "motivation": "heterogeneity-noise-plasticity-v1 qualified, but H1 (challenge-end pool level) and N5 (coarse-grid d50 against a fine bracket midpoint) were mis-specified. Their v1 verdicts stand (false) and are not rescored. While drafting, the single-cell circuit was found to be monotone, which makes v1 H4 and the necessary direction of the fold rule forced; such items are scored here as consistency checks only.",
+ "monotone_structure": "Off-diagonal Jacobian signs (rows affected G, N, R, E; columns acting): G [., -, 0, +]; N [-, ., 0, -]; R [+, -, ., 0]; E [0, 0, +, .]; d/de acts only on E with sign +. Cooperative in the order G, R, E up and N down, and increasing in u. Cells sharing F(t) with u ordered by gain at all times have trajectories ordered by gain (Kamke); the G-high box is an up-set. Checked at 3000 sampled states while drafting; gated at run time.",
+ "u_rule": "u_i = g_i s F/(F + Kd), Kd = 2. Single-cell fold u_f = 0.027714 (continuation, gated). Reference point for the corrected rules: u_i0 = g_i s F_relaxed/(F_relaxed + Kd), the pool at relaxation end. Scored cells: denominator cells (G-high at start and at relaxation end, from the sham of the same draw) with |ln(u_i0/u_f)| >= 0.005. Rescue zone: scored cells with u_i0 <= u_f; rescued = G-high at challenge end, converted otherwise.",
+ "shared": "Arm g1_n3_L (Kag2 0.55, vsn2 3, Kaf 10.388), published receptor law, 16-cell shared pool dF/dt = mean(vsf hill(N; Kaf, 4)) - kdf F, kdf 0.0825, no receptor uptake. Starts alternating_plus (8:8) and long_plus (5:11). Boxes: G-high G >= 1.8 and N <= 0.2; N-high N >= 1.6 and G <= 0.2. Deterministic integrations rtol 1e-12, atol 1e-14, max_step 1. Fresh seed 20261122 (v1 used 20261121) for gains [20261122, draw] and noise PCG64([20261122, start index]); common random numbers across omega and branches as in v1. Runner benchmarks/stage_response/heterogeneity_noise_corrected.py wraps the v1 runner without editing it. Deterministic reference: dose-duration-requalify-v1 refined s = 0 brackets [0.5693943173783458, 0.5755946149764913] (8:8) and [0.8876882462632606, 0.8973545375015536] (5:11), checked against its result.json at run time.",
+ "part_H": {
+  "design": "Lognormal ERK gain (mean 1), CV in {0.05, 0.10, 0.20}, 16 fresh draws each, both starts. Relaxation 600 at s = 1, sustained hold at s for 600, follow-up 600 at s = 1. s in {0.5, 0.55, 0.6, 0.65, 0.7, 0.8, 0.85, 0.9, 0.95}. Shams on every draw. BDF on all draws, Radau on draws 0-3. Complete-inhibition paths are not run. Plus the 4 all-g = 1 paths compared with dose-duration-requalify-v1.",
+  "paths": "1200 (864 BDF holds, 216 Radau holds, 96 BDF shams, 24 Radau shams) + 4 zero-heterogeneity = 1204.",
+  "race_predictor": "Per BDF hold path, from relaxed-state quantities only. (1) For each denominator cell with u_i0 <= 1.01 x 0.027714, T_i = first time a lone cell, started from its relaxed (G, N, R, E) and held at fixed F = F_relaxed with ERK scale g_i s (so u = u_i0), leaves the G-high box; BDF rtol 1e-12, atol 1e-14, up to the hold length; T_i = infinity if it does not leave. Other cells: T_i = infinity. (2) Production q_i = vsf hill(N_i; Kaf, 4) at the relaxed N; q_Nhigh = mean relaxed q over the path's start-N-high cells. (3) Zone cells are taken in increasing T_i. F_hat starts at F_relaxed and is integrated exactly, piecewise, from dF_hat/dt = mean_i q_i - kdf F_hat. At cell i's exit time, it is predicted rescued if g_i s F_hat(T_i)/(F_hat(T_i) + Kd) > u_f, and then keeps its relaxed production; otherwise it is predicted converted and its production switches to q_Nhigh from T_i. Zone cells with T_i beyond the hold are predicted rescued. Known biases: the lone cell does not feel the rising pool (T_i too short, rescue under-predicted); the production switch is a step.",
+  "readouts": "Challenge-end boxes and u, relaxed state, gains, minimum of F/F_relaxed over the challenge window, race inputs per path, Jacobian sign check at every saved state."
+ },
+ "part_N": {
+  "noise_law": "As heterogeneity-noise-plasticity-v1: dX = (p - d) dt + sqrt((p + d)/omega) dW for G, N, R; ERK and pool deterministic; Euler-Maruyama fine step 0.0025 and coarse 0.005 from paired increments; values below zero set to zero and counted; E kept in [0, 1] and counted.",
+  "levels_and_populations": "omega in {1000, 300, 100}; 64 fresh populations of 16 identical cells per (start, omega), all from the BDF parent state.",
+  "schedule": "Relaxation 0-600 at s = 1 once per (start, omega); then 22 branches from the relaxed state over 700 units: sham; complete inhibition (s = 0) for d on a fine per-start grid, 8:8 {0.30, 0.35, ..., 1.20} and 5:11 {0.55, 0.60, ..., 1.45} (19 values each); and d in {2, 5}. Follow-up 600 after each challenge end.",
+  "noise_free_branch": "The same Euler integrator at 0.0025 with the noise term off (omega label 0), 1 population per start, same branches.",
+  "readouts": "Window-averaged boxes as in v1 (denominators from the relaxation window, conversion from the follow-up window); pooled p per (start, omega, branch). d50(omega) = first crossing of pooled p = 0.5 by linear interpolation over the start's fine grid plus {2, 5}. 95% CI by population bootstrap: numpy default_rng(7), 1000 resamples of populations with replacement; each resample recomputes the pooled curve and its first crossing. If more than 25 resamples have no crossing, the CI is undefined.",
+  "classification": "Per (start, omega): shorter if the CI upper end < the requalify bracket's lower end; longer if the CI lower end > the bracket's upper end; indistinguishable otherwise or if the CI is undefined."
+ },
+ "interpretation_fixed_before_outcomes": {
+  "H1c_corrected_fold_rule": "Over all CV > 0 BDF holds: (a) no scored cell with u_i0 > u_f is outside the G-high box at challenge end, and (b) every rescued zone cell has challenge-end u_i > u_f. CONSISTENCY item: forced by monotonicity and the end steady state when F(t) >= F_relaxed over the challenge (minimum ratio reported).",
+  "H1a_accuracy_at_relaxed_reference": "Over all CV > 0 BDF holds, the accuracy of 'G-high at challenge end iff u_i0 > u_f' over scored cells is >= 0.98.",
+  "H1r_race_predictor": "Over all zone cells of all CV > 0 BDF holds, the race predictor's balanced accuracy (mean of recall on rescued and recall on converted, against the challenge-end box) is >= 0.80. False if either class is empty.",
+  "H2r_graded_response_fixed_grid": "At CV 0.10, in both starts, the pooled p of sustained holds (N-high at follow-up end among denominator cells, pooled over draws) takes at least two values strictly between 0 and 1 over the s grid. Grid designed knowing v1.",
+  "N5c_corrected_noise_shortens": "At omega 300, both starts are classified shorter.",
+  "N5L_five_eleven_longer": "At omega 300, 5:11 is classified longer.",
+  "N5m_monotone_in_omega": "In each start, d50 is defined at omega 1000, 300 and 100 and is monotone across them (non-decreasing or non-increasing)."
+ },
+ "reported_not_scored": "Rescue counts by (CV, start, s); the race confusion matrix and per-class recalls; the forced rescue order (rescued zone cells are the highest-gain ones; expected 100%); v1's challenge-end rule on these data; pooled p tables; relaxation losses; d50 and CI for every (start, omega); the noise-free d50 on the same grid; widths d(0.9) - d(0.1); sham p.",
+ "numerical_gates": {
+  "per_part": "Part H and Part N qualify separately.",
+  "H_solver_path": "max |BDF - Radau| over the Radau subset, normalised by the arm's cell upper bounds and ligand bound, <= 1e-6; 0 box disagreements.",
+  "H_budget_slack_sampling": "ligand budget <= 1e-9; physical slack <= 1e-9; every challenge end sampled.",
+  "H_continuation": "single-cell fold found, residual <= 1e-10, |u_f - 0.027714| <= 1e-5.",
+  "H_zero_heterogeneity": "the 4 all-g = 1 paths match dose-duration-requalify-v1 with identical times and <= 1e-8 normalised state.",
+  "H_monotone_sign_pattern": "At 10000 random states (G in [0,3], N in [0,5], R in [0,5], E in [0,1], e in [0,1], F in [0.01,0.3]; seed 20261122) and at every saved state of every CV > 0 BDF hold path (each cell with its own ERK scale at that time): no off-diagonal entry contradicts the sign table (an entry of the opposite sign beyond 1e-10, or a table zero beyond 1e-10 in magnitude); at the random states, d rhs/de >= -1e-12 on E and <= 1e-12 in magnitude on G, N, R. If this gate fails, H1c and the forced-order statements are reported as not established.",
+  "H_race_sanity": "every lone cell computed with u_i0 > u_f exp(0.005) stays in the box for the whole hold; every lone-cell integration completes.",
+  "N_deterministic_limit": "noise-off Euler at 0.0025 reproduces the requalify BDF sham at t = 600 to <= 1e-3 normalised, both starts.",
+  "N_clipping_near_zero_only": "no clipped update of G, N or R from a value >= 0.01, and no E clip; per-component fractions reported.",
+  "N_step_convergence": "for every (start, omega, branch), |pooled p fine - coarse| <= 0.05, and follow-up-end boxes agree between fine and coarse for >= 99% of cells over all branches.",
+  "N_reference_bracket": "the requalify-v1 s = 0 brackets read from its result.json equal the registered values exactly.",
+  "N_noise_free_step": "the noise-free curve is 0 at every fine-grid d <= 0.55 and 1 at every d >= 0.60 (8:8), and 0 at d <= 0.85 and 1 at d >= 0.90 (5:11).",
+  "success": "all paths and jobs of the part complete, no failures."
+ },
+ "forecast_probabilities": {
+  "H1c_corrected_fold_rule": 0.97,
+  "H1a_accuracy_at_least_0.98_relaxed_reference": 0.25,
+  "H1r_race_balanced_accuracy_at_least_0.80": 0.50,
+  "H2r_graded_response_cv0.10_fixed_grid": 0.85,
+  "N5c_noise_shortens_both_starts_omega300": 0.10,
+  "N5L_five_eleven_longer_omega300": 0.50,
+  "N5m_d50_monotone_in_omega": 0.55,
+  "part_H_gates_pass": 0.90,
+  "part_N_gates_pass": 0.85
+ },
+ "forecast_scoring_notes": "Scored from result.json: part_H.H1c.holds, part_H.H1a.holds, part_H.H1r.holds, part_H_descriptive.H2r_holds, interpretation_N.N5c_holds, N5L_holds, N5m_holds, qualified_H, qualified_N. Not a blind test: the rules and forecasts were written after heterogeneity-noise-plasticity-v1's outcomes. H1c is a consistency item and is reported separately from the informative items.",
+ "pre_registration_disclosures": [
+  "The corrected rules, the race predictor, the added s points (0.55, 0.6, 0.65) and the fine d grid were designed after seeing heterogeneity-noise-plasticity-v1's outcomes and its post hoc analysis (relaxed-pool rule 0.970, 101 rescues; like-for-like d50 comparison).",
+  "The monotone structure was found while drafting. It downgrades v1 H4 and this study's H1c to consistency checks; a note was added to the v1 assessment.",
+  "RULE MADE PRECISE BEFORE REGISTRATION: the draft's race predictor switched every exiting cell's production to q_Nhigh. The registered version processes cells in exit order and does not switch a cell predicted rescued, which matches the draft's step 4 (a rescued cell stays G-high). No outcome had been seen; the change was made while writing the runner.",
+  "The forecast values are the draft's provisional values, unchanged.",
+  "Smoke run (--smoke: relaxation 10, follow-up 10, hold 20, CV 0.10 only, 2 draws, s {0.6, 0.85}, 4 populations, a 3-point d grid, 200 random sign states): every gate passed; only gate values were printed.",
+  "Timing (cost only): two full-length Part H hold paths of this study's registered task list (long_plus CV 0.20 draw 5 s 0.6; alternating_plus CV 0.20 draw 5 s 0.85) were integrated once to time the race and sign-check overhead (4.8 s and 6.2 s per path, overhead about 0.2 s). Only timings and the number of lone cells computed were printed; the outputs were deleted. These paths are recomputed in the run.",
+  "Tests: tests/test_heterogeneity_noise_corrected.py (11 tests) and the v1 tests (11) pass."
+ ],
+ "resources": "One process, 2 workers, 1 thread each, nice 19, 6 GiB address space per worker, external hard wall 21600 s, no GPU. Estimated about 390 worker-minutes (Part H about 120, Part N about 210, noise-free branches about 60), about 3.3 h wall. New output directory /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/heterogeneity-noise-corrected-v1; overwriting refused. Pins: archive/study-launches/2026-11-21-heterogeneity-noise-corrected/registration_pins.json, rechecked before launch and after completion.",
+ "limits": "16 cells, shared pool, no space, no receptor uptake; heterogeneity in ERK gain only; chemical-Langevin noise with zero clipping. The race predictor is deliberately crude: failing H1r is a statement about this predictor, not about the predictability of pool feedback. No held-out Saiz data, reserved NG-1/3 arrays or quarantined NG-6 are used.",
+ "stop": "Run once. No change to draws, seeds, levels, grids, clocks, rules, gates or criteria after any outcome."
+}

@@ -1,0 +1,134 @@
+{
+ "version": "rim-force-balance-v1",
+ "date": "2026-11-14",
+ "registered_before_outcomes": true,
+ "question": "Are the free four-cell panel's remaining failures (raw facet rim force at every mesh; late full speed at meshes 9 and 12) force imbalances, or artifacts of the observables used to measure them?",
+ "scope": "Saved-state analysis of the six completed full-clock paths (one engineered fixed-topology preparation, three meshes, two clocks) plus exact sphere-and-plane control meshes. No physical step, mesh map, root search, fit or new trajectory. Does not qualify the panel: any change of gate applies only to a later, separately registered panel.",
+ "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-full-clock-refinement-v1",
+ "physics": {
+  "gamma_medium": 1.0,
+  "gamma_contact": 1.2,
+  "mobility": 0.05,
+  "q_target": 0.6
+ },
+ "cases": [
+  {
+   "id": "n6_base",
+   "subdivisions": 6,
+   "clock": "base",
+   "arrays_sha256": "7cdf0459cae79627783b2eae8e51fc614897cd9a5363711401766967226e715d",
+   "archived_late_rms_speed_scaled": 5.9894055114705605e-05,
+   "archived_raw_facet_rim_force_rms_scaled": 0.5176193018769887
+  },
+  {
+   "id": "n6_refined",
+   "subdivisions": 6,
+   "clock": "refined",
+   "arrays_sha256": "bd57cc9dc108fc326010e3fe05abebc31faef078916ee00c8bd46d4f9bb8d549",
+   "archived_late_rms_speed_scaled": 5.994495044453907e-05,
+   "archived_raw_facet_rim_force_rms_scaled": 0.517618669601396
+  },
+  {
+   "id": "n9_base",
+   "subdivisions": 9,
+   "clock": "base",
+   "arrays_sha256": "75a92d6ba4143b5acffe35feedab31f10cfa89fd439cf6a504300c10739bae5e",
+   "archived_late_rms_speed_scaled": 0.0002435823109736284,
+   "archived_raw_facet_rim_force_rms_scaled": 0.3393314218101257
+  },
+  {
+   "id": "n9_refined",
+   "subdivisions": 9,
+   "clock": "refined",
+   "arrays_sha256": "b50a617c0700c5ca40e2a94c3fe285c5e9b51edc003d325a422d0d33446bab9f",
+   "archived_late_rms_speed_scaled": 0.00024359870465014092,
+   "archived_raw_facet_rim_force_rms_scaled": 0.33933076664434747
+  },
+  {
+   "id": "n12_base",
+   "subdivisions": 12,
+   "clock": "base",
+   "arrays_sha256": "9f2d62121e2e858de8392f35a704b7d210c9d9eeca32de84ca4499374cd43aa9",
+   "archived_late_rms_speed_scaled": 0.0003833366568013929,
+   "archived_raw_facet_rim_force_rms_scaled": 0.2380687869453312
+  },
+  {
+   "id": "n12_refined",
+   "subdivisions": 12,
+   "clock": "refined",
+   "arrays_sha256": "cb86838d271b67c4ac7e109bdd33f8d630d54389704b7766f530130fb52682de",
+   "archived_late_rms_speed_scaled": 0.00038334403869946045,
+   "archived_raw_facet_rim_force_rms_scaled": 0.23806828619569084
+  }
+ ],
+ "late_window": [
+  170.0,
+  180.0
+ ],
+ "force_snapshot_times": [
+  170.0,
+  175.0,
+  180.0
+ ],
+ "quadratic_ring_depth": 2,
+ "observables": {
+  "one_facet": "Parent raw facet readout: per rim edge, |gamma_m(c1+c2)+gamma_c c3|/gamma_m with ci the in-plane conormal of the single adjacent triangle in each patch; edge-length-weighted RMS per rim, maximum over the six rims.",
+  "quadratic": "Same sum, each ci replaced by the conormal at the rim-edge midpoint of a quadratic height field fitted (least squares, 6 coefficients) to that patch vertices within 2 rings of the edge, in a frame with e1 along the edge and the normal from incident triangles. Same RMS and maximum.",
+  "discrete": "Constrained discrete force r=dE-sum p_k dV_k (areal-metric multipliers, exactly as the mechanics) at each rim vertex, |r|/(half the adjacent rim edge lengths)/gamma_m; maximum over rim vertices and the three snapshots.",
+  "remaining_speed": "Velocity v=-mobility r/m split into reparameterization (tangent-plane at patch interiors, along the curve at rim and triple-line vertices) and remainder; junction velocities kept whole. Mass-weighted RMS of the remainder / L, maximum over the 41 late snapshots."
+ },
+ "controls": {
+  "subdivisions": [
+   6,
+   9,
+   12,
+   18,
+   24
+  ],
+  "definition": "tetrahedral_mesh(n, 1, q=0.6): free patches on exact spheres, interfaces on exact planes, rims on exact circles, continuum Young balance exactly zero. Estimator orders measured during method development (before any study output was computed): quadratic 2.18 and one-facet 1.28 between 12 and 24."
+ },
+ "decision_rules": {
+  "reproduction_relative": 1e-10,
+  "control_quadratic_order_min": 1.8,
+  "control_one_facet_order_max": 1.5,
+  "discrete_rim_force_max": 0.01,
+  "quadratic_rim_limits": {
+   "6": 0.4,
+   "9": 0.25,
+   "12": 0.18
+  },
+  "quadratic_order_min": 1.0,
+  "remaining_speed_max": 0.0001,
+  "D1": "Discrete equilibrium at rims: discrete rim force <= 0.01 on all six paths at 170, 175 and 180.",
+  "D2": "Rim geometry converges to Young balance: quadratic residual within the original raw-facet limits (0.40/0.25/0.18) on all six paths, decreasing 6>9>12 on the refined clock, observed order 9->12 >= 1.",
+  "D3": "Settling is reparameterization: remaining RMS speed <= 1e-4 L (the original speed limit) at all 41 late snapshots of all six paths.",
+  "validity": "Archived late max RMS speed and final raw-facet value reproduced to 1e-10 relative on all six paths; control orders as above. Any validity failure makes the outcome invalid.",
+  "outcomes": {
+   "rim_failure_is_estimator_bias": "D1 and D2. Next: a fresh full panel registered with the quadratic rim gate and, if D3, the remaining-speed settling gate, at unchanged thresholds. The old panels stay failed.",
+   "equilibrated_but_rim_geometry_biased": "D1, not D2. The solver reached discrete equilibrium but the triangulated rim does not approach Young balance fast enough. Next: a rim discretization repair (e.g. rim-row refinement or a higher-order rim energy) tested against the unchanged physical gates.",
+   "rim_force_imbalance": "Not D1. The paths did not equilibrate at the rims. Next: diagnose the step/projection near rims; no observable change."
+  },
+  "out_of_scope": "The fitted Young-angle monotone-trend failure (0.004756 -> 0.004870 -> 0.003442 rad, excess 1.1e-4 over a 1e-4 allowance) is not addressed and stays failed."
+ },
+ "forecast": {
+  "written": "2026-11-14, before computing any quadratic, discrete or remaining-speed value on the six paths. Only the parent-archived late RMS speed and final raw-facet value were recomputed on n9_refined to align definitions (relative differences 1e-14 and 1e-16).",
+  "validity": "Passes.",
+  "D1": "Passes; discrete rim force <= 0.002 on every path (90%), since the late RMS speed implies rim forces of order 1e-3 or less.",
+  "quadratic": "Refined clock: mesh 6 0.15-0.35, mesh 9 0.06-0.20, mesh 12 0.04-0.15. Relaxed one-facet values are 1.7-2.2 times the exact-geometry values, so some O(h) rim distortion is expected to survive the fit.",
+  "D2": "50%.",
+  "D3": "Passes, remaining <= 2e-5 L on every path (95%). This is largely known already: the contact-area diagnostic found 99.5-99.98% of late squared speed tangential.",
+  "outcome_probabilities": {
+   "rim_failure_is_estimator_bias": 0.5,
+   "equilibrated_but_rim_geometry_biased": 0.45,
+   "rim_force_imbalance": 0.05
+  }
+ },
+ "stop": "One run of the frozen sources on the six pinned paths and five control meshes. No change of ring depth, snapshot times, thresholds or estimator after outcomes. Failures are preserved.",
+ "sources": {
+  "embryo/rim_force_balance.py": "1bab1d9ef05cf225379779653f6b4e041bbedc4c5796c262f561f9a1e9300f70",
+  "benchmarks/rim_force_balance.py": "76338a8c8739e798a68388905cbafbb4413bd94fa0936b7297fbc41f6dad1735",
+  "tests/test_rim_force_balance.py": "222c1164b2703abe638ec178c517f0d70a906c829150520115602614888cbdbe",
+  "embryo/vertex_complex.py": "dfb6494eee35171ccd7a14220061f901886ccd31a3f739c0a4825c127fa94e1f",
+  "embryo/vertex_doublet.py": "c85c695ead9a233e1b44f802386f4276f52706f407ab039d4ab4f44a01a2ba87"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "version": "identity-high-source-budget-diagnostic-v1",
+  "reason": "After the registered full study failed its ligand-budget gate at 1.1694629111492206e-9 > 1e-9, compare its worst shared ramp uniform BDF path to the same path with solver tolerances tightened tenfold. No dynamics, kinetic values, time schedule, source, solver or thresholds change.",
+  "comparison": "Run BDF shared-ramp-uniform once at original rtol=1e-10/atol=1e-12 and once at rtol=1e-11/atol=1e-13; replay reference against the already saved result. Save all accepted states and residuals.",
+  "gate": "Diagnostic must independently reproduce original maximum budget discrepancy to 5e-13 absolute and have the same sampled states within 1e-10 normalized. Record finer residual; do not claim full study passes from two paths.",
+  "next_action": "If replay succeeds and finer residual is smaller, a separately preregistered full-panel tolerance refinement may be considered without changing numerical acceptance thresholds; retain original failure. Otherwise stop and investigate further.",
+  "resources": "one single-thread process, 6 GiB address-space cap, external 120-second wall timeout; output under user-designated data4 in a new folder"
+}

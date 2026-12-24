@@ -1,0 +1,96 @@
+{
+  "version": "persistent-removal-v1",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16",
+  "cells": 16,
+  "sigma": 0.03,
+  "seeds": [
+    11001,
+    11002,
+    11003,
+    11004,
+    11005,
+    11006,
+    11007,
+    11008,
+    11009,
+    11010,
+    11011,
+    11012
+  ],
+  "context": "well_mixed",
+  "prepare_interval": [
+    0.0,
+    100.0
+  ],
+  "follow_interval": [
+    100.0,
+    300.0
+  ],
+  "late_interval": [
+    280.0,
+    300.0
+  ],
+  "max_step": 0.25,
+  "workers": 2,
+  "variants": {
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-13,
+      "atol": 1e-16
+    },
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-13,
+      "atol": 1e-16
+    }
+  },
+  "policies": [
+    "retained",
+    "withdrawn"
+  ],
+  "arms": [
+    "remove_N",
+    "remove_coactive",
+    "untouched"
+  ],
+  "question": "Does continued fixed reception heterogeneity permit selective N-dominant removal to recruit replacement N-dominant cells beyond untouched drift, and does it restore the pre-removal fraction?",
+  "scope": "Bounded fixed-kinetics shared-pool intervention on twelve random preparation families, no new developmental histories, growth, division, mechanics or experimental fate map.",
+  "preparation": "Maintain the original positive3% gains from uniform initial GNRE/F through100, once per seed and method. At100 fork the exact same preparation into retained original gains versus gains one; use identical removal maps in both. This common-preparation withdrawal differs from the reviewer pulse-withdrawn-at10 forecast and isolates ongoing exposure after removal.",
+  "selection": "N-dominant uses the existing fixed normalized G<=0.1,N>=0.8 region. Remove every endpoint N-dominant cell. Matched control removes the same number of coactive cells (G>=0.25,N>=0.25), lowest original cell indices first. Untouched removes none. Keep survivor order by original indices. Record late-preparation band changes and untouched drift; do not assume exact equilibrium.",
+  "attributes": "Keep each surviving GNRE vector and reception gain exactly; do not recenter, rescale, relabel, add noise or redraw after removal. Withdrawn branches instead set every active gain to one at100. No reception/cloning changes in other branches.",
+  "pool_law": "Each cell contributes unit shared-pool capacity. Removing k cells removes k units of well-mixed fluid at concentrationF100, so capacity16->16-k and extracellular ligand amount drops by k*F100, with continuous concentration. This is an explicit model intervention law, not a fitted physical ablation protocol.",
+  "budget": "Carry cumulative productionP and lossD unchanged. Save removed amountR=k*F100 once. After the intervention require n_survivor*F -16*F_initial -P +D +R=0. UntouchedR=0. No reset of budgets or hidden dilution.",
+  "readout": "New replacement IDs were not N-dominant immediately after removal and are N-dominant at every sampled time280-300. Report newN/k_removed for remove_N, initial/final/late four-band counts, full GNRE/F and each cell map. Compare newN among the same survivor IDs with the matching untouched branch to remove continued-formation drift.",
+  "fraction_readout": "Original fractionr/16 differs from replacement ratio. Target stableN count is n_survivor*r/16; nearest-count restoration means distance<=0.5+1e-12, with r>0. Report raw count errors and initial/final fraction errors as well. A within-half-cell descriptive criterion is not biological proportion regulation.",
+  "controls": "Both methods at every seed, policy and arm; two reused qualified zero-cue endpoints plus new homogeneous100-300 continuations. No local ring, more amplitudes, delayed cue, recentering or alternative pool law in this matrix.",
+  "infeasibility": "If r=0, keep the preparation in all counts, removal maps are empty and replacement ratio is null/ineligible. If fewer thanr coactive cells remain or fewer than4 survive, stop with an explicit feasibility failure before follow-up; do not silently drop a seed or change removal count.",
+  "prior_exposure": "Reviewer explored persistent3% shared seeds11001-11003 with one BDF setting: at100 N counts6,4,4 and after selective removal with retained gains newN3,0,1. Those forecasts are known. Its withdrawn-at10 preparation is not our common-preparation withdrawal control. All early cue/size/timing results and gain rules are known.",
+  "primary_variant": "BDF",
+  "new_preparation_integrations": 24,
+  "new_follow_integrations": 146,
+  "new_integrations": 170,
+  "reused_zero_endpoints": 2,
+  "represented_preparations": 26,
+  "represented_followups": 146,
+  "limits": {
+    "normalized_path": 1e-07,
+    "positive_log_path": 1e-05,
+    "log_floor": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "uniformity": 1e-08
+  },
+  "inference": "Twelve paired random preparation families are the units; cells, methods and six branches are nested. Report every seed and ineligible preparation. Method paths, deletion maps and final/late state readouts must agree. No threshold, curve or biological observation map is fitted.",
+  "stop_rule": "One fixed shared3% cohort and six matched forks only. Preserve failures. No added dose, seed, duration, gain recentering, ligand law, precision, root-finding, fitting, growth/division or follow-up after inspection.",
+  "parent_pins": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16/registration.json": "bf7d4b99fb3c8bb4f9dcf6a2f5cc917879faf449fb8c7ba7707b5e061b2085e0",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16/result.json": "99ccf7a6ec268f738cf7459a6c868a6e6b8bd1f9c345d1ee4d968fe63cfa89a6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16/independent_audit.json": "44fb928554e1c853bd45b426056942c4b191ec84562d920e48bb0dc6ccc8e44d",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/verification.json": "671076817f80bba3a890dba233bb99d83c67040407e7fa7862b37231500a7f4e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/cue-timing-audit-correction-v1/verification.json": "2818c1357833cb05663edaf84f312ee589beaf028ff9448f56bcb0f14bf72d8f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/cue-timing-audit-correction-v1/independent_audit.json": "ecb832838ae8c1501cd2d33745b5614612acc1d06c606fae0791c7fbd1c78a96",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/cue-timing-audit-correction-v1/audit_correction.json": "1a48f46a4f3491817930a2e84d36040ee24b99d46b12196f93221a562083d2b9",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16/cases/well_mixed-a0000-szero-BDF-suffix.npz": "d4cdcac11fc11d96aaac3764f790eaecae6361df6bb9c1d75c927c91049f57d4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/formation-cell-number-v1/n16/cases/well_mixed-a0000-szero-Radau-suffix.npz": "46c774a0ce10bff2de7bed853f2e397fe34eb87c8ec7075c3a6e8e74518e633f"
+  }
+}

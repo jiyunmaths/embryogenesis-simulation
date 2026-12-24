@@ -1,0 +1,234 @@
+{
+  "protocol_version": "free-four-cell-clock-pilot-v1",
+  "question": "Do smaller prospective requested caps yield genuinely separated actual clocks with conservative mechanics/representation accounting?",
+  "scope": "Twelve standalone geometry probes nested within one engineered fixed-topology four-cell preparation; zero new developmental histories. A passing pilot is not full-trajectory convergence, force/settling/spatial qualification, exact parent continuation or biological validation.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/free-four-cell-interface-mesh-execution-followup-v1",
+  "parent_protocol_sha256": "29cec70763e5ea4f000055f19e3d17035019c0edcd36a0f0fb7ca1c3650c1f56",
+  "parent_config_sha256": "67e511c2d2263ece985b2ea5d221b4bded2999578a8208f4cb35b8f4f2845cc5",
+  "parent_config_file": "free_four_cell_interface_mesh_protocol.json",
+  "windows": {
+    "initial": {
+      "duration": 3.0,
+      "source_sample_time": 0.0,
+      "source_field": "initial_vertices"
+    },
+    "late": {
+      "duration": 2.0,
+      "source_sample_time": 170.0,
+      "source_field": "states[where(times==170)]"
+    }
+  },
+  "start_rule": "For each mesh, both clocks receive exactly the same pinned prepared initial or refined-donor T170 vertices, with original target volumes, parameters, IDs and connectivity. No donor/time substitution after outcomes.",
+  "accounting": "Standalone probes reset local clock, mesh count and cumulative map/work/area bookkeeping. Late probes are restarts from complete saved geometry, not exact resumes of the parent cumulative ledger. All original force and map acceptance formulas/limits are retained.",
+  "sample_interval": 0.25,
+  "maximum_steps": 10000,
+  "mesh_maximum_maps": 64,
+  "mesh_caps": {
+    "6": [
+      0.032,
+      0.016
+    ],
+    "9": [
+      0.008,
+      0.004
+    ],
+    "12": [
+      0.005,
+      0.0025
+    ]
+  },
+  "energy_fractions": [
+    0.01,
+    0.005
+  ],
+  "primary_gates": {
+    "actual_mean_timestep_ratio_minimum": 1.5,
+    "physical_work_relative_defect_maximum": 0.01,
+    "volume_relative_maximum": 1e-10,
+    "minimum_triangle_quality": 0.05,
+    "minimum_triangle_area_over_L_squared": 1e-10,
+    "minimum_edge_over_L": 1e-08,
+    "constraint_gram_condition_maximum": 10000.0,
+    "endpoint_volume_rate_absolute_maximum": 1e-11,
+    "endpoint_energy_identity_relative_defect_maximum": 1e-10,
+    "maximum_positive_energy_increment_over_initial_energy": 1e-12,
+    "maximum_common_snapshot_patch_surface_rms_over_L": 0.005,
+    "endpoint_patch_surface_rms_over_L": 0.002,
+    "all_pairs_must_pass_individually": true,
+    "mandatory_parent_numerical_checks": [
+      "finite_saved_states",
+      "local_energy_accounting",
+      "no_shape_projection",
+      "energy_nonincreasing",
+      "endpoint_volume_rate",
+      "endpoint_energy_identity",
+      "no_mesh_map_failure",
+      "cumulative_mesh_energy_initial",
+      "cumulative_mesh_energy_work",
+      "cumulative_mesh_patch_area"
+    ]
+  },
+  "diagnostics_only": [
+    "All original force, fitted-shape, settling and spatial-convergence requirements remain unqualified; short-window diagnostic values cannot replace full-panel gates.",
+    "Saved-frame floating BVH flags are reported, not silently repaired. They do not become a clock-only success criterion; map before/raw/after embedding remains mandatory.",
+    "Parent nonpassing numerical/shape results remain unchanged."
+  ],
+  "baseline_preconditions": [
+    "finite state",
+    "original targets and connectivity",
+    "four volume errors <=1e-10",
+    "closed manifold",
+    "triangle/edge quality guards",
+    "saved-start floating embedding zero; if invalid, fail closed with no snapshot substitution"
+  ],
+  "budget": {
+    "workers": 4,
+    "audit_workers": 2,
+    "start_method": "spawn",
+    "maximum_tasks_per_worker": 1,
+    "worker_rss_bytes": 1073741824,
+    "worker_as_bytes": 4294967296,
+    "total_rss_bytes": 6442450944,
+    "reserve_bytes": 17179869184,
+    "poll_seconds": 1.0,
+    "native_threads": 1,
+    "no_automatic_retry": true
+  },
+  "new_physical_paths": 12,
+  "new_developmental_histories": 0,
+  "physical_preparations": 1,
+  "cases": [
+    {
+      "case_id": "n6_initial_base",
+      "subdivisions": 6,
+      "mesh_index": 0,
+      "clock_index": 0,
+      "start_kind": "initial",
+      "source_sample_time": 0.0,
+      "duration": 3.0,
+      "dt": 0.032,
+      "energy_fraction": 0.01
+    },
+    {
+      "case_id": "n6_initial_refined",
+      "subdivisions": 6,
+      "mesh_index": 0,
+      "clock_index": 1,
+      "start_kind": "initial",
+      "source_sample_time": 0.0,
+      "duration": 3.0,
+      "dt": 0.016,
+      "energy_fraction": 0.005
+    },
+    {
+      "case_id": "n9_initial_base",
+      "subdivisions": 9,
+      "mesh_index": 1,
+      "clock_index": 0,
+      "start_kind": "initial",
+      "source_sample_time": 0.0,
+      "duration": 3.0,
+      "dt": 0.008,
+      "energy_fraction": 0.01
+    },
+    {
+      "case_id": "n9_initial_refined",
+      "subdivisions": 9,
+      "mesh_index": 1,
+      "clock_index": 1,
+      "start_kind": "initial",
+      "source_sample_time": 0.0,
+      "duration": 3.0,
+      "dt": 0.004,
+      "energy_fraction": 0.005
+    },
+    {
+      "case_id": "n12_initial_base",
+      "subdivisions": 12,
+      "mesh_index": 2,
+      "clock_index": 0,
+      "start_kind": "initial",
+      "source_sample_time": 0.0,
+      "duration": 3.0,
+      "dt": 0.005,
+      "energy_fraction": 0.01
+    },
+    {
+      "case_id": "n12_initial_refined",
+      "subdivisions": 12,
+      "mesh_index": 2,
+      "clock_index": 1,
+      "start_kind": "initial",
+      "source_sample_time": 0.0,
+      "duration": 3.0,
+      "dt": 0.0025,
+      "energy_fraction": 0.005
+    },
+    {
+      "case_id": "n6_late_base",
+      "subdivisions": 6,
+      "mesh_index": 0,
+      "clock_index": 0,
+      "start_kind": "late",
+      "source_sample_time": 170.0,
+      "duration": 2.0,
+      "dt": 0.032,
+      "energy_fraction": 0.01
+    },
+    {
+      "case_id": "n6_late_refined",
+      "subdivisions": 6,
+      "mesh_index": 0,
+      "clock_index": 1,
+      "start_kind": "late",
+      "source_sample_time": 170.0,
+      "duration": 2.0,
+      "dt": 0.016,
+      "energy_fraction": 0.005
+    },
+    {
+      "case_id": "n9_late_base",
+      "subdivisions": 9,
+      "mesh_index": 1,
+      "clock_index": 0,
+      "start_kind": "late",
+      "source_sample_time": 170.0,
+      "duration": 2.0,
+      "dt": 0.008,
+      "energy_fraction": 0.01
+    },
+    {
+      "case_id": "n9_late_refined",
+      "subdivisions": 9,
+      "mesh_index": 1,
+      "clock_index": 1,
+      "start_kind": "late",
+      "source_sample_time": 170.0,
+      "duration": 2.0,
+      "dt": 0.004,
+      "energy_fraction": 0.005
+    },
+    {
+      "case_id": "n12_late_base",
+      "subdivisions": 12,
+      "mesh_index": 2,
+      "clock_index": 0,
+      "start_kind": "late",
+      "source_sample_time": 170.0,
+      "duration": 2.0,
+      "dt": 0.005,
+      "energy_fraction": 0.01
+    },
+    {
+      "case_id": "n12_late_refined",
+      "subdivisions": 12,
+      "mesh_index": 2,
+      "clock_index": 1,
+      "start_kind": "late",
+      "source_sample_time": 170.0,
+      "duration": 2.0,
+      "dt": 0.0025,
+      "energy_fraction": 0.005
+    }
+  ]
+}

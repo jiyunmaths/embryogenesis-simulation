@@ -1,0 +1,17 @@
+{
+  "version": "identity-integration-battery-v1",
+  "registration_date_local": "2026-11-14",
+  "parent_manifest_sha256": "19e64c994c1c451f62f7f9fa1a157044eb3f001dc6b43242b0d371193c01ef6b",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-next-v1-relaunch1",
+  "fixed_panels": {
+    "moving_contacts": {"maximum_paths": 32, "new_zygote_histories": 0, "engineered_preparations": 1, "kinetic_fits": 0, "detailed_registration_required_before_production": true},
+    "unequal_partition": {"maximum_paths": 288, "preparations": [0, 1, 2, 3, 4, 5], "birth_time": 225, "capacity_fractions": [0.45, 0.55], "G_amount_fractions": [0.35, 0.65], "N_amount_fractions": [0.55, 0.45], "new_zygote_histories": 0, "detailed_registration_required_before_production": true},
+    "experimental_prediction": {"requires_all_four_justified_inputs": true, "maximum_integrations_if_still_missing_inputs": 0, "reserved_outcomes_opened": false},
+    "spatial_mechanics": {"saved_state_diagnostic": true, "analytic_reference_checks": true, "new_physical_candidate_requires_registration": true, "old_gates_unchanged": true},
+    "mechanical_division": {"requires_qualified_free_multicell_mechanics_and_transport": true, "fallback_to_prescribed_split_as_physical_division": false},
+    "fresh_zygotes": {"requires_qualified_integrated_mechanics_transport_and_physical_division": true, "relabel_old_histories_as_new": false}
+  },
+  "stopping_rules": ["Keep numerical failure separate from scientific negative outcome", "No post-outcome parameter, seed, partition, duration or threshold rescue", "Do not cross unresolved experimental or mechanics prerequisites", "Do not repeat the closed matched-history, established-state copying and reverse-instruction panels except as necessary matched controls"],
+  "output_base": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks",
+  "status_reports_separate_from_registration": true
+}

@@ -1,0 +1,56 @@
+{
+ "files": {
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/protocol.md": "40011f98dfb279c96bcf389d5ab7a6b4d321d770146dd381ee57c435af555551",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/run.py": "db52200e31830bd64dd8f6f90577c782bbf1def5260cb49a006a59bcab9772fc",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/geometry.py": "0d45959d5fb30b3cd032a4274228a7f7397c09b16533ab96ab8569148885664f",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/walls.py": "b20994ccc2e28521da906046cf79b10f24433468eb1170c65fd21142a986784f",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-mobile-rim/hydraulics.py": "23f7b048718192873d8e4c2cb2ac764d0bdc614f99c594e0e27b11e2629fa485",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-shape-readiness/fixture.py": "7ab76845cf64b6b5b282e09c25cf0d78190b98a482031fd72f431bb98168315d",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-shape-readiness/common.py": "12b3f45bf786f6dd24a5831a2ebd7c26affe87e580c9512b4be6cccc444b86d9",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/embryo/vertex_doublet.py": "c85c695ead9a233e1b44f802386f4276f52706f407ab039d4ab4f44a01a2ba87"
+ },
+ "levels": [
+  [
+   "coarse",
+   8,
+   0.004,
+   0.1
+  ],
+  [
+   "middle",
+   16,
+   0.002,
+   0.05
+  ],
+  [
+   "fine",
+   32,
+   0.001,
+   0.025
+  ],
+  [
+   "clock",
+   32,
+   0.0005,
+   0.0125
+  ]
+ ],
+ "modes": [
+  "mobile",
+  "pinned",
+  "mirror",
+  "subthreshold",
+  "blocked"
+ ],
+ "traces": [
+  "positive",
+  "negative",
+  "reverse",
+  "zero"
+ ],
+ "conditions": "24 Pa normal, 3 Pa subthreshold, \u00b11 Pa axial head, 1\u20137 s pulse, 4 s reversal, 14 s endpoint",
+ "python": "3.12.10",
+ "numpy": "2.4.0",
+ "scipy": "1.16.3",
+ "numba": "0.68.0"
+}

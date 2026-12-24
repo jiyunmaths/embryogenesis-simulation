@@ -1,0 +1,15 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/common-ligand",
+  "parent": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/daughter-response/worker-recovery",
+  "duration": 12.0,
+  "interval": 0.025,
+  "dense_interval": 0.003125,
+  "input_strides": [1, 2],
+  "late_window": 1.0,
+  "max_step": 0.025,
+  "workers": 8,
+  "tolerances": {"original": [1e-9, 1e-11], "tighter": [1e-10, 1e-12]},
+  "limits": {"solver_log": 1e-5, "replay_log": 0.001, "input_refinement_log": 0.001, "interpolation_log": 0.001, "source_clock_log": 0.01},
+  "effect_floor": 0.01,
+  "numerical_factor": 5.0
+}

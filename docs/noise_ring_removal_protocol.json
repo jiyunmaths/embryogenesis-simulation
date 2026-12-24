@@ -1,0 +1,99 @@
+{
+  "version": "noise-ring-removal-v1",
+  "question": "On the local ring, after the N-dominant cells of a noise-formed population are removed and the ring closes, do surviving cells convert toward the pre-removal N-dominant fraction, and do the conversions sit next to the removed cells?",
+  "scope": "Local ring, 16 cells, published kinetics, the noise law and seed of noise-formation-v1. No imposed cue, fitted parameter, division, mechanics or experimental outcome. System size uncalibrated.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "noise": {
+    "law": "dX=(p-d)dt+sqrt((p+d)/omega)dW for X in G,N,R with p production and d first-order loss; ERK activity and ligand deterministic; negative values set to zero and counted",
+    "pairing": "identical standard-normal increments across omega levels, contexts and the two step sizes",
+    "choice": "levels fixed from order-of-magnitude reasoning (stationary relative spread roughly 1 to 12 percent) before any stochastic circuit run"
+  },
+  "omega_levels": [
+    300,
+    100
+  ],
+  "populations": 96,
+  "seed": 20261111,
+  "fine_step": 0.0025,
+  "removal_time": 100.0,
+  "duration": 300.0,
+  "readout_times": [
+    200.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "count_interval": 1.0,
+  "minimum_survivors": 4,
+  "branches": {
+    "untouched": "continue",
+    "remove_N": "remove every cell N-dominant in the window-averaged bands at time 100",
+    "remove_coactive": "remove the same number of coactive cells, lowest index first (position not matched to the N-dominant cells)",
+    "remove_N_noise_off": "as remove_N with noise set to zero after removal"
+  },
+  "removal_law": "Each cell has unit ligand capacity. A removed cell leaves with its own ligand. The ring closes: the nearest living cells on either side of a gap become neighbours through one edge of conductance 0.0825. Survivor states and ligand are untouched at the removal instant. All branches use the same noise increments per cell.",
+  "readouts": "As noise-removal-v1, plus: new N-dominant survivors split by the number of removed immediate neighbours in the original ring (0, 1, 2) and by ring distance to the nearest removed cell (1, 2, 3 or more), each against the same cells in the untouched branch; new G-dominant survivors; adjacent N-dominant pairs before removal against the count expected under random placement.",
+  "eligibility": "Main readouts: populations with at least one N-dominant cell at 100 and at least 4 survivors. Coactive-control readouts: the subset that also has a full coactive match (lowest index first). Parent run gives 94 and 92 at system size 300, 96 and 40 at system size 100. Others counted and excluded.",
+  "decision": {
+    "recruitment": "reported if the paired excess of new N-dominant survivors over the same cells in the untouched branch exceeds two standard errors",
+    "restoration": "restored if the mean recovery ratio at 300 is at least 0.8, partial if between 0.2 and 0.8, absent below 0.2; overshoot counted separately",
+    "locality": "reported as local if, across eligible populations having both kinds of survivor, the fraction newly N-dominant among survivors that had a removed immediate neighbour exceeds the fraction among those that had none by more than two standard errors at time 300",
+    "noise_dependence": "conversions in the noise-off branch are reported",
+    "coactive": "the matched coactive removal reports whether original N-dominant cells revert and how many other cells convert, against the same cells untouched"
+  },
+  "forecast": "From noise-formation-v1 (ring fractions and the clamped control) and the two shared-pool studies, no ring removal run: a gap leaves former neighbours of N-dominant cells in low ligand, so I expect recovery ratio at 300 of 0.8 or more at both sizes with some overshoot, conversions concentrated next to removed cells at system size 300 and less clearly at 100, and some conversions with noise off at both sizes. I expect fewer adjacent N-dominant pairs before removal than random placement gives.",
+  "limits": {
+    "fine_coarse_fraction": 0.03,
+    "preparation_match": 1e-12
+  },
+  "parent": {
+    "arrays": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-formation-v1/arrays.npz",
+    "arrays_sha256": "209dd39916ede3ddcd14cbff870ac9c342e79950b0adaefdf7559204a4aa6bc5"
+  },
+  "stop": "One run. No added level, horizon, branch or criterion after outcomes. Failures are reported.",
+  "edge_conductance": 0.0825,
+  "level_choice": "System size 1,000 is omitted because only 27 of 96 ring populations have an N-dominant cell at time 100 (2.1% of cells) in noise-formation-v1. Levels 300 and 100 were fixed from that parent run alone."
+}

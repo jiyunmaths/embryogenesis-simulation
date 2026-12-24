@@ -1,0 +1,123 @@
+{
+  "version": "noise-enclosure-numerics-v1",
+  "scope": "Conditional numerical study: first 24 original indices eligible at both omega levels; common saved time-100 states/sites. No prep refinement, new developmental histories, fitting or biological calibration.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "omega_levels": [
+    300,
+    100
+  ],
+  "populations": 96,
+  "seed": 20261111,
+  "fine_step": 0.0025,
+  "duration": 300.0,
+  "readout_times": [
+    200.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "count_interval": 1.0,
+  "parent": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-ring-enclosure-v1",
+    "hashes": {
+      "registration.json": "809c1dfa69796d39a6d28be7fb87cbcffbaf95940877c177391280f7717aac2b",
+      "result.json": "dc56187cb231380fd5e974246aa97b5628e11d32de2b5ea9878862b72c6af0dd",
+      "fine.npz": "fd17f0ccffce00f64e7d9ef23b16b3f80346c87b38253d21a67aa7e0257095f0"
+    }
+  },
+  "stop": "One fixed matrix. No added subset, seeds, noise levels, policies, horizons, thresholds, timesteps or gates after outcomes. Failure remains failure.",
+  "edge_conductance": 0.0825,
+  "insertion_time": 100.0,
+  "added_seed": 20261114,
+  "question": "Does enclosure persist under conditional timestep refinement and declared boundary-policy sensitivity, from identical saved preparations?",
+  "branches": {
+    "untouched": "continue",
+    "enclosed": "insert a copy of the host (state and ligand) on each side of the host, making a run of three with the host in the middle",
+    "one_side": "insert one copy between the host and its right neighbour and the other at the apart site",
+    "coactive_both_sides": "insert a copy of the coactive donor on each side of the host"
+  },
+  "decision": {
+    "numerical": "Require parent replay, fixed starts/maps, physical bounds, finite arrays, ligand/transport budgets, and finest two clip fraction/mean host G/N agreement.",
+    "boundary": "Report reflection sensitivity separately under the same fraction/mean host limits. Does not validate either boundary physically.",
+    "effect": "At 300, enclosed minus one-side host loss >=0.25 and untouched/coactive control loss <=0.125 at every level/variant. Not a biological fate or regulation criterion.",
+    "replication": "24 paired reused stochastic preparation families; all levels, variants, cells and branches nested."
+  },
+  "limits": {
+    "parent_replay": 1e-12,
+    "fixed_start": 0.0,
+    "relative_ligand_budget": 1e-10,
+    "transport_sum": 1e-12,
+    "fraction_difference": 0.125,
+    "mean_normalized_host_GN_difference": 0.05,
+    "minimum_enclosed_minus_one_side": 0.25,
+    "maximum_control_host_loss": 0.125
+  },
+  "subset_rule": "Ascending original indices with all three sites nonnegative at both omega levels; first 24. Never select by post-intervention outcome.",
+  "subset_size": 24,
+  "bridge_seed": 2026111201,
+  "variants": {
+    "clip_h": {
+      "factor": 1,
+      "boundary": "clip"
+    },
+    "clip_h2": {
+      "factor": 2,
+      "boundary": "clip"
+    },
+    "clip_h4": {
+      "factor": 4,
+      "boundary": "clip"
+    },
+    "reflect_h4": {
+      "factor": 4,
+      "boundary": "reflect"
+    }
+  },
+  "coupling": "Preserve original full 96-population host/added PCG64 streams at h=0.0025; Brownian bridges split increments. Same bridges across levels, branches and policies.",
+  "boundary_sensitivity": "Reflect negative G/N/R proposals at h/4 versus clipping. ERK projection unchanged. A different boundary policy, not an independent solver or calibrated molecular law.",
+  "storage": "Full states/ligand every unit; original right-endpoint ten-unit windows at 200/300; per-cell/component boundary counts and corrections; ligand production/loss budgets.",
+  "prior_exposure": "Full parent outcomes known. Conditional qualification on a deterministic pre-intervention subset, not independent prediction; formation itself is not refined."
+}

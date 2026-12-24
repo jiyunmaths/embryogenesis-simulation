@@ -1,0 +1,90 @@
+{
+ "version": "noise-gain-map-v1",
+ "registered_by": "Claude session, 24 November 2026, after the user's 'Yes, register it'. Running needs a separate go-ahead. Pins: archive/study-launches/2026-11-24-noise-gain-map/registration_pins.json.",
+ "design_record": "docs/noise_gain_map_protocol_DRAFT.md. Build record, limit change and rule choices: docs/noise_gain_map_build_notes.md. Where they differ, this file and the runner decide.",
+ "question": "With the same ERK gains and fresh noise, does a cell take the same fate again? Measured over noise strength and gain spread for three kinetics, separating which cells take a fate (gain share S) from how many do (composition V).",
+ "status": "Simulation only. Conditional on Omega and gain spread, both uncalibrated. Not blind: the same circuit, start state and noise law as commitment-speed-v1.",
+ "design": {
+  "circuit": "Published parameters, A = 0, 16-cell shared pool, all cells at the published coexpressing state (G 0.960, N 1.501, F 0.0585). Kinetics switch at t = 0 and stay switched.",
+  "kinetics": "none; Kin2 x0.5; vsn1 x2.",
+  "omega": "25, 100, 400 (noise variance scales as 1/Omega).",
+  "gain_cv": "0, 0.05, 0.10, 0.20; lognormal with mean 1, fixed per cell for the run.",
+  "batches": "36 batches. 48 histories each = 6 gain vectors x 8 noise replicates (history h uses vector h // 8). Seed 20261205: gain stream [seed, 1, vector] (same normals at every CV), noise stream [seed, 7, history, cell], shared by every batch. Pilot seed 20261206.",
+  "integration": "high_both_progenitor.Batch unchanged, fine step and paired doubled step, noise to t = 60, noise-off tail to t = 300. Sampled every 0.125 units to t = 60, then every unit.",
+  "classes": "N, G, coactive, other from the published bounds. Fate = class at t = 300, fine level.",
+  "gain_share": "S: two-way (cells x replicates) ANOVA intraclass correlation of the N and G indicators; mean squares pooled over the six vectors and both indicators, replicate effect removed. 0 = chance, 1 = gain. Undefined when nothing varies within a vector.",
+  "composition": "V: variance (ddof 1) of the N count over the 8 replicates of a vector / binomial variance at that vector's N fraction; mean over vectors with fraction in [0.1, 0.9]; undefined if none.",
+  "reported_only": "S at t = 60, gain AUC, both-lineage fraction, T90, share of cells whose final lineage differs from their first. Coarse-level verdicts."
+ },
+ "items": {
+  "I1": "vsn1 x2, Omega 100, CV 0.10: S >= 0.50.",
+  "I2": "Kin2 x0.5, Omega 100, CV 0.10: S <= 0.35.",
+  "I3": "At Omega 100, CV 0.10: S(none) > S(Kin2 x0.5).",
+  "I4": "Omega 100, CV 0.05: S <= 0.50 in all three kinetics.",
+  "I5": "Within each diagonal (CV, Omega) = (0.05,100)/(0.10,25); (0.05,400)/(0.10,100)/(0.20,25); (0.10,400)/(0.20,100) the range of S is <= 0.15, all three diagonals, in the same kinetics, for at least two kinetics.",
+  "I6": "Kin2 x0.5, CV 0: >= 2 N and >= 2 G at t = 300 in >= 75% of histories at every Omega.",
+  "I7": "vsn1 x2, CV 0, Omega 400: the same in >= 75%.",
+  "I8": "none, CV 0, Omega 400: the same in <= 25%.",
+  "I9": "Omega 100, CV 0.10: V <= 0.5 in all three kinetics.",
+  "I10": "CV 0.10: S at Omega 400 > S at Omega 25 in all three kinetics.",
+  "checks_pass": "Every check below holds.",
+  "availability": "An item that needs an undefined S or V fails. Lines include their edges except I3 and I10, which are strict."
+ },
+ "interpretation_fixed_before_outcomes": {
+  "point": "At a given kinetics, Omega and CV > 0: S >= 0.65 gain decides which cells; S <= 0.35 chance decides; between is mixed. No statement about the embryo.",
+  "I6_and_I7": "Noise breaks the symmetry without any pre-set difference across the tested noise range, in these two kinetics.",
+  "I8_with_I6_or_I7": "In the weak-noise limit the switch, not noise alone, breaks the symmetry.",
+  "I5": "Holds: CV x sqrt(Omega) is the one number to measure. Fails: gain spread and noise strength must be measured separately.",
+  "I9": "Holds: the shared pool holds the count. Fails: the count is not held steady at that point in every kinetics.",
+  "I1_and_I2": "Kinetics-dependent: no single reading of the circuit; how the coexpressing state is lost decides how much chance matters.",
+  "I3_I4_I10": "Reported as holding or failing.",
+  "scope": "No outcome identifies a molecule, calibrates Omega, or tests the embryo. Sister-cell fate agreement would be a future embryo test; none is predicted here.",
+  "any_check_fails": "Unqualified: item outcomes are reported and do not count."
+ },
+ "checks": {
+  "inputs": "input_sha256 equal, else the run refuses",
+  "complete": "36 batches, 4 references, 1 replay",
+  "start": "residual <= 1e-10; both modes decay; class coactive",
+  "budget": "<= 1e-10",
+  "projection": "hit fraction <= 0.05; normalised rate <= 0.005",
+  "constant_tail": "classes constant over the last 101 samples, every batch, both levels",
+  "fine_coarse": "class fractions at t = 300 and t = 60 within 0.03; mean G and N within 0.03 of published bounds",
+  "reference": "four noise-off runs (each kinetics at CV 0.20, none at CV 0): Euler against BDF at t = 300 <= 2e-3 and end classes equal; class agreement >= 0.99; coarse/fine error ratio 1.7 to 2.3 when fine error > 1e-4; BDF against Radau <= 1e-6 with success",
+  "null_share": "|S| <= 0.08 in every CV-0 batch where defined, both levels",
+  "replicate_gains": "gains equal within a vector, different between vectors",
+  "normals_shared": "one set of standardised normals underlies every CV and Omega",
+  "replay_identity": "commitment-speed-v1 main arm, histories 0-1, reproduced bitwise at full length",
+  "two_implementations": "gain share equal to 1e-12 in two implementations, every batch, both levels"
+ },
+ "forecast_probabilities": {
+  "I1": 0.8,
+  "I2": 0.75,
+  "I3": 0.8,
+  "I4": 0.6,
+  "I5": 0.4,
+  "I6": 0.5,
+  "I7": 0.8,
+  "I8": 0.85,
+  "I9": 0.5,
+  "I10": 0.9,
+  "checks_pass": 0.88
+ },
+ "forecast_scoring_notes": "Brier over 11 entries, set in the draft and unchanged. I1-I4 and I9 lean on the post hoc reading of commitment-speed-v1 disclosed below; I5, I6, I8 and I10 are fresher. Entries are not independent. Scorer: archive/study-launches/2026-11-24-noise-gain-map/design/score_noise_gain.py.",
+ "pre_registration_disclosures": [
+  "Seen before drafting: commitment-speed-v1 fate-pattern correlations (b with c: 0.69 none, 0.39 Kin2 x0.5, 0.76 vsn1 x2; a with b: 0.14, 0.42, 0.26), N-count variance ratios and both-lineage fractions at Omega 100. The S forecasts come from a latent-score heuristic applied to these.",
+  "Null limit for S raised from 0.06 to 0.08 at build, from a toy with exchangeable cells (design/null_share.py), before registration and not from simulation output.",
+  "Numerical pilots on seed 20261206 (seven batches at full length, gate values only; all gates passed) and, at design stage, seed 20261129 histories 950-953 (four batches, gate values only). The other 29 batches have not been integrated. No trajectory on seed 20261205 exists.",
+  "A soft data reading suggests Omega above about 18 to 43, so Omega 25 may be too noisy.",
+  "I have twice set forecasts from a pilot statistic that did not mean what I assumed; S is checked against a null for that reason.",
+  "Codex ran candidate1-subsets and subset-kinetics-withdrawal studies after the draft; I have not read their assessments."
+ ],
+ "limits": "One circuit, one start state, 16 cells, no division or geometry. Gains fixed for life; noise stops at t = 60. Six gain vectors and eight replicates per batch. Batches share noise streams and normals, so they are not independent. Kinetics other than these three are not covered.",
+ "not_used": "Late Saiz data, NG-1/3 arrays, NG-6, embryo movies. No time conversion enters any item.",
+ "input_sha256": {
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-launches/2026-11-23-commitment-speed/design/speed_scan_random.json": "9159e837cba7db7692ce80c6657c1dbee708ba6d337661830b6821a544f1c158",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/commitment-speed-v1/cases/kin2x0.5-b-main.npz": "17bf7e22d96812125ca9f3214b5c7224c66ec68ca8f33b63b49188ed1e4e995d"
+ },
+ "resources": "CPU only, nice 19, 4 workers, one thread each, no GPU, about 25 to 35 minutes; timeout 4 h.",
+ "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES= PYTHONPATH=. timeout 4h nice -n 19 python -m benchmarks.stage_response.noise_gain_map --mode run --output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-gain-map-v1 --workers 4",
+ "stop": "One run. No change to grid, estimator, items, thresholds, checks or forecasts after this file. Failures are kept and reported. If the output folder already exists (another session), score that run only if its protocol hash equals this file's, and do not rerun."
+}

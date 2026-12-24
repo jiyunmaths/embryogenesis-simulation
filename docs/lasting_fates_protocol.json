@@ -1,0 +1,120 @@
+{
+ "version": "lasting-fates-v1",
+ "registered_by": "Claude session, 26 November 2026, after the user's 'Yes, register it'. Running needs a separate go-ahead. Pins: archive/study-launches/2026-11-25-lasting-fates/registration_pins.json.",
+ "design_record": "docs/lasting_fates_protocol_DRAFT.md. Build record: docs/lasting_fates_build_notes.md. Calibration behind the grid: docs/noise_strength_calibration.md. Where they differ, this file and the runner decide.",
+ "question": "With intrinsic noise kept on from t = 0 to 600 at calibrated strength (Omega 25 to 100, gain CV 0 to 0.30), do formed N and G fates last across a day (7.25 units at the 2.3 h clock) and for hundreds of units, or do cells keep swapping? Does slow (coloured) noise at matched variance switch cells more than white noise?",
+ "status": "Simulation only. Maintenance under fixed kinetics, not commitment. Omega window from a desk calibration on stem-cell data with secondary sources. L1, L5 and L9 are nearly predetermined by a pilot on another seed (disclosed).",
+ "design": {
+  "base": "noise-gain-map-v1 circuit, published start state, kinetics switch at t = 0, gain vectors (6 x 8 replicates = 48 histories), noise stream [seed, 7, history, cell], paired steps 0.00125 / 0.0025, class bounds; integrator high_both_progenitor.Batch imported unchanged.",
+  "grid": "Kinetics none, Kin2 x0.5, vsn1 x2; Omega 25, 50, 100; gain CV 0, 0.15, 0.30; white noise: 27 batches. Coloured arm: each kinetics at Omega 25, CV 0.15: 3 batches. 30 in all.",
+  "time": "Noise on from t = 0 to 600 in every batch. Classes every 0.125 units, levels every unit. Window t = 200 to 600, fine level.",
+  "coloured": "Fine input c*sqrt(dt)*eta_k, coarse c*sqrt(2dt)*(eta_2j + eta_2j+1)/2; eta_{k+1} = a*eta_k + sqrt(1-a^2)*z_k with a = exp(-dt/tau_c), tau_c = 4.72/2.1 = 2.248 units, c = sqrt((1+tau_c)/(2 tau_c)) = 0.8500 (linear-response variance equal to white; low-frequency power 3.25 x white); z the registered stream, eta_0 from stream [seed, 9, history, cell].",
+  "seed": "20261215 (no trajectory exists at registration). Replay on 20261205."
+ },
+ "quantities": {
+  "label": "Last of N or G visited, carried through other classes; a switch is a change of label; becoming labelled is not a switch.",
+  "r": "Switches per labelled cell (labelled at t = 200) per 100 units in the window, with exact Poisson 90% interval.",
+  "P24": "Over sample times t in [200, 592.75], share of labelled (cell, t) pairs whose label at t + 7.25 (58 samples) equals the label at t.",
+  "K400": "Share of cells labelled at t = 200 with the same label at t = 600.",
+  "dN": "Mean over histories of |N fraction at 600 - N fraction at 200|."
+ },
+ "items": {
+  "L1": "none, Omega 25, CV 0.15: P24 >= 0.99",
+  "L2": "none, Omega 25, CV 0: P24 >= 0.99",
+  "L3": "Kin2 x0.5, Omega 25, CV 0.15: P24 >= 0.99",
+  "L4": "vsn1 x2, Omega 25, CV 0.15: P24 >= 0.99",
+  "L5": "none, Omega 25, CV 0.15: K400 >= 0.90",
+  "L6": "CV 0.15: r at Omega 25 > r at Omega 100 in all three kinetics (a tie fails)",
+  "L7": "Omega 25, CV 0.15: coloured r >= 2 x white r in >= 2 of 3 kinetics; where white has no switch, >= 3 coloured switches",
+  "L8": "Omega 25: r at CV 0.30 <= r at CV 0 in all three kinetics",
+  "L9": "none, Omega 25, CV 0.15: dN <= 0.05",
+  "L10": "every white batch: P24 >= 0.98",
+  "edges": "Comparisons allow 1e-12 at the line. Items on the fine level; coarse-level items reported."
+ },
+ "interpretation_fixed_before_outcomes": {
+  "L1_and_L5_hold": "Once formed, fates in the published circuit last across a day and for hundreds of units at calibrated noise: maintenance is not the gap. No statement about commitment or embryos.",
+  "L1_fails": "The published circuit cannot hold fates at calibrated noise; this conflicts with lineage restriction reported for the late blastocyst and makes maintenance the first gap.",
+  "L2_vs_L1": "Whether gain spread is needed to hold fates as well as to place them.",
+  "L3_L4": "A difference from L1 says the kinetic route changes maintenance.",
+  "L7_holds": "White noise at matched variance understates switching; later noise studies need coloured noise or an mRNA step.",
+  "L7_fails": "White noise is adequate for maintenance at this Omega; not settled for other questions.",
+  "zero_switches": "A point with no switch is reported with its 90% upper bound, not as zero.",
+  "not_qualified": "Nothing counts; outcomes reported as unqualified.",
+  "low_brier": "A low Brier score is not a success: L1, L5 and L9 are nearly predetermined by the pilot."
+ },
+ "reported_only": "r with Poisson 90% intervals everywhere; N->G and G->N counts; formation times; P24, K400, dN everywhere; end class fractions; coarse-level readouts and items; coloured against white at all three kinetics; white and coloured hit fractions.",
+ "checks": {
+  "inputs": "input_sha256 equal, else the run refuses",
+  "complete": "30 batches with 48 histories, 4 references, 1 replay",
+  "no_failed_job": "no batch, reference or replay raised",
+  "start": "residual <= 1e-10; both modes decay; class coexpressing",
+  "budget": "<= 1e-10",
+  "projection": "hit fraction <= 0.10 on white batches (both levels; changed from 0.05 before registration); normalised projection rate <= 0.005 on every batch; coloured hit fraction reported",
+  "fine_coarse": "class fractions at t = 200 and 600 within 0.03; mean G and N at t = 200 and 600 within 0.03 of published bounds",
+  "eta": "every coloured batch: mean square of eta within 0.02 of 1; autocorrelation at 225 samples (2.25 units) within 0.02 of exp(-1.0009); over all histories, cells and variables, every 8th fine step, whole run",
+  "replicate_gains": "gains equal within a vector, different between vectors",
+  "normals_shared": "one set of standardised normals underlies every CV",
+  "replay_identity": "seed 20261205, none, Omega 100, CV 0.10, 48 histories: first 60 units equal noise-gain-settled-v1 Part A's saved classes (every 0.125), levels (every unit), times and gains bitwise",
+  "reference": "noise_gain_map.reference unchanged (four noise-off runs): Euler against BDF endpoint <= 2e-3 and end classes equal; class agreement >= 0.99; order ratio 1.7 to 2.3; BDF against Radau <= 1e-6",
+  "two_implementations": "r, P24, K400, dN equal to 1e-12 in the vectorised and loop implementations, every batch",
+  "seed": "output directory created fresh (refuses if it exists)"
+ },
+ "forecast_probabilities": {
+  "L1": 0.93,
+  "L2": 0.8,
+  "L3": 0.75,
+  "L4": 0.85,
+  "L5": 0.85,
+  "L6": 0.7,
+  "L7": 0.6,
+  "L8": 0.55,
+  "L9": 0.85,
+  "L10": 0.65,
+  "checks": 0.8
+ },
+ "forecast_scoring_notes": "Brier over L1-L10 in the runner and the independent scorer (archive/study-launches/2026-11-25-lasting-fates/design/score_lasting_fates.py); the checks forecast is scored separately.",
+ "pilot_disclosed": "Seed 20261206, none, CV 0.15, 8 histories, noise to 300: formation t = 9 to 14 (Omega 25), 14 to 18 (100); 2 switches in 128 labelled cells over t = 150 to 300 at Omega 25 (0.010 per cell per 100 units), none at 100; 24 h label agreement 0.999 and 1.000.",
+ "pre_registration_disclosures": [
+  "Omega 12.5 dropped after a feasibility probe (Kin2 x0.5 hit fraction 0.056).",
+  "Hit limit raised from 0.05 to 0.10 after feasibility, before registration.",
+  "Hit limit applied to white batches only after the full-length feasibility run: coloured hit fraction 0.216 with projection rate 7e-4 (a quarter of white's); slow noise holds off-state levels at zero for stretches.",
+  "Draft check 'forced to white reproduces bitwise' replaced at build (cannot hold); covered by the eta gate and tests.",
+  "The Omega window rests on stem-cell data and some secondary sources; no ICM absolute counts and no GATA6 half-life were found."
+ ],
+ "limits": {
+  "start_residual": 1e-10,
+  "budget": 1e-10,
+  "fine_coarse_band_fraction": 0.03,
+  "fine_coarse_mean_GN": 0.03,
+  "projection_hit_fraction": 0.1,
+  "normalized_projection_rate": 0.005,
+  "reference_endpoint": 0.002,
+  "reference_class_agreement": 0.99,
+  "reference_order": [
+   1.7,
+   2.3
+  ],
+  "reference_solver": 1e-06,
+  "eta_variance": 0.02,
+  "eta_autocorrelation": 0.02
+ },
+ "lines": {
+  "P24": 0.99,
+  "K400": 0.9,
+  "dN": 0.05,
+  "P24_all": 0.98,
+  "colour_factor": 2.0,
+  "colour_min": 3
+ },
+ "not_used": "Late Saiz data, NG-1/3 arrays, NG-6, embryo movies.",
+ "input_sha256": {
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-launches/2026-11-23-commitment-speed/design/speed_scan_random.json": "9159e837cba7db7692ce80c6657c1dbee708ba6d337661830b6821a544f1c158",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/commitment-speed-v1/cases/kin2x0.5-b-main.npz": "17bf7e22d96812125ca9f3214b5c7224c66ec68ca8f33b63b49188ed1e4e995d",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-gain-settled-v1/A/cases/none-O100-CV0.10.npz": "423accb597f93aed19a3e05496fe27caa27e21019830c7660ada55a7250c1693",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/docs/noise_gain_settled_protocol.json": "c2aa4828cda7edab6cac36029842ca0e68391f63c343facb7c017f864ca97344"
+ },
+ "resources": "CPU only, nice 19, 4 workers, one thread each, no GPU; about 50 minutes (feasibility 384-396 s per batch with 4 in parallel); timeout 5 h. Check the load before launch.",
+ "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES= PYTHONPATH=. timeout 5h nice -n 19 python -m benchmarks.stage_response.lasting_fates --mode run --output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/lasting-fates-v1 --workers 4",
+ "scoring_command": "PYTHONPATH=. python archive/study-launches/2026-11-25-lasting-fates/design/score_lasting_fates.py /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/lasting-fates-v1",
+ "stop": "One run. No change to seed, length, items, lines or limits after any outcome. A failed check is reported, not rescued."
+}

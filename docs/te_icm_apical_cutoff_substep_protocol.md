@@ -1,0 +1,3 @@
+# Bracket low YAP before the first saved 16-cell sample
+
+This secondary ladder uses the same model, times, histories, and monitored daughters as the primary sampled-assay ladder. It scores any positive-length paired exact-16 interval under the held-polarity YAP interpolation. In particular, the model reaches 16 cells at t = 6.75, before its first saved exact-16 sample at t = 6.78125. The fixed-geometry projection from the 28% traces puts the crossing at the start of the 16-cell stage between 0.3275 and 0.3339 across earlier-born daughters. Test live fractions 0.325, 0.3275, 0.3325 and 0.335 to bracket this substep outcome. Use the same driver with these doses registered in a separate output directory.

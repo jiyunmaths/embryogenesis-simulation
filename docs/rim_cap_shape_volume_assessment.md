@@ -1,0 +1,33 @@
+# Shape–volume and three-mesh moving-cap diagnostic
+
+The independent saved-frame audit confirms the reported paths and comparisons. The finer-resolution result strengthens the earlier failed response-relative mesh screen. For the tested short interval, the paired response to a volume-preserving change of shape grows in magnitude as the mesh is refined. Uniform volume scaling produces a response below the prespecified detection floor. This supports investigating shape-related discretization and the contact-rim force/metric treatment; it does not identify the cause or qualify these mechanics for chemistry coupling.
+
+## Design
+
+The [protocol](rim_cap_shape_volume_protocol.md) extends the [earlier moving-cap screen](rim_moving_balanced_cap_assessment.md), using the same two tension-balanced analytic caps, each approximated separately with 16, 32 or 64 rim sectors. Four matched affine initializations at each resolution form a finite 2×2 shape-by-volume design. A determinant-one, volume-preserving shape change and uniform scale are composed to reproduce the former 5% axial stretch exactly. For each affine shape, both cell volumes are their own fixed starting targets. The 24 cases use both requested `dt=1/512` and `1/1024` to physical time `1/128`. Volume scaling changes mechanical length and possibly the relaxation timescale; these equal-time contrasts are not scale-invariant. The nonlinear interaction is reported instead of assuming the effects add.
+
+Before starting moving runs, all four 64-sector initial meshes passed the static topology, sampled intersection, and quality screens. Automated tests checked identical base vertices/connectivity and both cells' determinant-based volume ratios for all three meshes and all maps. At 16/32/64 sectors, the control cell volumes were approximately `3.59529`, `3.71317`, `3.74313`, and initial contact areas `1.95934`, `1.99772`, `2.00739`. These are distinct polyhedral samples, not nested meshes or an identical discrete surface. The maximum volume-ratio error over the cases was `2.22e-16`.
+
+## Registered contact-area responses
+
+Let `y=(A_final−A_initial)/A_initial` for each path. Effects below are each perturbation's `y` minus its matched unperturbed `y`; interaction is `y_combined−y_shape−y_volume+y_control`. The table uses the nominally finer requested timestep.
+
+| Rim sectors | Shape at fixed volume | Uniform volume scaling | Combined shape and volume | Interaction |
+|---:|---:|---:|---:|---:|
+| 16 | `−8.550e−5` | `−2.099e−7` | `−8.298e−5` | `+2.727e−6` |
+| 32 | `−1.756e−4` | `−1.243e−7` | `−1.702e−4` | `+5.569e−6` |
+| 64 | `−3.414e−4` | `−6.509e−8` | `−3.309e−4` | `+1.059e−5` |
+
+At both requested timesteps, the shape and combined responses exceed the `1e-6` response floor and both 16→32 and 32→64 comparisons fail the 50%-of-smaller-effect mesh gate. At the finer requested timestep, the relative discrepancies for shape are `1.054` and `0.944`, and for combined are `1.051` and `0.944`. In absolute terms the shape-effect difference grows from `9.01e-5` to `1.66e-4`; the additional resolution does not show convergence of this response. The interaction also exceeds the floor but fails both mesh comparisons. All uniform-volume effects are below `1e-6` and therefore **unresolved by this screen**, not evidence of exactly zero effect. Absolute area/energy pairwise gates all passed, illustrating why they are insufficient for this small response.
+
+The earlier 16/32 control and combined paths are repeated exactly: for all eight corresponding files, accepted clocks and all saved vertices match the old output bit-for-bit. This is a reproducibility check on an existing computational setting, not an independent experimental replicate.
+
+## Numerical and recovery limits
+
+All 24 paths report completed and pass their individual quality, sampled-intersection, energy, accounting, volume and finite-state gates. There were 182 accepted steps and 206 saved initial/accepted frames. Maximum reported relative volume error was `1.98e-13`, and the independent reconstruction found `2.00e-13`; minimum accepted triangle quality was `0.16717`, close to the `0.15` guard, so further refinement must not be assumed to meet it. No sampled-frame result rules out collisions between frames. The total summed case time was about `196 s`, with a maximum `120 s` per-case boundary check, 256-step cap, a single worker and a 6-GiB virtual-address-space process limit.
+
+Both nominal timestep pairs were evaluated by the registered thresholds. At 64 sectors the control and volume-only runs backtracked: their nominal coarse and fine clocks shared the first 13 accepted `1/2048` steps and differ only near the end. Their close agreement is therefore **not a systematic factor-of-two timestep refinement**; every high-resolution contrast includes this shared control, so the pair is a limited temporal check. Shape and combined paths themselves used the distinct requested clocks. Future timestep qualification needs separately chosen ceilings below the observed accepted step.
+
+The protocol requested saving forces. The runner saved full vertex trajectories and projected-force RMS/dissipation summaries, **not nodal-force vectors**. The latter can be reconstructed from vertices and pinned equations, but that does not retroactively satisfy the recording requirement. Case journals contain individual accepted states and mark unaudited versus audited phases; they are diagnostic checkpoints and do not implement automatic restart. Interrupted and resource-limited paths must be distinguished from scientific gate failures.
+
+All requested outcomes and source/protocol pins are in `/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/rim-cap-shape-volume-v1/`; `result.json` SHA-256 is `3e6e1963a781a4b6a2ef95bc0194ce9c9d4de16512578f2f12c8b89bbae675b6`. Nineteen focused tests passed. The [independent audit](../archive/study-reviews/2026-11-15-smooth-young/rim-decomposition-final-independent-audit-20261115.json) checked all 24 saved paths and 182 accepted steps, verified source pins and matched starting meshes, reconstructed sampled-frame geometry and constrained-force fingerprints, and independently reproduced the factorial effects and comparative gate failures. It reused four previously audited high-resolution paths with matching trajectory hashes; the other 20 were freshly checked. The force fingerprints do not replace the nodal-force arrays missing from the original recording. These data concern a manufactured fixed-contact doublet only; there is no chemistry, division, biological calibration, or claim about embryonic shape.

@@ -1,0 +1,126 @@
+{
+  "version": "identity-noise-independent-robustness-v1",
+  "question": "Do noise-formed shared-pool populations from a new random seed show paired recruitment after N removal and an opposing host response after N addition?",
+  "scope": "16-cell shared-pool chemical preparations; not independent zygotes, developmental histories, calibrated noise, or measured identities.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "noise": {
+    "law": "dX=(p-d)dt+sqrt((p+d)/omega)dW for X in G,N,R with p production and d first-order loss; ERK activity and ligand deterministic; negative values set to zero and counted",
+    "pairing": "identical standard-normal increments across omega levels, contexts and the two step sizes",
+    "choice": "levels fixed from order-of-magnitude reasoning (stationary relative spread roughly 1 to 12 percent) before any stochastic circuit run"
+  },
+  "omega_levels": [
+    300
+  ],
+  "populations": 32,
+  "seed": 2026111501,
+  "fine_step": 0.0025,
+  "removal_time": 100.0,
+  "duration": 300.0,
+  "readout_times": [
+    200.0,
+    300.0
+  ],
+  "readout_window": 10.0,
+  "count_interval": 1.0,
+  "minimum_survivors": 4,
+  "branches": {
+    "removal": [
+      "untouched",
+      "remove_N",
+      "remove_coactive",
+      "remove_N_noise_off"
+    ],
+    "addition": [
+      "untouched",
+      "add_N_4",
+      "add_coactive_4"
+    ]
+  },
+  "removal_law": "Removed cells leave with their share of pool capacity; ligand concentration is continuous; the pool source is the mean production of living cells. Survivor states are untouched. All branches use the same noise increments per cell.",
+  "readouts": "new N-dominant survivors (window-averaged bands) at 200 and 300; the same cells in the untouched branch; recovery ratio = new N count / (survivors x pre-removal fraction); nearest-count pass |count-target|<=0.5",
+  "eligibility": "populations with at least one N-dominant cell at 100, a full coactive match and at least 4 survivors; others counted and excluded",
+  "decision": {
+    "recruitment": "reported if the paired excess of new N-dominant survivors over the same cells in the untouched branch exceeds two standard errors",
+    "restoration": "reported as restored if the mean recovery ratio at 300 is at least 0.8, partial if between 0.2 and 0.8, absent below 0.2; overshoot counted separately",
+    "noise_dependence": "the noise-off branch is the symmetry control; its conversions are reported, with none expected",
+    "coactive": "the matched coactive removal reports whether existing N-dominant cells revert when their fraction is raised"
+  },
+  "forecast": {
+    "primary_removal": "At time 300 the paired new-N excess after removing all N-dominant cells vs the same surviving cells untouched will be positive and exceed two standard errors.",
+    "primary_addition": "At time 300 the paired number of newly G-dominant host cells after +4 N copies vs +4 coactive copies will be positive and exceed two standard errors.",
+    "retention": "Most initially N-dominant hosts will remain in the N band after +4 N copies; report the fraction, no success gate."
+  },
+  "limits": {
+    "fine_coarse_fraction": 0.03,
+    "preparation_match": 1e-12,
+    "max_eligibility_disagreements": 2,
+    "paired_effect_gap": 0.25,
+    "minimum_common_eligible": 16
+  },
+  "parent": null,
+  "stop": "One run. No added level, horizon, branch or criterion after outcomes. Failures are reported.",
+  "added_seed": 2026111502,
+  "doses": [
+    4
+  ],
+  "addition_time": 100.0,
+  "resources": {
+    "workers": 1,
+    "blas_threads": 1,
+    "budget": "four serial simulations at most 25 minutes wall and 2 GiB RSS; stop early if budget exceeded",
+    "no_parameter_sweep": true
+  },
+  "analysis": {
+    "primary_time": 300,
+    "unit": "population (one set of 16 initially identical cells and paired stochastic paths); no inference on embryos",
+    "eligibility": "For removal require >=1 N, >= same number of coactive, >=4 survivors; for addition >=1 N and >=1 coactive; use the intersection of fine and coarse eligible population IDs in both resolutions and report disagreements and exclusions. At least 16 common eligible per assay or mark underpowered and stop interpretation.",
+    "paired_standard_error": "sample SD of per-population differences divided by sqrt(number of eligible populations); two standard errors is exploratory, no multiplicity control",
+    "numeric_gates": "finite arrays; identical fine preparation state between independently run removal and addition, same for coarse <=1e-12; <=2 eligibility disagreements per assay; fine/coarse primary paired mean difference <=0.25 cells per population; mean band fraction difference <=0.03 in matched eligible cohorts; preserve failed gates and outcomes.",
+    "independent_check": "separate plain-loop reconstruction of paired counts, eligible IDs and fraction gap from saved arrays, no model source imported."
+  },
+  "stopping": "One fixed study; no tuning of kinetics, noise level, seed, dosage, window, threshold, eligible cases, or horizon based on outcomes. Report failures; no new embryos or mechanics."
+}

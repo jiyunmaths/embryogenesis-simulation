@@ -1,0 +1,32 @@
+{
+  "name": "curved-shared-interface-reference-v1",
+  "epsilon": 0.0425,
+  "surfaces": [
+    {"name": "flat_disk", "kind": "flat", "a": 0.2},
+    {"name": "spherical_cap", "kind": "sphere", "a": 0.2, "sphere_radius": 0.32},
+    {"name": "saddle_disk", "kind": "saddle", "a": 0.2, "k": 3.0},
+    {"name": "elliptic_paraboloid", "kind": "ellipse", "a": 0.2, "b": 0.13, "k": 2.0},
+    {"name": "annular_saddle", "kind": "annulus", "a": 0.2, "inner_radius": 0.08, "k": 3.0}
+  ],
+  "levels": [
+    {"radial": 8, "angular": 64},
+    {"radial": 16, "angular": 128},
+    {"radial": 32, "angular": 256}
+  ],
+  "poses": [
+    {"name": "identity", "axis": [0.0, 0.0, 1.0], "angle": 0.0, "shift": [0.0, 0.0, 0.0]},
+    {"name": "tilted", "axis": [1.0, 2.0, 3.0], "angle": 0.7, "shift": [0.13, -0.08, 0.05]},
+    {"name": "translated", "axis": [-2.0, 1.0, 0.5], "angle": 1.1, "shift": [-0.27, 0.19, -0.11]}
+  ],
+  "gap_ratios": [0.0, 0.25, 1.0, 4.0],
+  "unknown_level_index": 1,
+  "gates": {
+    "area_relative": 0.01,
+    "gap_retention": 0.01,
+    "pose_relative": 1e-10,
+    "monotonic_slack": 1e-12,
+    "quadrature_relative": 1e-10,
+    "transport_absolute": 1e-12
+  },
+  "scope": "Supplied open interface meshes with explicit material topology; not contact discovery, closed-cell mechanics, or production integration."
+}

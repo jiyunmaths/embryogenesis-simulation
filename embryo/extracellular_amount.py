@@ -51,7 +51,7 @@ class AmountRegulatoryNetwork:
     """
     def __init__(self, volumes, capacities, conductance, cell_sites,
                  secretion, uptake, bulk_decay, length_squared,
-                 alpha=10., K=.9, tau_g=.1, tau_f=.1):
+                 alpha=10., K=.9, tau_g=.1, tau_f=.1, gene_rate_scale=1.):
         self.volumes = _positive(volumes, 'Cell volumes')
         self.capacities = _positive(capacities, 'Extracellular capacities')
         self.n, self.m = len(self.volumes), len(self.capacities)
@@ -75,6 +75,12 @@ class AmountRegulatoryNetwork:
         self.length_squared = float(length_squared)
         self.kinetics = RegulatoryNetwork(np.eye(self.n), alpha=alpha, K=K,
                                           tau_g=tau_g, tau_f=tau_f)
+        # Uniform factor on the intracellular gene rates only (N and G), leaving
+        # extracellular secretion, decay, uptake and exchange on their own clock.
+        # 1 reproduces the frozen configuration exactly.
+        if not np.isfinite(gene_rate_scale) or gene_rate_scale <= 0:
+            raise ValueError('Positive finite gene rate scale required')
+        self.gene_rate_scale = float(gene_rate_scale)
         self.parameters = dict(alpha=alpha, K=K, tau_g=tau_g, tau_f=tau_f)
         self.receptor = np.eye(self.m)[self.sites]
         self.laplacian = np.diag(g.sum(axis=1)) - g
@@ -86,7 +92,7 @@ class AmountRegulatoryNetwork:
                       conductance=self.conductance, cell_sites=self.sites,
                       secretion=self.secretion, uptake=self.uptake,
                       bulk_decay=self.bulk_decay, length_squared=self.length_squared,
-                      **self.parameters)
+                      gene_rate_scale=self.gene_rate_scale, **self.parameters)
         values.update(changes)
         return type(self)(**values)
 
@@ -119,7 +125,7 @@ class AmountRegulatoryNetwork:
         N, G, F = y[:self.n], y[self.n:2*self.n], y[2*self.n:]
         genes = self.kinetics.rhs(np.r_[N, G, F[self.sites]])[:2*self.n]
         terms = self.signal_terms(N, np.asarray(amounts)[2*self.n:])
-        return np.r_[np.tile(self.volumes, 2)*genes,
+        return np.r_[self.gene_rate_scale*np.tile(self.volumes, 2)*genes,
                      terms['secretion']-terms['bulk_loss']-terms['uptake_loss']+terms['exchange']]
 
     def jacobian(self, amounts):
@@ -128,9 +134,10 @@ class AmountRegulatoryNetwork:
         v = np.tile(self.volumes, 2)
         tau = self.parameters['tau_f']
         loss = self.capacities*self.bulk_decay + self.receptor.T @ self.uptake
+        s = self.gene_rate_scale
         return np.block([
-            [v[:, None]*local[:2*self.n, :2*self.n]/v[None, :],
-             v[:, None]*(local[:2*self.n, 2*self.n:] @ self.receptor)/self.capacities[None, :]],
+            [s*v[:, None]*local[:2*self.n, :2*self.n]/v[None, :],
+             s*v[:, None]*(local[:2*self.n, 2*self.n:] @ self.receptor)/self.capacities[None, :]],
             [self.receptor.T*(self.secretion/self.volumes)[None, :]/tau,
              np.zeros((self.m, self.n)),
              -(np.diag(loss)+self.length_squared*self.laplacian)/self.capacities[None, :]/tau]])

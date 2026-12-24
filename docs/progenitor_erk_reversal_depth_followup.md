@@ -1,0 +1,5 @@
+# Does Z also track which pairs start reversed?
+
+Specified after seeing the primary persistent-minus-transient result (−1.60 µm) and the two positive within-group means. The registered persistence protocol remains the basis of the primary conclusion. The main comparison conditions on a reversal in the first frame, which could conceal a depth association common to both groups. These two secondary comparisons were defined before examining Z in initially ordered pairs.
+
+Use the same frozen pair IDs and baseline signed Δz. First compare all initially reversed pairs with pairs ordered higher in the GATA6-positive cell at the first image. Then compare the subset reversed on all five images with the subset strictly in the circuit-predicted order on all five. Drop tied or unclassified paths as relevant. Average differences within embryo and then across embryos with both groups; report descriptive whole-embryo intervals, counts and both group means. Keep these estimates exploratory on the same published data.

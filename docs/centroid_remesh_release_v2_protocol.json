@@ -1,0 +1,23 @@
+{
+  "version": "centroid-remesh-release-v2-corrected",
+  "purpose": "Repeat the defect-affected F4 and F24 paths of centroid-remesh-release-v1, using a loop-state remap that survives near-release refinement. This follow-up is separate from and does not overwrite v1. Uncalibrated model units; not a biological prediction.",
+  "registration_basis": "Registered after reviewing the completed v1 results and the defect. This is a targeted corrective study; the earlier outcomes are not blind predictions for these settings.",
+  "parent": "docs/centroid_remesh_release_protocol.json",
+  "scope": "Identical shared-shape 16-sector doublet, cohesive energy, centroid load, initial state, midpoint method, volume retraction, force ramp and material parameters as v1. Two matched clocks for each previously run load.",
+  "cases": [
+    {"load": 4.0, "clocks": [512, 1024], "horizon": 32.0, "wall": 3000},
+    {"load": 24.0, "clocks": [1024, 2048], "horizon": 4.0, "wall": 1800}
+  ],
+  "remesh_policy": {"trigger": 0.6, "where": "At the start of each loop iteration, before candidate step and near-release classification; refinement starts from the remapped loop state. No remap within a substep or bisection.", "accept": "No patch triangle inverted and quality improved.", "reaction_jump": "Record the reaction before and after every applied remap. If its sign changes from positive to nonpositive, stop with a remap-induced sign-change ambiguity; do not label it a physical or numerical-time release. Require max absolute jump <= 0.01 model force units for the trajectory-quality gate, and report whether the reaction jump is large relative to the reaction near release."},
+  "event_policy": "Same v1 sampled start/midpoint/end screening; margin 1.0, 16 substeps near the margin, bisection step-length tolerance 1e-10. Reuse the resulting positive refined chain instead of evaluating it twice. A sign-changing substep yields a discrete-map numerical bracket, not a certified continuous event. The open phase uses the same shared shape; closure candidate and mesh guard stop without resolving further dynamics.",
+  "gates": {
+    "prefix": "Match v1 time, reaction, energy, work, dissipation and area before the first remap to 1e-12 absolute or relative to max(1, |value|). Compare with v1 through the last step before the first near-release interval containing an applied remap; any later difference is a defect-correction comparison, not an independent validation.",
+    "remap": "Every applied remap: abs energy jump <= 1e-12*max(1,|E|), abs load-coordinate jump <= 1e-13, relative volume jump <= 1e-13, no inverted patch triangle; reaction jump criterion and ambiguity rule above.",
+    "path": "volume error <= 1e-10; KKT and tangent <= 1e-10; whole mesh quality >= 0.15 and contact quality >= 0.5; sampled embedding/separation checks pass; max absolute E-E0-W+D <= 1e-4*max(1,total dissipation); if coarse error > 1e-9 its coarse/fine ratio >= 3. A guard stop is not full completion.",
+    "clocks": "Release yes/no and stop reason match on each matched-clock pair. If both release, time difference <= max(2*dt_coarse, 0.02*t_fine). If neither releases and both complete, endpoint reactions agree within max(0.05, 1%). A release bracket at two timesteps does not certify a continuous event or mesh convergence.",
+    "provenance": "Pin the protocol, v2 runner, transitive local modules, remesher, initial data, parent data and regression test before launch; recompute pins after completion and record whether unchanged. Save result and array hashes. Run one process per load, both clocks sequentially, with one CPU thread, 6 GiB address-space cap and per-path wall as specified; no GPU. Never overwrite existing output."
+  },
+  "readouts": "For each path: observed stop reason, completion, sampled reaction, area, shape speed, remap quality and before/after reaction jumps, work/dissipation/energy residual, volume, KKT, sampled geometry checks, and event bracket if any. Report F24 and F4 comparisons to v1 and whether any remap-induced sign ambiguity occurs. Do not extrapolate guard-stopped cases to release or equilibrium.",
+  "interpretation": "8A is the normal gap derivative of energy at zero gap, i.e. force. The coefficient 0.8 is an energy per area. Their numerical values cannot be directly compared to quantify how energetically favorable peeling is. Friction length and mobility remain uncalibrated; no prediction in physical time is supported.",
+  "stop": "Run the four registered paths once. Any extra load, clock, horizon, changed threshold or revised method is separately registered."
+}

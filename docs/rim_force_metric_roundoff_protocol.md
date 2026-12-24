@@ -1,0 +1,5 @@
+# Post-result directional-derivative step diagnostic
+
+The registered static diagnostic failed the strict central-difference relative-error gate in both doublet meshes at step `1e-6`, with absolute discrepancy of order 1e-9; the identical-surface gradient identities passed. This post-result test investigates floating-point cancellation without deleting or changing that failure.
+
+Use the two pinned saved doublet fixtures, the same deterministic random direction seed `20261115`, and steps `[1e-4, 3e-5, 1e-5, 3e-6, 1e-6, 3e-7, 1e-7]`. Compute energy and two signed volumes with independently evaluated triangle formulas in NumPy float64 and long double, and compare each central difference with the previously assembled analytic derivative. Record the absolute/relative errors at each step and platform precision. A systematic improvement when step is increased or when wider precision is used is evidence consistent with cancellation; it does not retroactively pass the originally failed gate or prove the full implementation correct. No subsequent gate change, dynamic run, or adjustment based on outcomes.

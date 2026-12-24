@@ -1,0 +1,167 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "edge_conductance": 0.0825,
+  "initial_ligand_concentration": 0.066,
+  "variants": {
+    "Radau_original": {
+      "method": "Radau",
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    "Radau_tighter": {
+      "method": "Radau",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    },
+    "BDF_corrected": {
+      "method": "BDF",
+      "rtol": 1e-10,
+      "atol": 1e-15
+    },
+    "BDF_tighter": {
+      "method": "BDF",
+      "rtol": 1e-12,
+      "atol": 1e-14
+    }
+  },
+  "primary_variant": "Radau_tighter",
+  "limits": {
+    "normalized_path": 1e-07,
+    "positive_log_path": 1e-05,
+    "log_floor": 1e-08,
+    "physical_box": 1e-12,
+    "budget": 1e-09,
+    "uniformity": 1e-08,
+    "rotation": 1e-07,
+    "uniform_reference": 1e-07,
+    "jacobian": 1e-08,
+    "opposing_range": 0.001,
+    "source_replay": 1e-07,
+    "initial_equality": 0.0,
+    "partition": 1e-12,
+    "lifted_path": 1e-07,
+    "spectrum": 1e-12,
+    "nearness_margin": 0.01,
+    "reference_separation": 0.05,
+    "opposite_neighborhood": 0.05,
+    "reference_interpolation": 1e-08,
+    "sham_exact": 0.0,
+    "marker_margin": 0.01,
+    "profile_margin": 0.01,
+    "opposing_drive": 1e-06
+  },
+  "cells": 32,
+  "parent_families": 16,
+  "targets_plus": [
+    1,
+    2
+  ],
+  "minus_rotation": 2,
+  "start_time": 280.0,
+  "duration": 370.0,
+  "late_window": 20.0,
+  "max_step": 0.25,
+  "observation_interval": 0.25,
+  "samples": 361,
+  "signs": [
+    "plus",
+    "minus"
+  ],
+  "version": "target-background-cross-v1",
+  "question": "Does persistence require switched target intracellular states, a challenge-remodeled background, or both?",
+  "scope": "One engineered fixed-graph preparation and target pair, no new developmental history, geometry, division, measured treatment or experimental comparison.",
+  "parent_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1",
+  "arms": [
+    "native_native",
+    "switched_native",
+    "native_remodeled",
+    "switched_remodeled"
+  ],
+  "execution": {
+    "workers": 2,
+    "maximum_total_integrations": 16,
+    "evaluated_trajectories": 32,
+    "reused_trajectories": 16,
+    "new_prefix_integrations": 0,
+    "root_calls": 0,
+    "fits": 0,
+    "new_developmental_histories": 0,
+    "overwrite": false,
+    "stop_rule": "One fixed 2x2 crossing with natural full ligand dynamics. Reuse both diagonal controls, integrate only hybrids. No additional donor, ligand-only split, duration, cue, kinetics or background sweep follows automatically."
+  },
+  "source_time": 280.0,
+  "source_index": 0,
+  "factors": {
+    "target": "GNRE at the same two selected sites, copied from time-280 native or challenged states.",
+    "background": "GNRE of every other cell plus all ligand amounts, capacities, contacts, ancestry and cumulative ligand budgets from native or challenged source."
+  },
+  "source_mapping": {
+    "native": "native-{sign}-{variant}",
+    "switched": "withdrawn-{sign}-{variant}"
+  },
+  "design": "Factorial initial-state crossing. Copy only selected GNRE from the target donor into the complete background donor state at time 280. Keep every ligand amount and cumulative budget from the background. No reselection, clamping or state reset during subsequent dynamics.",
+  "observation": "Use dynamic native references at original and opposite selected sites. Reversed/original profile requires both corresponding G/N midpoint margins >0.01 and GNRE nearness margin >0.01 at every observation in 350-370; report mixed otherwise. For matched target/background contrasts, report per-cell normalized GNRE RMS separation: final, late minimum/maximum; resolved persistent difference requires late minimum >0.01.",
+  "causal_scope": "S_N versus N_N tests target-state sufficiency within a native background; N_R versus N_N tests remodeled-background sufficiency for reversal from native target states. This is finite-window coupled dynamics, not isolated-cell memory, asymptotic attractors or biological fate.",
+  "parent_pins": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/registration.json": "13a5cc1b78cacf78da1aa8c14ba29d35eb0fff2ae0724ece592b72bfdb045c13",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/result.json": "e43d4c4417753f523f6681e32ee0372dd363b126d5bbe979a05e8bfcf929cf75",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/completion.json": "a54c371b80c3b6eb8aceac329cb578b394e873f73b2ede98333c6c8ac3c44e55",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/independent_audit.json": "45fcc10a707a3963142306144365ec6e382bb53ce25406312f11ab59ea614948",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/verification.json": "b24553c97eb24c5915f8935d2beadfdcc795405c81396fd1e0f7befde0a46da6",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/artifact_manifest.json": "9a979b929672a65ebb70def256cf2073feb4870e3511b755bb9982183d325f9c"
+  },
+  "source_files": {
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/native-plus-Radau_original.npz": "d1dca3c2d460712a801cd85266ad314e29af9ae9459a8b549d9176a1e82a6c5a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/native-plus-Radau_tighter.npz": "0d6416eeed0cf6f6ee9a3413e3e09378564016494e9eef4106e6c847cd52ebc5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/native-plus-BDF_corrected.npz": "431253e5eee3c1efeca6bda26035400924adf9cb6ce2109532e1ca9cc9d034d5",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/native-plus-BDF_tighter.npz": "8edae630210007b28f3ceff83a26908d363e8e31ecc2cd73089e6a57bdce8621",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/native-minus-Radau_original.npz": "bbaa2427202a39c01fdba9fb6c4650dd5de31d4b71cde6f2e7d278b452faf4cb",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/native-minus-Radau_tighter.npz": "02b1fce1fd37e5866e29a7152ad2bd8223ceb8a4f1a8d7559be977e7bfb3bc57",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/native-minus-BDF_corrected.npz": "de9116b88c3748c4e332404b2ef362383ddbf12c13177c3e7cf31b9648ef8e13",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/native-minus-BDF_tighter.npz": "201f8f37d8a79f72da0a948727742194b5936fcfbee848c4e07d9d7f0c7906e1",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/withdrawn-plus-Radau_original.npz": "95ff12a4656e170058f156345fbf31e4435366e2848db1fadc189427ee4c1e23",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/withdrawn-plus-Radau_tighter.npz": "478932d6e65810baf169f0d5040fd1d7a408f1e8f636e8522f09cfbaba3b82c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/withdrawn-plus-BDF_corrected.npz": "d168647e4374f76ecc879838f0f807898f2456b7603dd18f02aceeea507307c3",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/withdrawn-plus-BDF_tighter.npz": "08e40f526a1a8c3df5f3bb22eca315ba9183dddc5807152c89342f84f8a5f42e",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/withdrawn-minus-Radau_original.npz": "64468d3f0abba60afe4df6033e14f379ea742fc24334037f31efb911f758d39a",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/withdrawn-minus-Radau_tighter.npz": "efc78d7fc64089577cf8f451e481c3c73a87fbbe9a4075d2629784d56910ec8f",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/withdrawn-minus-BDF_corrected.npz": "343e3bddfdac950ecb71c5bb78686f320e84104e916cb933e6ad9450745b9c44",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/opposing-input-withdrawal-v1/cases/withdrawn-minus-BDF_tighter.npz": "b5253bf5cb25da4a67bc3b394555416b9bb3509f6173300c680a0d3aa080b78a"
+  }
+}

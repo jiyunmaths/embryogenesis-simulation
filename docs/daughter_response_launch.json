@@ -1,0 +1,41 @@
+{
+  "pid": 2046998,
+  "started_utc": "2026-10-29T20:40:23.846221+00:00",
+  "command": [
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-29-daughter-response/run.py",
+    "run"
+  ],
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/daughter-response",
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+  "workers": 8,
+  "selected": {
+    "N_high": {
+      "mother": 30,
+      "reference_N": 8.597885259080254,
+      "class_median_N": 8.597885259080254,
+      "side": 0
+    },
+    "G_high": {
+      "mother": 23,
+      "reference_N": 0.013977752460277429,
+      "class_median_N": 0.013977752460277429,
+      "side": 0
+    }
+  },
+  "independent_histories": [
+    1101
+  ],
+  "new_histories": 0,
+  "protocol_sha256": "5d969015b140ea89106886da70d1824f45a7d5615c1ada913daa137bd722bfda",
+  "pinned_files": 162,
+  "gpu_control_paths": 4,
+  "frozen_cases": 144,
+  "frozen_integrations": 576,
+  "initial_estimate_minutes": [
+    45,
+    75
+  ],
+  "validation": "48 focused tests; original-force GPU prefix and exact 16-step checkpoint continuation passed"
+}

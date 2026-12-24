@@ -1,0 +1,74 @@
+{
+  "recorded_utc": "2026-11-08T14:08:12.719948+00:00",
+  "service": "embryo-moving-ternary-stable-20261108.service",
+  "invocation_id": "4d6c40f3b3e14929b646935366e45c66",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/moving-ternary-stable-20261108",
+  "protocol_sha256": "fe5b9a60bd81db74ace2611a3a51e1bb5a406fd725c278a128bbc2e63a6d4676",
+  "qualification_sha256": "dea3deedcb2d25281e7c1d5bf0225bab44415f57e446e4db64d8f069880631f1",
+  "status": {
+    "state": "running",
+    "completed": [],
+    "failed": [],
+    "total": 8,
+    "updated_utc": "2026-11-08T14:07:44.260641+00:00"
+  },
+  "progress": {
+    "dx0.02_seed0.001_dt2.5e-05": {
+      "state": "running",
+      "time": 0.5,
+      "end": 6.0,
+      "energy": 2.142364244869626,
+      "extra_phase_peak": 7.991778389958155e-14,
+      "phase_rate": 0.5669127574689788,
+      "seconds": 22.639372700010426,
+      "updated_utc": "2026-11-08T14:08:06.916724+00:00"
+    },
+    "dx0.02_seed0.001_dt5e-05": {
+      "state": "running",
+      "time": 1.0,
+      "end": 6.0,
+      "energy": 2.1385794541345,
+      "extra_phase_peak": 3.8815017766015216e-24,
+      "phase_rate": 0.1841348801803261,
+      "seconds": 23.02414419001434,
+      "updated_utc": "2026-11-08T14:08:07.301491+00:00"
+    },
+    "dx0.02_seed0_dt2.5e-05": {
+      "state": "running",
+      "time": 0.5,
+      "end": 6.0,
+      "energy": 2.1423638332068484,
+      "extra_phase_peak": 0.0,
+      "phase_rate": 0.5668347496697884,
+      "seconds": 22.730117664905265,
+      "updated_utc": "2026-11-08T14:08:07.007718+00:00"
+    },
+    "dx0.02_seed0_dt5e-05": {
+      "state": "running",
+      "time": 1.0,
+      "end": 6.0,
+      "energy": 2.138579383809319,
+      "extra_phase_peak": 0.0,
+      "phase_rate": 0.18409355586420492,
+      "seconds": 23.36121738899965,
+      "updated_utc": "2026-11-08T14:08:07.638574+00:00"
+    }
+  },
+  "tests": "......................................................................   [100%]\n70 passed in 6.94s\n",
+  "pins_verified": 81,
+  "maximum_energy_error": 1.021405182655144e-14,
+  "maximum_force_error": 2.853273173286652e-14,
+  "maximum_trajectory_error": 2.220446049250313e-16,
+  "failed_preflight": "archive/study-runs/2026-11-08-moving-ternary/qualification.json",
+  "workers": 4,
+  "cpu_quota_percent": 400,
+  "memory_gib": 4,
+  "estimated_total_minutes": [
+    22,
+    32
+  ],
+  "serial_timing_scheduled_minutes": 20.544932200573385,
+  "estimate_basis": "Actual-grid 200-step timing scheduled across four workers, with allowance for observations, contention and full saved-field/precision audit.",
+  "production_backend_changed": false,
+  "failure_files": []
+}

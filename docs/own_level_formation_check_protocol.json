@@ -1,0 +1,187 @@
+{
+ "version": "own-level-formation-check-v1",
+ "registered_by": "Claude session, 24 November 2026, after the user's 'Yes, register it'. Running needs a separate go-ahead. Pins: archive/study-launches/2026-11-24-own-level-formation-check/registration_pins.json.",
+ "design_record": "docs/own_level_formation_protocol_DRAFT.md. Build record and rule choices: docs/own_level_formation_check_build_notes.md. Where they differ, this file and the runner decide.",
+ "status": "Retrospective rescoring of public, previously explored movies. Not blind.",
+ "question": "Do NG-4, NG-5 and NG-7 contain their own resolved marker levels at the end (A)? Over 16 h from entry, does each cell lose one marker or do both rise, compared with the circuit (B)? Where A passes, do founders enter as coexpressing cells on the embryo's own levels (C)?",
+ "stop_rule_decision": "docs/coexpression_observation.md blocks circuit scoring on the fixed Saiz data. Those data are not used. The linear reporter map is a stated assumption and no outcome passes or fails the circuit.",
+ "design": {
+  "part_a": "Terminal annotated ICM cells; mean unflagged joint reading in the last 8 frames along each cell's undivided track. Label-free 2-means on standardised log x_N minus standardised log x_G, x = raw - floor, clipped at one SE. An embryo supplies levels if, at all three floors, each side has >= 3 cells, the low/high ratio of side medians is <= 0.5 in both channels in opposite directions, and each gap is >= 3 SE (SE = jitter / sqrt(median readings per cell)). NG-2 is the control.",
+  "part_b": "NG-5 and NG-7 ICM-subtree founders (11, 9). Entry = mean hours 0-2, end = mean hours 14-16, >= 2 readings each. Eligible: both entry values >= 3 SE above the floor. fold = end/entry. up: fold >= f, down: fold <= 1/f. Classes: both up (co-rise), GATA6 down only (loss toward NANOG), NANOG down only (loss toward GATA6), GATA6 up only. Weights split at divisions; mean over the two embryos.",
+  "part_c": "Test embryos that pass A only. Own levels at the nominal floor. Founder weight with both entry positions >= 0.25.",
+  "settings": "Floors = movie-wide 5% quantile of unflagged joint readings, shifted by -4, 0, +4; f = 1.5 and 2. Nominal = (0, 1.5). Robust = all six.",
+  "lines": "Circuit 97.5% quantile, stricter of ages 10 and 50, 2.3 h clock, 2 of 24 preparations, 11 and 9 of 16 cells, noise at each embryo's relative jitter, 4,000 draws, per setting (registered_values.limits). Co-rise and GATA6-only rise use max(limit, 0.25).",
+  "reported_only": "NG-2 classes; last-frame folds (NG-2 26 h, NG-5 23 h, NG-7 16 h); 0.5 and 6 h clocks at the nominal setting; circuit's Part A rate; side of NG-4's three EPI-1 cells."
+ },
+ "items": {
+  "A1": "NG-5 supplies levels.",
+  "A2": "NG-7 supplies levels.",
+  "A3": "NG-4 supplies levels.",
+  "B1": "Mean co-rise above its line.",
+  "B2": "Mean loss toward NANOG above its line.",
+  "B3": "Mean loss toward GATA6 above its line.",
+  "B4": "Mean GATA6-only rise above its line.",
+  "B5": "Nominal: co-rise weight of ICM founders exceeds that of the other founders (21, 24) in both test embryos.",
+  "C1": "In every test embryo that passes A, less than 0.5 of founder weight enters coexpressing. Unavailable and not scored if none passes.",
+  "availability": "Part B items cannot hold at a setting where either test embryo has under 3 founders' eligible weight. Inequalities are strict."
+ },
+ "interpretation_fixed_before_outcomes": {
+  "A1_and_A2_fail": "These movies contain no measurable resolved levels and cannot show formation of resolved identities, whatever Part B finds.",
+  "A_passes": "That embryo supplies levels; not proof of discrete types.",
+  "B1_robust_and_B5": "Both markers rise in more cells than shared brightness explains; rising coexpression is then a better explanation of the earlier ending than wrong anchors.",
+  "B1_or_B5_fails": "Co-rise not established.",
+  "B2_or_B3_robust": "Cells lose that marker more than this circuit does.",
+  "B4_robust": "GATA6 appears where the circuit does not raise it.",
+  "B2_and_B3_fail": "No detectable loss within 16 h; not evidence against later loss.",
+  "C1_holds": "Those embryos' founders are not coexpressing at entry; formation from coexpression is not observable there.",
+  "C1_fails": "At least half enter coexpressing in some passing embryo.",
+  "nominal_not_robust": "Floor- or factor-dependent; reported, no reading.",
+  "any_check_fails": "Unqualified: item outcomes are reported and do not count."
+ },
+ "checks": {
+  "inputs": "hashes equal input_sha256 (else the run refuses)",
+  "founder_counts": "8, 11, 9 ICM; 21, 24 other",
+  "coverage": ">= 0.9 of founder weight, ICM and other, NG-5 and NG-7",
+  "weights": "1 per founder to 1e-12",
+  "recount": "backward recount from raw tables equals every branch",
+  "second_walk": "independent forward walk equals every branch",
+  "development_only": "NG-1, NG-3, NG-6 never opened",
+  "ng2_control": "passes A at all floors with EPI 12/12 and PE 6/6 on the right sides",
+  "floors/jitter/entry_means/limits": "equal registered values to 1e-9",
+  "replay": "<= 1e-8",
+  "timestep": "coarse limits within 0.02, all settings and classes",
+  "monte_carlo": "second seed within 0.02",
+  "planted_recovery": ">= 95% of planted populations pass, median worst level error <= 25%, every embryo's own noise",
+  "uniform_false_pass": "<= 2% each embryo",
+  "stationary": "<= 5% over any line (weak check)",
+  "two_implementations": "vectorised and loop equal to 1e-9"
+ },
+ "registered_values": {
+  "floor": {
+   "NG-2": [
+    120.76301453714476,
+    120.697028817552
+   ],
+   "NG-4": [
+    120.40630340122576,
+    127.8257334599775
+   ],
+   "NG-5": [
+    122.1820213632762,
+    125.240330326267
+   ],
+   "NG-7": [
+    121.8370661978534,
+    124.808045979918
+   ]
+  },
+  "jitter": {
+   "NG-2": [
+    2.862760242548309,
+    1.57589489167463
+   ],
+   "NG-4": [
+    4.673904829799794,
+    11.169713763341694
+   ],
+   "NG-5": [
+    6.468033120259267,
+    3.2602160218106877
+   ],
+   "NG-7": [
+    4.7249103601274065,
+    3.138517015541246
+   ]
+  },
+  "entry_mean": {
+   "NG-5": [
+    39.43235994795116,
+    15.764019940617066
+   ],
+   "NG-7": [
+    39.76205849312933,
+    17.677458889610254
+   ]
+  },
+  "limits": {
+   "floor-4_f1.5": {
+    "corise": 0.0,
+    "lossG": 0.31666666666666665,
+    "lossN": 0.25,
+    "riseG": 0.16666666666666666
+   },
+   "floor-4_f2": {
+    "corise": 0.0,
+    "lossG": 0.24747474747474746,
+    "lossN": 0.16666666666666666,
+    "riseG": 0.05555555555555555
+   },
+   "floor+0_f1.5": {
+    "corise": 0.0,
+    "lossG": 0.3167857142857147,
+    "lossN": 0.25,
+    "riseG": 0.175
+   },
+   "floor+0_f2": {
+    "corise": 0.0,
+    "lossG": 0.2375,
+    "lossN": 0.16666666666666666,
+    "riseG": 0.0625
+   },
+   "floor+4_f1.5": {
+    "corise": 0.0,
+    "lossG": 0.32389204545454553,
+    "lossN": 0.25,
+    "riseG": 0.2125
+   },
+   "floor+4_f2": {
+    "corise": 0.0,
+    "lossG": 0.225,
+    "lossN": 0.16666666666666666,
+    "riseG": 0.07142857142857142
+   }
+  },
+  "control_passes": true
+ },
+ "input_sha256": {
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/benchmarks/stage_response/raw_division_config.json": "dd39a172d5ce7e3465e8ee49fe42ccc04610d863f9e06b3172c328d89948b802",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/live-reporter-qualification-v1/source/data/load_dataset.m": "642c67f06ddec971f1372197c6d647405af158fb3b1902f942d233408c022508",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/double-positive-formation-v1/hourly.npz": "18d05042696999e7670a1cdc82b335d11a2f249a154bb4b2c3f8ca652fad9765",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/raw-division-v1/NG-2-observations.npz": "3af5b6040195b9d8e2d073c55920856e537d39e4b5b56e4a9fce6d0fc3677879",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/raw-division-v1/NG-4-observations.npz": "23d1e7a4710dc3f60ad8f8b14d097d04529e2115eaa1b0a6011dd9c1b7030f9a",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/raw-division-v1/NG-5-observations.npz": "2f8efb0f1cb6c38552735d13eb77f236817b3102973dfbcf62adf7ee52a2ccc6",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/raw-division-v1/NG-7-observations.npz": "385327c18b11417a64b09c6607957ee647338df162c7e0588f1bfc5de63509cf",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/live-reporter-python-reader-v1/extraction-v2/plain/NG-2_graph_signal_t1_t202.npz": "fe178fce4c16cc92f93bca7b2d878b6dd5c7c506210ffbd1bd4d13db78ed86d3",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/live-reporter-python-reader-v1/extraction-v2/plain/NG-5_graph_signal_t1_t176.npz": "5406e28e4f9f8111d0a4a0879ea3d23fca28461abb87c379c81ad9779d928295",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/live-reporter-python-reader-v1/extraction-v2/plain/NG-7_graph_signal_t1_t136.npz": "25524c942876a93327b9914398ceb4a86ac0a584a290f11c7f2fb49d2a623666"
+ },
+ "forecast_probabilities": {
+  "A1": 0.06,
+  "A2": 0.4,
+  "A3": 0.25,
+  "B1_nominal": 0.55,
+  "B1_robust": 0.12,
+  "B2_nominal": 0.05,
+  "B2_robust": 0.02,
+  "B3_nominal": 0.08,
+  "B3_robust": 0.03,
+  "B4_nominal": 0.35,
+  "B4_robust": 0.12,
+  "B5": 0.45,
+  "C1": 0.75,
+  "checks_pass": 0.88
+ },
+ "forecast_scoring_notes": "Brier over 14 entries; C1 (0.75, conditional on a passing test embryo) is dropped if unavailable, leaving 13. Set in the draft at 20:39, unchanged. Scorer: archive/study-launches/2026-11-24-own-level-formation-check/design/score_own_level.py.",
+ "power": "Detection at true rates 0.2, 0.3, 0.4, 0.5: line 0.25 (B1, B4) 0.34, 0.64, 0.85, 0.95; B3 0.35, 0.64, 0.85, 0.95; B2 0.17, 0.41, 0.67, 0.86. Nominal only.",
+ "pre_registration_disclosures": [
+  "Seen: the earlier study's positions and means (NG-5/7), sorted terminal marginals, entry levels above floor and eligible weights, floors, jitter; NG-2 in full (chose the rule and classes; in-sample); circuit arrays and limits. Not computed: any per-cell fold change, end-window value, joint terminal split or Part A result for NG-4, NG-5 or NG-7.",
+  "B1 nominal is largely foregone: earlier mean rises imply about 1.4 to 1.7-fold.",
+  "Codex's joint-marker-followup (20:37-20:38) was read: its NG-5 persistence and NG-4 EPI-1 results, on NG-2's scale. No forecast changed.",
+  "Codex's lineage-heldout-persistence (NG-2 only, 20:43-20:44) cites this draft. Its protocol was read; its assessment was not opened (its protocol says NG-2 only). It does not score Part A, B or C for NG-4/5/7.",
+  "Build changes since the draft, before any outcome, are listed in the build notes. Smoke runs used real lineages with invented marker values and printed checks and time only. The B5 control can miss shared drift because other founders' markers fall biologically. Reporter lifetime unverified. The gate thresholds for synthetic checks were set after seeing their margins on approximate terminal means (rounded marginals)."
+ ],
+ "limits": "Two embryos carry Part B (20 founders). One-sided ICM selection. A pass of Part A means separated opposite extremes: a graded continuum (rho -0.9) passes about 70% of the time.",
+ "resources": "CPU only, nice 19, threads 1, no GPU, one process, about 2-3 minutes.",
+ "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES= PYTHONPATH=. nice -n 19 python -m benchmarks.stage_response.own_level_formation_check --mode run --output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/own-level-formation-check-v1",
+ "stop": "One run. No change to cells, floors, rule, ratios, factors, lines, window or forecasts after this file. Failures are kept and reported. If the output folder already exists (another session), score that run only if its protocol hash equals this file's, and do not rerun."
+}

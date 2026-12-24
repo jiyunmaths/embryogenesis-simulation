@@ -1,0 +1,42 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/interface-thickness-20261107",
+  "workers": 2,
+  "chemistry_policy": "full_ligand_dynamics_for_scientific_assays",
+  "reference_width": 0.085,
+  "reference_surface_tension": 1.0,
+  "widths": [0.085, 0.06375, 0.0425],
+  "primary_radius": 0.2,
+  "control_radius": 0.4,
+  "grids": [120, 160],
+  "extent": 1.12,
+  "end": 1.5,
+  "interval": 0.075,
+  "adhesion": 4.0,
+  "repulsion": 3.0,
+  "volume_stiffness": 12.0,
+  "clocks": {"coarse": 0.001875, "fine": 0.0009375},
+  "limits": {
+    "volume": 0.05,
+    "boundary": 1e-8,
+    "clipping": 0.0,
+    "radius": 4.0,
+    "interface_voxels": 2.25,
+    "field": 0.01,
+    "relative_volume": 0.005,
+    "relative_center": 0.01,
+    "peak": 0.01,
+    "initial_volume": 1e-9,
+    "coefficient_relative": 1e-12,
+    "late_relative": 0.01,
+    "force_candidate": 1e-4,
+    "late_window": 0.3
+  },
+  "domain_references": {
+    "g60_coarse": {"directory": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/mechanical-calibration-20261107/cases/single_isolated_r020_g120_coarse", "grid": 120, "extent": 2.24, "small_grid": 60, "clock": "coarse"},
+    "g60_fine": {"directory": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/mechanical-calibration-20261107/cases/single_isolated_r020_g120_fine", "grid": 120, "extent": 2.24, "small_grid": 60, "clock": "fine"},
+    "g80_coarse": {"directory": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/mechanical-calibration-20261107/cases/single_isolated_r020_g160_coarse", "grid": 160, "extent": 2.24, "small_grid": 80, "clock": "coarse"},
+    "g80_fine": {"directory": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/mechanical-calibration-20261107/cases/single_isolated_r020_g160_fine", "grid": 160, "extent": 2.24, "small_grid": 80, "clock": "fine"}
+  },
+  "prior_gpu_launch": "docs/moving_identity_cue_launch.json",
+  "prior_assessment": "docs/mechanical_calibration_assessment.md"
+}

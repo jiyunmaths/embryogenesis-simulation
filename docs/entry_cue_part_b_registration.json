@@ -1,0 +1,192 @@
+{
+  "registered_utc": "2026-11-26T17:44:20.973819+00:00",
+  "backend": "synchronous-entry-cue-gpu-v1",
+  "output": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/entry-cue-part-b-v1",
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+  "clocks": {
+    "fine": 0.000234375,
+    "refined": 0.0001171875
+  },
+  "baseline_config": {
+    "seed": 1201,
+    "grid": 120,
+    "extent": 2.24,
+    "dt": 0.000234375,
+    "steps": 102400,
+    "max_cells": 32,
+    "division_interval": 2.0,
+    "cycle_jitter": 0.0,
+    "division_orientation": "shape",
+    "axis_degeneracy": 0.03,
+    "cytokinesis_duration": 0.9,
+    "ring_strength": 8.0,
+    "neck_threshold": 0.15,
+    "division_overlap_tolerance": 0.002,
+    "interface_width": 0.085,
+    "surface_tension": 1.0,
+    "volume_stiffness": 12.0,
+    "repulsion": 3.0,
+    "adhesion": 4.0,
+    "fate_adhesion": 0.0,
+    "fate_tension": 0.0,
+    "fate_rate": 0.0,
+    "neighbor_inhibition": 0.0,
+    "exposure_bias": 0.0,
+    "fate_noise": 0.0,
+    "partition_noise": 0.0,
+    "signaling": true,
+    "signal_beta": 2.0,
+    "signal_transport": "conservative",
+    "signal_da": 0.02,
+    "signal_dh": 0.55,
+    "signal_partition_noise": 0.0,
+    "signal_fate_gain": 1.0,
+    "graph_contact_cutoff": 0.02,
+    "polarity_contact_cutoff": -1.0,
+    "polarity_enabled": true,
+    "polarity_rate": 1.0,
+    "polarity_alignment": 0.25,
+    "polarity_decay": 0.5,
+    "polarity_tension": 0.0,
+    "competence_cells": 4,
+    "fate_threshold": 0.55,
+    "save_every": 640,
+    "feedback": false,
+    "differentiation": false
+  },
+  "chemistry": {
+    "eta": 0.1,
+    "theta": 0.5,
+    "alpha": 10.0,
+    "K": 0.9,
+    "tau_g": 0.1,
+    "tau_f": 0.1,
+    "length_squared": 0.4531189267839659
+  },
+  "arms": [
+    [
+      0.0,
+      1
+    ],
+    [
+      1e-06,
+      1
+    ],
+    [
+      1e-06,
+      -1
+    ],
+    [
+      0.0001,
+      1
+    ],
+    [
+      0.0001,
+      -1
+    ],
+    [
+      0.001,
+      1
+    ],
+    [
+      0.001,
+      -1
+    ],
+    [
+      0.01,
+      1
+    ],
+    [
+      0.01,
+      -1
+    ],
+    [
+      0.03,
+      1
+    ],
+    [
+      0.03,
+      -1
+    ],
+    [
+      0.1,
+      1
+    ],
+    [
+      0.1,
+      -1
+    ],
+    [
+      0.3,
+      1
+    ],
+    [
+      0.3,
+      -1
+    ]
+  ],
+  "tasks": [
+    {
+      "name": "aligned_fine",
+      "orientation": "aligned",
+      "clock": "fine"
+    },
+    {
+      "name": "oblique_fine",
+      "orientation": "oblique",
+      "clock": "fine"
+    },
+    {
+      "name": "aligned_refined",
+      "orientation": "aligned",
+      "clock": "refined"
+    },
+    {
+      "name": "oblique_refined",
+      "orientation": "oblique",
+      "clock": "refined"
+    }
+  ],
+  "limits": {
+    "uniform_log_range": 1e-05,
+    "independent_log": 1e-05,
+    "substep_log": 0.001,
+    "budget": 1e-08,
+    "event": 1e-10,
+    "birth": 1e-07,
+    "volume": 1e-07,
+    "impulse": 1e-14
+  },
+  "primary_threshold": [
+    0.2,
+    0.8
+  ],
+  "sources": {
+    "docs/entry_cue_part_b.md": "a189b810051b702723a729790c1c78214f235d12902b63ac90ab4a6d23174745",
+    "embryo/entry_cue_gpu.py": "8cb182e1c69db683e2eeef98de45720ecf2d29bf8459e25aa06d427ee706498e",
+    "benchmarks/stage_response/entry_cue_part_b.py": "4cd56b3489df9a7e04a9d664ecba19d875886c5b7ad4ebd81ed727a6aa7aaedd",
+    "benchmarks/stage_response/entry_cue.py": "4012499abbeb14efb0823ed5452795d9b671495e8d05c9dab548096a81326380",
+    "benchmarks/stage_response/entry_cue_native_check.py": "498a3ffafe997585652fbaffccd0d878c9ac744aa14ebc06748be30f4358d3c8",
+    "tests/test_entry_cue_part_b.py": "e4f8d957b45982131e69c7829b4f6c977232a036ea435f70e3d67a50c6762901",
+    "embryo/regulatory_impulse.py": "e7fcb4e8c15520bce98c13b7f94cdd6c581ae858b44c197d91234d2eb9810a7d",
+    "embryo/fresh_regulatory_gpu.py": "a3068d600a73cd50cb93b0cb9c6b4780f13c9b894852ba7d9ac5567ea55edb0c",
+    "embryo/fresh_regulatory_assays.py": "5327114fa640eba55098d26a6a95cc9c44cb6b71cf7f39b135118c6ad93d5cd7",
+    "embryo/development_gpu.py": "8c8713987e669a340985a6ecf5c62e8611c76259c9be9d1929aabb13c04dca62",
+    "embryo/regulatory_torch.py": "310cf6fb2b332446f1deb2e7e00a62612323200fd40a83479d872a67aabb99cd",
+    "embryo/regulatory_online_gpu.py": "c1fe7a8ab58c9f397c4a427647eed4e6974da9b6dd0c804199a60275b293af35",
+    "embryo/regulatory_feedback_gpu.py": "7e4ad5b17eca54d8699e14a9571ffffb9471e1f797f6d25f891d73226d3dc850",
+    "embryo/optimized_mature_gpu.py": "de14f73fe3dd65c5703d07523053b3d6d83959747070bf7818543869c3cabe14",
+    "embryo/regulation.py": "d60eaf8aa94994c0ae2dd9e968179bdbf13f174b4d5cfcf273143d026263ddae",
+    "embryo/regulatory_checkpoint.py": "b14289dc5cf5ec7d8a65c7e472d078e33eaabd23a27a39d9b29f461bc2b5e8bc",
+    "embryo/compensated_chemistry.py": "2cd3bfa3fc1ea9e880280e9690aa3b2abe893eda4787a59fc766965887ed9d11",
+    "embryo/gpu_backend.py": "c96694455939db05026eae0c731c55f4a27cf4452f260b7fda5b7229e288d8b4",
+    "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/fresh-regulatory-pilot/protocol.json": "b0f76f22a483bdff425a64874d25d51576f875b39f9ac09fe21642ca97aa6f68",
+    "embryo/cuda_mechanics.cu": "6430d26b3959187581420dce1c44922ebfcabeeced1bbeb257f6cc5058cf952d",
+    "embryo/cuda_spatial_bench.cu": "0e6f0560bbb21b3a5d492c53c72ec1eae73acc635c06238f727603b00027d8ed",
+    "embryo/gpu_development_kernels.cu": "afb406b026f3c106b8cd375fa18e72896284c0f0aebbfedb3455967f4e8f2f8b",
+    "embryo/gpu_kernels.cu": "33c1d3f557919c46bac061542d460fc107fd14e26600f0ab9cea4dd64ecc16cf",
+    "embryo/gpu_optimized_mature.cu": "17e2f5dc0503ba6659043f0fec13266fc391251e5c823dc6e8128863ff1dac41",
+    "embryo/gpu_precision_kernels.cu": "e936ef8580bc403ff2d7e54dc9fce74fd58362f16b826e0dc4f135380dfe5874",
+    "embryo/surface_contact_3d.cu": "7f16b755f303add7f3feaebce56828b44346014385b7255e7ef88e48fe9aceef"
+  }
+}

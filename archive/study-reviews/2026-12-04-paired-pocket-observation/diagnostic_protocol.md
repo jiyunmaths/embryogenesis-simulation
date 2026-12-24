@@ -1,0 +1,9 @@
+# Where is a known crossing lost?
+
+This is a descriptive secondary readout. It was added after the half-hour primary result and before any one-minute result. It cannot qualify a failed bin or change the detector. Repeat the frozen observation on the saved frames and export the two measured volume series with independent first-frame and per-frame truth checks. Count initial failures separately from subsequent losses and incorrect rank/timing despite two correct tracks. Among correctly seeded, true-positive initial pairs with the correct measured leader, tabulate exact joint outcomes and denominators. Any pooled fraction is a description of repeated trials in the four calibration embryos, not a population rate.
+
+Report per-embryo and per-bin numerators and denominators. Distinguish no-added-lens and single-added-lens backgrounds, which can contain native structures, from known clean blanks and singletons. The primary gate and the original relative brightness and 10% rank thresholds remain unchanged.
+
+Run the same full geometry grid on a uniformly illuminated background with no native tissue texture or noise. Keep the sampling, optical blur, movement, seeding, segmentation, ambiguity and trajectory rules identical. This favorable comparison separates a failure already present under ideal imaging from a failure that appears in real tissue backgrounds. It is a simulation and cannot release a holdout or count as further embryos.
+
+Also apply the unchanged natural candidate proposal and tracking rule to every six-burst half-hour window in the complete, already exposed September series. This retrospective screen is separate from the matched early backgrounds. A window spans 150 minutes. Overlapping sites and starting times describe observation opportunities, never independent events. Record any candidate pair's origin, apparent dimensions, per-frame volumes and timing in the images. Native masks cannot certify a true overtake.

@@ -1,0 +1,198 @@
+{
+  "version": "endogenous-identity-v1",
+  "date": "2026-11-14",
+  "question": "Do unselected formed regulatory choices remain regenerated and heritable when supplied receptor input is replaced by a closed population\u2019s evolving endogenous ligand, including a bounded neighbor rearrangement?",
+  "scope": "Conditional regulatory state-choice memory with population-generated signals. Not closed-cell independence, physical cell movement, calibrated biological lineages or new zygote development.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "common_signal": 0.05854575468468396,
+  "initial_cell": [
+    0.9603980642291029,
+    1.5007110837952593,
+    2.541108470348332,
+    0.21148545980175185
+  ],
+  "cells": 16,
+  "populations": 24,
+  "workers": 4,
+  "contexts": [
+    "common",
+    "shared",
+    "local",
+    "rewired"
+  ],
+  "counts": [
+    "undivided",
+    "divided"
+  ],
+  "solvers": {
+    "BDF": {
+      "method": "BDF",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    },
+    "Radau": {
+      "method": "Radau",
+      "rtol": 1e-11,
+      "atol": 1e-13
+    }
+  },
+  "primary_solver": "Radau",
+  "duration": 200.0,
+  "division_times": [
+    50.0,
+    125.0
+  ],
+  "division_fractions": [
+    0.45,
+    0.55
+  ],
+  "amount_fractions": [
+    0.5,
+    0.5
+  ],
+  "rewire_start": 75.0,
+  "rewire_end": 100.0,
+  "permutation": [
+    3,
+    8,
+    13,
+    2,
+    7,
+    12,
+    1,
+    6,
+    11,
+    0,
+    5,
+    10,
+    15,
+    4,
+    9,
+    14
+  ],
+  "segments": [
+    0.0,
+    50.0,
+    75.0,
+    100.0,
+    125.0,
+    200.0
+  ],
+  "sample_interval": 1.0,
+  "readout_times": [
+    40.0,
+    100.0,
+    150.0,
+    200.0
+  ],
+  "readout_window": 10.0,
+  "diffusivity": 0.0825,
+  "source": {
+    "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/fresh-identity-v1",
+    "hashes": {
+      "registration.json": "4dc7b1b8c5a0dba3bea7613170e2a12bf048981713e4a8dcba034298746aba1c",
+      "manifest.json": "f2dab7831809e895bba025ae78df4674913608f070887e53b6794be25344469f",
+      "result.json": "587f16245fc9b4af5eb675a24ed7d08e1bc415f16c02639097d94d0fad78c0c8",
+      "independent_audit.json": "d1d7990e29eaeeae4aab6886984466144fa0d1596fb2ef45b3476f4e8856fee7",
+      "verification.json": "b67dd1b4347c679574d2c16f29928e29369612fa0cdbd5a4a45a85881ee7186d",
+      "initial.npz": "f84ebc11a2f13e7d83de4a00cc03e619c996eeee68bd735f7acf61949756bd6e",
+      "precheck.json": "07163a2b037cc059a28bfb3c751656e854275a7783f4418e45acd4b2c3a3050b"
+    }
+  },
+  "limits": {
+    "solver_path": 1e-06,
+    "solver_window": 1e-06,
+    "physical_box": 1e-09,
+    "relative_gene_budget": 1e-09,
+    "relative_ligand_budget": 1e-09,
+    "event_conservation": 1e-12,
+    "event_mapping": 0.0,
+    "prefix_equality": 0.0,
+    "independent_rhs": 1e-10,
+    "independent_window": 1e-11,
+    "independent_jacobian": 1e-06,
+    "shared_spread": 1e-12,
+    "transport_conservation": 1e-12,
+    "transport_spectrum": 1e-12,
+    "reference_replay": 1e-06,
+    "solver_decision_disagreements": 0,
+    "source_equality": 0.0,
+    "division_GN_distance": 0.05,
+    "return_distance": 0.01,
+    "response_floor": 0.01,
+    "new_production_ratio": 10.0,
+    "evidence_preparations": 6
+  },
+  "replication": {
+    "source_chemical_preparations": 24,
+    "new_chemical_preparations": 0,
+    "new_developmental_histories": 0,
+    "source_ancestors": 384,
+    "canonical_naive_paths": 16,
+    "nested": "Both source clocks, solvers, contexts, divisions, cells and descendants remain nested within the same24 chemical preparations. Canonical naive trajectories are controls, not extra preparations."
+  },
+  "maximum_case_paths": 784,
+  "maximum_segments": 3920,
+  "readouts": {
+    "bands": "Ten-unit G/N means, normalize [2.202,1.856]; strict G g>=.8,n<=.1; strict N n>=.8,g<=.1; C both>=.25; Other complement. Full GNRE normalize [2.202,1.856,5.6,1]. No labels enter kinetics.",
+    "origins": "Use every parent source cell, raw GNRE/F and stable_codes; no averaging, wash, reselection or new formation runs. Stable origins require same strict band at all formation100/150/200. All24 are the unconditional denominator; all C/Other and late strict sources remain visible.",
+    "retention": "Every descendant retains original strict source band at100/150/200. Report allcell codes, ancestorwise flags and preparation counts separately.",
+    "regeneration": "At200 every applicable descendant has cumulative dominant-marker production>=10 allocated transfer-origin amounts. Prebirth counter allocations are included. Also report actual125to200 daughter production after subtracting inherited counters, descriptive only.",
+    "inheritance": "Regenerated retention plus stable matched undivided same-context source profile; every descendant normalizedGN RMS<=.05 from its corresponding undivided ancestor at150and200.",
+    "natural_primary": "For each context independently: parent retained opposing formation and>=2stableG+>=2stableN origins, ALL stable strict origin families pass regenerated retention and inheritance in BOTH count arms. Intersect both rawsource clocks, reportoutof24. Shared andlocal are separate results, not pooled. Sixpreps fixedcondition-level evidencefloor. Common is a permissive supplied-input benchmark, not a matched unperturbed natural-feedback sham.",
+    "rewire": "Compare rewired to local same-count same-source counterpart. Everydescendant actualGNwindow displacement>=.01at100 defines effective family challenge. Return requires regeneratedretention, stablelocalsham and maxinstantaneousnormalizedGNREdistance<=.01at150and200. Report effective/ineffective, shamfailed, retained/switched/C/Other and return separately. No cue is called opposing instruction from neighbor order alone. A strong preparation context-challenge conjunction requires localandrewiredprimary plus ALL stableorigins effective and returning in bothcountarms. Belowfloor positives still reported; ineffective challenges cannot count as resistance.",
+    "naive": "16 canonical deterministic paths:4contexts x2counts x2solvers, initializedat the original16identicalprogenitorGNRE/S0. Measure allcell profiles through the same division schedule. These test the response to partition without preformed strictidentity; no newindependentpreparations or formation-noise condition.",
+    "comparison": "List every sourceclock family/wholeprep disagreement and solvercategory disagreement. C/Other/lateorigins are not dropped; conditional strictorigin fractions never substitute for all24prep prevalence. Naturalstates neednotmatcholdS0roots."
+  },
+  "bookkeeping": {
+    "state": "16n: GNRE4n,F_n,GNquadratures2n,GNRproduction3n,GNRloss3n,Fproduction_n,Floss_n,signednetligandexchange_n. Gene and ligand measurement origins startatcurrenttransferamounts withoutphysicalreset. Preserve originalformationorigin/P/D as metadata for combinedglobalbudget.",
+    "ligand": "q_i=vsf*hill(N_i,Kaf,z)+basal. Common: ownFdot=q_i-kdf*F_i, suppliedS0 reception; unperceivedF. Shared: qbar=sum(V_i*q_i)/sum(V_i), Fdot_i=qbar-kdf*F_i, naturalS_i=F_i, uniformrawF invariant and audited. Tdot_i=V_i*(qbar-q_i). Local/rewired: Fdot=q-kdf*F-M^-1 K F, naturalS_i=F_i, Tdot=-K F. Per-cellbudgetVF=F_origin+PF-DF+T; sumT=0. T signed, not production or a monotone counter.",
+    "geometry": "Declared one-dimensional periodic compartment ring, unitfacearea, widths=capacities, faceg=D/((V_i+V_j)/2), L=-M^-1K. Rebuildafterbirth. No inferred3Dcontacts, gap or extracellularporosity interpretation.",
+    "rewire": "At75 onlyrewiredbranch changesneighbororder tofixed ancestral-family permutation. All current descendants of eachmother remain contiguous. RecomputeK inthat orderandmap tooriginalnodeindices. At100 restoreoriginalorder. No physicalstate, counter, capacity or ancestry permutation/reset and no ligandmass impulse. This is graphrewiring, not motion or a validated mechanics result.",
+    "division": "At StageB50,125 replace every cell with daughters V=fV (.45,.55), GNR concentration=.5/f*x, copy E fraction/F concentration. Split GNR cumulativeP/D and allocatedorigin amounts .5; split F cumulativeP/D andorigins f. Copy GN concentration quadratures so latewindows cancel ancestraloffset. Never reset physicalstates or budgets atbirth; no clipping. Larger valid invariant boxes=max(postevent initial,productionbound). E is activity not proteinamount. SignedT splitsbycapacityfractions. CommonS0reception isconstant throughout; the old garden restore100 is not a newintervention here.",
+    "reference": "Newcommon path/windows mustagreewithparentcommon case physicalGNRE/Fwithin1e-6 atsame sampledclocks; segmentboundaries differ, so no bitwise replay requirement. Naturalshared/local/rewired begin with identical preservedsourceF (.06113-.06409), whereas commonperceivesS0 (.05855). Shared/local/rewired are matchedtransport comparisons; common alone doesnotisolate endogenous temporalvariation."
+  },
+  "forecast": {
+    "shared": "Parent sources approach sharedendogenousequilibria, so native shared retentionisplausible without imposed receptorinput. Unequalpartitionchanges secretionnonlinearly; retentionafterbirthmustbemeasured.",
+    "local": "Closed-population support doesnotobeythe isolated-cellG obstruction: neighboring N/C cells cansupply ligand. Earlierlocal crossover also showsG-to-coexpression, so failedlocalretention isplausible andmustnotbe rescued.",
+    "rewired": "Neighborrearrangement maychange perceived signals but maynot produce .01GN responses inallstableN origins. Unresolvedefficacy isnotautonomy. Exactfractionandlate recoveryunknown.",
+    "naive": "Homogeneousundivided endogenouscontrols shouldremainatcoexpression; unevenpartitionmay perturb orresolveprofiles. Report ratherthanassumeeitherdivisionoutcome."
+  },
+  "stop": "Onefixed784-path study with768sourcecontinuations+16canonicalnaivecontrols, fivephases each. Source-only/preflight qualificationbeforeproduction. No changedkinetics, extraD/noise/permutation sweeps, extrahistories, laterhorizons or divisionrescues afteroutcomes. Preserve all numericalfailures, scientificnulls and prior661-fileparent archive."
+}

@@ -1,0 +1,93 @@
+{
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "cells": 16,
+  "initial_cell": [
+    0.0,
+    0.0,
+    2.8,
+    0.25
+  ],
+  "initial_ligand_concentration": 0.066,
+  "noise": {
+    "law": "dX=(p-d)dt+sqrt((p+d)/omega)dW for X in G,N,R with p production and d first-order loss; ERK activity and ligand deterministic; negative values set to zero and counted",
+    "pairing": "identical standard-normal increments across omega levels, contexts and the two step sizes",
+    "choice": "levels fixed from order-of-magnitude reasoning (stationary relative spread roughly 1 to 12 percent) before any stochastic circuit run"
+  },
+  "populations": 96,
+  "seed": 20261111,
+  "fine_step": 0.0025,
+  "readout_window": 10.0,
+  "parent": {
+    "arrays": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/noise-formation-v1/arrays.npz",
+    "arrays_sha256": "209dd39916ede3ddcd14cbff870ac9c342e79950b0adaefdf7559204a4aa6bc5"
+  },
+  "version": "noise-addition-v1",
+  "question": "When N-dominant cells are added to a noise-formed shared-pool population, do N-dominant cells revert, does host recruitment stop, and do host cells turn G-dominant?",
+  "scope": "Shared pool, 16 host cells, published kinetics, noise law and host seed of noise-formation-v1. No imposed cue, fitted parameter, division, mechanics or experimental outcome. System size uncalibrated.",
+  "omega_levels": [
+    1000,
+    300,
+    100
+  ],
+  "doses": [
+    4,
+    8
+  ],
+  "added_seed": 20261112,
+  "addition_time": 100.0,
+  "duration": 300.0,
+  "readout_times": [
+    200.0,
+    300.0
+  ],
+  "addition_law": "Added cells are exact copies of cells of the same population at time 100 (N-dominant or coactive donors by window-averaged band, cycled lowest index first), bring one unit of pool capacity each so ligand concentration is continuous, and afterwards receive independent noise from a separate registered seed. Host noise is identical in every branch.",
+  "eligibility": "populations with at least one N-dominant and one coactive cell at time 100; others counted and excluded",
+  "readouts": "host cells newly N-dominant or newly G-dominant at 200 and 300 against the untouched branch and against coactive addition at the same dose; reversions of original and added N-dominant cells; fate of added cells; whole-population band fractions",
+  "decision": {
+    "trimming": "No trimming is reported if fewer than 1% of original plus added N-dominant cells have left the N-dominant band at 300.",
+    "recruitment": "Suppressed host recruitment is reported if host new-N minus untouched is below minus two standard errors.",
+    "G_response": "A G-ward host response specific to N-dominant addition is reported if host new-G after N-dominant addition exceeds that after coactive addition at the same dose by more than two standard errors."
+  },
+  "forecast": "No reversion at any level. Host recruitment suppressed at 1,000 and 300 (little to suppress at 1,000). Hosts turn G-dominant after N-dominant addition at dose 8 for system sizes 300 and 100, and little or not at all at 1,000 or dose 4. No addition run preceded registration; the forecast rests on the formation, removal and earlier deterministic runs.",
+  "limits": {
+    "fine_coarse_fraction": 0.03,
+    "preparation_match": 1e-12
+  },
+  "stop": "One run. No added level, dose, horizon or criterion after outcomes. Failures are reported."
+}

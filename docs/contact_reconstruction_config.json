@@ -1,0 +1,36 @@
+{
+  "name": "conditional-profile-contact-reconstruction-v1",
+  "epsilon": 0.0425,
+  "spacings": [0.014, 0.0105],
+  "radii": [0.15, 0.2],
+  "gap_ratios": [0.0, 0.25, 1.0, 4.0],
+  "normals": {
+    "z": [0.0, 0.0, 1.0],
+    "x": [1.0, 0.0, 0.0],
+    "diag111": [1.0, 1.0, 1.0],
+    "diag123": [1.0, 2.0, 3.0]
+  },
+  "shifts_voxels": {
+    "center": [0.0, 0.0, 0.0],
+    "offset": [0.23, -0.31, 0.17]
+  },
+  "gates": {
+    "area_relative": 0.05,
+    "gap_retention": 0.01,
+    "mesh_relative": 0.05,
+    "pose_relative": 0.05,
+    "reference_relative": 0.01
+  },
+  "coverage": {
+    "core_resolved_fraction": 1.0,
+    "quarter_width_gap_resolved_fraction": 1.0,
+    "offmodel_unresolved_fraction": 1.0
+  },
+  "offmodel": {
+    "radius": 0.2,
+    "gap_ratio": 1.0,
+    "normal_coordinate_curvature_over_epsilon": 0.5
+  },
+  "candidate_parameters": {},
+  "scope": "Noiseless manufactured cylinders under an explicitly assumed product-logistic profile; not closed cells, moving fields, or calibrated biological contact."
+}

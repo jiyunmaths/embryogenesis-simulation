@@ -1,5 +1,9 @@
 # Draft: inherited regulatory state versus recipient context
 
+Superseded on 29 October 2026 by the [registered experiment](daughter_response.md)
+and [launch record](daughter_response_launch.json). The text below preserves the
+planning stage; use the registered document for actual doses, gates and schedule.
+
 **Planning draft; not registered or launched.** Finalize after complete-state
 checkpoint qualification. Use the accepted history-1101 patterned preparation;
 report branches, cells, daughter sides and source clocks as nested observations.

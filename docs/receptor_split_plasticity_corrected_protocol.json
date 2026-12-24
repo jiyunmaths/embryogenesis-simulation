@@ -1,0 +1,41 @@
+{
+  "version": "receptor-split-plasticity-v1-corrected",
+  "registered_by": "Claude session, 21 November 2026, on the user's go-ahead to fix the runner and register a correction after receptor-split-plasticity-v1 crashed (docs/receptor_split_plasticity_assessment.md).",
+  "supersedes_for_execution": "docs/receptor_split_plasticity_protocol.json. Question, literature basis, model, reference, variants, Part B design, boxes, doses, durations, clocks, readouts, interpretation, integrator and Part B gates are carried over unchanged by reference; only the items below differ.",
+  "runner": "benchmarks/stage_response/receptor_split_plasticity_corrected.py, a wrapper that imports benchmarks/stage_response/receptor_split_plasticity.py (byte-identical to the v1 pinned file) and replaces only the Part A continuation, edge refinement, window bookkeeping and launch.",
+  "v1_failure": "v1 completed Part A, then crashed on an unresolved window edge (refine_boundary returned None for the constant law). No dynamic-confirmation and no Part B path ran. Natural continuation had also stepped over the upward fold of the uniform branch in every variant onto another branch, contrary to the registered fold-stop rule.",
+  "part_a_corrected": {
+    "grid": "Multiples of 2.5e-5 from 0 to 0.012; from the reference the scan goes down through the grid points below 0.00516 to 0 and up through those above it to 0.012.",
+    "step_acceptance": "A continuation step is accepted only if Newton converges (tolerance 1e-13, accepted <= 1e-10), the uniform state changes by at most 0.05 (max norm) from the previous accepted point, and the sign of det(uniform 5x5 Jacobian) equals its sign at the reference. A sign change means the solution belongs to another branch; along one branch parameterised by source, det vanishes only at a fold.",
+    "fold": "A rejected step is halved down to 1e-7. If no accepted continuation remains, a fold or branch end is recorded at the last accepted source, that point is kept as a branch point (flag substep), and the direction stops.",
+    "window": "As registered: uniform-mode largest real eigenvalue negative and single-cell (cell-differing) largest real eigenvalue positive. Edges bisected on that joint condition to 1e-7, tracking the branch from the in-branch side with the same acceptance rule; an untrackable midpoint counts as off-branch and the edge is flagged. A window reaching the last point before a fold is reported with upper_at_fold (or lower_at_fold) and that point as its edge.",
+    "dynamic_confirmation": "As registered, for the first window of each variant; the midpoint state is reached by branch tracking from the nearest branch point below it. If it cannot be reached, the confirmation is recorded as a failure (this fails the success gate)."
+  },
+  "added_part_a_gate": "branch_continuity: the maximum state change between adjacent reported branch points <= 0.05.",
+  "numerical_gates": "As registered in v1, plus branch_continuity. Qualification needs all Part B gates, both Part A gates and no failures.",
+  "forecast_probabilities": {
+    "fgfr1_constant_keeps_both_boxes_in_at_least_90pct_of_cells_through_relaxation": 0.40,
+    "published_p_GN_100_at_least_0.5": 0.40,
+    "published_A_positive_for_some_d": 0.35,
+    "fgfr1_constant_A_positive_for_some_d_if_scorable": 0.50,
+    "fgfr1_constant_p_GN_100_greater_than_published": 0.55,
+    "every_variant_keeps_G_high_cells_under_inhibition_d5": 0.70,
+    "all_numerical_gates_pass": 0.85
+  },
+  "forecast_removed": {
+    "fgfr1_constant_has_window_in_0_to_0.012": "0.25 in v1; outcome seen in the crashed v1 Part A (provisional no, Brier 0.0625 recorded in the v1 assessment)",
+    "constant_has_window_in_0_to_0.012": "0.15 in v1; outcome seen (provisional one-point yes, Brier 0.7225 recorded in the v1 assessment)",
+    "published_window_reproduced_to_1e-5": "0.97; removed already in v1 after the smoke run"
+  },
+  "pre_registration_disclosures": [
+    "All v1 disclosures carry over.",
+    "v1 Part A outputs were read in full: windows below each jump (published 0.0051236-0.0052028, fgfr2_constant 0.0051608-0.0052194, fgfr1_constant none, constant from 0.0054055 with unresolved upper edge) and approximate fold sources (about 0.00521, 0.00523, 0.00541, 0.00543). The fold-adjacency of every window was noted.",
+    "The step-acceptance bound 0.05 was set after seeing v1 adjacent-point state changes: largest non-jump step 0.044, smallest jump 0.34.",
+    "Tests run the corrected continuation for the constant law and assert the upward fold lies in [0.0054275, 0.005435), the interval found in the v1 post hoc diagnosis.",
+    "A smoke run (--smoke: Part A for the published law only; Part B for published and constant with 10-unit relaxation, 5-unit challenge and 10-unit follow-up, 64 paths; 8 seeded published paths to t = 20) passed every gate (budget 6.4e-15, solver path 1.2e-8, no label disagreements, both Part A gates). Only gate values were printed; the smoke Part A windows, Part B metrics and seed results were not inspected.",
+    "No Part B outcome at study clocks has ever been produced."
+  ],
+  "resources": "One process, 2 workers, 1 thread each, nice 19, 6 GiB address space per worker (set by the base runner), external hard wall 3600 s, no GPU. New output directory /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/receptor-split-plasticity-v1-corrected; overwriting refused. Pins: archive/study-launches/2026-11-21-receptor-split-plasticity-corrected/registration_pins.json, generated by benchmarks/pin_imports.py and rechecked before launch and after completion.",
+  "limits": "As in v1. In addition, only the reference branch up to its folds is analysed; behaviour on other uniform branches is out of scope. Windows adjacent to a fold depend on how close the reference branch comes to that fold, so window widths are fold-proximity measurements, not robust intervals.",
+  "stop": "Run once. No change to variants, boxes, doses, durations, clocks, acceptance bound or criteria after any outcome. A further failure is preserved and any follow-up is registered separately."
+}

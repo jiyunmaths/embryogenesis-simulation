@@ -1,0 +1,98 @@
+{
+  "protocol_version": "coexpression-observation-v1",
+  "kind": "calibration-only-observation-diagnostic",
+  "question": "What marker-class composition and joint-marker associations can be measured now, and what measurement assumptions block a fair current-versus-De-Mot comparison?",
+  "prior_exploration": "The same calibration export was inspected in the 9 November reviews and /tmp/review_calibration_rank_claims.py. Its aggregate fractions and correlations are already known. This is a registered reanalysis and observation-design exercise, not a new unfitted empirical validation.",
+  "input": {
+    "path": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/saiz2016-stage-response/prepared/calibration_cells.json",
+    "required_sha256": "cb64e80c3119a2768b34c91d90b07296a6e1ebf7bd3af57e036d9aeca731f42c",
+    "allowed_experiments": ["032514_R4", "041114_R5", "051514_R3", "072814_R3P"],
+    "allowed_regimes": ["R3", "R5"],
+    "icm_field": "TE_ICM",
+    "icm_value": "ICM",
+    "point_field": "Xpoint",
+    "starting_point": "sp",
+    "endpoint": "ep",
+    "starting_arm": "Littermate",
+    "endpoint_arms": ["Control", "PD03_1"],
+    "N_channel": "CH5.ebLogCor",
+    "G_channel": "CH4.ebLogCor",
+    "class_field": "Identity.km",
+    "classes": ["EPI", "PRE", "DP", "DN"],
+    "expected_starting_embryos": 9,
+    "expected_endpoint_embryos": 26,
+    "expected_starting_icm_rows": 190,
+    "expected_endpoint_icm_rows": 941
+  },
+  "primary_observable": {
+    "name": "joint-four-class-composition",
+    "cell_level": "Author-assigned EPI/PRE/DP/DN labels on the prepared processed-marker scale, not simulated identities.",
+    "embryo_level": "Count each class and divide by all ICM rows in that embryo; the four fractions sum to one.",
+    "litter_arm_level": "Average embryo fractions equally within each litter, sampling point and arm.",
+    "overall_level": "Average the four litter means equally, keeping starting littermates and the two endpoint arms separate.",
+    "primary_discriminating_component": "DP fraction, interpreted jointly with the other three fractions to prevent an apparent DP match through incorrect allocation elsewhere.",
+    "response": "Within each litter, endpoint PD03_1 minus endpoint Control for all four class fractions.",
+    "replication_unit": "Four experimental litters; cells and embryos are nested, not additional independent litters.",
+    "duplicate_policy": "Keep published rows for the primary analysis; repeat all descriptive summaries after removing only exactly identical duplicate (Embryo_ID,Cell_ID) rows. Conflicting duplicates fail; no classifier is refitted."
+  },
+  "rank_diagnostics": {
+    "minimum_cells": 5,
+    "minimum_channel_range": 1e-12,
+    "tie_tolerances_processed_log_units": [0.0, 1e-8, 1e-6],
+    "maximum_tie_rho_shift": 0.05,
+    "rank_method": "Average tied ranks; near ties collapse by sorted anchor distance, matching the existing numerical rank convention.",
+    "all_icm": "Per-embryo Spearman and eligible embryo mean within litter/arm, with every ineligible embryo retained and counted.",
+    "within_class": "The same descriptive statistic and gates inside each author class. Small, constant, narrow or tie-sensitive groups are reported unavailable, never converted to zero or silently dropped from fractions.",
+    "covariance_decomposition": "Use original all-ICM ranks: total normalized covariance equals the within-author-class component plus the between-author-class component. This differs from averaging re-ranked within-class Spearman.",
+    "interpretation": "Classes use the same marker channels, so conditioning is not an independent validation target. These numerical gates do not identify technical noise, class truth or biological measurement accuracy."
+  },
+  "toy_sensitivity": {
+    "seed": 123411,
+    "draws": 400,
+    "class_sizes": [10, 10],
+    "N_centers": [1.0, 8.0],
+    "N_within_class_increment": 2e-6,
+    "curve_alpha": 10.0,
+    "curve_K": 0.9,
+    "independent_uniform_halfwidths_N_G": [[0.0, 0.0], [0.002, 0.0005], [0.02, 0.005]],
+    "purpose": "Illustrate sensitivity of a perfectly inverse latent curve to declared, uncalibrated marker variation. No amplitude is inferred, fitted, selected or called realistic.",
+    "analytic_block_sizes": [10, 20, 30],
+    "analytic_block_fractions": [0.5, 0.3, 0.1],
+    "analytic_block_expectation": "-3*m*(n-m)/(n*n-1), assuming separated opposite rank blocks and independent random ordering within each block. Exact two-state tied values instead have rho=-1."
+  },
+  "future_model_comparison": {
+    "status": "blocked_measurement_map",
+    "model_predictions_scored_now": false,
+    "requires_before_any_fit": [
+      "A frozen observation law connecting both models' arbitrary latent N/G units to the measured channels, with unit conversions fixed independently of the scored outcomes.",
+      "The same declared EPI/PRE/DP/DN observation classifier for both model predictions on the endpoint measurement scale.",
+      "A separately justified starting-sample observation/initialization map; starting and endpoint normalization must not be assumed identical.",
+      "A separately constrained uncertainty model or an explicit conclusion that uncertainty is unidentified; arbitrary noise must not be tuned to make ranks pass.",
+      "A prospective common mapping and clock-only comparison registration, keeping the late Saiz and reserved NG-1/3 outcomes unopened."
+    ],
+    "proposed_comparison": "One frozen current-circuit versus published self-activating De-Mot-circuit comparison; kinetic coefficients, initial-state mapping, observation classifier, treatment intervention and ligand law frozen. At most one positive global time conversion per model may be calibrated on declared training controls, with omitted-litter and treatment prediction reported separately. No new concentration cuts, kinetic parameters, noise amplitudes or roots are selected by this diagnostic.",
+    "predeclared_fraction_gate": {
+      "maximum_absolute_litter_arm_class_fraction_error": 0.1,
+      "maximum_absolute_litter_treatment_contrast_class_error": 0.1,
+      "all_four_classes_and_all_four_litters_required": true,
+      "consequence": "Failure in any required class/arm/litter or contrast fails the joint composition gate. Mapping non-identification is blocked, not a scientific pass or failure."
+    },
+    "rank_gate": "The historical noiseless rank results remain unchanged. No new all-ICM or within-class rank fitting gate is activated until the observation uncertainty model is identified and prospectively registered.",
+    "stop_rule": "One bounded comparison once its measurement prerequisites are satisfied; report its result without a further clock, noise or kinetic rescue sweep."
+  },
+  "limits": [
+    "Starting and cultured samples use different classification/normalization scales and are different embryos. A difference in DP fraction is not a measured same-cell transition or a lineage-transition rate.",
+    "An intermediate coexpressing attractor is not automatically an experimentally observed DP cell. A decreasing stationary curve does not imply a DP fraction of zero without calibrated high cuts.",
+    "The current two-gene common-parameter stationary ordering proof remains valid. The self-activating De-Mot circuit has three inversely ordered found roots here; the global monotonicity proof applies only to its no-autoactivation ablation.",
+    "No late Saiz or reserved NG-1/3 outcomes, new simulations, kinetic fits, roots, grids or measurement-noise fits are allowed. Historical registered failures are not relabeled."
+  ],
+  "execution": {
+    "register_before_scoring": true,
+    "maximum_input_rows": 5000,
+    "maximum_toy_draws": 400,
+    "no_automatic_retry": true,
+    "output_overwrite": false,
+    "new_dynamics": 0,
+    "new_fits": 0
+  }
+}

@@ -1,0 +1,390 @@
+{
+ "pins": {
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-pocket-merger/protocol.md": "02bdcd02a544d71f0c3b442450d36416955a03cbea6ae12ffc034ec53f83b313",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-pocket-merger/prepare.py": "eac8ccc01d0f91f3abcc4a53460ea07eec2afeca88e36ad7875a4496603a8d2b",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-pocket-merger/model.py": "1690b7418b4dcc71fe4206ddd2d2630e79ca0e3944c19ec20b7dc47c1b9cd0df",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-12-03-pocket-merger/run.py": "4103b8ac6a27dc05e02094bf49268d6ebb2affaae0e8c96950fb8206cecb7665",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-september-screen-v1/september_measurements.csv": "9d7d0c58d8f07754185efb0e8d9304c0312608362ed332cfe3a8eadfe965916f",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/dumortier-drainage-pilot-v1/traces.csv": "7a97e96565de98e186071735c44096c72e943b3f298867e80b8a3487500dbb61",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/registration.json": "40684e1eaf9e7e27f6710e54ae2f49a82ed526d59289ae538d50322446d9ab29",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-tissue-shape-transfer-v1/registration.json": "7aa9118d6a5609d6dc76ad05b8004faef48cf38a3b32723e23831141a6c9caf7",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/benchmarks/blastocyst_inflow_selection.py": "dd4917f0bd3dc9398b87128fac2f3860aa4eaa7d719903b284f98586b5080faf",
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/benchmarks/blastocyst_power_network.py": "b4a94b21b22961584057ad0c2682fce1c6504348d20fd3f5b101f62dbd526d63",
+  "/tmp/pocket-merge-0NDHEP/h1301.npz": "d75b707de5e5186d1677a3a00d107a17099143e1eab6682974df2e4307c7c17a",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/h1301.npz": "5b5b240d7e9d1565dc6a674ef2e5f5aff34991e93cb52ef36b7f6d09ed064960",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1301_I1_s0.003_x13_d00.json": "7131b5461db44e622afaf385b2cf1821707fcad67156fe7b19fa526200a71d9d",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1301_I2_s0.003_x13_d00.json": "b60a9c74fe994b711696aec02f8faa3664cf1e41b68c39a0d376c9b65557cd16",
+  "/tmp/pocket-merge-0NDHEP/h1302.npz": "02479eedf11d0f3be6ee13751d3621b7ddba10f699ccac10a5114796f91ff8b1",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/h1302.npz": "594ba781ed230145c819b94bf942b34b06db23d49a0fba56cdbfe80562ed540e",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1302_I1_s0.003_x13_d00.json": "1757e101803ebf626901e602167eda5a208dc291c990cd07241697d63cdddf69",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1302_I2_s0.003_x13_d00.json": "e52187684b6c67e4bfc4d9a3bdd1b9565ea7050b0b8d496c4de6777f67ee99fe",
+  "/tmp/pocket-merge-0NDHEP/h1303.npz": "bb4ab3eb727168ac0fb10b7cd0e57719d574e1eaa23086419de662ea6edd8106",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/h1303.npz": "3b7dad314322fb0ec5c1f46c6012786a9d96dc681b0a63af259dcceefc252bb0",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1303_I1_s0.003_x13_d00.json": "35f3b499f57e68198cb5ac654a6b8f665962ac6c3097495b5241c2738c01778e",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1303_I2_s0.003_x13_d00.json": "b5070118711efd069e0377f3a4b57b409b7142571b897d98212594716d43c93c",
+  "/tmp/pocket-merge-0NDHEP/h1304.npz": "cffa2ede78c49cf0e45b12c794f9b47fab6d456e2731b8df1ec1ee7d2bf65422",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/h1304.npz": "3f0bfe4e9d0b676ae91fcc32ad9b9ff60b2dbaa2292046a381a8c7969629cdd6",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1304_I1_s0.003_x13_d00.json": "39502a14e4675a37f973efd78db312b0e45d735612f7713808d3771abdbddf35",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1304_I2_s0.003_x13_d00.json": "30405d4ab3ef31bf39e2dacf7c615fa6cadca5c734057d020347b55ddb457372",
+  "/tmp/pocket-merge-0NDHEP/h1305.npz": "41337184ae014c63061ee9bace23b14f3769d44174b735842e0b41c0a9ab0101",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/h1305.npz": "f02873021ef4380615ad97329e0506d11539bc7893734d38d557c4daa93b7fc8",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1305_I1_s0.003_x13_d00.json": "f9b387cce9d7c8835a255c5b2fe2f3a39ce30a5aa6752c512a090450b2a50683",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1305_I2_s0.003_x13_d00.json": "dcaae199b5fc33cde8da53bbe0a4ea0678e84a3c80c5dd731d1e303f5dfa154b",
+  "/tmp/pocket-merge-0NDHEP/h1306.npz": "a70015da0b10c0d5349a8ee9518c0af5f249d5b8fc0ae87f38f53e077832665a",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/h1306.npz": "7805706c455516a8fd36e49288d74735934b944f6e16573fd664fe2826d4b147",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1306_I1_s0.003_x13_d00.json": "0376634c7662678e1c4d72257acc65795d74c74d727401a416020aff264ab38d",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1306_I2_s0.003_x13_d00.json": "34d0679e16b6a35de82da70e3826c9d13af98bf9e8c0b1bf10c084879f6bbeb8",
+  "/tmp/pocket-merge-0NDHEP/h1307_zero.npz": "5509176a16a8e10458178716961719fcc7f45e4d23f44f0d6be54cb2983b13bf",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/h1307_zero.npz": "7d2b083e7e11b679c795357c3c236afd444a98ea17b0ceb4473668c7ae8e686b",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1307_zero_I1_s0.003_x13_d00.json": "1990bd2f691666d7f98e98b366bc6a8cfbf6447b7b84269f6eab023a0f4ad575",
+  "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/blastocyst-inflow-selection-v1/cases/A_h1307_zero_I2_s0.003_x13_d00.json": "aa2e77d7a9c2891df6304ddf5dfb93c99f8a7058aab6abcc3f76f08dd42b7a92"
+ },
+ "calibration": {
+  "embryo": "200909_e1",
+  "R": 38.7342098261725,
+  "areas": {
+   "260": 17.459379615952734,
+   "320": 8.397341211225998
+  }
+ },
+ "count": 56,
+ "cases": [
+  [
+   "h1301",
+   "I1",
+   "primary",
+   60
+  ],
+  [
+   "h1302",
+   "I1",
+   "primary",
+   60
+  ],
+  [
+   "h1303",
+   "I1",
+   "primary",
+   60
+  ],
+  [
+   "h1304",
+   "I1",
+   "primary",
+   60
+  ],
+  [
+   "h1305",
+   "I1",
+   "primary",
+   60
+  ],
+  [
+   "h1306",
+   "I1",
+   "primary",
+   60
+  ],
+  [
+   "h1307_zero",
+   "I1",
+   "primary",
+   60
+  ],
+  [
+   "h1301",
+   "I2",
+   "primary",
+   60
+  ],
+  [
+   "h1302",
+   "I2",
+   "primary",
+   60
+  ],
+  [
+   "h1303",
+   "I2",
+   "primary",
+   60
+  ],
+  [
+   "h1304",
+   "I2",
+   "primary",
+   60
+  ],
+  [
+   "h1305",
+   "I2",
+   "primary",
+   60
+  ],
+  [
+   "h1306",
+   "I2",
+   "primary",
+   60
+  ],
+  [
+   "h1307_zero",
+   "I2",
+   "primary",
+   60
+  ],
+  [
+   "h1301",
+   "I1",
+   "small_area",
+   60
+  ],
+  [
+   "h1302",
+   "I1",
+   "small_area",
+   60
+  ],
+  [
+   "h1303",
+   "I1",
+   "small_area",
+   60
+  ],
+  [
+   "h1304",
+   "I1",
+   "small_area",
+   60
+  ],
+  [
+   "h1305",
+   "I1",
+   "small_area",
+   60
+  ],
+  [
+   "h1306",
+   "I1",
+   "small_area",
+   60
+  ],
+  [
+   "h1307_zero",
+   "I1",
+   "small_area",
+   60
+  ],
+  [
+   "h1301",
+   "I2",
+   "small_area",
+   60
+  ],
+  [
+   "h1302",
+   "I2",
+   "small_area",
+   60
+  ],
+  [
+   "h1303",
+   "I2",
+   "small_area",
+   60
+  ],
+  [
+   "h1304",
+   "I2",
+   "small_area",
+   60
+  ],
+  [
+   "h1305",
+   "I2",
+   "small_area",
+   60
+  ],
+  [
+   "h1306",
+   "I2",
+   "small_area",
+   60
+  ],
+  [
+   "h1307_zero",
+   "I2",
+   "small_area",
+   60
+  ],
+  [
+   "h1301",
+   "I1",
+   "large_area",
+   60
+  ],
+  [
+   "h1302",
+   "I1",
+   "large_area",
+   60
+  ],
+  [
+   "h1303",
+   "I1",
+   "large_area",
+   60
+  ],
+  [
+   "h1304",
+   "I1",
+   "large_area",
+   60
+  ],
+  [
+   "h1305",
+   "I1",
+   "large_area",
+   60
+  ],
+  [
+   "h1306",
+   "I1",
+   "large_area",
+   60
+  ],
+  [
+   "h1307_zero",
+   "I1",
+   "large_area",
+   60
+  ],
+  [
+   "h1301",
+   "I2",
+   "large_area",
+   60
+  ],
+  [
+   "h1302",
+   "I2",
+   "large_area",
+   60
+  ],
+  [
+   "h1303",
+   "I2",
+   "large_area",
+   60
+  ],
+  [
+   "h1304",
+   "I2",
+   "large_area",
+   60
+  ],
+  [
+   "h1305",
+   "I2",
+   "large_area",
+   60
+  ],
+  [
+   "h1306",
+   "I2",
+   "large_area",
+   60
+  ],
+  [
+   "h1307_zero",
+   "I2",
+   "large_area",
+   60
+  ],
+  [
+   "h1301",
+   "I2",
+   "primary",
+   45
+  ],
+  [
+   "h1302",
+   "I2",
+   "primary",
+   45
+  ],
+  [
+   "h1303",
+   "I2",
+   "primary",
+   45
+  ],
+  [
+   "h1304",
+   "I2",
+   "primary",
+   45
+  ],
+  [
+   "h1305",
+   "I2",
+   "primary",
+   45
+  ],
+  [
+   "h1306",
+   "I2",
+   "primary",
+   45
+  ],
+  [
+   "h1307_zero",
+   "I2",
+   "primary",
+   45
+  ],
+  [
+   "h1301",
+   "I2",
+   "primary",
+   90
+  ],
+  [
+   "h1302",
+   "I2",
+   "primary",
+   90
+  ],
+  [
+   "h1303",
+   "I2",
+   "primary",
+   90
+  ],
+  [
+   "h1304",
+   "I2",
+   "primary",
+   90
+  ],
+  [
+   "h1305",
+   "I2",
+   "primary",
+   90
+  ],
+  [
+   "h1306",
+   "I2",
+   "primary",
+   90
+  ],
+  [
+   "h1307_zero",
+   "I2",
+   "primary",
+   90
+  ]
+ ],
+ "time": 1796347071.2316542
+}

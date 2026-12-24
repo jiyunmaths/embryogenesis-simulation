@@ -1,0 +1,76 @@
+{
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-recovery-20261107",
+  "source_root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/contact-force-20261107",
+  "source_protocol_sha256": "5e66427d7027663f3477752c3f9588738b4d0170017828bfc4534637ca840ef5",
+  "source_review": "review-execution.json",
+  "source_review_sha256": "9aef3c465ba64e6a834fa969465cd92be008a2cf2c59ad03ef918e8031d3e9ce",
+  "source_qualification": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/benchmarks/2026-11-07-passive-numba/qualification.json",
+  "source_qualification_sha256": "e06afc073d4c9f46583616a9c808bc951ef077628a5cf35dec741acf5c9e08b5",
+  "workers": 2,
+  "numba_threads": 2,
+  "grid": 160,
+  "clocks": {
+    "coarse": 0.001875,
+    "fine": 0.0009375
+  },
+  "branch": "stronger",
+  "adhesion": 32.0,
+  "repulsion": 3.0,
+  "preparations": [
+    "tangent",
+    "overlap"
+  ],
+  "source_time": 3.0,
+  "checkpoint_time": 15.0,
+  "end": 21.0,
+  "interval": 0.15,
+  "late_window": 0.6,
+  "engineering_steps": 8,
+  "perturbation": {
+    "axis": 0,
+    "voxels_per_cell": 1,
+    "directions": {
+      "compress": -1,
+      "separate": 1
+    },
+    "separation_change": 0.028,
+    "separation_change_over_radius": 0.14,
+    "lost_volume_relative": 1e-10,
+    "centroid_error_over_radius": 1e-08,
+    "method": "Opposing integer shifts of visible phase and precision carry, zero-filled exterior; no interpolation"
+  },
+  "limits": {
+    "volume": 0.05,
+    "boundary": 1e-08,
+    "clipping": 0.0,
+    "radius": 4.0,
+    "interface_voxels": 2.25,
+    "field": 0.01,
+    "relative_volume": 0.005,
+    "relative_center": 0.01,
+    "peak": 0.01,
+    "late_relative": 0.01,
+    "force_candidate": 0.0001,
+    "late_window": 0.6
+  },
+  "recovery_limits": {
+    "separation_over_radius": 0.01,
+    "gap_over_radius": 0.01,
+    "energy_over_isolated_pair": 0.001,
+    "field": 0.01,
+    "separation_contraction": 0.9,
+    "energy_resolution_factor": 5.0,
+    "high_core_threshold": 0.9,
+    "high_core_components": 1,
+    "high_core_overlap_volume": 0.0
+  },
+  "resource_plan": {
+    "cpu_quota_percent": 400,
+    "memory_limit_gib": 12,
+    "nice": 10,
+    "blas_threads": 1,
+    "visible_gpus": ""
+  },
+  "chemistry_policy": "No chemistry in this passive assay; full ligand dynamics remains required for scientific chemical assays.",
+  "new_developmental_histories": 0
+}

@@ -1,0 +1,22 @@
+# When do the targets settle after ligand handoff?
+
+After the high pulse, the last NANOG-origin targets settled double-positive **496 simulated hours after handoff**, or **+656 hours after withdrawal**. After the low pulse, the last GATA6-origin targets recovered stable GATA6 dominance **504 hours after handoff**, or **+629 hours after withdrawal**. Every target continued to meet the criterion through the last observation at +1440 hours after withdrawal.
+
+| Same 40 preparations | Handoff after withdrawal | Time after handoff when every target showed the lasting marker profile | Time after handoff when every target also passed the settling rule | One hour before all targets settled |
+|---|---:|---:|---:|---|
+| High pulse → double-positive | +160 h | 0 h, already present | **496 h** | 221/235 targets, 38/40 preparations |
+| Low pulse → GATA6-dominant | +125 h | 114 h | **504 h** | 135/142 targets, 39/40 preparations |
+
+We tracked the same tagged cells after switching their receptor input from the whole-preparation ligand recording to the matched single-cell recording. To count as settled at a given hour, both paired recipient checkpoints had to show the required marker profile for the preceding 25 hourly readings including that hour. At that hour the absolute normalized rates of GATA6, NANOG, receptor and ERK also had to be below 10⁻⁶ per model time unit. The reported settling time starts the uninterrupted run of qualifying readings through the end of follow-up. Times have one-hour sampling resolution. [Registered protocol](post_handoff_settling_protocol.md)
+
+![Preparations in which all targets have acquired the lasting marker profile or met the full circuit settling rule, plotted against hours since handoff.](figures/post_handoff_settling.png)
+
+**After the high pulse**, all 235 targets already expressed both markers at or above 25% of their reference maxima at handoff, and all stayed in that band. Individual targets met the full settling rule 325–496 hours later. Fourteen targets tied for last at hour 496. They were cells 3, 5, 8, 9, 12, 13 and 14 in preparation 26 and cells 0, 3, 6, 8, 12, 13 and 15 in preparation 45. At hour 495, GATA6 was the only intracellular variable still changing faster than the permitted rate in those targets.
+
+**After the low pulse**, 81 of 142 targets stayed GATA6-dominant from handoff. All 142 had entered the lasting band by hour 114 after handoff. In this band GATA6 is at least 80% and NANOG at most 10% of their respective reference maxima. The seven slowest to settle were cells 0, 1, 2, 3, 7, 9 and 14 in preparation 30. They acquired the lasting marker profile at hour 19. At hour 503, ERK was the only remaining variable above the drift limit in those seven. All seven passed at hour 504. Across the cohort, 77 targets temporarily passed the full rule and later exceeded the drift limit while remaining GATA6-dominant. This is why first qualification and durable settlement were scored separately. [Per-target timings](../archive/study-reviews/2026-11-25-post-handoff-settling/targets.csv) · [Per-preparation timings](../archive/study-reviews/2026-11-25-post-handoff-settling/preparations.csv)
+
+## Checks on the timing
+
+Independent RK45 integration of the complete 16-cell tissue from withdrawal reproduced every fine-timestep target’s hourly marker band, first qualification and durable settling hour from the primary DOP853 replay. The coarser formation timestep gave the same last hours and the same limiting cells in both directions. Six of 235 high-pulse targets settled up to two hours later on the coarser input. Three of 141 common low-pulse targets settled one hour earlier. One additional low-pulse target was eligible on the fine timestep. The saved +480, +960 and +1440 observations agreed with the [earlier handoff scan](withdrawal_handoff_hourly_assessment.md).
+
+The two pulse directions took a similar time to reach low drift under continued single-cell ligand exposure. Their visible marker profiles evolved on different schedules. The timing applies to these model preparations, ligand recordings and thresholds. [Hourly counts](../archive/study-reviews/2026-11-25-post-handoff-settling/counts.csv) · [Numerical assessment](../archive/study-reviews/2026-11-25-post-handoff-settling/assessment.json) · [Registration](../archive/study-launches/2026-11-25-post-handoff-settling/registration.json) · [Hourly trajectory manifest](/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/post-handoff-settling-v1/run.json)

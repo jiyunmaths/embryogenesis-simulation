@@ -1,0 +1,72 @@
+{
+  "version": "high-both-requalify-v1",
+  "registered_by": "Claude session, 22 November 2026, after the user's 'Yes, defaults' (answering 'Build and register it with the default choices?'). All high-both-progenitor-v1 outcomes are known; this study is not blind. Running needs a separate go-ahead. Pins: archive/study-launches/2026-11-22-high-both-requalify/registration_pins.json.",
+  "draft": "docs/high_both_requalify_protocol_DRAFT.md",
+  "follows": "high-both-progenitor-v1 (docs/high_both_progenitor_protocol.json; assessment docs/high_both_progenitor_assessment.md), unqualified: reference_solver 1.38e-6 > 1e-6 (gain tau 50); 12 other gates passed.",
+  "question": "Do all high-both-progenitor-v1 gates pass when the noise-off references are solved accurately enough for the registered 1e-6 BDF/Radau gate, with the noisy batches reproducing v1 bit for bit?",
+  "not_blind": "Every v1 item outcome, gate value and the post hoc reference diagnostic are known. Noisy batches are deterministic given the registered seeds, so item outcomes are predetermined; a qualified result qualifies v1's numbers, it does not independently confirm them or change any item.",
+  "design": "Identical to high-both-progenitor-v1 (part_S, part_H, references, interpretation, numerical_gates) except the reference solver tolerances: rtol 1e-12, atol 1e-14 (were 1e-9, 1e-11); max_step 1 and the five reference cases unchanged. Runner benchmarks/stage_response/high_both_requalify.py imports the pinned v1 runner unchanged and calls its reference with solve_ivp forced to the new tolerances (solve_ivp is used nowhere else in v1; tested). Full rerun: 21 noisy batches of 24 histories plus 5 references.",
+  "not_changed_deliberately": "No gate loosened (BDF/Radau 1e-6, Euler/BDF 2e-3 and all others as in v1); no transition exemption; HB cutoff, H1-H6 rules and thresholds unchanged (H6 missed narrowly in v1); no new arms, tau, histories, seeds or reference cases.",
+  "interpretation_fixed_before_outcomes": {
+    "items": "S1, H1-H6 and H3b exactly as in docs/high_both_progenitor_protocol.json interpretation_fixed_before_outcomes, computed by v1's items and part_s functions; level 0 primary.",
+    "R1_v1_reproduced": "result items (both levels, all reported values) and Part S identical to high-both-progenitor-v1 result.json.",
+    "R2_bdf_tolerance_error": "This run's maximum BDF/Radau normalised difference <= 1e-6 and <= 0.1 x v1's 1.38e-6.",
+    "reading": "Qualified: v1's item outcomes count as qualified, labelled 'qualified by requalification; not blind'. Not qualified: both studies stay unqualified; no further requalification of the same failure."
+  },
+  "numerical_gates": {
+    "v1_gates": "All 13 high-both-progenitor-v1 gates with v1's limits (start_residual, start_stable, complete, budget, projection_hits, projection_rate, constant_last_100, fine_coarse_band_fraction, fine_coarse_mean_GN, fine_coarse_noise_end, reference_endpoint, reference_solver, replay_identity), recomputed on this run; reference gates use the rtol 1e-12 references.",
+    "replication": "All 504 rows (21 batches x 24 histories) present in v1 and equal to v1's rows except wall time and the npz file hash (zip timestamps); arrays cls, GN, F, histories, taus, gains, delays bitwise equal to v1's case files; every v1 output matches v1_output_sha256 before and after the run."
+  },
+  "v1_output_sha256": {
+    "rows.json": "36f9a486e58dfbb0801ed19b6438f70e1b8c886fe53c560fe04198cbca98330a",
+    "result.json": "fc2067bc16c196be4cc3e542a8d26aca1f26c00afd02ca8635c952b87d164110",
+    "references.json": "8be7690f41464dddf43727b715b29f84455eac7490d8e8886bd6d89208c3275e",
+    "cases/abrupt-0-sham.npz": "7e710dd11abcc05b9eae3f8c35933c3590b102b2d7a276c9b901b42d9dfbf0fd",
+    "cases/async-200-remove_G2.npz": "d8c496540808f2a8427a8dbd935d03680e57b455b29413b99dfe0c8f9262bbc0",
+    "cases/async-200-remove_N2.npz": "e18b4d10f5c1e9ab37b935111f5993b5394097e2371b3ca450b265d48497d142",
+    "cases/async-200-sham.npz": "1aaf7d65c56a3d9b4549f6cd4919381bb502be155e5e4af02bcdbe507730c2c1",
+    "cases/async-50-remove_G2.npz": "3313ee44805a79a43c7dd3aadf93452b8a897951ee6663def97c840675746b8a",
+    "cases/async-50-remove_N2.npz": "8aa1e02eb12f7b4bf856e3bf3101ff6367e92e47e5fd98b8698265365493279a",
+    "cases/async-50-sham.npz": "323de57db5ae513f6e41abc508da704987c9011c5c0833db481b231fcf16c20d",
+    "cases/gain-200-remove_G2.npz": "a5d19225d4b9ce66844c81178c026edaea8ba74465532d0352327831e66901a1",
+    "cases/gain-200-remove_N2.npz": "324c762e78a713a3438eca70bea2b18aab90008cb38870ab4c7274b5ec3f16e8",
+    "cases/gain-200-sham.npz": "c004e9dc51d6513baba870857fa9c8cefad2ad73f6e1ce54335fb344dece190c",
+    "cases/gain-50-remove_G2.npz": "30df809476cdf92a1940a919e858f629f9e560d4b78e1b73b92a83950d7ed728",
+    "cases/gain-50-remove_N2.npz": "f11c3f22af7c248f9d034eb7c90c58985e2124e473318f2b4a570bb122a6f6ef",
+    "cases/gain-50-sham.npz": "399ca1db946b4512aacf64402634f3b09916631ad383549258ae32aea76d3e78",
+    "cases/sync-200-sham.npz": "43f1f2a034aa720cda175d5c9ef4a5ae6bd6b41d002ade5b0bcab986d3cc22ec",
+    "cases/sync-50-sham.npz": "21c391120e4213845a2db59eebc7947e81d565d938103b83bcd6c1767fb872d0",
+    "cases/wide-200-remove_G2.npz": "c96a5f20cb06eac2538ff9a5cbb674dc84eb766c8971d9db8549b19a17cd447c",
+    "cases/wide-200-remove_N2.npz": "8a77a56706820bce72b83bf0a07f0a52ff889cbb060cbaf366fc7dde43f5fd2d",
+    "cases/wide-200-sham.npz": "2295c7d0006bd22dc95b356a9cc81834ab0844bf7f678f326e875bdf8fbd180a",
+    "cases/wide-50-remove_G2.npz": "d56a8af67225901049f8ec7b8776c4112acb573b231d1d82e1b452703f11a3be",
+    "cases/wide-50-remove_N2.npz": "efc29c72bf4085c634a2b0dd0d3dc266c3a0a42e563df45af1daf1f9130c02d3",
+    "cases/wide-50-sham.npz": "3be9b6e4149c29da931609cc84c28e098ea1d08e5d9414977325101dcafdad3a"
+  },
+  "forecast_probabilities": {
+    "gates_pass": 0.9,
+    "replication": 0.93,
+    "R1_v1_reproduced": 0.93,
+    "R2_bdf_tolerance_error": 0.85,
+    "S1_latent_separation": 0.98,
+    "H1_HB_robust": 0.02,
+    "H2_ordering_in_HB_phase": 0.02,
+    "H3_coexistence_wide_release": 0.02,
+    "H3b_coexistence_modest_async": 0.02,
+    "H4_both_lineages_form": 0.98,
+    "H5_compensation_async": 0.98,
+    "H6_compensation_wide": 0.02
+  },
+  "forecast_scoring_notes": "Brier over the twelve entries from result.json (gates_pass = qualified; replication = gates.replication; R1 = R1_items_equal_v1 and R1_part_S_equal_v1; R2 = R2.holds; items at level 0). Scorer: archive/study-launches/2026-11-22-high-both-requalify/design/score_high_both_requalify.py. Not blind.",
+  "pre_registration_disclosures": [
+    "All high-both-progenitor-v1 outcomes are known, including gate values and the post hoc diagnostic (BDF rtol 1e-9 off by 1.38e-6 from a tight Radau solve during cell 2's commitment at t 324-403; Radau rtol 1e-9 off by 3.6e-10).",
+    "That diagnostic ran Radau and DOP853 at rtol 1e-12 on the gain tau 50 reference. BDF at rtol 1e-12 has not been run on any case.",
+    "Feasibility check before registration (open choice 3): the abrupt sham batch for histories 0 and 1 was rerun with v1's runner and compared bitwise with v1's saved arrays and rows; only 'equal' was printed (it was equal). Output kept in the session scratchpad, not in benchmarks output.",
+    "Defaults taken for every open choice: rtol 1e-12 / atol 1e-14; full rerun; feasibility check; v1's five reference cases.",
+    "Read while drafting: v1 wall and CPU times (69 min, 4.1 CPU h) and case-file sizes.",
+    "Tests: tests/test_high_both_requalify.py (6 tests); v1 tests still pass (10)."
+  ],
+  "resources": "CPU only, nice 19, 4 workers, OMP/OpenBLAS/MKL threads 1, no GPU; about 4.3 CPU h, about 75 min wall expected; timeout 4 h. Output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-requalify-v1.",
+  "limits": "Numerical requalification only; inherits every v1 limit (phenomenological drive, 16 cells, mean-field pool, uncalibrated Omega, HB defined relative to published states). No held-out Saiz data, reserved NG-1/3 arrays or quarantined NG-6.",
+  "stop": "One run. No change to tolerances, rules, gates or criteria after any outcome."
+}

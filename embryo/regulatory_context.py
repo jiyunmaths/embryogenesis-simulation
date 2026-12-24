@@ -18,13 +18,14 @@ VARIANTS = ('Radau_original', 'BDF_original', 'Radau_tighter', 'BDF_tighter', 'c
 
 def export_checkpoint(path):
     from .regulatory_checkpoint import unpack_regulation
-    from . import proliferation_gpu as legacy
-    from . import proliferation_memory_gpu as memory
-    accepted = {legacy.BACKEND: legacy.provenance, memory.BACKEND: memory.provenance}
+    from .regulatory_export_provenance import validate_export_provenance
     with np.load(path, allow_pickle=False) as z:
         backend = str(z['numerical_backend'])
-        if backend not in accepted or json.loads(str(z['backend_provenance'])) != accepted[backend]():
-            raise ValueError('Explicit complete source backend/provenance required')
+        # Check the complete, previously validated producer record without
+        # importing its historical GPU adapter or compiling/loading its binary.
+        # This is a CPU snapshot export, never a mechanics restart.
+        validate_export_provenance(backend, json.loads(str(z['backend_provenance']))
+                                   if 'backend_provenance' in z else None)
         r = unpack_regulation(z, 'cpu'); meta = json.loads(str(z['metadata']))
         if r.time != meta['time'] or r.ids != z['ids'].tolist() or meta['divisions']:
             raise ValueError('Quiet, clock-consistent endpoint required')

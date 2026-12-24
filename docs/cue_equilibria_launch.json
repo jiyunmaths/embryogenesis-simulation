@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-11-05T15:41:09.600545+00:00",
+  "unit": "embryo-whole-generation-cue-equilibria-h1203-20261105.service",
+  "pid": 1140378,
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/whole-generation-cue-equilibria-h1203",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-05-cue-equilibria/run.log",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-whole-generation-cue-equilibria-h1203-20261105",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-05-cue-equilibria/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--property=MemoryAccounting=yes",
+    "--property=MemoryMax=48G",
+    "--property=MemorySwapMax=0",
+    "--property=OOMPolicy=stop",
+    "--property=KillMode=control-group",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-05-cue-equilibria/run.py",
+    "run"
+  ],
+  "service": {
+    "MainPID": "1140378",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "workers": 4,
+  "cpu_only": true,
+  "endpoint_searches": 60,
+  "intermediate_searches": 4,
+  "independent_histories": [
+    1203
+  ],
+  "new_histories": 0,
+  "new_time_integrations": 0,
+  "protocol_sha256": "55d30f04b2937339665da440413b0aee66e71683d89dc85c6dcddcc6b037876f",
+  "saved_array_audit_queued": true,
+  "next_history_queued": false
+}

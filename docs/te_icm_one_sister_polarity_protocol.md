@@ -1,0 +1,5 @@
+# Separate the two sides of the single-pair polarity swap
+
+For all 78 eligible sister pairs from the isolated-swap assay in histories 1311–1315, run two matched branches. In the inward-raise arm, give the inward sister the outward sister's native polarity and keep the outward sister's value. In the outward-lower arm, give the outward sister the inward sister's native polarity and keep the inward sister's value. Change only one cell at the birth event. Keep placements, cleavage plane, original chemical amounts and neighboring birth values identical to the archived run. Follow the moving model to t = 9.5 at dt = 0.03125.
+
+Compare both arms with the archived native and isolated full-pair-swap results on the same target pair. Report inward lineages with at least one inside descendant at 32 cells, gains and losses against the native state, and counts of inside descendants. Check whether the outward sister or her descendants ever enter. Report per-history results, plus the split by tilt and birth batch. Compare the two single-sister effects on the joint-swap gains at the same pairs, including any gains requiring both changes and losses rescued by combining them.

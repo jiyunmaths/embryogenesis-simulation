@@ -1,0 +1,54 @@
+{
+  "pid": 2107667,
+  "started_utc": "2026-10-30T01:43:17.767725+00:00",
+  "command": [
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-reviews/2026-10-29-daughter-response/recovery.py",
+    "run"
+  ],
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/daughter-response/worker-recovery",
+  "gpu_uuid": "GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+  "workers": 8,
+  "protocol_sha256": "05f1b0ac12010dfaf4a3aa3450b078619427d7ea80c1fbe4da439ca054f7d1b8",
+  "pinned_files": 346,
+  "reused_files": 169,
+  "reused_gpu_paths": 2,
+  "reused_frozen_cases": 72,
+  "remaining_gpu_paths": 2,
+  "remaining_frozen_cases": 72,
+  "independent_histories": [
+    1101
+  ],
+  "new_histories": 0,
+  "initial_estimate_minutes": [
+    20,
+    35
+  ],
+  "validation": "56 focused tests; actual spawned reference/response solvers match serial saved arrays exactly; failure propagation passes",
+  "verified_control_reference": {
+    "passed": true,
+    "cases": 4,
+    "solver_log_max": 3.494806782861625e-08,
+    "refinement_log_max": 3.216769465684306e-08
+  },
+  "verified_combined_fine_preflight": {
+    "passed": true,
+    "original_force_errors": {
+      "phase": 0.0,
+      "effective_phase": 1.1102230246251565e-16,
+      "polarity": 0.0,
+      "regulation": 0.0
+    },
+    "exact_restart_steps": 16
+  },
+  "verified_status": {
+    "state": "no_division_gpu",
+    "job": "no_division_combined_fine",
+    "elapsed": 0.75,
+    "duration": 12.0,
+    "seconds": 30.03740476211533,
+    "cells": 16,
+    "updated_utc": "2026-10-30T01:44:41.990894+00:00"
+  }
+}

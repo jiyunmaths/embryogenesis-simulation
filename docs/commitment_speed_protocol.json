@@ -1,0 +1,92 @@
+{
+ "version": "commitment-speed-v1",
+ "registered_by": "Claude session, 24 November 2026, after the user's 'Yes, register it'. Running needs a separate go-ahead. Pins: archive/study-launches/2026-11-24-commitment-speed/registration_pins.json.",
+ "design_record": "docs/commitment_speed_protocol_DRAFT.md. Build record, gate change and rule choices: docs/commitment_speed_build_notes.md. Where they differ, this file and the runner decide.",
+ "question": "Starting from the published coexpressing state, does a sustained change in kinetics commit cells to N or G within 2.4 units (8 h) or 7.2 units (24 h) while keeping both lineages, and is the fate a readout of pre-set ERK gain?",
+ "status": "Simulation only. Phenomenological: no molecule is identified for any arm, and no outcome tests the embryo.",
+ "design": {
+  "circuit": "Published parameters, A = 0, 16-cell shared pool. All cells start at the published coexpressing state (G 0.960, N 1.501, F 0.0585). Kinetics switch at t = 0.",
+  "kinetics": "none; Kin2 x0.7; Kin2 x0.5 (main arm); vsn1 x2; candidate1 (18 factors, speed_scan_random.json index 1, second-fastest of 22 candidates from 2,500 draws, selected for speed).",
+  "variations": "a: intrinsic noise only (Omega 100), identical gains. b: noise plus lognormal ERK gain CV 0.10. c: gain CV 0.10 without noise.",
+  "forms": "main: abrupt and sustained. ramp: factors linear over 5 units (Kin2 x0.5, candidate1; b). revert: published kinetics return at t = 60 when noise stops (Kin2 x0.5, candidate1; b).",
+  "size": "15 main, 2 ramp, 2 revert batches; histories 0-23; seed 20261128 (gain stream [seed, 1, history], noise [seed, 7, history, cell]); fine step and paired doubled step; noise to t = 60, noise-off tail to t = 300.",
+  "sampling": "Every 0.125 units to t = 60, then every unit. Times are accurate to 0.125 (about 0.4 h).",
+  "classes": "N, G, coactive, other from the published bounds in every arm. Committed = N or G.",
+  "statistics": "C(t) = mean committed fraction over cells and histories. Dc = first sample with C >= 0.90 minus first with C >= 0.23. T90 = first sample with C >= 0.90, from the switch. Never reaching a line means no value.",
+  "clock": "One unit = half-life / ln 2 = 3.3 h at 2.3 h NANOG half-life, assuming kdg = kdn is a protein loss rate. GATA6 half-life unverified.",
+  "level": "Items use the fine level. Coarse-level verdicts are reported, not scored."
+ },
+ "items": {
+  "S1": "Kin2 x0.5, b: Dc exists and <= 2.4.",
+  "S2": "Kin2 x0.5, b: Dc exists and <= 7.2.",
+  "S3": "Kin2 x0.5, b: T90 exists and <= 7.2.",
+  "S4": "Kin2 x0.5, b: >= 2 N and >= 2 G at t = 300 in >= 90% of histories.",
+  "S5": "Kin2 x0.5, a: the same in >= 75% of histories.",
+  "S6": "Kin2 x0.5, b: mean within-history AUC that G-cell gain exceeds N-cell gain >= 0.90, over >= 12 histories with both lineages (else fails).",
+  "S7": "Kin2 x0.5, b: N share of committed cells in [0.25, 0.75] at t = 300 in >= 75% of histories.",
+  "S8": "Kin2 x0.5, b: median first-N time below median first-G time in >= 75% of histories (each cell's first time in the class; histories missing a lineage do not hold).",
+  "S9": "Kin2 x0.5 revert, b: >= 95% of cells committed at t = 60 hold the same class at t = 300, pooled over histories.",
+  "S10": "none, b: Dc does not exist or > 30.",
+  "checks_pass": "Every check below holds."
+ },
+ "interpretation_fixed_before_outcomes": {
+  "S2_and_S4": "A kinetic change can reach the 24 h window while keeping both lineages. S1 adds the 8 h window.",
+  "S2_without_S4": "Fast commitment, but both lineages are not kept.",
+  "S2_fails": "The committed-cell time exceeds the 24 h window.",
+  "S6": "The two-lineage result is mainly a readout of pre-set gain: commitment timing is addressed, symmetry breaking is not.",
+  "S6_fails": "Fate does not track gain at the registered level.",
+  "S5": "Noise suffices without pre-set gain.",
+  "S5_fails": "Noise alone does not give both lineages.",
+  "S5_and_S6": "Gain is sufficient under spread and noise is sufficient without it; neither is shown to be the mechanism.",
+  "S9_fails": "The switch must persist (if no cell was committed at t = 60, S9 fails without this reading).",
+  "S10_fails": "The control commits, so timing differences are not due to the switch alone.",
+  "S7_S8": "Reported as holding or failing.",
+  "scope": "No outcome identifies a molecule, tests the embryo, or shows such kinetic changes are common.",
+  "any_check_fails": "Unqualified: item outcomes are reported and do not count."
+ },
+ "checks": {
+  "inputs": "input_sha256 equal, else the run refuses",
+  "complete": "all 19 batches and 10 references",
+  "start": "residual <= 1e-10; both modes decay; class coactive",
+  "budget": "<= 1e-10",
+  "projection": "hit fraction <= 0.05; normalised rate <= 0.005",
+  "constant_tail": "classes constant over the last 101 samples, every batch, both levels",
+  "fine_coarse": "class fractions at t = 300 and t = 60 within 0.03; mean G and N within 0.03 of published bounds, every batch",
+  "reference_endpoint": "Euler (both levels) against BDF at t = 300 <= 2e-3 and end classes equal",
+  "reference_class_agreement": ">= 0.99 over cells and units",
+  "reference_order": "coarse/fine maximum error ratio 1.7 to 2.3 when the fine error > 1e-4",
+  "reference_solver": "BDF against Radau (rtol 1e-12, atol 1e-14) <= 1e-6, both succeed",
+  "replay_identity": "revert arm bitwise equal to main arm to t = 60",
+  "two_implementations": "Dc and T90 equal in both implementations, every batch, both levels"
+ },
+ "forecast_probabilities": {
+  "S1": 0.35,
+  "S2": 0.7,
+  "S3": 0.75,
+  "S4": 0.8,
+  "S5": 0.25,
+  "S6": 0.7,
+  "S7": 0.35,
+  "S8": 0.5,
+  "S9": 0.45,
+  "S10": 0.9,
+  "checks_pass": 0.85
+ },
+ "forecast_scoring_notes": "Brier over 11 entries, set in the draft on 23 November and unchanged. S1 implies S2, and S3 shares their data, so entries are not independent. Scorer: archive/study-launches/2026-11-24-commitment-speed/design/score_commitment_speed.py.",
+ "pre_registration_disclosures": [
+  "All design-stage pilots and the 2,500-draw scan were seen before drafting. They had no intrinsic noise, 8 histories, and used each arm's own class bounds.",
+  "The reference gate was changed before registration, after the draft gate (Euler against BDF at every unit, <= 2e-3) failed on pilot seeds (0.022; 0.19 at the coarse level on another history). The new limits were chosen after seeing 28 pilot references (worst: 3e-12, 99.96%, ratio 1.87, 6.9e-9). The ratio check could fail if registered history 0 passes close to a separatrix.",
+  "The draft gate would probably fail in this run. A pass here therefore certifies end states, class agreement and first-order convergence, not 2e-3 accuracy at every time.",
+  "Six batches were run at full length on pilot seed 20261129 and only gate values printed. The other nine main batches, both ramps and both reverts have not been integrated with noise at full length.",
+  "No trajectory on the registered seed exists.",
+  "Post-build choices where the draft was silent are items 1 to 9 of the build notes."
+ ],
+ "limits": "One circuit, one start state, 16 cells, no division, no tissue geometry. Sampling over histories only; arms share noise streams. The main arm was chosen after pilots.",
+ "not_used": "Late Saiz data, NG-1/3 arrays, NG-6, embryo movies. Kim-Yip 2025 timing text is in session memory and was not used.",
+ "input_sha256": {
+  "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-launches/2026-11-23-commitment-speed/design/speed_scan_random.json": "9159e837cba7db7692ce80c6657c1dbee708ba6d337661830b6821a544f1c158"
+ },
+ "resources": "CPU only, nice 19, 4 workers, threads 1, no GPU, about 15 minutes; timeout 2 h.",
+ "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES= PYTHONPATH=. timeout 2h nice -n 19 python -m benchmarks.stage_response.commitment_speed --mode run --output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/commitment-speed-v1 --workers 4",
+ "stop": "One run. No change to arms, classes, statistics, thresholds, checks or forecasts after this file. Failures are kept and reported. If the output folder already exists (another session), score that run only if its protocol hash equals this file's, and do not rerun."
+}

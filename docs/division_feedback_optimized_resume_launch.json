@@ -1,0 +1,54 @@
+{
+  "started_utc": "2026-11-06T17:49:46.874939+00:00",
+  "unit": "embryo-division-feedback-h1203-optimized-20261106.service",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/whole-generation-feedback-h1203-optimized-resume",
+  "log": "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-06-division-feedback-1203-optimized-resume/run.log",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=embryo-division-feedback-h1203-optimized-20261106",
+    "--service-type=exec",
+    "--property=WorkingDirectory=/home/sji/Documents/Programming/Python/embryogenesis-simulation",
+    "--property=StandardOutput=append:/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-06-division-feedback-1203-optimized-resume/run.log",
+    "--property=StandardError=inherit",
+    "--property=Restart=no",
+    "--property=MemoryAccounting=yes",
+    "--property=MemoryMax=48G",
+    "--property=MemorySwapMax=0",
+    "--property=OOMPolicy=stop",
+    "--property=KillMode=control-group",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=NUMEXPR_NUM_THREADS=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=GPU-2991ab3d-dcbd-41f3-eac1-133be278f56e",
+    "/home/sji/miniforge3/envs/deeplearning/bin/python",
+    "-u",
+    "/home/sji/Documents/Programming/Python/embryogenesis-simulation/archive/study-runs/2026-11-06-division-feedback-1203-optimized-resume/study.py",
+    "run"
+  ],
+  "service": {
+    "MainPID": "1463636",
+    "MemoryMax": "51539607552",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "protocol_sha256": "f2593bd4b64c62234d5dca5d8d44f943d1b931479726dfa0585924c01c4302b9",
+  "reused_complete_off_paths": 1,
+  "remaining_gpu_paths": 3,
+  "new_cpu_references": 16,
+  "cpu_workers": 2,
+  "concurrent_gpu_paths": 1,
+  "independent_histories": [
+    1203
+  ],
+  "new_histories": 0,
+  "resume_time": 20.7,
+  "backend_transition_explicit": true,
+  "saved_data_audit_queued": true,
+  "next_history_queued": false,
+  "estimated_remaining_hours": [
+    6,
+    8
+  ]
+}

@@ -1,0 +1,5 @@
+# Post-screen mechanism check
+
+The original compliant-neck arm widened the aperture and sent water from the smaller, higher-pressure lobe into the larger one. After observing this pattern, repeat the nominal and soft wall cases with the added slit conductance set to zero. Retain the local pressure force, storage, bath supply and ordinary graph exchange. A zero through-flow across the deforming slit is an artificial intervention to isolate the extra drainage pathway. Compare the last qualified opening, last nonzero section, and donor volume with the matched moving-wall result at dt=0.005 and dt=0.0025. Apply the original enclosure and water-inventory checks throughout. A longer-lived blocked opening does not qualify a hydraulic merger.
+
+The first attempt lost precision when neck storage approached the smaller donor's inventory. Solve for the cube root of free donor volume to avoid subtracting nearly equal volumes. Evaluate geometric capacity up to an empty donor and censor each blocked run at the first infeasible state. Retain only the valid prefix. This handling conserves available fluid and avoids prescribing a shape after exhaustion.

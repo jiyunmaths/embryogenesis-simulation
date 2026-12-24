@@ -1,0 +1,279 @@
+{
+  "version": "fresh-identity-v1",
+  "date": "2026-11-14",
+  "question": "Can unselected progenitors form different regulatory states, retain their choices in the same instructive environments, and regenerate them through two prescribed divisions?",
+  "scope": "Autonomy of regulatory state choice within declared permissive supplied inputs. Not signal independence, a calibrated biological lineage, movement or development from a zygote. New chemical preparations start with sixteen cells.",
+  "parameters": {
+    "vsg1": 1.202,
+    "vsg2": 1.0,
+    "vsn1": 0.856,
+    "vsn2": 1.0,
+    "vsfr1": 2.8,
+    "vsfr2": 2.8,
+    "va": 20.0,
+    "kdg": 1.0,
+    "kdn": 1.0,
+    "Kag1": 0.28,
+    "Kag2": 0.55,
+    "Kan": 0.55,
+    "Kin2": 2.0,
+    "Kig": 2.0,
+    "Kin1": 0.28,
+    "Kafr": 0.5,
+    "Kifr": 0.5,
+    "Ka": 0.7,
+    "Ki": 0.7,
+    "Kd": 2.0,
+    "r": 3.0,
+    "s": 4.0,
+    "q": 4.0,
+    "u": 3.0,
+    "v": 4.0,
+    "w": 4.0,
+    "vin": 3.3,
+    "kdfr": 1.0
+  },
+  "ligand_parameters": {
+    "vsf": 0.6,
+    "Kaf": 5.0,
+    "z": 4.0,
+    "kdf": 0.0825,
+    "basal": 0.0
+  },
+  "common_signal": 0.05854575468468396,
+  "initial_cell": [
+    0.9603980642291029,
+    1.5007110837952593,
+    2.541108470348332,
+    0.21148545980175185
+  ],
+  "formation": {
+    "cells": 16,
+    "populations": 24,
+    "workers": 4,
+    "conditions": [
+      "noise_on",
+      "noise_off"
+    ],
+    "omega": 100.0,
+    "fine_step": 0.000625,
+    "coarse_factor": 2,
+    "noise_stop": 100.0,
+    "duration": 200.0,
+    "sample_interval": 1.0,
+    "readout_times": [
+      100.0,
+      150.0,
+      200.0
+    ],
+    "readout_window": 10.0,
+    "initial_ligand": 0.05854575468468396,
+    "batches": [
+      {
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "noise_seed": 20261114101,
+        "bridge_seed": 20261114201
+      },
+      {
+        "ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "noise_seed": 20261114102,
+        "bridge_seed": 20261114202
+      },
+      {
+        "ids": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "noise_seed": 20261114103,
+        "bridge_seed": 20261114203
+      },
+      {
+        "ids": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "noise_seed": 20261114104,
+        "bridge_seed": 20261114204
+      }
+    ]
+  },
+  "garden": {
+    "cells": 16,
+    "populations": 24,
+    "workers": 4,
+    "contexts": [
+      "common",
+      "low",
+      "high"
+    ],
+    "garden_signals": {
+      "common": 0.05854575468468396,
+      "low": 0.056,
+      "high": 0.1
+    },
+    "counts": [
+      "undivided",
+      "divided"
+    ],
+    "input_restore": 100.0,
+    "duration": 200.0,
+    "division_times": [
+      50.0,
+      125.0
+    ],
+    "division_fractions": [
+      0.45,
+      0.55
+    ],
+    "amount_fractions": [
+      0.5,
+      0.5
+    ],
+    "segments": [
+      0.0,
+      50.0,
+      100.0,
+      125.0,
+      200.0
+    ],
+    "sample_interval": 1.0,
+    "readout_times": [
+      40.0,
+      100.0,
+      150.0,
+      200.0
+    ],
+    "readout_window": 10.0,
+    "solvers": {
+      "BDF": {
+        "method": "BDF",
+        "rtol": 1e-11,
+        "atol": 1e-13
+      },
+      "Radau": {
+        "method": "Radau",
+        "rtol": 1e-11,
+        "atol": 1e-13
+      }
+    },
+    "primary_solver": "Radau"
+  },
+  "references": {
+    "progenitor": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/progenitor-formation-v1",
+      "hashes": {
+        "registration.json": "8011c64a0176850860a00f743151e6686d8f8deed181a784792232f8d5e20dd8",
+        "result.json": "3705a9d1b0c2d5c67790299f9979f0cdad4e359acceb271594c2fb6c8db12005",
+        "independent_audit.json": "1f1a0684aee9f3f7861433809212d5a7e8a774137f6f6d4b0681d1301cc38314",
+        "verification.json": "fabd6e7d19522a79b2b6516ac5b55e01ad8f69f59fc6daabda6ba026e90c3d59",
+        "initial.npz": "fa7fd7879a61857cab37e36bee641556bc4c1f83c2cafac23d0f9fefc9b9ef55"
+      }
+    },
+    "state_map": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/identity-state-map-v1-provenance-recovery",
+      "hashes": {
+        "registration.json": "ac50b4fe9f12968189e4924765068b65ea7540b17a0a06b85c2d36f67d7db2a8",
+        "result.json": "75c32b43fcb3919d77050da90c0e6139838cbcdb665a7a6a076d08661b72d3b5",
+        "independent_audit.json": "cf7c87644a0ffd1cec5df5576e74eb062ac5559a525ee45d9b4a1c06be93f739",
+        "verification.json": "b93af667f1429223bd414db709cae3a9095655aa93105cb80ae0a0d42b477338",
+        "manifest.json": "5a7b332cfdd900b58910a903295ce84e10789c7bd4bbff2a15beef1430064315",
+        "single_cell.json": "59d2e0b8d51eab93f1a41a648b419c2fa8ad621471d8040b03229a5eb4124251",
+        "folds.json": "0fceb070e110abd86f84e59cd75607bfd1ad693785ddd0c7bc9f531b5bab1505"
+      }
+    },
+    "intrinsic_memory": {
+      "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/intrinsic-memory-v1",
+      "hashes": {
+        "registration.json": "b97e02f71518c748c240ed470e58ba4fb01bc80c7ca22771ab4078e833f3f11e",
+        "result.json": "344a19f55a7572007307bd4daa0a20a91952977f8c66e99b374616603cc7cf0e",
+        "independent_audit.json": "52788f23b946a635f4a1af227baad00236426dbc17660eac360c1d41038912a4",
+        "verification.json": "214d797e21ab15a8724be1eb1cb6d07d149b07a530ab609c478ba6fcbaeb6d56",
+        "manifest.json": "ca9c5866d60be04e394d6cf0ba5f5b92db67c43dc1d5eda1eff42dcdc71e3c71",
+        "cases/c0-00-G-common-native-Radau.npz": "d1c1903fcbffd352c820aef3705fb325755ae0de72911db9585e9b0d4ea1fdec",
+        "cases/c0-00-N-common-native-Radau.npz": "3ca27e48ad93b61c4b14a1dd9b5372c732d90a109257add006f7c8dc48f43155"
+      }
+    }
+  },
+  "formation_limits": {
+    "relative_ligand_budget": 1e-10,
+    "shared_spread": 1e-12,
+    "noiseoff_root_motion": 1e-06,
+    "fine_coarse_band_fraction": 0.03,
+    "fine_coarse_mean_GN": 0.03,
+    "projection_hit_fraction": 0.05,
+    "normalized_projection_rate": 0.005,
+    "retained_fraction_step_difference": 0.125,
+    "initial_equality": 0.0,
+    "independent_sample_update": 1e-11,
+    "window_reconstruction": 1e-11,
+    "condition_decision_disagreements": 0
+  },
+  "garden_limits": {
+    "solver_path": 1e-06,
+    "solver_window": 1e-06,
+    "physical_box": 1e-09,
+    "relative_gene_budget": 1e-09,
+    "relative_ligand_budget": 1e-09,
+    "event_conservation": 1e-12,
+    "event_mapping": 0.0,
+    "prefix_equality": 0.0,
+    "independent_rhs": 1e-10,
+    "independent_window": 1e-11,
+    "independent_jacobian": 1e-06,
+    "root_residual": 1e-09,
+    "root_stability": -1e-06,
+    "root_match": 1e-05,
+    "solver_decision_disagreements": 0,
+    "return_distance": 0.01,
+    "division_GN_distance": 0.05,
+    "response_floor": 0.01,
+    "new_production_ratio": 10.0
+  },
+  "readouts": {
+    "bands": "Ten-unit G/N means, normalize [2.202,1.856]; strict G g>=.8,n<=.1; strict N n>=.8,g<=.1; C both>=.25; Other complement. Full GNRE normalize [2.202,1.856,5.6,1]. No labels enter kinetics.",
+    "formation": "All24 preparations and all16 mothers remain included. Retained opposing formation: >=2 strictG and >=2 strictN cells at each of100,150,200. Nearly resolved: >=12 cells in opposing bands with both represented. Report all C/Other, source-band discrepancies and late-forming cells. Strict source origins for memory are those with the SAME strict band at100,150,200 within each source, determined without choosing targets. Counts conditional on formed origins are secondary; unconditional conjunction remains outof24.",
+    "lineages": "Every source cell is simulated in every garden/count/solver, including C/Other and formation failures. Metadata tracks all descendants, with no source-dependent gain or kinetics. Both source clocks remain separate and their intersection gives robust preparation counts.",
+    "retention": "Every descendant of each stable strict source origin retains that original band at100,150,200 in StageB and produces >=10 allocated initial dominant-marker amounts by200. Report conditional family fractions and unconditional counts separately.",
+    "inheritance": "Additionally every descendant GN window is <=.05 RMS from its own matched undivided same-garden ancestor at150,200, with undivided original band stable100,150,200. Two prescribed split rounds only, not biological cytokinesis.",
+    "return": "Low/high descendants must return <=.01 full instantaneous normalized GNRE distance from same-count common-garden sham at150and200, with original bands, regeneration and stable common shams. Endpoint4D common-root match <=1e-5 required for declared strict origins. No referenceF comparison.",
+    "cue": "At100 actual GN window displacement from same-count common-garden sham >=.01 for G origins in LOW and N origins in HIGH, every corresponding descendant. Low/high supplied input is identical for every cell; no ancestry-specific gain. Measure G/N contrast under the SAME garden separately. Naive undivided controls must actually become strictN inLOW and strictG inHIGH at100 for opposing instruction to be established; otherwise efficacy is unresolved, not rescued.",
+    "primary": "For each inherited source, preparation qualifies only if retained opposing formation passes, at least2 stable strictG source mothers and2 stable strictN source mothers exist, ALL stable strictG/N source families satisfy retention+inheritance+return+root match in BOTH count arms and ALL applicable gardens, BOTH adverse G-low and N-high displacements resolve, and naive opposing-instruction controls pass. Robust count intersects both source clocks, all24 remain denominator. Registered condition-level evidence floor6of24; also report exact positive cases belowfloor. No cell or descendant pseudoreplication.",
+    "controls": "12 canonical naive paths=3gardensx2countsx2solvers, starting the original unprimed progenitor, rather than24 repeated deterministic copies. Primary noisy paths=24prepsx2sourceclocksx3gardensx2countsx2solvers=576. Exact noiseoff formation preparations test no-fluctuation formation; canonical controls test instructive environment response, not new replicates."
+  },
+  "bookkeeping": {
+    "formation": "Full finite shared ligand production/loss, unchanged author coefficients. State/noiseoff pairing uses same raw draws; coarse rawxi and fine(xi+zeta)/sqrt2,(xi-zeta)/sqrt2. Gene-negative and ERK bounds corrections recorded, no upperGNR clipping. New seeds fixed before outcomes, no prescribed identities.",
+    "garden": "Transfer at absolute200 preserves every GNRE and F concentration. Receptor input is a common idealized override, not a physical medium or hidden ligand mass source. Own endogenousF evolves with secretion/loss but is unperceived; no contacts/exchange after isolation. No ligandwash. GNR production/loss accounting starts a declared measurement epoch attransfer, with currentVx asorigin; percell ligandorigin currentVF with fresh posttransfer counters. Original global formationQorigin/P/D remains metadata and combines exactly with new totals.",
+    "division": "At StageB50,125 replace every cell with daughters V=fV (.45,.55), GNR concentration=.5/f*x, copy E fraction/F concentration. Split GNR cumulativeP/D and allocatedorigin amounts .5; split F cumulativeP/D andorigins f. Copy GN concentration quadratures so latewindows cancel ancestraloffset. Never reset physicalstates or budgets atbirth; no clipping. Larger valid invariant boxes=max(postevent initial,productionbound). E is activity not proteinamount."
+  },
+  "forecast": {
+    "formation": "Based on prior study, noise-on shared-ligand preparations should form persistent opposing profiles in a substantial subset; exact count is unknown. Noiseoff remains coexpressing before transfer. Coexpressing cells are expected to remain and complete two-band resolution is NOT forecast.",
+    "controls": "Verified fixed-input root map supports strictN and strictG at both .056 and .100. Predict naive cells choose N atlow and G athigh; this must be measured, not assumed from finite root discovery.",
+    "memory": "Formed G/N profiles should preserve differing choices under identical gardens, whereas naive controls follow the garden. Both adverse displacements are predicted to exceed.01. Unequal partition near fold may cross a basin; loss is an informative failure and no dose/partition rescue will be added."
+  },
+  "maximum_case_paths": 588,
+  "maximum_garden_segments": 2352,
+  "stop": "One fixed fresh24-cohort formation-to-common-garden battery. No post-outcome extra seeds, amplitudes, kinetics, gardens, durations, selection or division rounds. StageB starts only after StageA numerical qualification. Preserve all failures, C/Other and individual source-clock disagreements. Positive conditional intrinsic state-choice memory is not closed-cell self-sufficiency, experimentally validated identity, complete tissue lineage resolution or zygote development.",
+  "formation_limits_interpretation": "The .03 band-fraction and mean-GN gates compare condition/window ensemble readouts pooled across all24 preparations and16 cells, as in the qualified parent formation method: band counts.mean(P)/16 and normalizedGN.mean(P,n). They are not per-preparation trajectory gates. List every individual band mismatch and per-preparation deviation descriptively. Retained-fraction .125 gate compares preparation fractions. Both clocks must agree on >=6/24 condition-level decision. Source-specific cell identity remains visible, never promoted by aggregate qualification."
+}

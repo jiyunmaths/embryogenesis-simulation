@@ -1,0 +1,3 @@
+# Additional taper with a known, nonzero flow
+
+Before computing these controls, fix a rectangular duct with half-width 0.65 µm and half-depth decreasing linearly from 0.25 to 0.15 µm. Use a manufactured divergence-free Stokes velocity. Add its exact body force and end traction, keep the walls stationary and no-slip. Compare its known cross-section integral with the computed ports on 6 × 8 × 4 and 10 × 12 × 6 grids. The fine error must be under 10% and improve over coarse. This control checks a known solution on a genuinely tapered 3D domain. Its extra forces do not enter the saved-junction test.

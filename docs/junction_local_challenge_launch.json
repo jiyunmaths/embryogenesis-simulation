@@ -1,0 +1,59 @@
+{
+  "recorded_utc": "2026-11-08T15:59:34.661336+00:00",
+  "service": "embryo-junction-local-challenge-20261108.service",
+  "invocation_id": "52e0ef21c34743e987ff44f4015dcb83",
+  "root": "/mnt/data4/Documents/Python/embryogenesis-simulation/output/studies/junction-local-challenge-20261108",
+  "protocol_sha256": "1832e6021bc5ad04c69ea3444ac88214339b8d2a11b4dcf713836c72a1e77118",
+  "source_pins": 99,
+  "preflight_passed": true,
+  "tests": "........................................................................ [ 94%]\n....                                                                     [100%]\n76 passed in 2.52s\n",
+  "status": {
+    "state": "running",
+    "completed": [],
+    "failed": [],
+    "total": 18,
+    "seconds": 0.000257928972132504,
+    "updated_utc": "2026-11-08T15:59:02.115929+00:00"
+  },
+  "progress": {
+    "dx0.01_seed0_dt2.5e-05_eta0_dt1.25e-05": {
+      "state": "running",
+      "time": 0.035,
+      "end": 0.1,
+      "seconds": 29.351806135033257,
+      "updated_utc": "2026-11-08T15:59:31.486480+00:00"
+    },
+    "dx0.01_seed0_dt2.5e-05_eta0_dt2.5e-05": {
+      "state": "running",
+      "time": 0.075,
+      "end": 0.1,
+      "seconds": 31.268540302990004,
+      "updated_utc": "2026-11-08T15:59:33.402485+00:00"
+    },
+    "dx0.01_seed0_dt2.5e-05_eta1e-08_dt1.25e-05": {
+      "state": "running",
+      "time": 0.035,
+      "end": 0.1,
+      "seconds": 29.16107956401538,
+      "updated_utc": "2026-11-08T15:59:31.295640+00:00"
+    },
+    "dx0.01_seed0_dt2.5e-05_eta1e-08_dt2.5e-05": {
+      "state": "running",
+      "time": 0.075,
+      "end": 0.1,
+      "seconds": 31.24635816004593,
+      "updated_utc": "2026-11-08T15:59:33.380535+00:00"
+    }
+  },
+  "workers": 4,
+  "memory_gib": 4,
+  "estimated_total_minutes": [
+    4,
+    6
+  ],
+  "estimate_basis": "Actual-source 100-step preflight timing: 205 seconds scheduled on four workers, plus recording and audit overhead.",
+  "maximum_force_error": 2.8428648324307915e-14,
+  "maximum_field_error": 1.1102230246251565e-16,
+  "failure_files": [],
+  "production_backend_changed": false
+}

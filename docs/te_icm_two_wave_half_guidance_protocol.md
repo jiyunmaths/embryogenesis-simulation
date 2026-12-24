@@ -1,0 +1,7 @@
+# Halfway cleavage guidance in both waves with corrected tension from compaction
+
+Use histories 1311–1315, the same corrected surface tension from t = 4.5, and dt = 0.03125. At 8→16 both arms move the native axis halfway along the shorter rotation toward the apical cap normal. At 16→32 one arm retains the reference axis and the other uses the same halfway rule in exposed mothers. Mothers without an exposed wall keep the native axis. The reference volumes, amount transfer and birth-placement rules match the previous full-alignment study.
+
+The apical patch covers the outermost half of the exposed surface along the apical axis. Split this patch by the tilted cleavage plane. If a flat facet at the cap threshold would cause the cap area to jump past one half, assign the same fractional coverage across the tied facets so the area equals one half. This leaves the previous first-wave calculation in place and makes the half-area rule well-defined for the added tilted cuts.
+
+Require the saved first-wave YAP tracks and the state arrays immediately before the second wave to match between arms. Require the rerun of the one-wave arm to reproduce the archived halfway-control birth exposure and final inner-cell identities. Count the histories with at least eight inner cells at t = 9.5 and compare with the one-wave halfway and archived two-wave full-alignment results. Record which endpoint inner cells were already inside at birth. No cavity is present in this window.

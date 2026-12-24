@@ -1,0 +1,83 @@
+{
+  "version": "high-both-progenitor-v1",
+  "registered_by": "Claude session, 22 November 2026, after the user's 'Yes, build it' and their design choice 'Keep 0.8, add wide arm' (answering 'Which design should I register?'); before any registered outcome was seen. Running needs a separate go-ahead. Pins: archive/study-launches/2026-11-22-high-both-progenitor/registration_pins.json.",
+  "draft": "docs/high_both_progenitor_protocol_DRAFT.md",
+  "question": "Part S: with the published coactive state, does cell-to-cell ERK-gain heterogeneity alone make coactive cells overlap lineage-high cells in rank, as starting-littermate DP cells overlap EPI (NANOG) and PRE (GATA6) cells? Part H: with an unrepressed ERK-independent drive to GATA6 and NANOG that fades over time, (1) is the high-both phase robust to intrinsic noise, (2) can high-both cells coexist with committed cells, and how much release asynchrony does that need, (3) do both lineages still form, and (4) do uncommitted cells compensate for losses of committed cells during the decision?",
+  "motivation": "progenitor-repair-v1 post hoc suggested a high-both progenitor state. Design-stage checks (draft, 22 Nov) found: early DP cells sit just below lineage-high in both markers, in the same order as the model coactive state, with the gap depending on the unidentified measurement map; the map-independent difference is overlap with the high class (P(EPI>DP on NANOG) 0.63, P(PRE>DP on GATA6) 0.74); no stable state of the published circuit exceeds about 0.78 of both lineage-high levels at a shared pool level; an unrepressed shared drive yields a true high-both state.",
+  "part_S": {
+    "input": "progenitor-repair-v1 rows.json, sham BDF rows, both arms (identical, hetero ERK gain CV 0.10), end G, N and bands. No integration.",
+    "latent_readouts": "Per population with >= 1 N-band, >= 1 G-band and >= 1 coactive cell: AUC(N band > C on N), AUC(G band > C on G), AUC(C > G band on N), AUC(C > N band on G); ties count 0.5.",
+    "noisy_readouts": "Same AUCs, mean over 256 replicates of independent multiplicative lognormal noise with data-log SD 0.1, 0.3, 0.6, under (a) unit-slope map (model log-SD = SD) and (b) anchor map: per-marker log-linear slopes matching starting-littermate (sp, Littermate, ICM) Identity.km EPI/PRE medians of CH5.ebLogCor (NANOG) and CH4.ebLogCor (GATA6) to the published N-band and G-band states at F 0.0625 (model log-SD = SD x slope). rng [20261125, 50]. Reported, not scored."
+  },
+  "part_H": {
+    "model": "Published circuit with the progenitor-formation-v1 parameters (docs/progenitor_formation_protocol.json), plus vA*A_i(t) added to GATA6 and NANOG production outside the mutual-repression factors, vA = 1. A_i(t) = exp(-max(t - s_i, 0)/tau_i). Ligand vsf 0.6, Kaf 5, z 4, kdf 0.0825, basal 0; 16-cell shared pool dF/dt = mean over present cells of q(N) - kdf F. ERK gain multiplies va.",
+    "start": "All cells at the homogeneous pool-coupled fixed point at A = 1, gain 1 (precheck: F 0.0681, G 2.201, N 1.559; homogeneous and antisymmetric modes stable).",
+    "arms": {
+      "sync": "tau_i = tau, s_i = 0.",
+      "async": "tau_i = tau * lognormal(CV 0.30, mean 1), rng [20261125, 2, history]; s_i = 0.",
+      "wide": "tau_i = tau; s_i = 600 * U(0, 1), rng [20261125, 3, history].",
+      "gain": "synchronous release; ERK gain lognormal (CV 0.10, mean 1), rng [20261125, 1, history].",
+      "abrupt": "A = 0 from the high-both start (control)."
+    },
+    "tau": [50, 200],
+    "histories": "24 (ids 0-23). Per-(history, cell) noise streams numpy default_rng([20261125, 7, history, cell]), shared across arms, tau and operations.",
+    "noise": "Projected Euler-Maruyama, dX = (production - loss) dt + sqrt((production + loss)/Omega) dW on G, N, R only, Omega 100; E and the pool deterministic; negative genes and E outside [0, 1] projected and counted (progenitor-formation-v1 law; drive counted as production). Paired timesteps: fine 0.00125, coarse 0.0025 with paired Brownian sums.",
+    "horizon": "Noise stops for each history at ceil(max_i(s_i + tau_i ln 1000)) (abrupt: 346); every history in a batch ends at the batch's common horizon max(noise stop) + 600. Samples every unit.",
+    "classes": "Instantaneous at every sample. HB first: G >= 0.8 x 1.9252 and N >= 0.8 x 1.8436 (published G-band GATA6 and N-band NANOG at F 0.0625, computed in code); otherwise progenitor-formation bands on g = G/2.202, n = N/1.856: N band n >= 0.8 and g <= 0.1; G band g >= 0.8 and n <= 0.1; coactive C g, n >= 0.25; Other.",
+    "operations": "async, wide and gain arms: sham, remove_N2, remove_G2. t_op = first sample (each timestep level separately) with >= 2 N-band, >= 2 G-band and >= 4 HB-or-C cells; remove the 2 lowest-index cells of the class (masked out of the pool, frozen). Treated runs replay from t = 0 with the sham's noise streams. No t_op: no operation, recorded.",
+    "references": "Noise-off history 0: sync tau 50, sync tau 200, async tau 50, wide tau 50, gain tau 50. Fine and coarse Euler versus solve_ivp BDF (rtol 1e-9, atol 1e-11, max_step 1) at every unit sample; BDF versus Radau.",
+    "batches": "21 noisy batches (abrupt; sync x 2 tau; async, wide, gain x 2 tau x 3 operations) of 24 histories, plus 5 references."
+  },
+  "interpretation_fixed_before_outcomes": {
+    "primary_level": "Fine timestep (level 0) decides items; a coarse decision that differs is reported as level-dependent.",
+    "S1_latent_separation": "Latent AUC(N band > C on N) >= 0.99 and AUC(G band > C on G) >= 0.99 in every Part S population with all three classes, both arms.",
+    "H1_HB_robust": "Sync arm, both tau: at sample ceil(tau ln(1/0.6)), >= 75% of cells HB in every population.",
+    "H2_ordering_in_HB_phase": "Sync arm, both tau: at sample ceil(tau ln(1/0.7)), mean Spearman rho of G and N under independent multiplicative lognormal measurement noise (CV 0.10, 256 replicates, rng [20261125, 60, level]) > -0.5 in >= 75% of populations.",
+    "H3_coexistence_wide_release": "Shams, both tau pooled: indicator = a sample with >= 2 N-band and >= 2 G-band cells exists AND at the first such sample >= 2 cells are HB. Holds if the indicator fraction is >= 50% in the wide arm and < 10% in the sync arm.",
+    "H3b_coexistence_modest_async": "Same indicator, async arm (CV 0.30): >= 50%.",
+    "H4_both_lineages_form": "At the end, >= 1 N-band and >= 1 G-band cell in >= 75% of shams, separately in each of sync, async, wide and gain (both tau pooled).",
+    "H5_compensation_async": "Async arm, both tau: among sham cells that are HB or C at t_op and kept, remove_N2 ends with more N-band cells than the matched sham, and (separately) remove_G2 with more G-band cells, each in >= 75% of evaluable histories (sham has t_op; treated t_op equals sham t_op).",
+    "H6_compensation_wide": "Same rule as H5 in the wide arm.",
+    "reading": "S1 holding: heterogeneity alone does not produce the data's overlap. H1 failing: the HB phase is marginal in NANOG (expected from the design-stage cap near 0.83 on the pool-coupled branch). H3 holding: coexistence of high-both and committed cells needs release spread comparable to the commitment time; H3b failing as well localises that need. H5/H6 holding: compensation can occur at the decision itself. H4 failing: the drive pre-phase breaks lineage formation."
+  },
+  "reported_not_scored": "Part S noisy AUCs; HB-phase levels in the sync arm at A = 0.6 (median and quartiles of N/1.8436 and G/1.9252); fraction of shams with any sample having >= 2 HB and >= 2 committed cells, and which lineage commits first, per arm; end compositions per arm, tau, operation; t_op times; coarse-level items.",
+  "numerical_gates": {
+    "start_residual": "homogeneous start residual <= 1e-10",
+    "start_stable": "homogeneous and antisymmetric max real eigenvalue < 0",
+    "complete": "no failed batch",
+    "budget": "relative ligand budget <= 1e-10 in every history and level",
+    "projection_hits": "projection hit fraction <= 0.05",
+    "projection_rate": "normalised projection correction rate <= 0.005",
+    "constant_last_100": "classes unchanged over the last 100 samples for every present cell",
+    "fine_coarse_band_fraction": "end class fractions per (arm, tau, operation) within 0.03 between levels",
+    "fine_coarse_mean_GN": "end mean G, N (scaled by published bounds) within 0.03",
+    "fine_coarse_noise_end": "class fractions at each history's last noisy sample within 0.03 between levels",
+    "reference_endpoint": "Euler (both levels) versus BDF max normalised difference <= 2e-3",
+    "reference_solver": "BDF versus Radau <= 1e-6, both successful",
+    "replay_identity": "treated runs equal their sham exactly at every sample before t_op"
+  },
+  "forecast_probabilities": {
+    "S1_latent_separation": 0.85,
+    "H1_HB_robust": 0.05,
+    "H2_ordering_in_HB_phase": 0.4,
+    "H3_coexistence_wide_release": 0.25,
+    "H3b_coexistence_modest_async": 0.03,
+    "H4_both_lineages_form": 0.75,
+    "H5_compensation_async": 0.4,
+    "H6_compensation_wide": 0.35,
+    "gates_pass": 0.85
+  },
+  "forecast_scoring_notes": "Brier over the nine entries, scored from result.json items (level 0) and qualified. Forecasts were revised after design-stage pilots on history 999 (not in the registered set). Part S and H2/H3 relate to already-seen data descriptively; not blind tests of biology.",
+  "pre_registration_disclosures": [
+    "Designed after progenitor-repair-v1. The draft's design-stage checks partly withdrew that study's post hoc high-both claim; a correction was added to docs/progenitor_repair_assessment.md.",
+    "New summary of already-seen starting-littermate data (class medians, AUCs, within-class SDs) used to motivate Part S and the anchor map.",
+    "vA = 1, async CV 0.30 and tau values were design choices. The wide arm (delays U(0, 600)) was added after the first pilot showed commitment 100-600 units after release and no coexistence at CV 0.30, at the user's choice; WIDE_SPAN = 600 matches the upper end of that window. The HB cutoff 0.8 was kept (user's choice) although the pilot showed NANOG near 0.83 of the reference on the pool-coupled branch.",
+    "Design-stage pilots (history 999): first pilot, all arms except wide, noisy shams plus noise-off async and gain; second, wide arm shams. Outputs kept: output/benchmarks/high-both-progenitor-design-pilot and -design-pilot-wide. Forecasts revised from them (draft table).",
+    "Smoke runs on histories 0 and 1 (shared with this run), tau 50 and abrupt, all operations, plus one reference: only gate values printed, outputs deleted. Smoke 1 found a shape bug in the abrupt drive for multi-history batches (fixed, tested). Smoke 3 also executed the item and Part S code with values discarded unseen.",
+    "Draft-to-registration changes: horizon defined per batch (common end) with per-history noise stop; HB references computed in code (G 1.9252, not 1.918); added gates fine_coarse_noise_end and replay_identity; H3 now uses the wide arm, old async version kept as H3b; H6 added; HB-level and coexistence readouts added as descriptive.",
+    "Tests: tests/test_high_both_progenitor.py (10 tests)."
+  ],
+  "resources": "CPU only, nice 19, 4 workers, OMP/OpenBLAS/MKL threads 1, no GPU; about 6.5 CPU hours, expected 1.7-2 h wall; timeout 6 h. Output /mnt/data4/Documents/Python/embryogenesis-simulation/output/benchmarks/high-both-progenitor-v1.",
+  "limits": "Phenomenological drive (no identified molecule); 16 cells, mean-field pool, no space or division; HB defined relative to published lineage states, not data; all populations start high-both; Omega uncalibrated; no held-out Saiz data, reserved NG-1/3 arrays or quarantined NG-6.",
+  "stop": "One run. Failures preserved; no rescue after outcomes."
+}

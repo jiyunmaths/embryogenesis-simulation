@@ -1,0 +1,29 @@
+{
+  "version": "identity-window-hold-v1",
+  "registered_by": "Claude session, 16 November 2026, after inspecting identity-high-source-ramp-v1 (Codex) and before any window-hold path was run",
+  "status_of_design": "Post-result design. The high-source ramp crossed the fixed-input fold but the population jumped uniformly to G with no amplification of seeds. A pseudo-arclength continuation (archived: archive/study-launches/2026-11-16-identity-window-hold/uniform_branch_arclength.py) locates a narrow source window u in (0.0051241, about 0.005203) where the uniform shared-pool equilibrium is uniformly stable but transversally unstable; the 0.008 ramp crossed it in about one time unit at transverse rates <= 0.075. This study tests the window directly. It does not reclassify the ramp study.",
+  "model": "Unchanged parent circuit and ligand parameters from docs/fresh_identity_protocol.json; embryo.identity_mode_ramp.make_model; 16 cells; shared finite pool and ring (edge conductance 0.0825). Full ligand dynamics; source added to ligand equations only.",
+  "source": "u(t) = u_hold * min(t/300, 1); u_hold in {0.00505 (below window), 0.00516 (inside), 0.00530 (above uniform fold, on the uniform G branch)}",
+  "seed": "Population starts exactly uniform at the parent coexpressing state. At t=500 receptor (state index 2) of each cell is multiplied by 1 + 1e-4*profile; profiles uniform (no seed), common, alternating_plus/minus, long_plus/minus.",
+  "horizon": 3000,
+  "solvers": "Radau and BDF, rtol 1e-10, atol 1e-12, max_step 1",
+  "predictions_from_continuation": {
+    "0.00505": {"F": 0.066220, "uniform": -0.0527, "shared_transverse": -0.0297, "ring_max": -0.0590},
+    "0.00516": {"F": 0.066252, "uniform": -0.0262, "shared_transverse": 0.0240, "ring_max": -0.0131},
+    "0.00530": {"F": 0.064249, "state": "uniform G branch (G 1.95, N 0.094)", "uniform": -0.0825, "shared_transverse": -0.412, "ring_max": -0.0951}
+  },
+  "readouts": "uniform state and ligand at t=500 vs continuation prediction; contrast C(t)=max(range G, range N); log-linear growth rate over t in [550,1100] restricted to 1e-14<C<1e-2; final per-cell type at t=3000: G-type if G-N>0.5, N-type if N-G>0.5, otherwise coexpressing; mixed = at least one G-type and one N-type; final ligand; solver agreement on final type counts.",
+  "gates": "All 72 integrations succeed; nonnegative states (>= -1e-9); Radau/BDF agree on mixed yes/no and type counts for every seeded case. Disagreement is reported, not resolved.",
+  "forecast_probabilities": {
+    "uniform_state_at_t500_within_2pct_normalized_of_prediction_all_holds": 0.8,
+    "shared_0.00516_seeded_fitted_rate_within_30pct_of_0.024": 0.65,
+    "shared_0.00516_mixed_in_at_least_4_of_5_seeded_profiles": 0.55,
+    "shared_0.00505_no_mixed_and_contrast_decays": 0.9,
+    "shared_0.00530_no_mixed": 0.85,
+    "ring_no_mixed_at_any_hold": 0.75,
+    "shared_0.00516_unseeded_uniform_profile_breaks_symmetry_from_roundoff_by_t3000": 0.7,
+    "if_shared_0.00516_mixed_N_fraction_between_0.25_and_0.75": 0.5
+  },
+  "interpretation_limits": "Deterministic, uncalibrated source and noise-free model. A mixed outcome shows a source-tuned transverse instability in the shared-pool circuit, not developmental emergence: the window is narrow (width about 8e-5 in source) and its biological plausibility is unassessed.",
+  "stop": "Run exactly these 72 integrations once; no hold, seed, threshold or horizon changes after outcomes."
+}
